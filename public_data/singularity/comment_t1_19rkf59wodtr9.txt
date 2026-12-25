@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rkf59wodtr9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: JCWOlson
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.240557+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkf59wodtr9/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+I have a newer LG monitor, and even with Windows Pro and strict policies the monitor managed to sneak the software onto my computer immediately after a Windows update after months of it having been successfully blocked
+
+Nefarious af

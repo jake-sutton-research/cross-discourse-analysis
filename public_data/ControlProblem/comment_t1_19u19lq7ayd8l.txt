@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u19lq7ayd8l
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: blazingdisciple
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.815650+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u19lq7ayd8l/
+WORD_COUNT: 165
+
+----- COMMENT TEXT -----
+
+That's the thing. If people like Musk want robots, it's not for your life to be better. It's to make more money and make their lives better. Not that we can't benefit from automation and robots, but a tiny fraction of people will benefit way more, and a good chunk of people will suffer and be worse off. Yes, that's what has happened with every revolution, printing press, steam engines, manufacturing in general, but this one has the chance of displacing just about everyone depending on how it all plays out.
+
+I keep asking what the end game is, though. If everyone loses their job, who buys the shit that these mother fuckers make? Who are their customers? It's like Oroboros eating itself. I imagine that's my lack of knowledge in economics showing, but I do understand demand destruction. Seems like some late stage whatever-ism were headed into. It's a little scary. It's maybe a lot scary. At least we still have each other, right?

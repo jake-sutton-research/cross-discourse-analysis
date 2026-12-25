@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19thmsnxkmqp0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: AndThenFlashlights
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:34.765805+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yagojy/comment/19thmsnxkmqp0/
+WORD_COUNT: 52
+
+----- COMMENT TEXT -----
+
+Bro is keeping Terry's dream alive. A weird-ass, extremely specific dream.
+
+This is now my second favorite thread in this sub, immediately after the photos of people's cyberpunk rat-rod home rigs with V100s screwed into IKEA furniture n shit. This is the kinda AI fuckery that gives me hope for our future.

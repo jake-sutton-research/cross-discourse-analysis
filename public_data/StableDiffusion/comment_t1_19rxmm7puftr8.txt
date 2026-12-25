@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rxmm7puftr8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: Dany0
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:41.645943+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1xka3rd/comment/19rxmm7puftr8/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+Shitty AI outputs are much closer to real art than refined RLHF'd slop. I miss when people would use mini dalle to make a what would einstein look like if he was kermit the frog

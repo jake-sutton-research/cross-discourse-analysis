@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7wbyx6
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: ScyllaOfTheDepths
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.046251+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7wbyx6/
+WORD_COUNT: 105
+
+----- COMMENT TEXT -----
+
+I heavily relied on it for a difficult university course as a free source of tutoring and I still didn't pay for it. I just made a new account when I went over the limit lol. I just don't see the point in paying for it, especially when it still made basic errors that I'd have to go back and correct. It saved my time when I had to sit there and do complicated math, but it would often make ridiculous mistakes like switching a variable and then not actually reflecting that in the math shown, just the final answer. Definitely not worth paying for.

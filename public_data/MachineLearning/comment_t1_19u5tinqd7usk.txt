@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u5tinqd7usk
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: TrueBirch
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:33.743630+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yj9jnm/comment/19u5tinqd7usk/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+How could I forget Julia!? It's a great language when you want to do data things efficiently but you don't want to learn Rust, which I'm told can do a lot of ML but I've never known anyone who uses it in daily life.

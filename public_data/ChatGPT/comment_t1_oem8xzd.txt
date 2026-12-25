@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_oem8xzd
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Alt_Restorer
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.868846+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oem8xzd/
+WORD_COUNT: 55
+
+----- COMMENT TEXT -----
+
+Are you asking about showing the thoughts?
+
+Claude is the most powerful model that lets you see its thoughts. Gemini and ChatGPT won't allow it. They show summaries, but they aren't the real reasoning tokens.
+
+The open models all do, of course, because they're open. I'm not sure about Grok. I know Deepseek does, though.

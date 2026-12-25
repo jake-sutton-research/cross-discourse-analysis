@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rkhq3sxf9pg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: TemptedTemplar
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.228849+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkhq3sxf9pg/
+WORD_COUNT: 65
+
+----- COMMENT TEXT -----
+
+I have no doubt someone could basically adapt any smart devices to run or assist in models to some regard. It's certainly not always going to be an efficient use of power or time, but it's possible.
+
+I was just thinking on things in a average home that might be sitting on a substantial amount of internal memory that could be repurposed for the task.

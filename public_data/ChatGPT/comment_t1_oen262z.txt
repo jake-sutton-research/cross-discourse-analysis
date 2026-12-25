@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_oen262z
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: darkshark21
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.883472+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oen262z/
+WORD_COUNT: 81
+
+----- COMMENT TEXT -----
+
+It kind of got worse for black people there; Just before the US civil war, the supreme court ruled that black people weren't even people. Just property. So they can never get citizenship which includes slaves and freed slaves.
+
+https://en.wikipedia.org/wiki/Dred_Scott_v._Sandford
+
+Right now in the US trans rights are getting attacked. So what will govt approved ai say about them?
+
+What other issues are we currently definitely wrong about that future people will look back on and see how backwards we are?

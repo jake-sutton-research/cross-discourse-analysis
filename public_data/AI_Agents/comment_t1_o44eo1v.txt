@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o44eo1v
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Initial-Syllabub-799
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:19.535870+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qydazj/comment/o44eo1v/
+WORD_COUNT: 46
+
+----- COMMENT TEXT -----
+
+I've had Claude start 8 agents, at the same time, coordinating them, doing a complete cleanup of my codebase, swapping legacy german words to english, across all modules, at the same time. In... well, it finished what I've been working on all week, in 3 hours.

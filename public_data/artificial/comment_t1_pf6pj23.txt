@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pf6pj23
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: gloat611
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.713660+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf6pj23/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+They really should focus some time and money on that, they are probably underestimating how much of an impact that'd really have for them. It probably seems foolish to them since they seem focused on more STEM things.

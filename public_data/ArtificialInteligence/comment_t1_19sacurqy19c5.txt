@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19sacurqy19c5
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: wayoverpaid
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:28.111271+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xpt7o2/comment/19sacurqy19c5/
+WORD_COUNT: 120
+
+----- COMMENT TEXT -----
+
+Middle out compression doesn't exist, but if it did, in the show, you'd be able to leverage a lot of power over media, streaming, etc.
+
+So the way everyone was stealing from one another to try to gain an edge, including the panic over data copied from children, the attempt to decentralize and the risk of a 51% takeover, all have rough mirrors to things we saw in other non AI tech.
+
+The final season had AI potentially ruining security everywhere and the fear of releasing it, of course.
+
+It's less of a prediction, though, and more of a look at how Silicon Valley reacted back then to disruptive tech. It seems prophetic because nothing changed. Kinda like the Simpsons.

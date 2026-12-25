@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_pexeoow
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: offyoutoddle
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.442796+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/pexeoow/
+WORD_COUNT: 219
+
+----- COMMENT TEXT -----
+
+Regarding your model choices for gemma4 ie.
+
+Gemma 4 → Voyage / FF Micro / Pura's Director Preset / DEUS.EX.MACHINA
+
+Voyage is good, as is FF. but i would put those at the end in terms of quality. of output. And i've i've found Ancient Access is the best, followed by pura then deus ex. Sola is completely unusable on small models - you mentioned it started talking out of character, i saw it insert the wrong character mid scene , then the wrong spatial location, followed by a complete loss of the thread of the events in the story inside of 20 turns. I don't blame the authors hard work , i suspect a gemma 26b isn't up to the task. and a 31b on my hardware can't do that volume of processing in a sensible amount of time. My order of preference has become:
+
+Gemma 4 → Ancient Access, Pura's Director Preset / DEUS.EX.MACHINA (joint 2ndn place), FF Micro (even bolt works fine, no need for micro for a 26b) , Voyage (only last as it is deliberately light).
+
+I would also say Evening Truth's gemma presets are truly fantastic, and I would always revert to that if needed soemthing very light. i went to others only to get some of the fun trackers and html effects.

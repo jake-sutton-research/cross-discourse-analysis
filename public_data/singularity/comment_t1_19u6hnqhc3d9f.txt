@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u6hnqhc3d9f
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: DrummerDesigner6791
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.148366+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6hnqhc3d9f/
+WORD_COUNT: 63
+
+----- COMMENT TEXT -----
+
+This has nothing to do with VLMs in general or GTP in particular. Instead, having large amounts of compute power and some basic pattern recognition, will do the job. 
+
+This does not mean that transformers, foundation models and VLMs/LLMs are not among the most stunning human inventions, is just that just that we should not try to accredited each and everything to them.

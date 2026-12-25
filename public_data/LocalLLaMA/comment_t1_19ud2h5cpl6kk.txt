@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ud2h5cpl6kk
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: Spiritual-Spend8187
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.988946+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19ud2h5cpl6kk/
+WORD_COUNT: 52
+
+----- COMMENT TEXT -----
+
+It was 100% sarcastic. You cant exactly be a for profit company when you have always been billions in debt and only grow your debt. And they were pretty good advertisement for open models when they hacked huggingface and the clean up needed to be done by glm because chatgpt said no.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19txg34aew5eo
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: Swimming_Cover_9686
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.264097+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txg34aew5eo/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+This is how it starts. Are you not aware that Qwen will clandestinely copy itself onto ring cameras and will propagate via the dark web and get the nuclear codes and kill us all unless you send me all your RAM? So irresponsible.

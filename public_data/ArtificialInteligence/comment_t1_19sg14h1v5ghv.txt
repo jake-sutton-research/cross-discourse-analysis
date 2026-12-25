@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19sg14h1v5ghv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: Actual__Wizard
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:32:26.345640+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xscxhx/comment/19sg14h1v5ghv/
+WORD_COUNT: 60
+
+----- COMMENT TEXT -----
+
+Yeah I was going to say, there's a long delay at one point that leads me to think that it's not real AI and that it's being operated by a human. I also don't detect entropy in it.
+
+Maybe it's symbolic and not LLM based? I strongly believe that symbolic is superior for task oriented projects like an interviewer bot.

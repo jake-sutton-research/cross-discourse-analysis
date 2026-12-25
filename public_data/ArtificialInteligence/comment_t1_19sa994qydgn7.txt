@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19sa994qydgn7
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: Prestigious-Pay5269
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:28.122146+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xpt7o2/comment/19sa994qydgn7/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+idk if it's the same in the us, but in the uk, 'silicon valley' was just a literal valley with a few tech offices. the show's satire felt like it was written by someone who'd never been near a real tech hub.

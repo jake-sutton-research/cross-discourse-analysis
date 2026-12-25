@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_omv4apa
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: nam24
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.244894+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omv4apa/
+WORD_COUNT: 89
+
+----- COMMENT TEXT -----
+
+It is possible that eventually the ubiquitous slop will condition people to want more of it as it drowns out any alternatives.
+
+I think it would become a mainstay but not "drown out" anything that's not it, at least not long term. Even disregarding people differing views on AI ethics, when a popular genre is created, it has a ton of followers and copycats, of varying degrees of quality, but after a while, while the genre doesn't disappear it also does not keep monopolizing people at large's time's forever

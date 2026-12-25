@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7w4dmu
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: ash_around
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.055026+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7w4dmu/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+Canceled mine about a week or two ago. Partially because of this and also because it had become mostly unusable. I still have the free version and plan to go get all my archives and delete it for good.

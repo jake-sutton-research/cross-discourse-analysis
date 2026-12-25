@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19s6ks4zo0fwl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: estcst
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:35.244349+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1xogtx2/comment/19s6ks4zo0fwl/
+WORD_COUNT: 52
+
+----- COMMENT TEXT -----
+
+But that’s part of the “put AI everywhere” push. You can’t rely on just your devs to find uses. Give it to the randos and see where it goes. There’ll be a lot of trash but some good will rise to the top.
+
+No different than the early days of the web.

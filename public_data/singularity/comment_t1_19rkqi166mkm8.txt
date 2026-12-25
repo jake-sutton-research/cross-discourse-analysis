@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rkqi166mkm8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Inevitable-Menu2998
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.197713+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkqi166mkm8/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+The Cambridge Analytica scandal stopped Facebook's growth and has been a huge deal for them. Don't disregard how nasty a scandal like this can be for any company. Not to mention that if this happens in the EU, that commission doesn't fuck around at all.

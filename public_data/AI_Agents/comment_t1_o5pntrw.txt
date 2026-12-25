@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o5pntrw
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Similar_Help_4261
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:19.524743+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qydazj/comment/o5pntrw/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+I don't know if you've heard of them, but Gray Swan AI seems to actually be helping to ensure security in instances where it's been used. But yeah seems like all these companies are just chasing profits and then saying sorry when something goes wrong.

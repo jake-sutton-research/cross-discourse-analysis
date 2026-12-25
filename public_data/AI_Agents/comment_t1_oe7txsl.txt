@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_oe7txsl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: debbie555555
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:32.326603+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1sbhal2/comment/oe7txsl/
+WORD_COUNT: 72
+
+----- COMMENT TEXT -----
+
+Perfect analysis.
+
+And you haven't taken into account the inherent value that local control gives, with regards to privacy, security, independence from vendor lockin, and every vendor's variable performance.
+
+Running local-first will be the best scaling, most efficient delivery. With a bit less complexity, and a bit more reliability, local-first will repeat what happened when personal computers replaced terminals linked to large, shared compute beasts.
+
+the edge scales - the edge rules.

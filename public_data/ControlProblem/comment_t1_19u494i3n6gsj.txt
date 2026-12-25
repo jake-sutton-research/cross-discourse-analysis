@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u494i3n6gsj
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: breakmedown54
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.909140+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u494i3n6gsj/
+WORD_COUNT: 58
+
+----- COMMENT TEXT -----
+
+If you’re putting a robot in an industrial setting designed to do a task or two repeatedly, there’s little sense in making it humanoid. It would be much easier, efficient, and likely cost effective, to design a machine specifically for that task.
+
+What is the benefit of making it humanoid if no humans will be doing the job?

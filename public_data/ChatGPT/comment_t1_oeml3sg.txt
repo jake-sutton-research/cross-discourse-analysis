@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oeml3sg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: sudo999
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.875840+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oeml3sg/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+The conversation veered into "politically contentious" and now that's in memory for the rest of the conversation. What's more interesting to me is why exactly Italy and Poland being bad isn't considered contentious since theoretically it should apply to any country.

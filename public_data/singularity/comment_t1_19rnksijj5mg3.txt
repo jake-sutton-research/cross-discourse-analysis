@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rnksijj5mg3
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: chowder-san
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.208230+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rnksijj5mg3/
+WORD_COUNT: 66
+
+----- COMMENT TEXT -----
+
+there are multiple ways to force a practice to end.
+
+We already have a practical case. Chinese cars not being allowed to enter military facilities on grounds of suspected espionage. If a TV listens to and records conversations, this is immediate ban to such devices in every military facility, possibly extending to personal houses in case of high-interest officials and technicians, politicians, the list goes on

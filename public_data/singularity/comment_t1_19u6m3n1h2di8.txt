@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u6m3n1h2di8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Elctsuptb
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.109721+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6m3n1h2di8/
+WORD_COUNT: 164
+
+----- COMMENT TEXT -----
+
+I've been having 6.3 Astra in Persistent mode work on this reconstruction for the past 64 hours and counting, unfortunately it hasn't made many new matches beyond what the FBI was able to do, and it plateued after around the first 20 hours, so either this task would need hundreds or thousands of agents working in parallel, or an even more capable model than this one. Or it could turn out that a complete reconstruction could end up being impossible based on the state of the provided shredded fragments, including missing fragments, duplicates, too low resolution etc. Although it was apparently able to come up with some novel reconstruction algorithms in the process, but I don't know if they would extend to other examples than this specific reconstruction. Maybe what should happen is someone can create an online shared repository where many different people's 6.3 Astra agents can collaborate on this, because it looks like one Pro plan isn't nearly sufficient for this task.

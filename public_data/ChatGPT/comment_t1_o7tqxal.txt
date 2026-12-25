@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o7tqxal
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: zaxo666
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.041500+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7tqxal/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+I hope they stick with OpenAI because they have abused their paying customers more than the other brands.
+
+And we can leave them behind now.
+
+This might be a good catalyst to finally crash the AI market and not use any of this shit

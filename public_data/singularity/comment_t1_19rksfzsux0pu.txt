@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rksfzsux0pu
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: wqwcnmamsd
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.260150+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rksfzsux0pu/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+Phones probably are capable of listening and relaying a lot more than they do, but I suspect that functionality is used very selectively. Intelligence agencies doing this on a small scale to target specific individuals would be much harder to spot.

@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o7uspm5
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: [deleted]
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.136333+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7uspm5/
+WORD_COUNT: 84
+
+----- COMMENT TEXT -----
+
+Even in doomsday scenario's we glorify AI. All I've seen is very very stupid stuff. Easy to blow yourself up, but unlikely to cause long term global harm.
+
+Say autonomous underwater hunter drones. Likely to blow up the entire United States fleet as it will be to effectively combat some unexpected enemy scenario.
+
+But those underwater drones building underwater factories to pump out more drones and thus making travel across the oceans deadly for generations to come. That is just nonsense in my view.

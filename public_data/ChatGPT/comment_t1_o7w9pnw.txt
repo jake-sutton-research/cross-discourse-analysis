@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7w9pnw
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: xUrNewDadx
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.025533+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7w9pnw/
+WORD_COUNT: 59
+
+----- COMMENT TEXT -----
+
+Always remember conversations with chat gpt lack legal confidentiality. Which means they can and have already been produced in court as evidence. That's why I never used it once.
+
+Sam Altman is accused of sexually abusing his younger sister over a 9 year period. Currently fighting it out in court. I guess at anthropic they don't like diddling children?

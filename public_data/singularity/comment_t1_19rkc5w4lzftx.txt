@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rkc5w4lzftx
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: matthewpepperl
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.223107+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkc5w4lzftx/
+WORD_COUNT: 88
+
+----- COMMENT TEXT -----
+
+I have a special setup i block the tv from anything that is not my jellyfin media server so no internet no network access basically it gets its on wifi ap and that ap is locked to a specific vlan that just has access to that ip and that port 8096. That means the third party services like youtube and netflix dont work but i dont use anything like that anyway. Prevents the tv from spying anyway, alot better than going back to the tech stone ages anyway.

@@ -1,0 +1,18 @@
+DOCUMENT_ID: t1_19txu72e5e7a8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: phido3000
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.219675+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txu72e5e7a8/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+"Nobody uses raid anymore"
+"Except"
+
+Not sure if we know the meaning of words. Sure, RAID has fallen out of common use in large data centres for arrays.
+
+w No, RAID Is definitely still used and supported. Both RAID 0 and 1 are oftne used.

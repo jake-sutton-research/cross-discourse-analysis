@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rkupob6c6w1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Oddly_Energy
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.210803+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkupob6c6w1/
+WORD_COUNT: 56
+
+----- COMMENT TEXT -----
+
+Was it included in the purchase agreement that those basic features would be locked, and that unlocking would be conditional, requiring accept of further agreement terms?
+
+If not, you should - in theory, and in jurisdictions with healthy consumer contract laws - be able to demand an unconditional fulfillment of the original purchase agreement. In theory.

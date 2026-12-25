@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ue1v3mr72wx
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: davidy22
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.973379+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19ue1v3mr72wx/
+WORD_COUNT: 50
+
+----- COMMENT TEXT -----
+
+When you take billiions of dollars from someone, even without the law straight up telling you that you have obligations to the people who gave you that money you really still do. Any law or ruling on the matter reinforcing it is only really restating something that's already the case.

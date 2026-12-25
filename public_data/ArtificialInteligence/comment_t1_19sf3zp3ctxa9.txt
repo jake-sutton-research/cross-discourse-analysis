@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19sf3zp3ctxa9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: SiegeAe
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:32:26.336484+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xscxhx/comment/19sf3zp3ctxa9/
+WORD_COUNT: 75
+
+----- COMMENT TEXT -----
+
+Its a common misspelling that I'm working on helping reach the class of alternate spelling.
+
+I have a few others if you would like, my personal favourite is 'eachother'.
+
+I'm also hoping to bring forth the end of semicolons in prose but LLMs are working very hard against this goal.
+
+Any efforts appreciated, the best way to get over feelings of appallment is exposure therapy, with strong enough effort you can be promoted mildly bothered.

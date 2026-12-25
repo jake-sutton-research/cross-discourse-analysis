@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_omx03s9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: promeathean
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.257409+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omx03s9/
+WORD_COUNT: 207
+
+----- COMMENT TEXT -----
+
+So well articulated, he's a great speaker. However I think he has a fundamental misunderstanding of what human creativity actually is. We romanticize it like it’s this divine, magical spark, but true originality is incredibly rare.
+
+The reality is that 99% of what we create, whether it’s art, science, or math, is just an amalgamation of everything that came before us. We’re all just standing on the shoulders of giants. The human brain is essentially a sophisticated copy and paste machine, it absorbs information, reshapes it through a personal lens, and makes a slight, incremental improvement. That’s how our species has always progressed. We copy, we reform, and we iterate. And right now, frontier LLMs are doing the exact same thing.
+
+Look at what’s happening at the highest levels of science and mathematics. Top PhDs and researchers are openly admitting that these models are helping them make discoveries they never even imagined. They’re offering entirely new perspectives and ways of doing things that the experts missed. That proves AI can iterate, too. If human creativity is just synthesizing the past to build the future, then AI isn’t just mimicking us. It’s doing exactly what our brains do, and AI isn't far from surpassing us in this regard.

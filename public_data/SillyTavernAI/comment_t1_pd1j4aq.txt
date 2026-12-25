@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pd1j4aq
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: nuclearbananana
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:04.175981+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1wu7dqd/comment/pd1j4aq/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+Try raising its reasoning level and turning off preserved reasoning.
+
+I use it on high thinking and preserved off and I have the OPPOSITE problem, I have to add a post history instruction to force it to thnk

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19uh9beknsf38
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: OvertaxedOne
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:59.355976+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1yqirq9/comment/19uh9beknsf38/
+WORD_COUNT: 59
+
+----- COMMENT TEXT -----
+
+Thank you Mistral for bringing some fun and humor into the conversation about models!! When NemoChonk comes out of preview I'm going to daily it for awhile just because I love your approach to marketing and your sense of humor about this; it's a breath of fresh air in a world of doom being pitched by the US labs.

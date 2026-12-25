@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19uisejfkzf8g
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: nebod99
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.842218+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19uisejfkzf8g/
+WORD_COUNT: 119
+
+----- COMMENT TEXT -----
+
+I have been using it for 48 hours, so take this with a grain of salt, but I am really very impressed. It has successfully done everything I have asked of it so far - mostly CLI diagnostic runs across my LAN assets, a few web searches, and creating a few simple python scripts. It is recognizing errors and correcting them. And, I like its choppy, concise prose. It is fast enough on my v100 32gb PCIe with a lot of vram headroom.
+
+I was using Qwen3.8 FN and then swithed to NemoChonk for a bit (which is also very good). But Glimmer feels solid to me so far. I will keep using it for a while I think.

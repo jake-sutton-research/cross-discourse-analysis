@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pej9n3j
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: AstraeusGB
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.555236+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pej9n3j/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+I'm not saying you're one of them, but it's funny how "comprehension" is one of the few big words people without it tend to use. It's like "I only have five slots for words above eight letters and 'comprehension' is one of them"

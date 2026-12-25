@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_19ror6cqc8b0i
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: de-code
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:02.261347+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1xae2gc/comment/19ror6cqc8b0i/
+WORD_COUNT: 125
+
+----- COMMENT TEXT -----
+
+Sorry... that's fake news. Both parties increase our deficit.
+
+Investopedia (1913–2024): According to inflation-adjusted data from the U.S. Treasury Department and the Bureau of Labor Statistics reported by Investopedia, Republican presidents added about $1.4 trillion per four-year term on average, compared to $1.2 trillion per term added by Democratic presidents. However, because Democratic presidents held office for more total years during this timeframe, Democratic administrations added a cumulative inflation-adjusted total of $18 trillion overall, compared to $17.3 trillion added by Republican administrations.
+
+---
+
+That said, only Presidents Clinton and Obama reduced the _deficit_, but still overall added to the debt. Clinton added $1.54T and Obama added $9.32T.
+
+Neither R's nor D's have the courage to actually balance the budget and start paying off our debt.

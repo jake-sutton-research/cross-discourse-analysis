@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o0101yr
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: Midjourney
+AUTHOR: chadman82
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T19:00:10.455430+00:00
+URL: https://www.reddit.com/r/midjourney/comments/1qcmj4t/comment/o0101yr/
+WORD_COUNT: 69
+
+----- COMMENT TEXT -----
+
+These images... SPEAK to me. My favorite IP of all time, combined beautifully with one of my favorite cultures of all time. Well done, OP.
+
+I'm curious if you wouldn't mind generating one or two more images in the same style? I'm unfamiliar with how to use Midjourney (and don't have access even if I were more familiar with it). If you're open to this, please DM me! :)

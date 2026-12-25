@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oekebv3
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Gever_Gever_Amoki68
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.895737+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oekebv3/
+WORD_COUNT: 70
+
+----- COMMENT TEXT -----
+
+Show your entire chat log op, you probably can't because you're a bot (literally! 1 month old and the only karma he has is form this post), but I swear every time I see these posts I just get pissed off because all you need to do if you believe this is go to gpt and test it for yourself and see that op is spreading misinformation for whatever reason

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u6kws0ql811
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: kindall
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.112863+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6kws0ql811/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+Nah, they were scanning them. It's just the fastest way to scan them was to shred them and have the fragments reassembled into pages using a computer. The physical books weren't needed after they were scanned anyway, so win-win.

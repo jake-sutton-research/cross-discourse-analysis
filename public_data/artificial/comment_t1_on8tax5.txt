@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_on8tax5
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: ChickenSaladHoagie
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.261427+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/on8tax5/
+WORD_COUNT: 124
+
+----- COMMENT TEXT -----
+
+There's a reason why people watch Citizen Kane and think it's just ~ good ~ now. Art builds atop other art. So while the low angles and non-linear storytelling were revolutionary, those techniques have now been utilized so much that the original film is retroactively reminiscent of all the modern films a viewer has seen.
+
+In this video, he very articulately stated the very simple concept: AI is parrot and people don't want entirely regurgitated entertainment.
+
+I personally agree, but think of it a little bleaker: people are happy with slop unless shown a particularly appetizing alternative. So I think the big difference on the artist side is that we've gotta move quickly. Innovation to innovation, without leaving AI enough time to catch up.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p2r3dko
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: muh_cloud
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:41.398557+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1vk5pjt/comment/p2r3dko/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+The video sold it to me OP, I was thinking "this just sounds like tldr-pages" until I watched the video. You can prompt it for a highly specific task and it'll kick you the exact one liner? Brilliant

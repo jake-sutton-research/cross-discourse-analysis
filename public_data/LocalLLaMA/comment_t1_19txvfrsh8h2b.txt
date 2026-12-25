@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19txvfrsh8h2b
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: ElectionReal
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.253575+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txvfrsh8h2b/
+WORD_COUNT: 58
+
+----- COMMENT TEXT -----
+
+He mentioned that. But if you are a prepper or data hoarder, you go far beyond singular and singular media storage format. In my case; ssdx2, spin drive ( hard disc), thumbs, and m- disc, and paper. I have 4,987,658,986 pages of ones and zeroes if it all goes to shit. (Last part was hyperbolic humor and untrue)

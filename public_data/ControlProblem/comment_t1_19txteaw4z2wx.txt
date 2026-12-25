@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19txteaw4z2wx
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Impressive-Rain-6412
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.784579+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19txteaw4z2wx/
+WORD_COUNT: 79
+
+----- COMMENT TEXT -----
+
+Facial recognition is one thing. But now imagine a world that generates thousands of identical human looking dummies with the same face that is supposed to be targeted
+
+Then that dummy AI is now a moving target. And it just happens to go sit with the allies of the person, agency, or government that put out the kill and gladly reveal it’s a perfect match to the kill on site face. What then?
+
+Again. Lose-lose-lose for humanity and AI

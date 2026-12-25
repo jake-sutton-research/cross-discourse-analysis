@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19s9bz1iogex0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: Fit-Elk1425
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:28.102658+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xpt7o2/comment/19s9bz1iogex0/
+WORD_COUNT: 56
+
+----- COMMENT TEXT -----
+
+I mean that is fair, but just writing it offhandly as a general reflection. More than anything just happy to recognize the change between predictive analytics such as that focused around health tech versus now and emphasising how what silicon valley showcases largely existed or was theorized as a concept in some fashion by its releass

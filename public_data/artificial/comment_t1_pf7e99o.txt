@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pf7e99o
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: tracagnotto
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.732163+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf7e99o/
+WORD_COUNT: 109
+
+----- COMMENT TEXT -----
+
+That basically they left the game mostly unscathed and did the minimum necessary so the "reverse engineered version", between quotes because it isn't, basically only knows where to read data from the original game disk image/files and have the minimum set of instruction to translate that into the browser visually allowing you to command it. If you wanted to modify something in the game, that is all closed source and untouched.. so you basically got an "adapter" that allows a browser to read the game like if it was the console, a Frankenstein between an emulator (not really) and a thing that can read game files for a browser

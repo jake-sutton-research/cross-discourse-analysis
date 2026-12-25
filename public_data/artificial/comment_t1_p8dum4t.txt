@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_p8dum4t
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: SaphironX
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:30.337900+00:00
+URL: https://www.reddit.com/r/artificial/comments/1w953sx/comment/p8dum4t/
+WORD_COUNT: 82
+
+----- COMMENT TEXT -----
+
+Sounds like Grok needs better safeguards. As evidenced by the mountain is CSAM people used it to create this year.
+
+Good. If his ai can’t avoid making CSAM it doesn’t need to exist until such time as it can. Maybe if he spent less time reprogramming it to be right wing until it calls itself MechaHitler he could focus on making sure it doesn’t make CSAM material 🤷🏿‍♂️
+
+Yes ai companies should be liable for their model being able to create CSAM.

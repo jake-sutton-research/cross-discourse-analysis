@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19txii2p3x3z5
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: iamthe0ther0ne
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.270235+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txii2p3x3z5/
+WORD_COUNT: 80
+
+----- COMMENT TEXT -----
+
+https://huggingface.co/blog/qwen4
+
+It's less about how much space you have and more about how much RAM you have. You really need at least 32 GB RAM for Qwen 4, and it's only possible with that because the engraving table can be stored on SSD. I'm running the 4 bit quant version with that setup and getting something like 7 tok/sec. It's pretty painful when you're used to cloud models, but the longer context makes Q4 worth it if you need local.

@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o7tzqds
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Outrageous-Crazy-253
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.155523+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tzqds/
+WORD_COUNT: 119
+
+----- COMMENT TEXT -----
+
+Responsibility explicitly doesn’t require guardrails (you can be “responsible” without oversight or evaluation. And if you’re the DoW, who cares if you’re responsible. The whole point is you have the autonomous kill machine.) And Anthropic provides an example where legal domestic surveillance combined with AI allows for a comprehensive surveillance that extends far beyond the intended scope of privacy protections without ever doing anything “prohibited.”
+
+Basically Anthropic prevents mass surveillance and enforces guardrails and Altman doesn’t.
+
+I’m not a fan of how eager Anthropic is on using AI to dominate humanity, which is why I complain about it. But I understand it’s their view that domination is the inevitable outcome and so they just want their team to win.

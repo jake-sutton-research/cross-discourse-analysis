@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7vd5xp
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: finH1
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.045898+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7vd5xp/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+I’m honestly shocked at all the people in this thread who pay for ai lol. What are people using ai for so frequently they pay for it? I don’t use ai at all and don’t see any reason too?

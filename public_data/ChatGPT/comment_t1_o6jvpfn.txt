@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o6jvpfn
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: almostanalcoholic
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.162636+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6jvpfn/
+WORD_COUNT: 62
+
+----- COMMENT TEXT -----
+
+I suppose can't have a conversation with a human to can have a conversation on almost any topic but has an annoying style which is very recognisable is good progress!
+
+Benchmarks change. It's like the first touch screen felt amazing when it came but within a year people were not happy if the touchscreen responsiveness was off even by a few milliseconds.

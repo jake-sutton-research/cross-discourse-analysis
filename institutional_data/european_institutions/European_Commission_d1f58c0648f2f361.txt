@@ -1,0 +1,65 @@
+DOCUMENT_ID: d1f58c0648f2f361
+SOURCE_TYPE: institutional
+PLATFORM: web
+ORGANISATION: European Commission
+SOURCE_CATEGORY: european_institutions
+DOCUMENT_TYPE: html
+TITLE: GenAI4EU: driving generative AI applications made in Europe
+AUTHOR: 
+PUBLISHED_DATE: 2026-12-10
+COLLECTED_AT: 2026-12-24T15:49:23.936878+00:00
+URL: https://digital-strategy.ec.europa.eu/en/policies/genai4eu
+WORD_COUNT: 670
+
+----- DOCUMENT TEXT -----
+
+GenAI4EU is the European Commission’s flagship initiative supporting the development and deployment of generative artificial intelligence (AI) across European strategic sectors.
+The initiative – currently being implemented – brings together AI developers, researchers, businesses and end-users to accelerate innovation, strengthen competitiveness and turn European AI capabilities into practical applications.
+Surpassing the initial commitment of €500 million announced in January 2024, GenAI4EU boasts an investment of close to €700 million through Horizon Europe, the Digital Europe Programme and the European Innovation Council (EIC).
+Projects across several areas have already been selected and the first activities are underway. These projects will help advance generative AI technologies and accelerate their uptake across European industries and the public sector.
+What is GenAI4EU?
+GenAI4EU aims to strengthen Europe's capacity to develop and deploy trustworthy generative AI solutions tailored economic and societal needs. It stimulates the uptake of generative AI across the EU's strategic industrial ecosystems, supporting the transition pathways outlined in the EU Industrial Strategy.
+GenAI4EU covers a broad range of sectors:
+- robotics
+- healthcare
+- biotechnologies and chemicals
+- materials and batteries
+- manufacturing and engineering
+- mobility
+- climate change and environmental sustainability
+- virtual worlds and digital twins
+- cybersecurity, aerospace
+- agrifood
+- science
+- public sector, including public administrations
+Specifically, GenAI4EU supports the development of advanced AI capabilities – including next-generation multimodal foundation models – and their adaptation to sector-specific needs. For instance, generative AI can enable more flexible manufacturing processes and adaptable robotic systems, accelerate scientific discovery and healthcare innovation and improve the efficiency and accessibility of public services.
+The GenAI4EU Central Hub – funded by Horizon Europe – helps to connect generative AI research and innovation with sector-specific applications, fostering collaboration between AI developers and industrial stakeholders and supporting the wider GenAI4EU ecosystem.
+By bringing together AI developers, startups, scale-ups, research organisations, companies and public-sector actors, GenAI4EU is bridging the gap between innovation and deployment. The initiative fosters collaboration and knowledge exchanges across sectors to address real-world challenges, ultimately strengthening Europe’s technological capabilities, driving industrial transformation and accelerating the adoption of generative AI made in Europe.
+How is GenAI4EU funding concrete AI applications?
+The first calls for proposals under GenAI4EU have opened in 2025. Most of the calls are now closed and projects are currently ongoing. Below you will find a list of calls for proposals sorted by EU Funding programme.
+Click on the link for each call to learn more about the ongoing projects and how they are turning GenAI4EU's objectives into reality.
+| Digital Europe Programme: GenAI4EU calls |  | 
+| Strategic Objective | Topic & title of the call | 
+| SO2 | DIGITAL-2025-AI-08-SUPPLY-AI: GenAI for the public administrations | 
+| SO4 | DIGITAL-2025-SKILLS-08-GENAI-ACADEMY-STEP: Sectoral digital skills academies: Digital Skills Academy in GenAI | 
+| SO2 | DIGITAL-2026-AI-09-GENAI-PA: Apply AI: GenAI for the public administrations | 
+| SO2 |  | 
+| SO2 |  | 
+| European Innovation Council 2025 |  | 
+|  | Title of the call | 
+| Accelerator Challenges | GenAI4EU: Creating European Champions in Generative AI | 
+| Pathfinder Challenges | Generative-AI based Agents to Revolutionize Medical Diagnosis and Treatment of Cancer | 
+Future events will be announced here. You can also subscribe to get the latest news on AI, funding and more.
+Past events
+- 14 September 2026: Kick-off of new GenAI pilots for public administration & Apply AI stakeholder meeting
+- 17 December 2025: Infoday - GenAI Meets Public Administrations
+- 3 September 2025: Online matchmaking event on public administrations and GenAI
+- 14 April 2025: Infoday on public administration and GenAI
+- 16 May 2025: General information and brokerage event (Horizon Europe Cluster 4)
+- 22 May 2025: Infoday on public administration and GenAI
+- 6 June 2025: AI in cluster 1 of Horizon Europe (health)
+- 16 June 2025: EFFRA infoday on GenAI4EU robotics and manufacturing calls
+- 18 June 2025: Infoday on GenAI4EU challenge-driven booster call
+- 25 June 2025: Living-in.EU info session and matchmaking on GenAI & public administrations call
+Last update
+25 November 2026

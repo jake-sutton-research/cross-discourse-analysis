@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_pennt7o
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: SilencedLover
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.435139+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/pennt7o/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+Thanks to all the creators who made these presets! All credit for the actual presets goes to them. I just wanted to post this
+
+u/eteitaxiv - Chatfill III
+
+u/purachina999 - Pura's Director Preset / The Ethereality Express
+
+u/-Ancient-Access- - Ancient Access
+
+Edit: fixed purachina name

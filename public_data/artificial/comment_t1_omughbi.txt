@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_omughbi
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: johnny_moist
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.243219+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omughbi/
+WORD_COUNT: 62
+
+----- COMMENT TEXT -----
+
+Novel ideas from anyone are already hard, which is even more to his point. Look at streaming TV for example. We now live in a world flooded with derivatives works and how many actually break through to become hits every year? AI simply has yet to prove it can make something that truly surprises us in a way we haven’t seen yet.

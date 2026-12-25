@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_phs0v2s
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: bacondev
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.738117+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/phs0v2s/
+WORD_COUNT: 83
+
+----- COMMENT TEXT -----
+
+I was just looking at Google DeepMind's SIMA 2. Imagine the implications on online gaming. If released, someone could send their video output to a capture card on another machine and that machine could use the video output and send “user” input back to the host machine to tear up online lobbies. Difficult for anticheat to pickup on if the input is humanized and purposely slightly suboptimal (much like DAW software can humanize MIDI). We may be going back to hosting LAN parties.

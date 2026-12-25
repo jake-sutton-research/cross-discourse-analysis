@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19txomdi0efeo
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Odd_Teaching_4182
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.876386+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19txomdi0efeo/
+WORD_COUNT: 116
+
+----- COMMENT TEXT -----
+
+Im with you on wanting a robot to do all the chores, but Elon isnt the guy we want to try and make it happen. Look at tesla, he promised full self driving for almost a decade and its still not there. He sold 'life time subscriptions' for FSD, before it existed, and now says the cars would all need upgraded computers. He will happily sell you a bot that he says will be able to wash the dishes, only it will be years before that happens and you'll have to pay a sub, and upgrade it, and then it will only kinda does the dishes, if it dosnt slip and fall over and break them.

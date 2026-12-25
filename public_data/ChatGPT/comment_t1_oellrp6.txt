@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_oellrp6
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: runkeby
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.877267+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oellrp6/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+Also, part of the arguments for saying it about Israel was that it had already said it about Poland.
+
+So if you try in a blank chat with Israel from the beginning, there's a chance it would refuse to comply.

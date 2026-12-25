@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_oe5eftr
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: askcaa
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:32.321092+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1sbhal2/comment/oe5eftr/
+WORD_COUNT: 62
+
+----- COMMENT TEXT -----
+
+Daniel Hanchen, over at Hacker News said: "Thinking / reasoning + multimodal + tool calling.
+
+We made some quants at https://huggingface.co/collections/unsloth/gemma-4 for folks to run them - they work really well!
+
+Guide for those interested: https://unsloth.ai/docs/models/gemma-4
+
+Also note to use temperature = 1.0, top_p = 0.95, top_k = 64 and the EOS is "<turn|>". "<|channel>thought\n" is also used for the thinking trace!"

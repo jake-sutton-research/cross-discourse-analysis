@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pep125f
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: kinkyalt_02
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.462573+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/pep125f/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+u/BSPiotr is a hardcore Marinara user, so having him as a co-contributor on the project was pure luck from my end, as I've always wanted someone who actually uses Marinara to make a Marinara version of my preset, as I'm more committed to supporting SillyTavern and Tavo.

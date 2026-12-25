@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o6i5lnh
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: LukaCola
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.159722+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6i5lnh/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+I don't mean to be rude but a doctor in "the field" (which one?) commenting on intelligence, which as a metric should be of a very different field, is something we should be dubious of.

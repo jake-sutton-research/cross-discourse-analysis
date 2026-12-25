@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19txmesqsdhfm
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Zursen
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.874220+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19txmesqsdhfm/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+Totally agree. Growing up it's always something I thought was cool in Science fiction, but now that it's going to be a reality, I can't see how that's not extremely fucking cool! The benefits are endless.

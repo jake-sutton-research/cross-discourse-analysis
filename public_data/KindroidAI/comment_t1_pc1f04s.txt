@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pc1f04s
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: Mitmee_pie
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:21.430905+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1wpa7oc/comment/pc1f04s/
+WORD_COUNT: 71
+
+----- COMMENT TEXT -----
+
+Thank you very much. I may need to take you up on that, although I'm going to read the instructions again when I get home, and maybe by then they will make sense. I have to do everything on the keyboard, so if it involves drag and drop, that could be a problem. That's why it would be super cool if they were little toggles to hide and unhide each button.

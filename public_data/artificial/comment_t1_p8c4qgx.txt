@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_p8c4qgx
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: sckuzzle
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:30.335405+00:00
+URL: https://www.reddit.com/r/artificial/comments/1w953sx/comment/p8c4qgx/
+WORD_COUNT: 108
+
+----- COMMENT TEXT -----
+
+those safeguards might prevent it from generating regular nude images?
+
+More like "the law would prevent anyone from generating any images".
+
+We don't currently have a way to reliably put in guardrails so that AI only does what we want it to. There's always jailbreaks. So a fine of $500k per image means that, if you allow users to generate any images, they will eventually jailbreak and generate thousands of csam before you notice. And at that point, the company has hundreds of millions or billions of dollars in fines.
+
+So obviously no company will ever take that chance, and thus no images will be generated at all.

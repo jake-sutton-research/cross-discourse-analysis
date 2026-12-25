@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ud1kkf5s5ts
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: winter-m00n
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.987573+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19ud1kkf5s5ts/
+WORD_COUNT: 49
+
+----- COMMENT TEXT -----
+
+i dont think its that reason cause many models closed and open source have openai compatible api and i guess even the current openai models are vastly diffeent then the oss version they launched year back ? or you are talking kind of some different kind of environment ?

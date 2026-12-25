@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u6ao3puqr2d
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: BJYeti
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.809915+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u6ao3puqr2d/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+Everything we have seen is that robotics are not advancing at a fast pace even with AI just look at Elons robots, unless there have been significant strides they haven’t shown off these robots do not have the fine motor control that will help complete most tasks

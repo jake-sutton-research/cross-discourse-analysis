@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19twp22ezdcw1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: kayama57
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.940841+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19twp22ezdcw1/
+WORD_COUNT: 75
+
+----- COMMENT TEXT -----
+
+I don’t have enough information to be so sure that you’re only ever an idiot. You know a person can recognize the human failings of a famous entrepreneur AND at the same time wonder in amazement at the technical schievements of the engineers that work in that entrepreneur’s businesses, right? Acknowledging that SpaceX has caught the booster with the chopsticks doesn’t mean we want to hang out with Elon on sundays. You understand this, right?

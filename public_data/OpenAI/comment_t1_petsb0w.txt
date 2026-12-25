@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_petsb0w
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: abcdef0eed
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.580518+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/petsb0w/
+WORD_COUNT: 90
+
+----- COMMENT TEXT -----
+
+hold on, while you CAN run big models locally, does not mean it's worth it. let me explain. you can get 50-60tk/s on 1 thread. but once you get agents and multiple workers, or god forbid multiple sessions with their own agents and subagents, your token speed is going to drop. a lot. and then you'll realize that while you can, you need a LOT more hardware to do it efficiently. then you're back on the square 1. for chat and small work sure. but you don't need glm 5.3.

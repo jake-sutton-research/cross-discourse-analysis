@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19ry1wkrlfx41
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: krekokeko
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:41.643918+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1xka3rd/comment/19ry1wkrlfx41/
+WORD_COUNT: 109
+
+----- COMMENT TEXT -----
+
+The youtube video link for their demo in that hugging address has the greatest comments.
+
+The video is 3 years old, and is filled with full blown hallucinations and artifacts out the wazoo. But in the comments people are collectively losing their minds and calling it the greatest thing ever. And some comments are straight up calling it. Below is a verbatim comment from the video:
+
+"Looking at the speed of how AI is evolving, I think that in a couple years top, we'll see output of such a quality, we can hardly imagine today. Amazing times we live in. Witnessing the birth of a whole new, amazing technology..."

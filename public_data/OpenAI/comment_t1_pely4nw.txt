@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pely4nw
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: PossibleVariety7927
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.569125+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pely4nw/
+WORD_COUNT: 87
+
+----- COMMENT TEXT -----
+
+The broker business is now dead. You just go straight to the big turnkey hacking companies and sell it to them. Brokers were getting scammed too much, as were their clients, so they stopped doing it. Now they do it above ground, KYC, and it's all legit and official.
+
+Basically when people were using brokers and more dark channels, they'd just keep reselling the exploits until it got back to the company and quickly patched. Now western defense firms want exclusive rights, recission if it's resold, etc.

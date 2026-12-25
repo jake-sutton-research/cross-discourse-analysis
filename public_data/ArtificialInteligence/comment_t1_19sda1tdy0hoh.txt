@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19sda1tdy0hoh
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: the-breakfast-dog
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:28.009783+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xpt7o2/comment/19sda1tdy0hoh/
+WORD_COUNT: 76
+
+----- COMMENT TEXT -----
+
+Oh wow, I didn't realize he was a software developer. Makes a ton of sense.
+
+I always found it really impressive how he nailed both suburban life in Texas and a lot of intricacies of Silicon Valley. I always assumed he did a ton of research and that a writing team was responsible for a lot of the detail. Which I guess could still be true. But that's interesting that he actually worked in the field.

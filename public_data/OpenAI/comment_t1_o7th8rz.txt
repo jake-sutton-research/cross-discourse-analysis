@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7th8rz
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Wiskersthefif
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.224938+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7th8rz/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+Iunno, man, I've heard the Sam Altman guy lies a lot and can be pretty shady. (where adult mode? why so vague on usage stuff? what does you get to have 'more files' in projects even mean? Why be so disengenuous with statistics?)

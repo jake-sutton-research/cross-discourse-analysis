@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rmd7ghk5ntt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: etcpt
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.209637+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rmd7ghk5ntt/
+WORD_COUNT: 156
+
+----- COMMENT TEXT -----
+
+That's not an accurate analogy to what is going on here, because it assumes that the person who commissioned the install knew what was going on. A better analogy would be that you hired a company to install an air freshener, said company then put peanut allergens in the air freshener oil without telling you (said company happens to make epi pens and intends to profit by triggering allergic reactions), and put in their EULA that you agree to have peanut allergens dispensed around your place and agree on behalf of anyone who enters. Any reasonable person would expect the company to make allergen-free scents. The company caused harm to another person by an intentionally-incorporated feature of their product that they hid in licensing terms they expected every consumer to skip through - I don't think you'd find a judge willing to accept that such an unrelated feature could reasonably be covered by the fine print.

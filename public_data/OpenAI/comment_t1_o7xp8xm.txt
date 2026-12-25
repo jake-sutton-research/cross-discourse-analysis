@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7xp8xm
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: FormerGameDev
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.080902+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7xp8xm/
+WORD_COUNT: 83
+
+----- COMMENT TEXT -----
+
+One time like 2 years ago, back when it was like Gpt 2, I asked it just out of curiosity, to write me something "in the style of Nine Inch Nails, Pretty Hate Machine era". Now, completely at random, it shoots things in verse form and claims it to be "cold, dark, and Trent" or some shit.
+
+I really don't use it much anymore. After this, I think I'm dropping it completely. My company has copilot subs, I'll move to that when necessary.

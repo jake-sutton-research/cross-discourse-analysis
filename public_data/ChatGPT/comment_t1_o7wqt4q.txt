@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_o7wqt4q
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: chatterwrack
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.033224+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7wqt4q/
+WORD_COUNT: 122
+
+----- COMMENT TEXT -----
+
+From what I understand, Anthropic was already being used by the federal government, including on classified systems, but, as you said, they drew firm ethical lines around things like domestic mass surveillance and fully autonomous weapons.
+
+The Pentagon pushed to loosen those limits. Anthropic refused. Trump then cut them out of federal contracts.
+
+OpenAI stepped in and took over that role, saying they kept the same red lines in their own agreement.
+
+So if that’s accurate, it doesn’t really look like OpenAI suddenly agreed to something wildly different. It looks more like the contract got shifted after Anthropic got punished for not bending.
+
+At that point both companies are participating at roughly the same level. The difference seems more political than ethical.

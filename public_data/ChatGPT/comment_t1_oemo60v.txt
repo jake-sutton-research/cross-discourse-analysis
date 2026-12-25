@@ -1,0 +1,23 @@
+DOCUMENT_ID: t1_oemo60v
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: QuintoBlanco
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.881202+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oemo60v/
+WORD_COUNT: 146
+
+----- COMMENT TEXT -----
+
+I'm fairly convinced that the threshold for AI is dramatically much lower!
+
+I'm not convinced by that, and AI often provides better answers. Just to be clear: I share your concern and I'm especially concerned about AI answers being pushed if people search, that's extremely misleading.
+
+It creates exactly the situation describe.
+
+But if you look on Facebook, TikTok, and X, in people's personal feeds, things are so much worse. My elderly family members who spend a lot of time on Facebook have a feed that's the stuff of nightmares and they believe all of it.
+
+I don't have a solution. I'm afraid the cat is out of the bag. The main issue is that the companies that used to argue that they had morals, now all scramble for money.
+
+I'm worried about AI, even more worried about social media, and network television is bad too,

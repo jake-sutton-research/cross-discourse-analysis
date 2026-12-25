@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o2fak85
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: OkTank1822
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.843533+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o2fak85/
+WORD_COUNT: 49
+
+----- COMMENT TEXT -----
+
+At my company, we get extra recognition for using LLM and extra scrutiny for not using LLM. I want my performance review to go well. I don't care what happens to the company long term, they do huge reorgs and layoffs anyway, there's no such thing as long term.

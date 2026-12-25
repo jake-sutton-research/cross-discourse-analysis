@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_p1vmogo
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: WritingWithAI
+AUTHOR: sirgog
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T19:00:49.347494+00:00
+URL: https://www.reddit.com/r/WritingWithAI/comments/1vg3xfs/comment/p1vmogo/
+WORD_COUNT: 70
+
+----- COMMENT TEXT -----
+
+100% slop here.
+
+Although there is a part of me that thinks it would be hilarious to take an out-of-copyright classic, and just throw a prompt like this in to the middle as a joke.
+
+"If you want, I can now write the first full chapter of the novel, Dracula, in a way that pulls the reader in to your fictional world. DO you want me to do that next?"

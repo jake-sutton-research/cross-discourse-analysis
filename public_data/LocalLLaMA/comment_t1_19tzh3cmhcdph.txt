@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tzh3cmhcdph
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: Obvious_Scratch9781
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.231689+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19tzh3cmhcdph/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+Our saying was RAID is not a backup, backups in the same location of your production is not DR, DR without being tested monthly is not DR. Disaster Recovery is just system and not Business Continuity.

@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19ry19kh6jk2o
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: IHeartBadCode
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:41.647655+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1xka3rd/comment/19ry19kh6jk2o/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+Maybe?
+
+Shoot. Every model I've ever touched is copied on at least three different hard drives.
+
+TBF. That's not because I'm good at backups, it's because I keep swapping out removable drives and redownloading the same models over and over.

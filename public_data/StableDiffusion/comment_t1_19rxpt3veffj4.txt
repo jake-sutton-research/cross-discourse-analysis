@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rxpt3veffj4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: ptwonline
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:41.647274+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1xka3rd/comment/19rxpt3veffj4/
+WORD_COUNT: 63
+
+----- COMMENT TEXT -----
+
+I wonder if/when people will feel similarly about our current video models and their lack of perfect consistency.
+
+I mean current models are light years better for accuracy and consistency but as the tech gets better so do the expectations and criticisms. I mean look at the MOSS image "lack of realism" complaints compared to what we got from so many previous models.

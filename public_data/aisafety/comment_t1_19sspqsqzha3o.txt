@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19sspqsqzha3o
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: aisafety
+AUTHOR: jacques-vache-23
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:44:01.207929+00:00
+URL: https://www.reddit.com/r/AIsafety/comments/1xyki1s/comment/19sspqsqzha3o/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+I am responding to your:
+
+"Sounds like the same kinds of limits people have. And we've been doing fine for 100k years".
+
+I am saying people's limits have serious repercussions but I believe AI has the potential to do better than humans. How is that not relevant?

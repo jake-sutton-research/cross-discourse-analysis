@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7ugo0d
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: habfranco
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.171831+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7ugo0d/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+I don’t understand why anyone would have an OpenAI subscription in the first place. I had one in 2023 because there was nothing else, but now it’s definitely subpar compared to Claude, Gemini, or even open source alternatives.

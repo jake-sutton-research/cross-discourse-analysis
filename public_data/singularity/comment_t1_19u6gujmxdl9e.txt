@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u6gujmxdl9e
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: LookIPickedAUsername
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.116807+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6gujmxdl9e/
+WORD_COUNT: 71
+
+----- COMMENT TEXT -----
+
+You don't need a Hollywood-level camera for that. A relatively cheap camera could do it easily.
+
+The main issue is light - a naively-recorded video will have a continuous light and expose each frame for, say, 1/60 of a second, and things move a lot in 1/60s. Replace the continuous light with a short-duration strobe so you're exposing each frame for a fraction of a millisecond, and suddenly everything's razor sharp.

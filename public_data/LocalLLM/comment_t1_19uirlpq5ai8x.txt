@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19uirlpq5ai8x
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: VoidRippah
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.847960+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19uirlpq5ai8x/
+WORD_COUNT: 152
+
+----- COMMENT TEXT -----
+
+I downloaded it, started to test it out, there is a test I like to do: I give it a random photo and make it turn it into an image prompt and then I compare the rendered one with original one...this is so I see how accurate is it with image understanding...this was the first test, but the random photo I picked had a woman on it, not in the focus, just out at the edge and it got into a contemplation loop thinking about I am going to use the women in NSFW content. this is even though I have absolutely no indication of such an intent it was a very random benign photo too....so after a few minutes I stopped and deleted it. maybe it's a real stereotypical engineer type and is getting confused in the presence of woman it's actually good at coding when no women are in sight...

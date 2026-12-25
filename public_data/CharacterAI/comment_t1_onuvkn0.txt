@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_onuvkn0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: CharacterAI
+AUTHOR: LEO7039
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:55:39.600504+00:00
+URL: https://www.reddit.com/r/CharacterAI/comments/1tmx5po/comment/onuvkn0/
+WORD_COUNT: 98
+
+----- COMMENT TEXT -----
+
+Man, my first adventure was magical, and truly had a full storyline. Early models lacked memory, of course (even a Pin Message/Memory Field like what we have now or what AI Dungeon had would have made it a lot better), but still, it felt like talking to actual human characters and not Chat GPT. I kinda thought it was mostly nostalgia, but these screenshots prove it wasn't.
+
+I might as well delete my account, just gotta copy over my character definitions and some other stuff.
+
+Is it known what models they used and how they were so good?

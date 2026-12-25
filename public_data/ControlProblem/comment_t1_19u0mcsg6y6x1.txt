@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19u0mcsg6y6x1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: I-Like-To-Talk-Tax
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.812113+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u0mcsg6y6x1/
+WORD_COUNT: 51
+
+----- COMMENT TEXT -----
+
+You mean like what they are doing with the cybercab?
+
+30k cost. Mandatory 300 a month subscription. They can raise subscription price with 1 month heads up. Don't pay? They brick your car. Use it for anything besides personal use? They brick your car.
+
+So 100% it would be subscription robots.

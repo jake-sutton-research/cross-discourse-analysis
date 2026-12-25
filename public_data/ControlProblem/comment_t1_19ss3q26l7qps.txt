@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19ss3q26l7qps
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: jabbottiii
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:59.978467+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1xwzqeg/comment/19ss3q26l7qps/
+WORD_COUNT: 56
+
+----- COMMENT TEXT -----
+
+It's also no secret that China and Russia are actively spending money growing the anti AI movement in the USA in the hopes of leaving us vulnerable to future cyber attacks / unable to launch attacks on them.
+
+A large portion of the anti-ai business / political crowd are straight up getting donations from the CCP.

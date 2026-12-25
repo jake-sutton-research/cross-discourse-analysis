@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o7tzku6
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: SemiAnonymousTeacher
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.017113+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7tzku6/
+WORD_COUNT: 139
+
+----- COMMENT TEXT -----
+
+I was wondering how far down in the thread this would be. This is real story here- it was a coordinated effort to knock down Anthropic and boost OpenAI in the eyes of the tens of millions of folks that just take whatever the government says at face value, all because OpenAI's numbers were going down while Anthropic's were going up.
+
+Not that Anthropic is some saintly company- the DoD (sorry... DoW) has been using Anthropic on and off for the past two years. This was simply a negotiation that didn't go Anthropic's way when they tried to put some limits on how this reckless administration wanted to use their models.
+
+I'm personally more curious about what happens to the hundreds of Google and OpenAI employees that signed a letter of support with Anthropic's position a few days ago.

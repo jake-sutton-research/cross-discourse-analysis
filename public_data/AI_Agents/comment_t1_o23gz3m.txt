@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o23gz3m
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: BinaryBlitzer
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.854438+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o23gz3m/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+Would you help out a fellow backend engineer of 10+ years and share your journey/path/what you learnt in order to become an AI Engineer? I hear your concerns but being out of a job for a long while and needing to upskill to make $$ is my key goal ATM. Thanks in advance!

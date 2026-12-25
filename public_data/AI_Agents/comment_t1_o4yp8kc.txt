@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o4yp8kc
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: LastDayz123
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.892570+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o4yp8kc/
+WORD_COUNT: 72
+
+----- COMMENT TEXT -----
+
+Its absolutely not the same, AI and ML you are working with mathematical probabilities simply put 1 does not equal 1 each time... Cisco wont' tell you yes you can run copper ethernet 3km away, but AWS will tell you that you can do magic things with LLM`s... No part of the IT industry had a hype such as this one, there are hundreds of packages and products that just don't work...

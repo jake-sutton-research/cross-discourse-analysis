@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_peh67kk
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: PossibleVariety7927
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.572068+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/peh67kk/
+WORD_COUNT: 171
+
+----- COMMENT TEXT -----
+
+Facebook burned me. Back in like 2012 (maybe earlier) I found an exploit that allowed me to post on ANYONE'S feed. Imagine the amount of exploit and spam I could have done with that power. Luckily I limited it to just fucking with my friends. I mentioned it on Reddit, so Facebook reached out and asked how I was doing it, and I said sure I have no problem telling them if they have a reward, but I have no obligation.
+
+Iunno, I think there were pissed because it wasn't a proper "hack" but just a totally legal, front end, process exploit. Basically, they had a feature at the time where you could text to update your status. And if you went to someone's page, and grabbed their user ID, you could use that user ID, to get other information, and chain together enough to eventually get to the point that you can update the users status.
+
+They literally just stopped replying to me, removed the feature, and I was pissed.

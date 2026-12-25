@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_p0zyo8g
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: OXXXiiXXXO
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:27.839479+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1vbzuv7/comment/p0zyo8g/
+WORD_COUNT: 181
+
+----- COMMENT TEXT -----
+
+That's what I posted. Open weights for an AI model are great and way better for society than the closed models of many Western countries. But open weights and open source are different levels of openness.
+
+Here is a simple way to understand the three types using the analogy of a famous restaurant’s signature sauce:
+
+Closed Source (e.g., ChatGPT, Claude): You can order the meal at the restaurant. You get to taste the sauce, but the recipe is locked in a vault. You can't make it yourself or take it home.
+
+Open Weights (e.g., Llama, DeepSeek): The restaurant sells the sauce in a bottle at the grocery store. You can take it home, put it on your own food, and experiment with it—but they still won't tell you the secret recipe or where they buy their tomatoes.
+
+True Open Source (e.g., OLMo): The chef hands you a bottle of the sauce, the exact step-by-step recipe, and a map to the specific farm where they grew the tomatoes. You have everything you need to make the exact same sauce from scratch yourself.

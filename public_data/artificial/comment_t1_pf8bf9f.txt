@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pf8bf9f
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: decodingsi
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.740509+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf8bf9f/
+WORD_COUNT: 98
+
+----- COMMENT TEXT -----
+
+Decompiling was never the hard part of this job — regenerating source that actually rebuilds is where decompiler output goes to die. Function names, comments, and hand-tuned assembly idioms don't survive the round trip, and a PS2 game is thousands of those decisions stacked on each other. An overnight decompile that runs in a browser tab is a genuinely impressive comprehension demo, but the test I'd actually trust is boring: does the regenerated source compile, and does it pass the game's own behavior? If someone runs that and posts the diff, that's the result worth getting excited about.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p2i0c2v
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: TuckerTwashingTon
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:54.883998+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1vfwjuh/comment/p2i0c2v/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+So funny thing about that. Terminator 2 is a documentary from another timeline. Kinda like idiocracy. Except we hmm, we helped mr Dyson by firing him from darpa and he got a job at a vacuum company.

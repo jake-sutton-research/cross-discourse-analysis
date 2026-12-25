@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_peqal69
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: eteitaxiv
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.447224+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/peqal69/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+Thanks.
+
+I am working on a Mistral Large 4 edition, but it is hard to tame, and I am not hurrying, there are 3 weeks until the open release.
+
+Chatfill IV would happen after 3-4 model releases and different versions, by combining the ideas in those versions.

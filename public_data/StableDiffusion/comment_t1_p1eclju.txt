@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_p1eclju
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: Clair_Personality
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:55.747466+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1ve4ja4/comment/p1eclju/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+Thanks, 16/9 aswell? So just replacing prompt, MP and steps = I could generate this?
+
+You are using 5090 means it will be 4X faster than my card lol, so it is going to be 2000s for me: 30 minutes that's a lot
+
+I wish I had 5090

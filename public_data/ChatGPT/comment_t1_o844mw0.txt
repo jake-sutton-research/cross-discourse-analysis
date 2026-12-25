@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o844mw0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: r_Madlad
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.051923+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o844mw0/
+WORD_COUNT: 46
+
+----- COMMENT TEXT -----
+
+If you want the benefits of prime for free, they've had a 6-month free trial for a while now in Canada if you just set your age to 20 years old.
+
+Gotten almost a year of prime and same day shipping without paying Amazon a cent.

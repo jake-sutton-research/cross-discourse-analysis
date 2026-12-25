@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_omxmj0c
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: PlanetaryPickleParty
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.231765+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omxmj0c/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+Yes an indie game can sell. If AI enables higher quality indie games then even more so.
+
+Minor nuance here. Doesn't matter if you or I are creative, creative people exist in society. Same argument for very experienced engineers building software with AI vs non-technicals.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u6hye34hexu
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Galtego
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.114599+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6hye34hexu/
+WORD_COUNT: 46
+
+----- COMMENT TEXT -----
+
+This honestly isn't too far off work I was doing in 2021 but it was for crystal grain structure using micrographs and took about a week. The technology has existed, but now it has the infrastructure to be used quickly and easily and for significantly cheaper.

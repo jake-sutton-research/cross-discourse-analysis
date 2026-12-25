@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u3u9dd8j4kj
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: Ulfgardleo
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:37.149682+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yjh08x/comment/19u3u9dd8j4kj/
+WORD_COUNT: 55
+
+----- COMMENT TEXT -----
+
+"Hundreds of machine learning papers" is wrong. Most of it is standard evaluation of experiments based on generated data. its hundreds of papers. some of them are from ML. Machine Learning is not even mentioned behind the link.
+
+I hate karma farming. The situation is bad enough no need to make false claims about it.

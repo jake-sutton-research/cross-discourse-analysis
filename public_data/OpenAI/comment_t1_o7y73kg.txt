@@ -1,0 +1,25 @@
+DOCUMENT_ID: t1_o7y73kg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: slirkster
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.158180+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7y73kg/
+WORD_COUNT: 151
+
+----- COMMENT TEXT -----
+
+here's the actual agreement i guess https://openai.com/index/our-agreement-with-the-department-of-war/
+
+We have three main red lines that guide our work with the DoW, which are generally shared by several other frontier labs:
+
+- No use of OpenAI technology for mass domestic surveillance.
+
+- No use of OpenAI technology to direct autonomous weapons systems. 
+
+- No use of OpenAI technology for high-stakes automated decisions (e.g. systems such as “social credit”).
+
+Other AI labs have reduced or removed their safety guardrails and relied primarily on usage policies as their primary safeguards in national security deployments. We think our approach better protects against unacceptable use.
+
+In our agreement, we protect our red lines through a more expansive, multi-layered approach. We retain full discretion over our safety stack, we deploy via cloud, cleared OpenAI personnel are in the loop, and we have strong contractual protections. This is all in addition to the strong existing protections in U.S. law.

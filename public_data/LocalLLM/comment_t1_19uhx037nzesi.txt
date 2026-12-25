@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19uhx037nzesi
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: LOVE_YIFF_HATE_JUICE
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:34.769722+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yagojy/comment/19uhx037nzesi/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+Thanks for the write-up, I read it just in time to apply SNOO to the next pretrain of my 2.4M+ngram looped reasoning tool-calling model. Ran a 25k step trial and looks pretty good. 486DX2-aware losslessly RCO quantized to IQ4_M with its own Win3.1 harness.

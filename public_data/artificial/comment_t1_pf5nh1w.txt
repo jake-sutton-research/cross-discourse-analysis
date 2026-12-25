@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pf5nh1w
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: _crackerjack73_
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.729425+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf5nh1w/
+WORD_COUNT: 46
+
+----- COMMENT TEXT -----
+
+I read it to mean there is no installation on the user's machine and that it's played through a browser, which makes it a grey area whether that is even piracy, given there is no "possession" of installed game files like typical pirated software would have.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7wd1p4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: modern_Odysseus
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.106352+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7wd1p4/
+WORD_COUNT: 54
+
+----- COMMENT TEXT -----
+
+Don't forget that the AI would not just bombing Iran, but dropping a NUKE on them...cause apparently our current AI models didn't come to the conclusion of "the only way to win is by not playing" like older computer simulations. Current AI wants to make the person chatting with it win. At all costs.

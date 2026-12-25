@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ugs191puq9w
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: SoulTrack
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.980711+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19ugs191puq9w/
+WORD_COUNT: 57
+
+----- COMMENT TEXT -----
+
+I laughed so hard when I asked Claude to draw me some Star Wars stuff and it denied saying it's copyrighted.  I then said - but didn't Anthropic steal and scrape the world's data to create you?  "Yes, and the irony is not lost on me, but I still am not allowed to create copyrighted work". LMFAO

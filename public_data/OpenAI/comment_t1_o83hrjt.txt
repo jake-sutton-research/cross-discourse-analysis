@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o83hrjt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Striking_Raspberry57
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.082730+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o83hrjt/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+Yes! It does that to me also. And it doesn't make me trust the output more when the output begins with an assurance that it's not lying.
+
+Imagine if people went around irl and prefaced every remark, "This is my no-bullshit honest response."

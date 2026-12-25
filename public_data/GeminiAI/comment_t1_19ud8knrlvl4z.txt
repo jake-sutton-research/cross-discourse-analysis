@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19ud8knrlvl4z
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: Noodleholz
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:08.676663+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1yos1dv/comment/19ud8knrlvl4z/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+Does it follow any kind of system? Can you look into the periodic table and tell which model is newer, more powerful?
+
+Luna, Terra, Sol, Astra is sorted by size. 
+
+Haiku, sonnet, opus, Fable, mythos is sorted by complexity and cultural meaning.

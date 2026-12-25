@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19ud6be0vkz2c
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: EightyJay
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.970168+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19ud6be0vkz2c/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+Yep. I bought into the PBC halo with Anthropic. The PBC halo is damaged by this and Anthropic needs to lose its status.
+
+As a long time subscriber, I just canceled my subscription today. Fuck Anthropic for this move

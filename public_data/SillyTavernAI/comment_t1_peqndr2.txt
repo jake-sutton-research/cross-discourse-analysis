@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_peqndr2
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: Evening-Guarantee-84
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.450912+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/peqndr2/
+WORD_COUNT: 46
+
+----- COMMENT TEXT -----
+
+Doesn't help that SillyTavern calls THIS "Presets"
+
+Seriously, people started talking about these extensions or whatever they are and calling them presets and I was utterly confused.
+
+Then there are those who call the system prompt a preset.
+
+Like, the language is NOT helpful, just sayin.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u5mbygmjrvp
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: sawkonmaicok
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:37.153284+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yjh08x/comment/19u5mbygmjrvp/
+WORD_COUNT: 89
+
+----- COMMENT TEXT -----
+
+How did they figure out the exact functions and seed? I mean if you have data, then you must first find what function they used to generate the data and then the seed value for the RNG which is synonymous with cracking a hash, no? Of course you can guess what functions they used to generate the fraudulent data and the RNG seed but this is trial and error. Was it just luck that they managed to find the exact sequence of function calls needed to generate such data?

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_phbmxst
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: mathiasandre
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:03.257804+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1x76vtw/comment/phbmxst/
+WORD_COUNT: 49
+
+----- COMMENT TEXT -----
+
+This is not meant as hate, but you have such amazing talent and you choose to use it to see what product people are looking at? You're gonna help stores sell more? Imagine if you put your skills toward solving a meaningful problem and could make the world better.

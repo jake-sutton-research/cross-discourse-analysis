@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19sfxcbwee6dc
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: Urndy
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:32:26.337778+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xscxhx/comment/19sfxcbwee6dc/
+WORD_COUNT: 60
+
+----- COMMENT TEXT -----
+
+Tbf it can be other positions besides servers. Any position where tips are part of the expected compensation can be below minimum wage. These are almost all exclusively in service industry, though. I was a barback years ago and received a split of what the bartenders made in tips, getting about $6 an hour if I didn't account for tips.

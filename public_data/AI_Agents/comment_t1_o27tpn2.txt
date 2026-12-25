@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o27tpn2
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Aston008
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.863126+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o27tpn2/
+WORD_COUNT: 118
+
+----- COMMENT TEXT -----
+
+Reminds me of a gig I had at a big consulting firm. Our ML guy was constantly being pushed to make the prediction more and more accurate. He’d pointed out it wasn’t possible, but the ignorant top brass kept pushing. He was leaving and on his last day we sat in the pub with him and wondered why he was laughing to himself while downing tequila. Bear in mind the model he’d built was critical ML component of a large system
+
+“They have no idea that I just delivered a random number generator”.
+
+We had a good night knowing that the ignorant senior managers would wax lyrical that the impossible had been achieved thanks to their whip cracking

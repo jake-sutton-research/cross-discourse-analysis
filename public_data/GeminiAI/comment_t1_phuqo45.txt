@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_phuqo45
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: Borkato
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:02.273945+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1xae2gc/comment/phuqo45/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+So sorry to hear about your kitty! I lost mine recently too. Also, AI is absolutely helpful in processing emotions, I hate that you gave to give disclaimers so that nobody thinks you’re in psychosis just for talking to AI about it lol

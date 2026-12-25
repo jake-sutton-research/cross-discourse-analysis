@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u14rx3pymx0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: CrispyGatorade
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.915076+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u14rx3pymx0/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+It all starts somewhere. People laughed when he said rockets would become reusable. Now it’s an everyday thing. It doesn’t happen overnight but with steady effort it will happen. I’m going to have 16 robots that are going to beat up your wimpy robots.

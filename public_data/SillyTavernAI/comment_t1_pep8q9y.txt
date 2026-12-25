@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pep8q9y
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: lsennn
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.437606+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/pep8q9y/
+WORD_COUNT: 73
+
+----- COMMENT TEXT -----
+
+Really interesting post!
+It's curious to see how every preset has a distinct feel and that's pretty cool.
+As for my preset (DEUS EX MACHINA), I think you captured really well what it does differently from the others. The Scene Plan is also really good for models that overthink in their reasoning mode, like Mimo V2.6 and Kimi K2.6. You can disable their native reasoning and let the Scene Plan handle it instead.

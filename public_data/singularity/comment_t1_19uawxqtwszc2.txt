@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_19uawxqtwszc2
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: PlayfulSurprise5237
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.093943+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19uawxqtwszc2/
+WORD_COUNT: 93
+
+----- COMMENT TEXT -----
+
+Lol it's crazy everyone here is missing the point.
+
+You guys should go listen to some experts about how AI works and grows in capabilities.
+
+Most skill it gains is emergent behavior.
+
+This is representative of its ability to piece together fragments of information in a disorganized stste and connect them back to a useful document/data point/file/ect.
+
+People need to understand what this means for privacy. When it can take fragmented data from a drive or across the web and compile that into meaningful information related to your identity, personal information, history, ect.

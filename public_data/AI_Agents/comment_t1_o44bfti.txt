@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o44bfti
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Kwaig
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:19.540869+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qydazj/comment/o44bfti/
+WORD_COUNT: 104
+
+----- COMMENT TEXT -----
+
+This Monday I'm getting codex 200 so I can do regular stuff with it, Claude Code I'm burning all my week quota using team agent with access th chrome to test stuff, I have a big bottleneck and I want to see if I can literally have a full team on my side taking care of stuff. Also my quota burned mid Friday and I jump to codex 5.3 on 20 bucks and it was really good, followed my instruction and gave me good results. Only issue is I have to invest in training the agent.md for the solution like I did with Claude.

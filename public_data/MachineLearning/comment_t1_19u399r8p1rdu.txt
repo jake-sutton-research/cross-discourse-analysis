@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19u399r8p1rdu
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: fordat1
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:37.144509+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yjh08x/comment/19u399r8p1rdu/
+WORD_COUNT: 60
+
+----- COMMENT TEXT -----
+
+LLMs can hallucinate to make the end user happy thats why you are supposed to have the standard I mentioned.
+
+I get its a higher standard but earlier you were pretending you had a higher bar. If you dont agree with the bar then you shouldnt take any offense at
+
+This is Joe Rogan "Lets ask perplexity" type of analysis.

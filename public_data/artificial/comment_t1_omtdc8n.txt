@@ -1,0 +1,20 @@
+DOCUMENT_ID: t1_omtdc8n
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: TheWrongOwl
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.250248+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omtdc8n/
+WORD_COUNT: 175
+
+----- COMMENT TEXT -----
+
+I look at it like this:
+AI could never, by itself, create an interesting song like Bohemian Rhapsody, because the song's existence isn't probable.
+
+If AI was prompted to create such a thing on purpose, it woul sputter out endless variants, that don't sound well, because the parts don't fit together or the chords (like in the first section) have notes that don't fit by themselves or in the sequence, and most importantly: there is no reason to try to interpret that thing, find out what it means, what it meant to the creator what his personal struggles were or what he wanted to say with this piece of art.
+
+Because you very soon end at "oh, it's basically just a function output like probable(weight, random(note)) and has NO meaning, NOTHING to say, NO transported FEELINGS because the AI has NO personal history that MADE it create the song.
+
+It would be no piece of art, made with human hope, dreams, expression, feelings, statements - it's just some randomized garbage put together by a formula.

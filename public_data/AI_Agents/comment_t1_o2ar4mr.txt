@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o2ar4mr
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: LastDayz123
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.874626+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o2ar4mr/
+WORD_COUNT: 58
+
+----- COMMENT TEXT -----
+
+It was close to it, the only thing missing was circus music or star wars cantina theme. Another good take from the meeting was AWS engineers telling us that if we fine tune LLM it will get bigger and larger and hold more knowledge, which is far from the truth and common sense.. the model stays same size...

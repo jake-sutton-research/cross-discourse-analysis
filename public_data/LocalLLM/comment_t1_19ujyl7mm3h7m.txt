@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19ujyl7mm3h7m
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: TheItalianDonkey
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.852095+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19ujyl7mm3h7m/
+WORD_COUNT: 49
+
+----- COMMENT TEXT -----
+
+I have been testing extensively on my use cases (project lead, programming, swe) - and i've been super happy with it. Easily over nemochonk.
+
+And i was *super* excited about Nemochonk replacing my QFN.
+
+Now im using Glimmer constantly with a ram-poor system and super duper happy about it

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19tskg4fg7tj9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: LackMurky9254
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:14.509867+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1yf2s42/comment/19tskg4fg7tj9/
+WORD_COUNT: 104
+
+----- COMMENT TEXT -----
+
+Use the mod Rimtalk. You can hook it into an API or a local model. You can write personas for each character and they will speak about what is going on and carry on conversations with one another. More capable models will hold memory and it makes for some interesting 'personalities'.
+
+I normally use 5.3 flash; 5.3 is a bit verbose given the sheer volume of speech. Even on the base sub 5.3 flash is a miniscule amount of usage. Alternatively deepseek flash works fine for this as well; 2-3 hours of play costs me about 5 cents in API fees from deepseek direct.

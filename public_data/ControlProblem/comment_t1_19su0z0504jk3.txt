@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19su0z0504jk3
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: jeffreythomasprice
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:59.981265+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1xwzqeg/comment/19su0z0504jk3/
+WORD_COUNT: 63
+
+----- COMMENT TEXT -----
+
+If a sufficiently autonomous and capable AI system causes a lot of damage, it's not really any better if it was an honest mistake on its part. I think the "it's going to autonomously cause a.lot of damage" kind of doomer isn't worried about Terminator so much as lack of oversight and poorly defined goals. Or super intelligent foom, one or the other.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7tmqn8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: stobak
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.180933+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tmqn8/
+WORD_COUNT: 73
+
+----- COMMENT TEXT -----
+
+Wondering the exact same. If I had to guess I'd say Altman is giving the DOW an unshackled Model... But with the optics of "an agreement" to save face.
+
+Anthropic probably would've said yes if their safeguards stayed in place. But apparently asking 'hey, maybe don't strip out the safety rails' was too much, so now we're just crossing our fingers that the DOW won't do whatever it wants. Cool plan. Very cool.

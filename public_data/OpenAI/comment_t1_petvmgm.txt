@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_petvmgm
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: zeddash
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.589484+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/petvmgm/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+There is absolutely no reason to think that it'd go up from $1k. It barely works as money, and better options were gaining traction. You made the correct decision selling in 2014, especially as you got a decent amount of money still.

@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19tw354ggy4xu
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Miristlangweilig3
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.802684+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tw354ggy4xu/
+WORD_COUNT: 71
+
+----- COMMENT TEXT -----
+
+Die Leute kaufen sich heute schon Alexas, Handys und SmartTVs mit denen die Wohnung ausspioniert werden kann und die Leute kaufen auch heute schon Staubsauger Roboter die die Wohnung kartieren und dessen Daten nach China geschickt werden.
+
+Die Leute interessieren sich kein Stück für Datenschutz wenn sie dafür ihr Leben vereinfacht bekommen.
+
+Früher oder später sind die Roboter ausgereift und dann kommen die mit Sicherheit im großen Stil in Private Haushalte.

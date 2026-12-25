@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19rm8vjk8zrvn
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: navkat
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.201240+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rm8vjk8zrvn/
+WORD_COUNT: 125
+
+----- COMMENT TEXT -----
+
+That's exactly what they do. Judges have ruled over and over in recent years, that a EULA is a legal contract between two parties and absolutely overrides what ever "rights" you willingly forfeited. Nearly every single EULA contains a binding arbitration clause so no, there's no way to seek relief in a court of law.
+
+The legal standing is that you're not forced to use the product or service, the service packaged with the product is contractual consideration in exchange for what they're taking from you, and failure to read or understand the contract prior to signing is not grounds to render it invalid.
+
+This is what people wanted: A completely "free" market with no government standing in the way of industry. We're free. Hooray.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_omuiq5n
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: redishtoo
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.252934+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omuiq5n/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+Treat yourself to the real, full-length video on Youtube, it covers a lot of ground about business, media, entertainment and video games, the AI part is a very short segment, the whole is pretty riveting : https://youtu.be/1ZgUcrR0K7I

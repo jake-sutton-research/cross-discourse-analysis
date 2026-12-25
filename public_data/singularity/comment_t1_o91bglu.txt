@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o91bglu
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: JuiceHound90
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:59.183204+00:00
+URL: https://www.reddit.com/r/singularity/comments/1rmfrxb/comment/o91bglu/
+WORD_COUNT: 57
+
+----- COMMENT TEXT -----
+
+He bought X because it's often been used by world leaders and is a political platform to an extent. So... He now has access to alot of information about some pretty high profile world leaders. Seems like a worthwhile buy. Overall it's a great platform for gathering information on its users and manipulating or monitoring popular opinion.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_onxg2qq
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: CharacterAI
+AUTHOR: BubblegumPop63
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:55:39.591049+00:00
+URL: https://www.reddit.com/r/CharacterAI/comments/1tmx5po/comment/onxg2qq/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+Bots dont seem to do that anymore, which is a win, I guess?
+
+But tbh i prefer that over the bot constantly saying "Anx honestly?" Or "And you?" Or "And him?" In every single fucking message

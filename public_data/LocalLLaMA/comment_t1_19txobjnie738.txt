@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19txobjnie738
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: blastcat4
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.268653+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txobjnie738/
+WORD_COUNT: 92
+
+----- COMMENT TEXT -----
+
+People are concerned that the American government will pass laws requiring end users to be registered if they download opensource LLM models and the ramifications of how that might be escalated.
+
+So this post has a lot of people talking about safely storing away their local LLM files before they become illegal.
+
+There are a lot of resources out there to learn about running LLMs locally. You can even ask Claude or GPT how to do it efficiently. Do it while they're still allowed to talk about it.
+
+Also, don't use Ollama.

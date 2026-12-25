@@ -1,0 +1,18 @@
+DOCUMENT_ID: t1_p0lpezg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: CharacterAI
+AUTHOR: imeatingabagelrn
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:55:20.871147+00:00
+URL: https://www.reddit.com/r/CharacterAI/comments/1v9xtnl/comment/p0lpezg/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+I always get them just quoting what I said like
+
+Me: “I love you”
+Bot: when you said “I love you”…it felt like a slap
+
+And then no actual response to what I say like bro

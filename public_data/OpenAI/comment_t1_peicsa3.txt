@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_peicsa3
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: mrpanicy
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.592494+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/peicsa3/
+WORD_COUNT: 51
+
+----- COMMENT TEXT -----
+
+They are SPENDING billions to maintain the illusion of profit and growth. Billions they don't actually have but exist in some liminal finance space that all the tech companies share. Likely that $300 is all they can afford, and even that was stolen from their employees wallets when they weren't looking.

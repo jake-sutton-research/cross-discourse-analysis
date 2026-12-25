@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pekbdmv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: JustApricot798
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.593464+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pekbdmv/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+If this is real then this is how you promote the use of grey / gray markets to get proportionately paid for your time and expertise rather than given a snippet of it's actual worth.

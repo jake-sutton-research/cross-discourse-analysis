@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o2381eg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Imaginary_List_4388
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.895732+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o2381eg/
+WORD_COUNT: 132
+
+----- COMMENT TEXT -----
+
+It seems to me you're closed-minded about not using LLMs for things they weren't designed for. But I think you've misunderstood your stakeholder: they don't want the model to SOLVE the problem; they want to interact with an LLM and have it translate their question or problem from natural language into a query, a graph, an API that retrieves information and then analyzes it, etc. That's why a PM exists; that's why you need someone who speaks the language of the business and can translate it for you so you can develop the most appropriate solution. I say this because I've encountered this many times; I'm a Certified Project Manager for AI, the one offered by the PMI called CPMAI. Want me to lend a hand with a project? I can help...

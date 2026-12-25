@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pf9zimo
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: erisian2342
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.724070+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf9zimo/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+That’s an ignorant take. The industry is already moving rapidly in that direction. Not reverse engineering games won’t slow that down. And games you download instead of installing from a disk/run from a cart can also be reverse engineered. Streaming doesn’t prevent it.

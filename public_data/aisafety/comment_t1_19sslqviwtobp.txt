@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19sslqviwtobp
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: aisafety
+AUTHOR: SwillStroganoff
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:44:01.203319+00:00
+URL: https://www.reddit.com/r/AIsafety/comments/1xyki1s/comment/19sslqviwtobp/
+WORD_COUNT: 166
+
+----- COMMENT TEXT -----
+
+I think your intuition is spot on but I don’t think the formalization (as much as I like formalization) is the way to phrase this. An unformailised principle, that is broader that I prefer is that decision procedures (such as classifiers, weather they are automated, stochastic or involve judgment) are going to have errors (in the case of classifiers, misclassification errors), as long as the context around the decision procedure is sufficiently complex. A good example is determining guilty or not guilty in a trial, we have both kinds of errors (both false convictions and mistaken acquittals).
+
+To the point about your formalization (which I like) might require a slight clarification, namely that all of z is both directly and indirectly unobservable from x (since you may be able to get some part of z from x).
+
+The other thing that might be interesting to think about is suppose that z is theoretically obtainable from x but the X to Z algorithm is of high complexity.

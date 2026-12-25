@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7xzcdd
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: PM_ME_YOUR_PRIORS
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.144424+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7xzcdd/
+WORD_COUNT: 94
+
+----- COMMENT TEXT -----
+
+It's honestly more worrying if these planning functions get replaced than the trigger-pullers. To put it bluntly in historical terms: individual courage stops Mai Lai from occurring, not Auschwitz. Or, like, part of why the US has largely remained democratic is that the planning and strategic apparatus of the military consists of citizen-soldiers who live in our communities and prefer our way of life, any move to replace that with some flavor of bullshit would see large-scale noncompliance and desertion at best, and competent would-be tyrants know this and don't even make an attempt.

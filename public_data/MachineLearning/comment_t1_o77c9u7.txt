@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_o77c9u7
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: Snoo5288
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:40.851572+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1rc3nez/comment/o77c9u7/
+WORD_COUNT: 217
+
+----- COMMENT TEXT -----
+
+While I think the prestige is not as high as before, the acceptance rate is still quite low, and a lot of accepted papers still (seem) to have a good deal of merit.
+
+HOWEVER, I think the field -- both industry and academia -- are not looking at pure acceptances anymore. It doesn't just matter if the method makes sense and is well-principled, but if it is reproducible, and works in the wild.
+
+I think a lot of researchers are starting to think a bit more about physical AI, and this is where fragile methods that worked on a set of benchmarks might get exposed in the real world. As someone who works in robotics and CV, it is soo frustrating to try out a CVPR-level method in the wild, and spend 1-2 days to get it to work, just to find that it completely falls apart. I still see so many roboticists using a Resnet-34 (over 10 years old) instead of the other "great" vision encoders out there.
+
+Sometimes I wish there would be a Google Review style forum for these CVPR methods, not to make authors feel bad, but to guide people on which models to use without the heartbreak and pain. Right now, it's kinda word of mouth of which models perform really well.

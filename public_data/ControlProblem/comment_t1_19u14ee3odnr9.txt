@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u14ee3odnr9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: InSight89
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.811386+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u14ee3odnr9/
+WORD_COUNT: 50
+
+----- COMMENT TEXT -----
+
+I live in Australia. A cheap, brand new, car can be had for around $15,000 USD (after AUD to USD conversion). From what I can see, I don't believe there's been any official price released as of yet, Tesla Optimus is expected to cost around $20,000 USD to $30,000 USD.

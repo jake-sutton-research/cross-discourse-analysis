@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rkmiablw4io
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Jam_Salad_is_my_Jam
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.237806+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkmiablw4io/
+WORD_COUNT: 59
+
+----- COMMENT TEXT -----
+
+Through a connected microphone - it's slightly disingenuous to say they can do it 'without a microphone'.
+
+Many surround sound systems, for example, have a microphone. Or if you have a soundbar that's also connected to a smart speaker so your music plays on everything then the TV will try and access the smart speaker's microphone via your soundbar.

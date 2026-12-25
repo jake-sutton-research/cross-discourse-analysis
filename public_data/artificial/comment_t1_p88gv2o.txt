@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_p88gv2o
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: TheMacMan
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:30.343902+00:00
+URL: https://www.reddit.com/r/artificial/comments/1w953sx/comment/p88gv2o/
+WORD_COUNT: 69
+
+----- COMMENT TEXT -----
+
+The worst part is that he trained Grok on CP images, which is why it knows how to create such. And he's a business man, he knows what makes money. Pedos would pay big money to make such images, especially since it seems the courts may rule that AI generated CP isn't CP.
+
+As someone who helped put thousands in prison for crimes against children, it's all fucking sick.

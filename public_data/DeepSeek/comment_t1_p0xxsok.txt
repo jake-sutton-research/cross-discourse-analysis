@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p0xxsok
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: Olbas_Oil
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:27.828597+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1vbzuv7/comment/p0xxsok/
+WORD_COUNT: 49
+
+----- COMMENT TEXT -----
+
+About to cancel my Claude sub as this is what people need, high end models that do not break the bank, these guys are showing the world how much they are being ripped off by the usual suspects, and giving people access that might have not otherwise afford it..

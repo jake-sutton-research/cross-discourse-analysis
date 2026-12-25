@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u114ym124kh
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: EyedMoon
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:33.745928+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yj9jnm/comment/19u114ym124kh/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+I started with Darknet because I liked YOLO and Redmon lol. Not gonna say it wasn't useful but seeing how quickly it was ported to Pytorch after v2 and how Darknet was just a fun little project after all, I'm wondering what else I could've done instead.

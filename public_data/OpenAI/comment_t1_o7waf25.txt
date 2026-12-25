@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o7waf25
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Boeing367-80
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.064491+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7waf25/
+WORD_COUNT: 56
+
+----- COMMENT TEXT -----
+
+He'll do anything to get a bailout, and a precondition to a bailout is sucking up to...
+
+Telltail sign is when Altman looks like he's wearing orange lipstick. Or forgets to take off his bib after he leaves the White House.
+
+In all seriousness, Altman needs a bailout and he'll do anything to make that happen.

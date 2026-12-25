@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o6wlvdz
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Llotekr
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.190614+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6wlvdz/
+WORD_COUNT: 71
+
+----- COMMENT TEXT -----
+
+It's not hoping, it doesn't understand how the word fluff connects to what it's doing. If we're gonna ascribe "hoping" to that math formula, it is the hope that you the user will like having your instructions confirmed and echoed. It evidently has been taught that users always like that, but not to actually apply the user's style instructions from the start. Why? Probably because its human trainers didn't prioritize it.

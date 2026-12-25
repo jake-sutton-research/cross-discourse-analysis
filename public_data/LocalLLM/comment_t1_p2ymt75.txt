@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_p2ymt75
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: Hendo52
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:41.409627+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1vk5pjt/comment/p2ymt75/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+You are doing great and important work!
+
+Exit code 0, error 504, etc. is the kind of needlessly obtuse error message that you could turn to next. I should not need to google the meaning of a message like that.

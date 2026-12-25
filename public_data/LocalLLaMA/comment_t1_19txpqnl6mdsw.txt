@@ -1,0 +1,23 @@
+DOCUMENT_ID: t1_19txpqnl6mdsw
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: checksumfail128
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.239025+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txpqnl6mdsw/
+WORD_COUNT: 114
+
+----- COMMENT TEXT -----
+
+I've worked extensively in Digitization with some very large organizations.
+
+I've written white papers on this exact topic.
+
+I was very skeptical of this concept, but no, I truly think that if you're storing a small amount of data as an amateur, M-DISC is probably the best format for longevity.
+
+It has to be specifically M-DISC, unlike other discs, it's non-organic, that's the key.
+
+You still have to keep it safe from humidity/temperature, but that goes for everything.
+
+LTO is a nightmare, they're a massive pain to deal with. If you have some huge archive maybe it's worth it. But saving a few AI models as amateur? Massive mistake to go in that direction.

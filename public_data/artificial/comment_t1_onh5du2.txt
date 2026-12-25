@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_onh5du2
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: WrongdoerIll5187
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.234060+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/onh5du2/
+WORD_COUNT: 65
+
+----- COMMENT TEXT -----
+
+I think he’s a little wrong tbh. It’s a very well articulated position, but also a bit self serving. Creativity of the person using ai can drive the ai towards designs that are innovative. His moat is smaller with ai than without and indie creators will come for him at the long end oh the tool chain developing. But it’s hard to see it early.

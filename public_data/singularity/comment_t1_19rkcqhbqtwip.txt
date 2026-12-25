@@ -1,0 +1,23 @@
+DOCUMENT_ID: t1_19rkcqhbqtwip
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: LiftingCode
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.270404+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkcqhbqtwip/
+WORD_COUNT: 82
+
+----- COMMENT TEXT -----
+
+This thread is ridiculous tbh.
+
+They're using ... an always-on microphone entitlement as their evidence?
+
+lol
+
+How do people think a microphone that listens for you to say "Hey Google" or "Hey Samsung" or whatever works?
+
+It has to be always on. That doesn't mean it's always recording or always transmitting. The microphone is always on waiting to detect certain trigger words or sounds, and if those fire, it starts actually recording/processing/transmitting.
+
+Dumb thread for dumb people to have dumb conversations on.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o6go6og
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: shitty_mcfucklestick
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.185416+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6go6og/
+WORD_COUNT: 51
+
+----- COMMENT TEXT -----
+
+Have you tried Claude? I don’t know if it’s aligned with what you’re doing, but it has a lot less fluff in the output, especially if you set the response style to concise. Then again I mostly use it for coding so it might not translate to your task as well.

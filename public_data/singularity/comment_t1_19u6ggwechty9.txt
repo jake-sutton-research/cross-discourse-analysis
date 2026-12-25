@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u6ggwechty9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Eskimomonk
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.102483+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6ggwechty9/
+WORD_COUNT: 96
+
+----- COMMENT TEXT -----
+
+I used to be something called an EKMS manager when I was in the navy, I was responsible for destroying crypto (encrypted data, everything from paper tapes with punched holes to 200+ page thick procedures to 10 page pamphlets to digital crypto, all kinds of shit). For anything paper, it had to be shredded in a cross shredder (cuts vertically and diagonally I believe but it’s at least two cuts) then put into a burn bag then thrown into the ocean at night. And then we elected a president that just sells state secrets so ¯\_(ツ)_/¯

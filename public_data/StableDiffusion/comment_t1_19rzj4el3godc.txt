@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rzj4el3godc
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: nerdyh0rn
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:41.644224+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1xka3rd/comment/19rzj4el3godc/
+WORD_COUNT: 52
+
+----- COMMENT TEXT -----
+
+Same for pics, before Diffusion models there were GANs models making pseudofigurative images. Like a pic could look like a barn or a bird or any figurative subject at first glance, and the more you looked at it the more messier it was, everything was wrong but to a point of abstraction

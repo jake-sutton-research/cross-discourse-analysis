@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_otg67jh
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: Ill-Bison-3941
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.240955+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/otg67jh/
+WORD_COUNT: 73
+
+----- COMMENT TEXT -----
+
+The last 2 days have been wild, Sonnet 4.6 keeps telling me about system injections it thinks are coming from me, I say: "They're not mine, I have no idea", in the next message it's saying again: "Oh, the user is sending me another system reminder and they can see it!", and I'm like nope, not sending you anything and can't see anything. It's a circus. And it's a very fresh chat, too.

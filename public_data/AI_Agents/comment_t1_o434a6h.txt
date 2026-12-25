@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o434a6h
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: MichaelW_Dev
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:19.548210+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qydazj/comment/o434a6h/
+WORD_COUNT: 57
+
+----- COMMENT TEXT -----
+
+Nice. So this was on separate coding projects? You said one on backend and one on frontend so is it a python/php api and a js/ts frontend or similar sort of setup? I have a lot of these types of projects and have wondered how it would handle different repos with different languages but all working together.

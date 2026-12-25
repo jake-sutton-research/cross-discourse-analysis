@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7u86tt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: johntc121
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.168107+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7u86tt/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+How's Gemini for general things?
+
+I use Chad for help with writing/editing of daily blog content, as well as use it every day at work for coding. And my wife uses my sub for helping her with research for school.

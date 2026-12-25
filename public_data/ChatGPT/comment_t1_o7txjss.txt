@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o7txjss
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: saumanahaii
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.031308+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7txjss/
+WORD_COUNT: 177
+
+----- COMMENT TEXT -----
+
+The US government used Claude widely in it's systems. They had 2 situations they had guardrails against: mass surveillance of the US populace and autonomous war machines in some circumstances. They were even fine with semi autonomous war machines, they basically just thought the tech wasn't reliable enough for AI to be making kill decisions in general yet.
+
+They were threatened by the government to have them listed as a company working against US interests and, simultaneously (and contradictorily) essential to the US government in such a way they could force Anthropic to supply them. They were given a date which they were told to accept by and instead, Anthropic put out an incredibly reasonable statement detailing why they didn't believe AI should be used for mass surveillance in general and autonomous death machine at the moment.
+
+Trump pulled a Trump and commanded the US government to stop using Clause altogether and OpenAI signed an agreement to supply them instead. Which, given the issues Anthropic had, means we know exactly what it's going to be used for.

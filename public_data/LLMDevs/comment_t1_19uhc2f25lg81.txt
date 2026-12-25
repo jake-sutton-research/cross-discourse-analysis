@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19uhc2f25lg81
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: Ok_Try_877
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:59.356820+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1yqirq9/comment/19uhc2f25lg81/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+Nemochonk is very cool... but lacks any writing style, is good for coding though... But if you have only a "small" group of cards better to have an all-rounder. I pray for QWen 4 flash.

@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19tvmoyyz09z8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: plinkoplonka
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.879570+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tvmoyyz09z8/
+WORD_COUNT: 110
+
+----- COMMENT TEXT -----
+
+Business wants these robots, just like they wanted AI.
+
+They've learned literally nothing. Businesses are currently piling up technical debt at an alarming rate because they and listen when people tell them firing half of their experienced workforce to save money was a bad idea.
+
+Now they have AI slop all over the place, the competent people who can still fix things are burning out at a rapid rate, and it's all going to come home to roost at once.
+
+I give it a year max before we start to see tech companies fail due to poor implementation of AI that they rushed to market and now can't support properly.

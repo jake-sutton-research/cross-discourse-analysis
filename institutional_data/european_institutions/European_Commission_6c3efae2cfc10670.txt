@@ -1,0 +1,179 @@
+DOCUMENT_ID: 6c3efae2cfc10670
+SOURCE_TYPE: institutional
+PLATFORM: web
+ORGANISATION: European Commission
+SOURCE_CATEGORY: european_institutions
+DOCUMENT_TYPE: html
+TITLE: Guidelines on transparency obligations for providers and deployers of AI systems
+AUTHOR: 
+PUBLISHED_DATE: 2026-07-20
+COLLECTED_AT: 2026-12-24T15:49:42.583007+00:00
+URL: https://digital-strategy.ec.europa.eu/en/library/guidelines-transparency-obligations-providers-and-deployers-ai-systems
+WORD_COUNT: 561
+
+----- DOCUMENT TEXT -----
+
+The AI Act follows a risk-based approach, classifying AI systems into four different risk categories, one of which is AI systems posing transparency risks that are subject to the obligations laid down in Article 50 of the AI Act. These transparency obligations apply from 2 August 2026.
+The Commission adopted these guidelines to offer practical guidance to competent authorities, as well as providers and deployers of AI systems. The aim is to ensure compliance with the transparency obligations under Article 50 of the AI Act in a consistent, effective, proportionate and uniform manner.
+Download the guidelines below.
+Find further information:
+Downloads
+  
+        
+      Guidelines on the implementation of the transparency obligations applicable to certain AI systems - Article 50 AI Act (English)
+    
+      Download 
+          
+  
+  
+        
+      Guidelines on the implementation of the transparency obligations applicable to certain AI systems in Article 50 AI Act (Bulgarian)
+    
+      Download 
+          
+  
+  
+        
+      Guidelines on the implementation of the transparency obligations applicable to certain AI systems in Article 50 AI Act (Croatian)
+    
+      Download 
+          
+  
+  
+        
+      Guidelines on the implementation of the transparency obligations applicable to certain AI systems in Article 50 AI Act (Czech)
+    
+      Download 
+          
+  
+  
+        
+      Guidelines on the implementation of the transparency obligations applicable to certain AI systems in Article 50 AI Act (Danish)
+    
+      Download 
+          
+  
+  
+        
+      Guidelines on the implementation of the transparency obligations applicable to certain AI systems in Article 50 AI Act (Dutch)
+    
+      Download 
+          
+  
+  
+        
+      Guidelines on the implementation of the transparency obligations applicable to certain AI systems in Article 50 AI Act (Estonian)
+    
+      Download 
+          
+  
+  
+        
+      Guidelines on the implementation of the transparency obligations applicable to certain AI systems in Article 50 AI Act (Finnish)
+    
+      Download 
+          
+  
+  
+        
+      Guidelines on the implementation of the transparency obligations applicable to certain AI systems in Article 50 AI Act (French)
+    
+      Download 
+          
+  
+  
+        
+      Guidelines on the implementation of the transparency obligations applicable to certain AI systems in Article 50 AI Act (German)
+    
+      Download 
+          
+  
+  
+        
+      Guidelines on the implementation of the transparency obligations applicable to certain AI systems in Article 50 AI Act (Greek)
+    
+      Download 
+          
+  
+  
+        
+      Guidelines on the implementation of the transparency obligations applicable to certain AI systems in Article 50 AI Act (Hungarian)
+    
+      Download 
+          
+  
+  
+        
+      Guidelines on the implementation of the transparency obligations applicable to certain AI systems in Article 50 AI Act (Irish)
+    
+      Download 
+          
+  
+  
+        
+      Guidelines on the implementation of the transparency obligations applicable to certain AI systems in Article 50 AI Act (Italian)
+    
+      Download 
+          
+  
+  
+        
+      Guidelines on the implementation of the transparency obligations applicable to certain AI systems in Article 50 AI Act (Latvian)
+    
+      Download 
+          
+  
+  
+        
+      Guidelines on the implementation of the transparency obligations applicable to certain AI systems in Article 50 AI Act (Lithuanian)
+    
+      Download 
+          
+  
+  
+        
+      Guidelines on the implementation of the transparency obligations applicable to certain AI systems in Article 50 AI Act (Maltese)
+    
+      Download 
+          
+  
+  
+        
+      Guidelines on the implementation of the transparency obligations applicable to certain AI systems in Article 50 AI Act (Polish)
+    
+      Download 
+          
+  
+  
+        
+      Guidelines on the implementation of the transparency obligations applicable to certain AI systems in Article 50 AI Act (Portuguese)
+    
+      Download 
+          
+  
+  
+        
+      Guidelines on the implementation of the transparency obligations applicable to certain AI systems in Article 50 AI Act (Slovak)
+    
+      Download 
+          
+  
+  
+        
+      Guidelines on the implementation of the transparency obligations applicable to certain AI systems in Article 50 AI Act (Slovene)
+    
+      Download 
+          
+  
+  
+        
+      Guidelines on the implementation of the transparency obligations applicable to certain AI systems in Article 50 AI Act (Spanish)
+    
+      Download 
+          
+  
+  
+        
+      Guidelines on the implementation of the transparency obligations applicable to certain AI systems in Article 50 AI Act (Swedish)
+    
+      Download

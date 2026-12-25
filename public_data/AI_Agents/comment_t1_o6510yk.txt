@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o6510yk
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Silver-Pomelo-9324
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:19.528149+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qydazj/comment/o6510yk/
+WORD_COUNT: 81
+
+----- COMMENT TEXT -----
+
+At first it was making my codebase much messier, but then I added a bunch of CI rules to make sure scripts/documentation are kept up to date, and after every session, I make the agent run the CI and fix all the mess it introduced. One particular session resulted in Claude just leaving 8 markdown files and 15 analysis scripts in my project's root directory and that's when I decided to learn how to force organization into my AI coding workflow.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pep34uz
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: Draco-REX
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.453280+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/pep34uz/
+WORD_COUNT: 82
+
+----- COMMENT TEXT -----
+
+I tried a couple Gemma sizes and wasn't very enthused. I've started using Cydonia 24B the last couple days and I've been really happy with it. But that uses a Mistral Small base which doesn't appear to have been tested with the presets above.
+
+Honestly, I'm new to the concept of presets, so I'm curious to mess around with them. The features of Writer's Block V3 sounded interesting, but may be too much for a little model running on a 16GB card.

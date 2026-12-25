@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pby790o
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: e7WO
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:21.415457+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1wpa7oc/comment/pby790o/
+WORD_COUNT: 63
+
+----- COMMENT TEXT -----
+
+Totally valid :) I think this is more like a UI issue. I can't say much about that since I'm still using V1 because of the font that triggers me badly and I'll stay there until it's gone. I agree that it would be nice for people to be able to hide certain features if they don't use them also for better overview.

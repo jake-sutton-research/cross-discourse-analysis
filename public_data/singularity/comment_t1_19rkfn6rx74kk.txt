@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rkfn6rx74kk
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: wwwdotzzdotcom
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.233228+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkfn6rx74kk/
+WORD_COUNT: 46
+
+----- COMMENT TEXT -----
+
+Because OpenAI is a dictatorship. They can ban you for whatever they want with no refund, and stop you from using resets at certain times, and even deny access to their models because they are out of compute. At least Anthropic warns you in their TOS.

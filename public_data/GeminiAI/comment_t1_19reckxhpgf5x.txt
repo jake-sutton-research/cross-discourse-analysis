@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_19reckxhpgf5x
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: Bleeding_Inc
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:02.282438+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1xae2gc/comment/19reckxhpgf5x/
+WORD_COUNT: 68
+
+----- COMMENT TEXT -----
+
+Cut to 5 years from now when this person uses AI for help with a real situation:
+
+"Help! My friend is having a seizure! What do I do?"
+
+AI: Nah, bro, that's probably not a seizure; that's probably him foaming at the mouth from a taco truck nearby.
+
+"There's no taco truck! This is serious! I think he's dying!"
+
+AI: Dying for some delicious tacos, am I right?

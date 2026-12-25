@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7tgwe3
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: kylewhirl
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.219484+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tgwe3/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+This is so confusing, so anthropic wouldn’t agree to international mass surveillance? And “human responsibility for use of force” doesn’t go away when you deploy an ai drone, it just get placed onto whoever deployed the drone

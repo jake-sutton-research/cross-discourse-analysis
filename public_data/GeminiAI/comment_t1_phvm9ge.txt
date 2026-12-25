@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_phvm9ge
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: cipherjones
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:02.276260+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1xae2gc/comment/phvm9ge/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+Meant to say swim, speech to text messed it up. But then I thought of Kurt Cobain's autopsy picture and there was just a slim piece of his head left, and someone made that an Ozempic joke and I figured yeah that works.

@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_oqe9kdd
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: Difficult-Jelly-2002
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:59.290708+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1tz1tzv/comment/oqe9kdd/
+WORD_COUNT: 112
+
+----- COMMENT TEXT -----
+
+I once was trying to ship a plugin to clients… it turned into whack a mole trying to solve the tiniest issues. We finally got to VERSION 22 of the plugin, still wasn’t working. I expressed frustration.
+
+“I have to stop you right there. You’re absolutely right. I’ve made a huge mistake. Since Version 6, I haven’t been actually providing the updated plugin file to you. I keep making the changes on my end, but not saving the new version to your local computer. I’m sincerely sorry for wasting the last 3 hours.”
+
+I kid you not. 18 versions. Never once updated the local plugin file even though Claude said it was.

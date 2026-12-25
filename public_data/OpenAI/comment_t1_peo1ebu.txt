@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_peo1ebu
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: ContentPolicyKiller
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.566915+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/peo1ebu/
+WORD_COUNT: 61
+
+----- COMMENT TEXT -----
+
+I don't think its fair to change my analogy and then straw man the argument you created. Someone could be hurt by a bug/exploit, so its better to advise the proper people to curb the most hurt.
+
+Im not saying it feels good or they deserve it. From a utilitarian pov, its purely unethical to not turn in the harmful exploit/bug.

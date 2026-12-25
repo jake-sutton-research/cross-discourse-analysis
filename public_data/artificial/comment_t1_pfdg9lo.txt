@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pfdg9lo
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: erck
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.727944+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pfdg9lo/
+WORD_COUNT: 55
+
+----- COMMENT TEXT -----
+
+wrong their compute will be 10,000,000 times what a normal person could afford and they will typically have better models and data. There might be some churn in big corporate companies. Another interesting thing is that corporations will probably have to orient more of their compute towards creating more deterministic outcomes that will evolve slower.

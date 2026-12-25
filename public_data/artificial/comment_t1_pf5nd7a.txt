@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pf5nd7a
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: tracagnotto
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.735961+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf5nd7a/
+WORD_COUNT: 54
+
+----- COMMENT TEXT -----
+
+This is false. They decompiled the bare minimum. The interesting part is if the decompilation is full along with assets and apes people and fans to make their own version, team up and make giant total remade versions and so on. Basically modding games that shaped your teen years into a new whole thing

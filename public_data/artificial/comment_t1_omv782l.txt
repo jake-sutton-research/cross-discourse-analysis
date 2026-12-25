@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_omv782l
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Unable_Dinner_6937
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.245231+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omv782l/
+WORD_COUNT: 142
+
+----- COMMENT TEXT -----
+
+I generally agree that the current amount of generated content likely cannot be sustained.
+
+First, it's actually too expensive. It may not cost anyone using it very much, but its use costs the providers a great amount and it doesn't seem to be sustainable - or at least, the scalable or profitable business model has not emerged and doesn't seem likely that it will.
+
+So, when AI companies start charging what it really costs, a lot of people will simply not be able to afford to use it. Additionally, the future legal challenges for copyright infringement and similar IP protections will also apply negative pressure to its use.
+
+Second, it does need continual and substantial human-generated content to develop and improve. If human artists and even software developers are not contributing to it, it will stagnate and probably devolve rather than improve.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19s9xvkhgbh4z
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: 6gv5
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:28.116754+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xpt7o2/comment/19s9xvkhgbh4z/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+This is probably the reason why I could barely stand a few episodes before ditching it. I worked until some 15 years ago as a developer with a decent salary, but escaped that shitty corporate world as soon as I could and never looked back.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o6he3m4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: DropKickBabies
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.198521+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6he3m4/
+WORD_COUNT: 70
+
+----- COMMENT TEXT -----
+
+Did something change? its being extremely therapy speak now the past week.. like ill ask it to just explain something like a book text or whatever and it will end with "let me ask you something real: do you relate more with this or this"
+
+and when i answer it keeps going down this therapy way of communicating its extremely weird and makes me not want to use it lol

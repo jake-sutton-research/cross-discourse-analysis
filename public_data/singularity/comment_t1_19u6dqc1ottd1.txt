@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19u6dqc1ottd1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: insurance_asker123
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.114262+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6dqc1ottd1/
+WORD_COUNT: 132
+
+----- COMMENT TEXT -----
+
+Thank you for saying the quiet part out loud. The grounded truth.
+
+Jokes aside I think the 1 year ago thing is the important piece to remember. The pace of improvement is getting wild. People think the models are plateauing but they’re really not. Ask a question get an answer will always plateau at “it knows everything”… but now we have Muse and Dot and Devin and shit like this video.
+
+With GPT3 I remember us laughing as my wife and I prompted “my sister cheated on her husband and filed for divorce but her husband, bless his heart, refuses to face reality and move out of my moms house. Draft me a text. Make it shorter. Make it shorter.”
+
+Now I build little apps for various things I need in hours.

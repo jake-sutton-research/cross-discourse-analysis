@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_p8cmvl1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: touristtam
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:30.338545+00:00
+URL: https://www.reddit.com/r/artificial/comments/1w953sx/comment/p8cmvl1/
+WORD_COUNT: 61
+
+----- COMMENT TEXT -----
+
+The actual legal challenge is about whether Minnesota drafted an excessively broad law that imposes disproportionate liability on AI providers
+
+disproportionate is their argument; we've seen in the last 20 years, and despite widespread cry for more regulation, that corporation are not liable for the shitty behaviour of their online customers (unless those are falling squarely under the worse of behaviours)

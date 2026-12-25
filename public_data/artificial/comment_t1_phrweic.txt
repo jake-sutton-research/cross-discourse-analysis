@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_phrweic
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: bacondev
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.730297+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/phrweic/
+WORD_COUNT: 46
+
+----- COMMENT TEXT -----
+
+Relevant: Google LLC v. Oracle America, Inc. However, this slightly differs in that it's not an original creation that mimics the original behavior. It's a direct translation which I feel might be illegal. Also, terms and conditions that come with the license often forbid exactly this.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19skwmi4yyfnl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: To-To_Man
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:32:26.332223+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xscxhx/comment/19skwmi4yyfnl/
+WORD_COUNT: 110
+
+----- COMMENT TEXT -----
+
+A real world example. Modern cars have lots of nanny and QoL/safety features. Most data collected is sent to the manufacturer, and sold to brokers, usually to insurance companies. They use this to profile you and "personalize" your rates based on perceived risk.
+
+A modern feature are attentiveness cameras. Cabin cameras that track the face and eyes to determine how often you are or are not paying attention to the road. And if you happen to be of Asian descent and have naturally squinted eyelids, the software may flag you as having your eyes closed. Then for having such a consistently "distracted" profile, your rates may increase, from every provider.

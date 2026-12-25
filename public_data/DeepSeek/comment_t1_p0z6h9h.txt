@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_p0z6h9h
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: bartoszsz7
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:27.829810+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1vbzuv7/comment/p0z6h9h/
+WORD_COUNT: 70
+
+----- COMMENT TEXT -----
+
+TW: nooticing
+
+Expert Mode is kinda... better now too, actually, it shocked me when it recalled a really specific detail I mentioned waaaaay back in the conversation.
+
+Even if it doesn't exactly hit 1M context, they must've tweaked it slightly to make it remember more
+
+Also, I've only now nooticed it that deepseek with my context got a split personality disorder depending on when reasoning mode is on or off

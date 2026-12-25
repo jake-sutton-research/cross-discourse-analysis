@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7z4apn
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: slirkster
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.159003+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7z4apn/
+WORD_COUNT: 58
+
+----- COMMENT TEXT -----
+
+if the premise is that the government is already not following the law (i.e ignoring the legal restrictions) then why would a usage policy matter?
+
+the government is the guarantor of contracts. either the law holds, in which case the law is the correct restriction, or it doesn't hold and then we have a different (much worse!) problem.

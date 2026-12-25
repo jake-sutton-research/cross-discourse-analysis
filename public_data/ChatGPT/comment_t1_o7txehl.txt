@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7txehl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: RickDouglass32
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.074172+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7txehl/
+WORD_COUNT: 78
+
+----- COMMENT TEXT -----
+
+I would assume every other military in the world is leveraging AI. I have no issue with this whatsoever. Our military should be good at killing, it’s unpleasant to think about but I would prefer that the military of my country is the best or competing with the best. This is the future, it was going to be someone, so I have no intention of cutting off my nose to spite the face and will continue using ChatGPT.

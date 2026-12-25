@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19ttub2wz10ua
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: needssomefun
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.943847+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19ttub2wz10ua/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+The only working robot he has is a popcorn dispenser at one of his HQ.
+
+Over 2000 years ago Greeks built simple automotons that could pour a goblet of wine.  
+
+What Elmo has is just about as useful

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_oenm848
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: JustaSeedGuy
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.898596+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oenm848/
+WORD_COUNT: 67
+
+----- COMMENT TEXT -----
+
+First try with chat GPT, with no other prompting or rules set up, it will literally bad mouth any country i ask it to, repeating anything I say about Israel.
+
+If you're going to lie to get a controversial screen capture so you can get upvotes on Reddit, the least you could do is make it a lie that isn't easily debunked with 30 seconds of effort

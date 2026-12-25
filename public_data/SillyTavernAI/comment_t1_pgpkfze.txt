@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_pgpkfze
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: DevGnoll
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.437106+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/pgpkfze/
+WORD_COUNT: 113
+
+----- COMMENT TEXT -----
+
+Ancient Access is one of the better ones, although you need to get in and edit the prompts to tune it up.    There are placeholders for Genre and Tone and the POV is a little wonky:  the preset has a hard pov in the core with optional pov blocks and they fight, particularly if your models can’t handle changing directions mid-prompt.  
+
+Once those are fixed, it’s good text, and the characters feel real.   Group chat has a bunch of leakage, but that’s pretty much universal.  
+
+I’ve started a project to pull out the llm randomness in the preset into lorebook entries,  which should help trim the thinking token burn on modest model sizes.

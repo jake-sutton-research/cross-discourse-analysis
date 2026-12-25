@@ -1,0 +1,16 @@
+DOCUMENT_ID: t1_oqddxkr
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: Slightest_Dingo
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:59.283234+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1tz1tzv/comment/oqddxkr/
+WORD_COUNT: 60
+
+----- COMMENT TEXT -----
+
+Have to do a lot of thinking while on the go. Disabled and can't sit or type a lot. Context helps remind the model to not asses my tone as purely emotional and I get better outcomes.
+
+edit: I am on a walk now with my dog, "working,
+so feel it a good place from which to leave this comment

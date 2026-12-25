@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19txtxlm9krj9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: techdevjp
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.278884+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txtxlm9krj9/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+The marker.... It's less of a concern than it used to be with CDs, but it's still best practice to use a marker designed/rated specifically for CD/DVD/BD labeling. There is a risk with some marker types that the ink can bleed through the label and destroy the media.

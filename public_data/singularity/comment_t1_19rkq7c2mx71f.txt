@@ -1,0 +1,18 @@
+DOCUMENT_ID: t1_19rkq7c2mx71f
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: dantarion
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.249019+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkq7c2mx71f/
+WORD_COUNT: 116
+
+----- COMMENT TEXT -----
+
+https://x.com/log4j/status/2113774908169740538
+
+Here they claim that "code exists to artificially change the state of your TVs power LED."
+This is a feature you can use from the TV menu so you don't have a light showing in your dark movie room. If you word it that way it sounds scary but it stood out to me because I use this feature on devices that have it.
+
+I get that they are trying to look through what they are seeing and connect the dots, but the way they are posting about seems like they are so focused on looking for a problem that they are skipping steps in terms of verifying what is actually happening on the TV

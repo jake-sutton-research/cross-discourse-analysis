@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ucxrob1zam9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: Lallis
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.960128+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19ucxrob1zam9/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+Anthropic is a PBC and does not have the reponsibility to maximize shareholder profits. They have the responsibility to balance public benefit and shareholder value. So he can tell them to go fuck themselves if they demand profit over public benefit.

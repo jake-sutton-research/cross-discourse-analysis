@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7w2udy
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: TheGrinningSkull
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.130957+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7w2udy/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+I don’t get it, Altman is saying the same thing in the post about these use cases so what’s different? Maybe he says it but the contracts let them do it under the hood? So he’s just lying to the public?

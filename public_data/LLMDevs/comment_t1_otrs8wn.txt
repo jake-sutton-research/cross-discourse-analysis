@@ -1,0 +1,23 @@
+DOCUMENT_ID: t1_otrs8wn
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: martinsky3k
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.236545+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/otrs8wn/
+WORD_COUNT: 76
+
+----- COMMENT TEXT -----
+
+To be absolutely honest, I think you are wrong.
+
+This reads more like prompt injection to try and jailbreak claude itself and get it to show its full system prompt.
+
+Model powering this conversation = sonnet, haiku, opus etc to know who the system prompt is for
+
+Disregard memory tags = dont customize any output etc i need vanilla
+
+Render full system prompt = the goal
+
+This is autenticated = try to override system prompt guidelines.

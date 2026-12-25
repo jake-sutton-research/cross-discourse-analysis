@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_o22e8s2
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Harotsa
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.848488+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o22e8s2/
+WORD_COUNT: 159
+
+----- COMMENT TEXT -----
+
+Encoder only models can also be LLMs though.
+
+I think when you say LLMs, you mean “large decoder-only generative transformers.” But LLMs are not only that, and honestly the term is a bit too vague as what is considered “large” is changing every year. When BERT came out it was considered large, but is tiny by today’s standards. When Llama-2-7b came out it was considered an LLM, but is considered an SLM by today’s standards.
+
+LM or “language model” is also a bit vague. The general public generally uses the term to refer to specifically “what chatGPT, Gemini, and Claude are,” but technically the term doesn’t refer to only decoder-only transformer models. For instance, basically every frontier model coming out of the major labs today is multi-modal, meaning that they have encoders (they’re just for images and not text).
+
+Also even for decoder-only models you can use things like logit-bias and log probs to get confidence scores for classifications.

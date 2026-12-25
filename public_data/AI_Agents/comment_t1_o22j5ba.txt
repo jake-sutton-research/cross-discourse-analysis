@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o22j5ba
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Adventurous_Glass494
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.853696+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o22j5ba/
+WORD_COUNT: 56
+
+----- COMMENT TEXT -----
+
+You need to find the right people to work with. My company is a late-stage, rapidly growing startup. We're hiring both backend and AI engineers. It's a chaotic place that's not for everyone, but we have some good people that are building cool AI applications. DM if you're interested, and I can give you more info.

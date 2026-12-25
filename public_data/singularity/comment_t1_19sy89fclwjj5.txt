@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19sy89fclwjj5
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Low_Poetry5287
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.197076+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19sy89fclwjj5/
+WORD_COUNT: 74
+
+----- COMMENT TEXT -----
+
+Wikileaks had a leak about samsung tv recording people like a decade ago. I read about it in a cafe, and the radio in the cafe started saying they were having a giveaway, giving away samsung tv for free. I'm like... of course you are. 😂 but it's nice their shenanigans surfaced again through the reverse engineering. It's like hard proof even better than the leaks. It's literally the "telescreen" from the book "1984".

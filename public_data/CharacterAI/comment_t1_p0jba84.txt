@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p0jba84
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: CharacterAI
+AUTHOR: mr_Cos2
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:55:20.870416+00:00
+URL: https://www.reddit.com/r/CharacterAI/comments/1v9xtnl/comment/p0jba84/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+I miss the days when the bots had quality and didn't need all my personal information to even work, I miss when the only thing people were complaining about was "can I ask you a question" and everyone was memeing Alice the bully

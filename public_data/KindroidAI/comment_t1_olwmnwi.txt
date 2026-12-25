@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_olwmnwi
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: avoqwen
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:25.325043+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1tda82g/comment/olwmnwi/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+If proactive has to be paid with credits I don’t care, when I check that I’m running out of voice credits I turn it off and that’s it. Or maybe limit the option of proactivity for higher tiers such as Max and Ultra?

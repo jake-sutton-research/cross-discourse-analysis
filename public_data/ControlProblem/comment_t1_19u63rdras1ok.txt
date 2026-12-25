@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u63rdras1ok
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Cute-Bar2698
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.804707+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u63rdras1ok/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+Sales in Europe declined sharply since 23, which is about the time when it became known that the company is super shady.
+
+It’s also not just me saying this. There are so many analysts who attribute the shitty performance of the firm to eroding brand value and legitimacy.

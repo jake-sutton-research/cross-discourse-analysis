@@ -1,0 +1,31 @@
+DOCUMENT_ID: t1_o7x25c4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: anthony113
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.063737+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7x25c4/
+WORD_COUNT: 100
+
+----- COMMENT TEXT -----
+
+ChatGPT Cancel:
+
+Cancel sub in your account billing section.
+
+Delete account altogether - https://help.openai.com/ en/articles/6378407-how-to-delete-your-account
+
+Make privacy request
+
+Request deletion. OpenAl API delete account:
+
+Browse to: https://privacy.openai.com/policies
+
+Click "Make a Privacy Request" (top right on desktop, bottom of your screen on mobile).
+
+Select a method to verify your account (e.g. if you are logging in using your email address, select "Email Address"). When verifying you may have issues getting auth code, choose alternate method and 'send email' is still working.
+
+Choose your request type.
+
+Follow any additional steps (e.g. you may need to verify your identity or provide additional details).

@@ -1,0 +1,285 @@
+DOCUMENT_ID: 661852642533b387
+SOURCE_TYPE: institutional
+PLATFORM: web
+ORGANISATION: Meta AI
+SOURCE_CATEGORY: ai_companies
+DOCUMENT_TYPE: html
+TITLE: Meta AI
+AUTHOR: 
+PUBLISHED_DATE: 2026-04-08
+COLLECTED_AT: 2026-12-24T16:02:32.986538+00:00
+URL: https://ai.meta.com/global_search/?page=1
+WORD_COUNT: 1184
+
+----- DOCUMENT TEXT -----
+
+Products
+AI Research
+Resources
+About
+AI Developers
+Try Muse
+2916 results for ""
+Publication
+December 18, 2026
+Core Machine Learning
+Curse of Corpus: Do Models Reason Beyond Counting and Composition?
+Subrata Ashe, Thomas Rochman, Naren Nallapareddy, Adhi Ravichandran
+December 18, 2026
+Read the Paper
+Publication
+November 12, 2026
+NLP
+Computer Vision
+Unbundling Multimodal Vision Encoding
+Ellis Brown, Chris Hoang, Shang-Wen Li, Mike Lewis, Marjan Ghazvininejad, Luke Zettlemoyer, Lucas Beyer, Mengye Ren, Jakob Verbeek, Saining Xie, Hu Xu
+November 12, 2026
+Read the Paper
+Publication
+November 04, 2026
+Speech & Audio
+GSLM2: Multi-Stream Speech Representation Learning and Generative Spoken Language Modeling
+Yosuke Higuchi, Tom Fizycki, Mahi Luthra, Charles-Éric Saint-James, Azeez Syed, Angel Villar Corrales, Mido Assran, Nicolas Ballas, Jiayi Shen, Dongyan Lin, Phillip Rust, Surya Parimi, Vanessa Stark, Alexandre Allauzen, Balázs Kegl, Juan Pino, Emmanuel Dupoux
+November 04, 2026
+Read the Paper
+Publication
+October 20, 2026
+Reinforcement Learni9ng
+NLP
+Learning to Program Retrievals: Composing Search Primitives via Reinforcement Learning
+Kyuyoung Kim, Zilin Xiao, Zhiyuan Wang, Avinash Atreya, Ke Yang, Jinwoo Shin, Kecheng Hao
+October 20, 2026
+Read the Paper
+Publication
+October 19, 2026
+NLP
+Muse Glimmer 30B: An On-Device Agentic Model
+Muse Glimmer team
+October 19, 2026
+Read the Paper
+Publication
+October 14, 2026
+Human-Guided Agentic AI for End-to-End EHR Research: Sequential Antibody-Drug Conjugate Pathways in Breast Cancer
+Arturo Loazia-Bonilla
+October 14, 2026
+Read the Paper
+Publication
+October 14, 2026
+Pickleball injuries, search interest, and participation in the United States, 2014-2023: an ecological time series study
+Dan Kim
+October 14, 2026
+Read the Paper
+Publication
+October 14, 2026
+Outcomes in Methicillin-Susceptible and Methicillin-Resistant Staphylococcus aureus Infective Endocarditis Compared With Staphylococcus lugdunensis Infective Endocarditis
+Paddy Ssentongo
+October 14, 2026
+Read the Paper
+Publication
+October 14, 2026
+Social Needs Z Codes and Subsequent Acute Care Across 21 U.S. Health Systems
+Roberto Lobelo
+October 14, 2026
+Read the Paper
+Publication
+October 14, 2026
+Cladophialophora bantiana: a US clinical case series assisted by artificial intelligence
+Ray Chen
+October 14, 2026
+Read the Paper
+Publication
+October 14, 2026
+Trends in Emergency Department Visits for Electric Scooter and
+Electric Bicycle Injuries in the United States, 2014–2023: A Retrospective Observational Study
+Kritika Singh
+October 14, 2026
+Read the Paper
+Publication
+October 14, 2026
+Documented Dental Disease in Patients With Staphylococcus aureus Bacteremia
+Paddy Ssentongo
+October 14, 2026
+Read the Paper
+Person
+Aaron Defazio
+New York City, United States
+Aaron's research focuses on improving the practice of machine learning through the development of more reliable and theoretically sound methods such as ...
+Research Area:
+Theory
+Core Machine Learning
+Person
+Abhimanyu Dubey
+Menlo Park, United States
+Abhimanyu is a Research Scientist at Facebook AI Research working on problems in machine learning. He received his Ph.D. in 2021 from the Massachusetts ...
+Research Area:
+Computer Vision
+Human & Machine Intelligence
+Person
+Abhishek Das
+Menlo Park, United States
+Abhishek is a Research Scientist at Facebook AI Research (FAIR). His research focuses on deep learning and its applications in climate change, and in bu...
+Research Area:
+Robotics
+Reinforcement Learni9ng
+Person
+Adam Polyak
+Tel Aviv, Israel
+Adam is a research engineer at Facebook AI Research (FAIR), focusing on deep learning, cross domain image generation, audio generation, and voice conver...
+Research Area:
+Computer Vision
+NLP
+Person
+Adeel Cheema
+New York City, United States
+Adeel is a software engineer working on transparency & control within Meta’s Responsible AI pillar. He focuses on creating product experiences to expl...
+Person
+Adina Williams
+New York City, United States
+Adina is a Research Scientist at Facebook AI Research in NYC (started October 2018). Previously, she earned her PhD at New York University in the Depart...
+Research Area:
+Computer Vision
+Core Machine Learning
+Person
+Adriana Romero Soriano
+Montreal, Canada
+Adriana is currently a research scientist at Facebook AI Research and an adjunct professor at McGill University. The goal of her research is to develop ...
+Research Area:
+Reinforcement Learni9ng
+Computer Vision
+Person
+Akhil Mathur
+London, United Kingdom
+Akhil Mathur is a Research Scientist in the Llama Research team at Meta, working on enhancing the reasoning abilities of Llama models. Previously, as a ...
+Person
+Akshara Rai
+Menlo Park, United States
+Akshara is a Research Scientist at Facebook AI Research, working at the intersection of machine learning and control. Her research aims at teaching robo...
+Research Area:
+Robotics
+Computer Vision
+Person
+Alborz Geramifard
+Menlo Park, United States
+Alborz Geramifard is a senior research manager at Meta AI supporting the Conversational AI. Prior to joining Meta, he led the conversational AI team at ...
+Research Area:
+Robotics
+Reinforcement Learni9ng
+Person
+Alexander H. Miller
+London, United Kingdom
+Alexander has worked in multi-domain research engineering management, supporting research engineers in London, Tel Aviv, and New York. He is advanced in...
+Research Area:
+NLP
+Reinforcement Learni9ng
+Person
+Amey Porobo Dharwadker
+Menlo Park, United States
+Amey Porobo Dharwadker works as a Machine Learning Engineering Manager, leading Facebook's Video Recommendations Ranking team. Renowned for his expertis...
+Dataset
+November 18, 2026
+BEL Female Talker Dataset | Meta AI Research
+Audio and audio-visual recordings of the 500 Basic English Lexicon (BEL) sentences produced by one adult female talker at average and high vocal effort, arranged in 20 reshuffled lists of 25 sentences.
+November 18, 2026
+Learn More
+Dataset
+November 05, 2026
+Reality Labs Research Conversations for Hearing Augmentation Technology (RL-R CHAT) Dataset | Meta AI Research
+The RL-R Conversations for Hearing Augmentation Technology (RL-R CHAT) dataset is an egocentric, multi-modal dataset created for tasks related to improved hearing, such as estimating listening effort, identifying sound sources of interest, and speech enhancement.
+November 05, 2026
+Learn More
+Tool
+Translate
+An open source project based on Facebook's machine translation systems which uses a sequence-to-sequence model.
+Overview
+Careers and Programs
+Meta AI Join Us
+Help Us Pioneer the Future of AI
+Learn More
+Blog
+April 08, 2026
+Introducing Muse Spark: Scaling Towards Personal Superintelligence
+April 08, 2026
+Learn More
+Blog
+July 27, 2026
+Open Source
+Reimagining Independence: How Meta’s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics
+July 27, 2026
+Learn More
+Blog
+July 21, 2026
+Open Source
+How Meta’s AI Models Are Powering the First Wave of Genesis Mission Projects
+July 21, 2026
+Learn More
+Blog
+June 29, 2026
+Research
+From Brain Waves to Words: Brain2Qwerty Offers a New Path to Communication Without Surgery
+June 29, 2026
+Learn More
+Blog
+July 09, 2026
+Research
+Introducing Muse Spark 1.1
+July 09, 2026
+Learn More
+Blog
+July 07, 2026
+Introducing Muse Image and Muse Video
+Muse Image follows instructions faithfully, edits with precision, composes from multiple references, and draws on Instagram for social context. Muse Video delivers exceptional visual fidelity with native audio support.
+July 07, 2026
+Learn More
+Next
+Meta AI
+Assistant
+Media Generation
+Muse
+Agent
+AI agents explained
+What is agentic AI
+Agentic AI examples
+AI Research
+Overview
+Projects
+Resources & tools
+Publications
+GitHub
+Resources
+Blog
+Learning Hub
+Demos
+About
+Overview
+Open Source
+Careers
+Meta AI
+Meta AI
+Assistant
+Media Generation
+Muse
+Muse
+Agent
+AI agents explained
+What is agentic AI
+Agentic AI examples
+AI Research
+AI Research
+Overview
+Projects
+Resources & tools
+Publications
+GitHub
+Resources
+Blog
+Learning Hub
+Demos
+About
+About
+Overview
+Open Source
+Careers
+Privacy Policy
+Terms
+Cookies
+Meta © 2026

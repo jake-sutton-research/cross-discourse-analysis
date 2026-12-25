@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o6iichr
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Zondagsrijder
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.181725+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6iichr/
+WORD_COUNT: 51
+
+----- COMMENT TEXT -----
+
+Gemini was suffering from "as a peer" last week. This week it started "as Gemini". Still pretty decent and is less annoying than whatever the hell ChatGPT has been doing.
+
+Companies need to stop assigning these LLMs these rigid "personalities". Bring back the wild west of ye olde unfiltered schizo LLMs.

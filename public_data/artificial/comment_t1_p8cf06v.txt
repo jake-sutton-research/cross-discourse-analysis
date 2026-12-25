@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_p8cf06v
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: zdy132
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:30.328145+00:00
+URL: https://www.reddit.com/r/artificial/comments/1w953sx/comment/p8cf06v/
+WORD_COUNT: 82
+
+----- COMMENT TEXT -----
+
+Fwiw Jack Ma was trying to make subprime personal credit loan a product and ipo with it. If you think the 2008 subprime mortgage was bad, imagine when there's not even a house to recoup some of the loss. His comment on the banking system being too restrictive came after the government blocked that ipo.
+
+Bro might've been fine if he kept his mouth shut and swallowed the loss. But the money got to his head, i suppose, typical for a billionaire.

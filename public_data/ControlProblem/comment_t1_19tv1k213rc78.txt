@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_19tv1k213rc78
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: ImpulseAfterthought
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.765296+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tv1k213rc78/
+WORD_COUNT: 184
+
+----- COMMENT TEXT -----
+
+I once saw a scientist do the math on bringing back material from space. He used the silly example, "What if Earth's moon had vast amounts of gold sitting just under the surface?" and concluded that space missions to retrieve said gold would cost more than simply mining gold on Earth.
+
+There's the cost of getting there and back. The cost of maintaining a crew on an airless planet. Radiation. Mining equipment designed (and tested) for the environment. Repairs and maintenance. We have only the basics of the knowledge to do such things, and we've actually sent people to the moon.
+
+Elon said in 2016 that Dragon might land on Mars by 2018. In 2017, he said Starship would be complete and could land on Mars by 2022. Not long after that date passed, he claimed that Starship would be ready for two launches in 2026 to take advantage of the Earth/Mars alignment window. Now he's saying 2032.
+
+He's talking shit.
+
+SpaceX has done some extraordinary things. Lying about the company's capabilities may help the stock price, but it's not getting anyone to Mars.

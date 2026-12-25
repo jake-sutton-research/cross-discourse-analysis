@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_omtqpvr
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: ICantBelieveItsNotEC
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.239390+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omtqpvr/
+WORD_COUNT: 105
+
+----- COMMENT TEXT -----
+
+I think the thing that people miss is that the majority of artists employed in creative industries aren't actually doing much creative work at all. Nobody is pouring their subjective human experience into making 1,000 grass and dirt textures, especially when the deadline is Friday. They're taking stock photos, cutting them up, and making them tile.
+
+That's the kind of work that AI is going to replace, and it doesn't mean that those artists will be unemployed; it means that the game as a whole can be bigger and more detailed because now there are twice as many artists available to work on hero assets.

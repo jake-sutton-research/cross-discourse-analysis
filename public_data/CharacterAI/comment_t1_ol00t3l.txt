@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_ol00t3l
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: CharacterAI
+AUTHOR: unknownobject3
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:55:09.439301+00:00
+URL: https://www.reddit.com/r/CharacterAI/comments/1t94h6b/comment/ol00t3l/
+WORD_COUNT: 75
+
+----- COMMENT TEXT -----
+
+I used to spend 7-10 hours on c.ai, but over time they released updates that enshittified everything, so I stopped using it around last year. Not entirely, I occasionally came back, but with the age verification bullshit I stopped completely. Haven't accessed the website since. And lately, while browsing reddit, I came to find out that they're replacing the previous LLMs with copies of ChatGPT, so I really have no incentive to use it anymore.

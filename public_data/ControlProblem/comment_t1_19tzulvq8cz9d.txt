@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tzulvq8cz9d
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: vitamin-z
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.768738+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tzulvq8cz9d/
+WORD_COUNT: 82
+
+----- COMMENT TEXT -----
+
+Aerospace engineer here with a slight correction: you can definitely get to mars in 6 months with existing tech. 9 months is not the minimum in any way. Add in nuclear thermal propulsion and we can get about 4 months. Assuming an opposition mission we can only stay for about 30 days maximum, which is fine and more likely for an initial exploration mission. Conjunction brings the stay time to 1.5-2 years on Mars, which is simply impossible logistically at the moment.

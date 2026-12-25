@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rktuzoeu19g
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: LewdObservation
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.250795+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rktuzoeu19g/
+WORD_COUNT: 51
+
+----- COMMENT TEXT -----
+
+But that’s not an Apple TV and that other Samsung device would then need to be on your wifi. Apples to oranges. Another manufacturer’s device is not gonna let a TV use it as a proxy. It would literally be commercial suicide if/when that TV uses it to do something unforgivable.

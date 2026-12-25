@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_omvldkw
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: giantsparklerobot
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.235042+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omvldkw/
+WORD_COUNT: 102
+
+----- COMMENT TEXT -----
+
+The AI transcription turned "asset creation" into "NASA creation" at one point. Which is an illuminating error in context of what he's saying. A person could mis-hear "asset creation" as "NASA creation", he's speaking quickly and not enunciating clearly at times so the sounds of the words can definitely blend together. But a human, at least a native English speaker used to accents and poor enunciation, would automatically realize "NASA creation" makes zero sense in context. The AI transcription isn't doing much better than old non-ML transcription software from 30 years ago. Yet it's burning way more compute for similar quality output.

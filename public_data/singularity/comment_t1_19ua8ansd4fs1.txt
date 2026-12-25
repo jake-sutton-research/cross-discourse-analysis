@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19ua8ansd4fs1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Outrageous_Bid5910
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.122109+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19ua8ansd4fs1/
+WORD_COUNT: 83
+
+----- COMMENT TEXT -----
+
+AI has already helped recover ancient philosophical texts that were thought to be lost forever. The Vesuvius Challenge uses X-ray imaging and machine learning to virtually unroll and decipher carbonized papyrus scrolls buried during the eruption of Mount Vesuvius in AD 79.
+Researchers have recovered previously inaccessible writings by the Greek philosopher Philodemus. Hundreds of scrolls remain unopened, potentially containing lost works of philosophy, mathematics, science, and history.
+AI is literally helping humanity recover knowledge that has been inaccessible for nearly 2,000 years.

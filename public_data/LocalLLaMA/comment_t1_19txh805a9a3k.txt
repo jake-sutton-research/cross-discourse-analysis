@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19txh805a9a3k
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: adude00
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.214466+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txh805a9a3k/
+WORD_COUNT: 66
+
+----- COMMENT TEXT -----
+
+Why raid6 and not ZFS? ZFS protects against silent data corruption as each block has its own checksum, when corruption is detected the file system repairs itself.
+
+Or you meant Raid-Z2?
+
+EDIT: the amount of people lacking basic understanding of modern file systems in this thread is staggering. I invite you all to read this 12 year old article that covers pretty much all the basics.

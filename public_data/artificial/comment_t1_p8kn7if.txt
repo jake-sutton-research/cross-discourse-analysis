@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p8kn7if
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: flame7770
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:30.336512+00:00
+URL: https://www.reddit.com/r/artificial/comments/1w953sx/comment/p8kn7if/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+Because it's pretty obvious to anyone that doesn't have their head up their ass that the law and backlash is not 'about the children' it's about the man behind the AI LLM. That's also why reddit is so giddy about it.

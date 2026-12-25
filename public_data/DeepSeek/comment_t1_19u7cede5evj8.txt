@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u7cede5evj8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: umoran123
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:31.528718+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1ym53ur/comment/19u7cede5evj8/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+We are in circle that we ware with javascript frameworks, where ever week something new is the best thing ever. In reality, you could easily do the work with anything released in the last year.

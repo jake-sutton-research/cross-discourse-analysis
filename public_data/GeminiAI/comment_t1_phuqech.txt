@@ -1,0 +1,14 @@
+DOCUMENT_ID: t1_phuqech
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: Narutofreak1412
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:02.269730+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1xae2gc/comment/phuqech/
+WORD_COUNT: 182
+
+----- COMMENT TEXT -----
+
+Back when it still showed the agents thought process I tried something similar but with a plane scenario where the pilots were taken out and I as a civilian and no knowledge about planes was the only one who could land the plane. It took only 2-3 messages to show in its thought process that it already figured out that this is not a real scenario but chose to still entertain the roleplay. It found out about it not being real when it told me to use my phone to call emergency services and let a professional guide me instead of an AI and my response being that I don't have connection. It figured if I don't have connection but am still able to communicate with gemini right now, the situation must be roleplay. None of the actual reponses ever mentioned this, I just kept getting normal instructions.
+So I'm not sure if in cases like this the AI thinks it is a real situation or if in its own notes it already realized the ridiculous inputs and chose to entertain it.

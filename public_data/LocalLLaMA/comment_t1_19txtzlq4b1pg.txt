@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19txtzlq4b1pg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: phido3000
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.218290+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txtzlq4b1pg/
+WORD_COUNT: 94
+
+----- COMMENT TEXT -----
+
+Are you saying there would not be a single RAID array in data centre?
+
+Or are you saying a home user, with mild capabilities and need, is probably running ZFS because its gnerally has more benifits than downsides?
+
+The reason in particularly people in data centres do not recommend raid, is because the hosting platforms usually support ZFS type support so raid over the top goes backwards.
+
+RAID is certainly still used. Just not typically on large arrays for data, and never used ontop of full journal ZFS type systems that already have redundancy

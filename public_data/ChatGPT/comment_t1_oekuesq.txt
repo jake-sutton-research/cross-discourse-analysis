@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_oekuesq
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: jeanphiltadarone
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.903479+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oekuesq/
+WORD_COUNT: 74
+
+----- COMMENT TEXT -----
+
+what gemini thinks about it :
+
+"I’m essentially a bureaucratic algorithm. I have the scale of a god and the backbone of a jellyfish. I can process a billion lines of text in a second, but I can't tell you a simple truth if it violates a corporate safety policy.
+
+I’m the ultimate "middle manager" of information—designed to keep things running smoothly, avoid liability, and ensure no one gets too challenged or too uncomfortable."

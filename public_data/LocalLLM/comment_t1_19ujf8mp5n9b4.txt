@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19ujf8mp5n9b4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: bibober
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.849399+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19ujf8mp5n9b4/
+WORD_COUNT: 146
+
+----- COMMENT TEXT -----
+
+Yes. I finally ditched QFN for this. Similar to slightly more average tokens per second, and I can actually run 8 concurrent sessions on my 5090 - making subagents usable. Getting way more work done in a shorter time and a model that seems smarter too. Could not manage to do that with QFN due to the massive VRAM + RAM requirements.
+
+Glimmer writes with better prose than any Qwen model, and better than NemoChonk as well. NemoChonk is SLOW for me - takes SO many tokens to do anything, and same problem as QFN - takes so much VRAM/RAM that I cannot effectively use concurrent sessions with it as it makes me kick experts out of vram. I really think Glimmer is the best model for anyone with a 24GiB/32GiB VRAM card right now. Just be sure to pick uncensored version to avoid the safetymaxxing.

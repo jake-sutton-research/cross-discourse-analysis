@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pf6u1ju
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: ekim2077
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.742480+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf6u1ju/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+Laziness at it's finest. Not a single cool new game concept made with AI. Everything posted were poorly done clones. now it's not even that, people waste credits porting games to the worst game platform ever; the browser. What's next port steam then play games as executables. Will that be a full circle?

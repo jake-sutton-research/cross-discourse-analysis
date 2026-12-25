@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pejbzko
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: goingon25
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.573275+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pejbzko/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+Sounds similar to the bug on the shared themes feature in the Arc browser that went viral for having too low a reward. They initially offered $2000, but revamped the program after it got more attention:
+
+https://arc.net/blog/investing-in-security

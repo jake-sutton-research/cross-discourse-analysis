@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_o92wd98
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: serendipity-DRG
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.170342+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o92wd98/
+WORD_COUNT: 160
+
+----- COMMENT TEXT -----
+
+LLMs are only the first model of AI and that they can't think or reason - because they are pattern recognition machines but they use Euclidian Geometry which operates in 2D - the next generation of AI models will have to be built using Differential geometry woven in with Neural Networks which operates in 3D just as our brain.
+
+Your response wasn't arrogant but misinformed and have only a superficial knowledge in AI/LLMs.
+
+Current LLMs have zero intelligence as they aren't capable of "thinking" but has you fooled into believing they can think because they are excellent at predicting the next letter or next word.
+
+If you have ever used PACER to research court documents in many cases there will be parts that are redacted - LLMs would be great at guessing what the redacted part says - it isn't doing that because of intelligence.
+
+So yes indeed I can say the the current AI shows no signs of intelligence.

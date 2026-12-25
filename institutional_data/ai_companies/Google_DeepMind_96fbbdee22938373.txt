@@ -1,0 +1,86 @@
+DOCUMENT_ID: 96fbbdee22938373
+SOURCE_TYPE: institutional
+PLATFORM: web
+ORGANISATION: Google DeepMind
+SOURCE_CATEGORY: ai_companies
+DOCUMENT_TYPE: html
+TITLE: Publications
+AUTHOR: 
+PUBLISHED_DATE: 2026-12-04
+COLLECTED_AT: 2026-12-24T15:58:30.191577+00:00
+URL: https://deepmind.google/research/publications
+WORD_COUNT: 379
+
+----- DOCUMENT TEXT -----
+
+Publications
+Explore a selection of our recent research on some of the most complex and interesting challenges in AI.
+273 publications
+4 December 2026
+CreativeTrace: Benchmarking the Provenance of Ideas in Long Multi-Party Deliberation
+29 November 2026
+Video models are in-context learners
+15 November 2026
+AutoHoney: Automating, Deploying and Evaluating Scheming Honeypots Across Production Codebases
+10 November 2026
+PARDIG: Global Precipitation Estimates Learned from1 Sparse Satellite Observations
+27 October 2026
+EmbeddingGemma 2: Unified and Efficient Multimodal Representations
+22 September 2026
+Architectural Backdoors for Within-Batch Data Stealing and Model Inference Manipulation
+16 September 2026
+Economic Policy for AGI
+3 September 2026
+WeatherNext 3: Increasing resolution and performance of global weather models with raw observations
+1 September 2026
+Designing Proactive Thought Partners for Writing
+26 August 2026
+Visual General Intelligence: A White Paper
+5 August 2026
+A moral Turing test: How belief and source shape detection of and agreement with LLM judgments
+28 July 2026
+Visual prompt engineering for video models
+15 July 2026
+Evaluating frontier models for stealth and situational awareness
+10 July 2026
+Quantifying the Salience of Geo-Cultural Values for Pluralistic Safety Alignment
+6 July 2026
+The Case for Globally Beneficial Technology
+2 July 2026
+Towards Structural Understanding of LLM Overthinking
+26 June 2026
+Real-Time Group Dynamics with LLM Facilitation: Evidence from a Charity Allocation Task
+26 June 2026
+Bridging the Scale Gap: Augmenting Human Red-Teaming to Uncover Latent Risks in T2I Models
+25 June 2026
+Going PLACES: Participatory Localized Red Teaming forText-to-Image Safety in the Global South
+15 June 2026
+Artificial Minds, Human Disagreement: The Politics of AI Consciousness
+12 June 2026
+From AGI to ASI
+10 June 2026
+Reasoning or Rationalization? Moral Robustness as a Frontier for Non-Verifiable Reasoning in LLMs
+4 June 2026
+Solipsistic superintelligence is unlikely to be cooperative
+28 May 2026
+Gram: Assessing sabotage propensities via automated alignment auditing
+28 May 2026
+Realistic honeypot evaluations for scheming propensity
+6 May 2026
+Did US Worker Retraining Reduce Participant Automation Exposure?
+25 April 2026
+ProEval: Proactive Failure Discovery and Efficient Performance Estimation for Generative AI Evaluation
+23 April 2026
+Dynamic Reflections: Probing Video Representations with Text Alignment
+22 April 2026
+Image Generators are Generalist Vision Learners
+22 March 2026
+Strategic Tradeoffs Between Humans and AI in Multi-Agent Bargaining
+1
+Page
+2
+Page
+3
+â¦
+Page
+10

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pfe4olq
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Jefphar
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.741713+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pfe4olq/
+WORD_COUNT: 111
+
+----- COMMENT TEXT -----
+
+The Logic is every console game even from years ago was made in PC then ported or made for a specific gaming machine now the AI reverse engineered the games and bring it back to PC It won't be long before AI learn Game translation and port it to different specific gaming platforms. Imagine a PS2 game de-compiled then ported to Nintendo Switch or PS Vita or Xbox games ported to PS2 and vice versa its happening now that is why there is an explosion of games being ported everywhere but not all works as AI is still learning. AI is killing the music industry now its targeting the gaming industry.

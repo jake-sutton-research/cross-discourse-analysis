@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o6mgj9n
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Additional-Flower235
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.165102+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6mgj9n/
+WORD_COUNT: 51
+
+----- COMMENT TEXT -----
+
+I'd suggest you examine your priors as to what constitutes intelligence and how that relates to the audience. The ML field's definition of intelligence is context specific jargon.
+
+Also it's unfortunate you buried the lede in an edit because all LLM responses being confabulation is something that isn't talked about enough.

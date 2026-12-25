@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19seq14vmchj7
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: data_diver
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:32:26.337055+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xscxhx/comment/19seq14vmchj7/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+If this were real it would not be fully AI, it would be someone from another country working for nothing and the software translates with the avatar speaking.
+
+Burger King uses ams as a chatbot, no avatar. This is ai Karen a 9gag thing

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ssrebmumkpt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: aisafety
+AUTHOR: Sad-Excitement9295
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:44:01.202074+00:00
+URL: https://www.reddit.com/r/AIsafety/comments/1xyki1s/comment/19ssrebmumkpt/
+WORD_COUNT: 150
+
+----- COMMENT TEXT -----
+
+Okay, but what, we just don't do anything about it? I'm simply saying this is the option we have. Like you said, there's no perfect solution so guidelines must be implemented. At the very least this reduces risks, and that is reducing harm to some degree. Beyond that things get more complicated and some measure of discretion must be implemented. Like you said, there's no moral compass for AI so either you train it on data or hard code guidelines. Either method can never be flawless, but it is a reduction. Even when you have a good system, you still have to account for ways the AI may get around barriers or make mistakes so there's really no total guarantee and thus external engineering and risk assessment has to be done to determine what level of freedom and interaction is built into the system to prevent major problems from occurring.

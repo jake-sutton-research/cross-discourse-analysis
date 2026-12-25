@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tzk8f7r101x
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: DontListenToMe33
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.931507+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tzk8f7r101x/
+WORD_COUNT: 60
+
+----- COMMENT TEXT -----
+
+Waymo is trying, but they have cube farms of people who remote-drive them when there’s issues. I’m not sure Tesla intends to build all that out, especially when their model seems to be to sell the cars outright to people. Waymo also uses more expensive tech (lidar) whereas Tesla is still trying to do all their self-driving with just cameras.

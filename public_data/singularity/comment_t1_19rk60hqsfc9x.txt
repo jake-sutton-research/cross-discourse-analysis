@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19rk60hqsfc9x
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: ThatsALovelyShirt
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.211132+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rk60hqsfc9x/
+WORD_COUNT: 110
+
+----- COMMENT TEXT -----
+
+They would have to prove the TV is actually transmitting the actual content (transcripts, actual audio, etc) of the monitored audio/microphone.
+
+What is likely happening, as it is with most TVs, is that the TV is locally transcribing audio and using a spectral hashing method (like Shazam), and then converting that local transcript into a sort of N-dimensional "preference" graph, which then gets sent.
+
+If they do that, technically no privacy laws are being violated, because none of the actual audio or transcript is being sent anywhere, but they're still able to capture your preferences and know what you're watching/doing (using the spectral hashing to match against a known library).

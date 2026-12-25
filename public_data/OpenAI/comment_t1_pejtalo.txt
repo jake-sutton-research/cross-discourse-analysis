@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pejtalo
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Ecto-1A
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.574827+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pejtalo/
+WORD_COUNT: 88
+
+----- COMMENT TEXT -----
+
+On paper yes. But they act more like an insurance company trying to find a reason to not pay out. Myself and many others have experienced it. I got my name on the CVE, that’s it. And it took 3 submissions for them to even look at it, then a little over 3 months later CVE was issued and my case closed. The one person I know who got a payout spent way too long fighting back and forth with them for it to be worth the hassle.

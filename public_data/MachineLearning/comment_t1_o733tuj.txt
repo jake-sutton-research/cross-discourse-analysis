@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o733tuj
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: jhill515
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:40.853728+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1rc3nez/comment/o733tuj/
+WORD_COUNT: 181
+
+----- COMMENT TEXT -----
+
+I mentored a junior engineer once who wondered how I always seem to be up to date with the state of the art is in our industry of robotics & AI/ML. I asked him to look up and count the number of accepted papers in CVPR from the last year. Then I showed him that to read ALL of the papers, he'd have to spend a max of 5hrs & 56min per paper with a 15min nap every day until the current year's conference to keep up... To just that one venue! And that's not even our "premier" conference! I told him my secret: I read IEEE society periodicals, and papers directly relating to whatever I'm researching, be it in support or alternative to my methodology.
+
+Yes, I think there are way too many accepted submissions. But what I'd like to see are more smaller or perhaps monthly conferences. We can maintain the volume (I want good science to have a venue regardless of however thousands of peer submissions it appears with). We just need more meaningful venues to increase throughput.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_p1ew4ib
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: Icyrow
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:55.743916+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1ve4ja4/comment/p1ew4ib/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+out of curiosity, how much does it cost to make this, from start to finish as the user?
+
+i haven't been around AI stuff like this since it was people making anime girls on github open source projects early days so i have no idea.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19uds22g31tad
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: Particular_Wafer_975
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.995516+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19uds22g31tad/
+WORD_COUNT: 83
+
+----- COMMENT TEXT -----
+
+They also "borrowed" against our will every GPU and RAM chip in existence via an unhinged credit expansion based on nothing but air. Meaning GPUs and RAM chips that WOULD have been sitting in people's computers right now were gobbled up by the credit monster. The only way to afford them for most people is to go into debt themselves except unlike a corporation a person doesn't really have a get out of jail card via corporate protections or tax payer funded bailouts.

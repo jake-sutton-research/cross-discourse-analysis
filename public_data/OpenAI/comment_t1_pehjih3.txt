@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_pehjih3
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: PossibleVariety7927
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.574353+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pehjih3/
+WORD_COUNT: 124
+
+----- COMMENT TEXT -----
+
+Yeah I just looked it up. I guess massive sanctions came down on them and ruined it. Also the private black market was being heavily gamed... IE, since it's anonymous, lots of people were reselling to everyone, and the corporation would eventually get it really quick and patch it.
+
+Then the adversary thing made NATO upset and concerned. So it switched over to a business model of basically "defense contractors" creating black hat products you license, rather than buying bespoke, exploits from a single client. Instead you just go to XYZ company, who you pay a ton of money to, and they personally make sure the program you're licensing stays up to date with exploits.
+
+Less sketchiness, less betrayal, and highly regulated and oversaw.

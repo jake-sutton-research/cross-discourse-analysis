@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u0cb1dzmf7m
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: InSight89
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.810732+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u0cb1dzmf7m/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+My guess, the price of a cheap car. Only, a car would be worth its price. And I'm sure they're already thinking of ways to make robotic features a subscription service on top of its price tag.

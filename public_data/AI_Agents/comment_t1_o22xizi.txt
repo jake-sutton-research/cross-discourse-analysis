@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o22xizi
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Pitiful-Sympathy3927
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.872083+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o22xizi/
+WORD_COUNT: 55
+
+----- COMMENT TEXT -----
+
+What I found so odd is the behaviors you see between humans start to make more sense when you've been outside looking in trying to understand why the LLM decided what it did...
+
+This is one of many demos I have built using our SDK and our orchestration framework: https://github.com/signalwire-demos/bobbystable
+
+Call back to xkcd 357

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rk53yp1m3fl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: TrueCynic
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.268605+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rk53yp1m3fl/
+WORD_COUNT: 63
+
+----- COMMENT TEXT -----
+
+All companies should disclose that their products are doing this kind of crap.
+
+They've been doing this on our phones for years now. The number of witchcraft-level targeted ads from stuff I've been talking to my wife is just insane. One moment we're talking about buying a new microwave, less than 10 mins later Tiktok / Facebook will show that on my feed.

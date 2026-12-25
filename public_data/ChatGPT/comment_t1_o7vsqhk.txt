@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7vsqhk
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: uSpeziscunt
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.028259+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7vsqhk/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+I cancelled through the chatbot since I had signed up before the app and couldn't cancel through the app. I asked if it would like feedback and let it know how I really felt 😂

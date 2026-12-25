@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19txzytj42y5e
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: PANIC_EXCEPTION
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.279895+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txzytj42y5e/
+WORD_COUNT: 77
+
+----- COMMENT TEXT -----
+
+OP, please also use dvdisaster for extra resistance to bitrot. I use it for all my archived M-Discs and try to only fill up drives to up to 85% max so there's room for redundancy with RS03. If your disc gets a little corrupted and you can read as much of it as you can into an .iso, the software can reconstruct the image so you can recover the model and/or reburn it to a new disc.

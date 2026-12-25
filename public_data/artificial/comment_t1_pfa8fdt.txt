@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_pfa8fdt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: tracagnotto
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.733793+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pfa8fdt/
+WORD_COUNT: 103
+
+----- COMMENT TEXT -----
+
+Because you want to apply your stupid view to it. We downplay it because it's not like Ai did something incredible. It did the work that has already been done in less time. That what every fucking machine does. Car vs by foot. Conveyor belt vs manually carrying and so on.
+
+Y'all want to make it look like it's incredible but it is not so much. It's a great achievement but nothing new
+
+If ai fully decompiled the game, it's assets and full logic into the closest possible to original source code, that would be incredible and would open a world of possibilities

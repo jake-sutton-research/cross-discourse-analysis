@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19uh6z9h10fa8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: RobespierreLaTerreur
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:59.353609+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1yqirq9/comment/19uh6z9h10fa8/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+Steal all knowledge without compensation
+
+Atrophy everyone's brain as you make them dependent on your product
+
+Control everyone with the one ring of power
+
+AI companies' business model is aggressively anti-human and anti-democratization of knowledge.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u6ioazt1ask
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Ad-Campaign
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.099402+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6ioazt1ask/
+WORD_COUNT: 54
+
+----- COMMENT TEXT -----
+
+Make the paper fall in the middle between two cameras faced each other, and let the AI reconstruct from that, or some idea like that. I bet with enough ingenuity and practice and the tools we have today, those things can be cracked. I always burn sensitive information and dispose the ash in sewage.

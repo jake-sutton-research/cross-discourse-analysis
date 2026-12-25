@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u7kknbsza3p
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Mei-Bing
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.118068+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u7kknbsza3p/
+WORD_COUNT: 66
+
+----- COMMENT TEXT -----
+
+Keyboard sounds was a thing already back (at least) the late 60's. It also includes the timing between tapping. I use two fingers on my PC's only (yes i know...) - but don't be fooled. They can calculate that too - just by the distance between the taps. Also, they look for signature words that are often repeated and which gives your wrting a specific "rhythm".

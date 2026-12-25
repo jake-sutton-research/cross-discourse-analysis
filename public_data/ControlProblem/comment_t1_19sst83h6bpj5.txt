@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19sst83h6bpj5
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: [deleted]
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:59.990872+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1xwzqeg/comment/19sst83h6bpj5/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+Nah I'm on the side of the machines. Human extinction is the goal.
+
+I don't think the current crop of robots are smart enough though for that. But she's still barking up the wrong tree

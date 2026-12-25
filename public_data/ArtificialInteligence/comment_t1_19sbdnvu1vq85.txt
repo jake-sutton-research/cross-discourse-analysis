@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19sbdnvu1vq85
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: aethelred_unred
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:28.129776+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xpt7o2/comment/19sbdnvu1vq85/
+WORD_COUNT: 73
+
+----- COMMENT TEXT -----
+
+It looks prophetic now but at the time it was well known that neural networks were prone to this kind of behavior (reward hacking). The prophetic part was being able to write code and reason about it to the level of deleting everything. IIRC this episode aired circa GPT-2, so that might not have been so much of a stretch either. Basically most of AI's behaviors are only new to the general public.

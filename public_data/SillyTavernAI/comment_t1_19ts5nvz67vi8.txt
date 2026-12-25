@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19ts5nvz67vi8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: onetonoffeathers1
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:14.484439+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1yf2s42/comment/19ts5nvz67vi8/
+WORD_COUNT: 100
+
+----- COMMENT TEXT -----
+
+mainly because claude's intelligence allows for the lawyer speak stuff to be pretty easily prompted out. the chinese distills don't have the intelligence for it so any attempt at prompting it out is extremely inconsistent
+
+not that everything can be fixed via prompting, mind you. i wouldn't use claude for nsfl or grimdark stories
+
+but yeah, thats why i dont get when people are like "oh man i hope X chinese company distills from argon." you're just going to get argon's worse sins cranked up to 11 (which imo is overly verbose prose). i guess its nice for variety tho

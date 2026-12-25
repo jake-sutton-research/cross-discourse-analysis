@@ -1,0 +1,14 @@
+DOCUMENT_ID: t1_19tts2wf5tawz
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Low_Engineering_3301
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.906851+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tts2wf5tawz/
+WORD_COUNT: 57
+
+----- COMMENT TEXT -----
+
+Fujitsu's HOAP-1 could work 24-7 no breaks but 25 years later there has been no adoption to bipedal robots doing anything more than amusing people.
+I am not saying they will never hit that target but I am dubious that the technology will go for 25 years without a use case to multiple billion at year 35.

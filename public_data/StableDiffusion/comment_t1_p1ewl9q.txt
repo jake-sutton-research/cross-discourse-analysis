@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p1ewl9q
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: Sixhaunt
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:55.745167+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1ve4ja4/comment/p1ewl9q/
+WORD_COUNT: 75
+
+----- COMMENT TEXT -----
+
+I didn't spend any extra money other than the electricity my GPU used. I have a 5090 so I just ran it locally in like 10-15 mins using ComfyUI's new support for minimax h3. I used the default workflow but increased the duration and megapixels. I have a GPT plus subscription and the PC already, so it was practically free and took in total like 15-20 mins with most of that being the generation time.

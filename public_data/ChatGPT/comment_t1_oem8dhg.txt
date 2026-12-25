@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_oem8dhg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: PhaseExtra1132
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.885346+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oem8dhg/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+The responses are based on location. I’ve been able to change my vpn and make new accounts and get these Ai bots to say wildly different things.
+
+He’ll keeping the whole chat in another language does the same effect.

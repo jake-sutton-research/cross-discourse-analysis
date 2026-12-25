@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o6hj217
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: AbbreviationsKnown24
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.171472+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6hj217/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+I see this all the time too. I thought it was because I gave instructions for it to not try to praise me or try to give emotional support. Seems that is not the case.

@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19tt7c3jtkx1g
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: Ok_Strategy_2420
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:14.483995+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1yf2s42/comment/19tt7c3jtkx1g/
+WORD_COUNT: 97
+
+----- COMMENT TEXT -----
+
+That's actually kinda my problem with it. It also really wasnt creative. I don't want my characters to stay static all the time, I want them to like... Evolve over time. Soften when earned. Be able to get pissed off when I or another npc pisses them off without an ooc input to instigate that. Shit like that.
+
+I don't want to tell a story with ooc commands or whatever, I want to experience a story.
+
+If you describe someone as one trope to Claude, that was their ONLY trope no matter what. And that's with 4.6.

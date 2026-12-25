@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pfhq5b9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: SandySkittle
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.736657+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pfhq5b9/
+WORD_COUNT: 120
+
+----- COMMENT TEXT -----
+
+I think you misunderstand the full pallet of professional software. Some software requires very large teams and expansive projects to develop and maintain. Those projects cannot thrive in some 'enthusiast environment' . I should also note that many open source software is the result from PAID software developers who ALSO contribute to open source in their employer's time or as a hobby, but they develop the skills to do so in a professional environment. What you are seeing happening now is a destruction of the software development ecoystem of the future. Sure we can leverage the existing pool of software and experienced senior developers once, and that is happening now. But the ecosystem will be killed for the longer run.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19s96qylsd94x
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: Fit-Elk1425
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:28.101129+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xpt7o2/comment/19s96qylsd94x/
+WORD_COUNT: 89
+
+----- COMMENT TEXT -----
+
+I mean not really. As someone who was in the scene before modern AI most of the stuff that was mentioned in silicon valley was already a thing when silicon valley came out just in the form of things loke predictive analytics. What has heavily changed is the massive scale of it ans of course transformers which have made both massively more powerful and publically avalible so it is less prophet behavioe and more that he exposed the world to what already existed but hadnt scaled up as much

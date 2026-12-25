@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19rk4o497dt5u
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Clean_Opening4153
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.273699+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rk4o497dt5u/
+WORD_COUNT: 146
+
+----- COMMENT TEXT -----
+
+A lot of companies do it, people who work at the companies are paid to make money. If there is a loophole that can be exploited, it will be exploited.
+
+It can be true and it might not be true. But the facts are, the your data should stay with you, and not be exploited by a company even if it is anonymized. Anonymized data can always be traced back. We never know what's collected, ehats stored, what gets sent to the companies.
+
+Again it might be true or not, the internet can make mistakes, its telling you a version that's believable. It doesn't necessarily have to be true. Its like how the chinese AIs pretend like soms political movements never happened.
+
+Tldr, Privacy is a myth, AI is based on the internet, and it doesn't represent the truth. Don't trust anything without proof or evidence.

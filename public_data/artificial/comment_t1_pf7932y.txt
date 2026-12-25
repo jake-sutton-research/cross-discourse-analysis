@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_pf7932y
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Magacommunist3873
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.716979+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf7932y/
+WORD_COUNT: 89
+
+----- COMMENT TEXT -----
+
+it just seems like computer use will be able to go through the entire program systematically and build.
+
+I'm not sure what you're suggesting here? Are you suggesting businesses reverse engineer and use IP? That is called IP theft my friend.
+
+I do agree that b2b software will have ai slop remakes, but it really depends if you think ai can replicate 1:1 without any issues, which I'm not going to argue about here. I am just saying this isn't that case here and this case is IP theft.

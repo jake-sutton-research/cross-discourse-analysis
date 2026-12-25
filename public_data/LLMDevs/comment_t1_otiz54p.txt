@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_otiz54p
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: ValerianCandy
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.234830+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/otiz54p/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+I don't see why they don't just export and then run that through a bunch of API calls for synthetic training data. 🤷‍♀️
+
+(That's what I do for my personal projects if I need more.)

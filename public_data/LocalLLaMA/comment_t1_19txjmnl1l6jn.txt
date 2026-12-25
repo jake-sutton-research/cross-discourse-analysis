@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19txjmnl1l6jn
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: Spanky2k
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.233142+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txjmnl1l6jn/
+WORD_COUNT: 68
+
+----- COMMENT TEXT -----
+
+Not sure if you're being serious or not but BDXL is a real format; it stands for Blu-ray Disc eXtra Large and this format is specifically made for archival or long term storage. 100GB is the norm for them although you can get 128GB versions in a write only format. Standard BDXL should be reliable for about 20 years and the archival variants should be about 100 years.

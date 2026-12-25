@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_19u6m9bmhokbp
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: thisguyhasaname
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.133736+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6m9bmhokbp/
+WORD_COUNT: 111
+
+----- COMMENT TEXT -----
+
+How many CEOs do you think will volunteer to be replaced?
+
+I said nothing about volunteering. Shareholders would love to not have to pay their CEOs millions of dollars.
+
+Most CEOs don't have a controlling share of the company and could easily be replaced if the shareholders willed it.
+
+I think the more realistic answer is that even in a year AI will still require humans to direct it to accomplish tasks. the more vague task is/the more discretion is required/the less quickly verifiable an answer is the worse AI will be.
+
+Low level employees make very few to no important, unverifiable decisions. Hence why they are so easy to replace.

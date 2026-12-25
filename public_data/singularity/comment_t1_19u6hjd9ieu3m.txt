@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u6hjd9ieu3m
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: stilljustacatinacage
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.122405+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6hjd9ieu3m/
+WORD_COUNT: 67
+
+----- COMMENT TEXT -----
+
+Yeah. This video is nonsense being hyped up by using the wrong type of shredder. We've watched agencies reconstruct documents shredded into strips on TV for ages; why is anyone surprised a computer can reconstruct documents shredded into slightly smaller strips?
+
+This is what a proper home shredder ought to do. And then you mix it up and discard it into separate bags over a few weeks.

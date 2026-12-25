@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_oqbkdbs
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: Justsomedudeonthenet
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:59.283969+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1tz1tzv/comment/oqbkdbs/
+WORD_COUNT: 149
+
+----- COMMENT TEXT -----
+
+Reviewing it is what git is for. I do the exact same thing - normally claude stops and asks me questions while doing stuff. I have my instructions setup to promote that, and I review the changes as we go.
+
+But sometimes I've got a long task that needs doing and I'm going to walk away. So I'll explicitly put in my instructions "I'm going for a walk. Carry on with as much of the work as possible without stopping or asking any questions. Leave all questions until the end so you don't hang waiting for a response."
+
+Then when I get back I look over the chat output, the changes in git, and tell claude what it got wrong. Because parts of it are going to be wrong - but at least the rest of the work got completed instead of waiting to ask me something for hours.

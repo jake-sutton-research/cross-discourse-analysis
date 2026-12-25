@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u6exrnfflk4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: fairweatherpisces
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.113177+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6exrnfflk4/
+WORD_COUNT: 88
+
+----- COMMENT TEXT -----
+
+I remember this too, but forgot the author and title. The scene was a university where they’re methodically tossing all the books into a wood chipper filled with cameras to speed up the scanning process. One of the main characters was a poet with the last name Gu. Some other scenes were prophetic as well, like the car with no user serviceable parts (just cases saying “no user serviceable parts inside” which, when opened anyway, mostly contained only smaller cases printed with the exact same message, ad infinitum).

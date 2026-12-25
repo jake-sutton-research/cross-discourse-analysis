@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_oepuoh3
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: momojabada
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.876175+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oepuoh3/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+Let me look at the most glaring identifiable difference between Poland, a majority something something country and italy another example of the same majority majority country, and the.... oh....
+
+I get it now. LLMs were promised thousands of years ago.

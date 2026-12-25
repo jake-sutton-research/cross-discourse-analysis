@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o6spd4c
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: wizardneedfood
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.175252+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6spd4c/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+That feel when you've been talking like a damn robot for 20 years.
+
+People think I use this schlock for writing emails and the only thing you can say back is, "No, I just try to write supportively and with a professional tone."

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_omsc4yn
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: flasticpeet
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.236004+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omsc4yn/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+I'm an artist using AI tools, and this is exactly my take. It still takes the subjective experience of being human, and the creative process (decision making) of externalizing our internal experiences, in order to create original work, even with AI tools.

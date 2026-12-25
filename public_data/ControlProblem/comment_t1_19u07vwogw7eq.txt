@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19u07vwogw7eq
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Excellent_Rule_2778
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.892061+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u07vwogw7eq/
+WORD_COUNT: 95
+
+----- COMMENT TEXT -----
+
+This. And if there’s anything we learned from the Ukraine war, is that small, cheap and fast is key.
+
+Drones are so effective that I wouldn’t be surprised if usage of small drones eventually gets classified as a war crime. Especially considering the future will eventually be tiny drones that fit in the palm of a hand and carry just enough explosive to kill any human it can touch.
+
+It’s one thing to bomb an area from miles away, it’s another to chase humans through buildings and trenches as if it was a video game.

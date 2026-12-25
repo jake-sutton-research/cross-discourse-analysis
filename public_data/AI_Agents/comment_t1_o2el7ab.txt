@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o2el7ab
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: rad8329
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.886963+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o2el7ab/
+WORD_COUNT: 112
+
+----- COMMENT TEXT -----
+
+Haha, honestly, any software engineering field has become just as wild. Since marketers and trend-driven decision makers entered the scene, everything needs to be replaced every six months in the name of "modernity". We've seen this with jQuery, AngularJS, build tools, and countless frameworks. But the peak of this madness is cloud adoption. Every naive CTO forces startups onto AWS, GCP, or similar platforms just because it's the fashionable choice, usually justified by Black Friday scale scenarios. In reality, this is often completely unfeasible. Add to that investors pushing startups to burn money on cloud infrastructure under the promise that "it will scale", and you end up with a deeply distorted market.

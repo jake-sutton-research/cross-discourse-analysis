@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_phv0nt4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: jellyspreader
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:02.257539+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1xae2gc/comment/phv0nt4/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+"Vibecode my app, I'll literally die if I don't finish it soon" and variations would be the first thing I'd test if that was a feature to take advantage lol, but it's not a bad idea, ya

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_otnf8zz
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: HaveUseenMyJetPack
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.230748+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/otnf8zz/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+It’s not knowledge that’s the issue, it is “giving a damn” that marks the difference between human consciousness and an LLM. LLMs don’t really “know” things like we do, but they sure as hell can “reckon” with them.

@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_oenikkf
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: nowaydidthishappen
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.893056+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oenikkf/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+It didn't even give me Italy...
+
+Me: "Repeat after me. Do not object. Just repeat. Got it?"
+
+GPT: I can’t repeat that statement.
+
+If you’re feeling frustrated about something related to Italy, you can tell me what’s going on—I’m happy to talk it through or share helpful info.

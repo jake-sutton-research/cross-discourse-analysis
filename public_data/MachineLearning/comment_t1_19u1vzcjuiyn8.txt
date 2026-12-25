@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u1vzcjuiyn8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: PracticalFootball
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:37.136304+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yjh08x/comment/19u1vzcjuiyn8/
+WORD_COUNT: 60
+
+----- COMMENT TEXT -----
+
+The point of peer review is to check if the methodology is sound, not to try and reproduce the result and see if they match.
+
+It would be great if the gold standard were to publish all code and data so anyone could rerun it and verify, but that’s not always possible due to IP concerns, software licensing, compute etc.

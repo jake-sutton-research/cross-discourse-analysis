@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_omxbipy
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: [deleted]
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.249551+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omxbipy/
+WORD_COUNT: 55
+
+----- COMMENT TEXT -----
+
+Really? Which part of the "model" stack are you looking at? The raw transformer piece doesn't "seek" anything.
+
+Also, I think you meant the creative process, but no, this is word soup, like not even wrong. Entropy is also not the same as novelty. If you start getting technical, we'd have to start defining metrics.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o90b89e
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Houndfell
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:59.181710+00:00
+URL: https://www.reddit.com/r/singularity/comments/1rmfrxb/comment/o90b89e/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+I don't think anything will ever top Grok defending Musk as the piss-drinking champion of the world and backing it up by going into detail about how his grit and deterimination would make him the best.

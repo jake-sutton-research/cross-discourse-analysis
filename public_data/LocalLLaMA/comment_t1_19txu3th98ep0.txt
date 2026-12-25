@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19txu3th98ep0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: epSos-DE
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.252832+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txu3th98ep0/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+You CAN do it on SSD USB drives !
+
+Get VEntoy and some Distro YOu like. Dump your favourite Ai model + Hermes agent and you are good to go from the USB Drive !

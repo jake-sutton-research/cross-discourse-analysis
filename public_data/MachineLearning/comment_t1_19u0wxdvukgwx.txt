@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u0wxdvukgwx
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: kkngs
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:33.748324+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yj9jnm/comment/19u0wxdvukgwx/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+Been telling my management we have to start migrating our legacy ML applications off of it for several years now because it was clear Google was abandoning it.
+
+Just sent this to the Teams channel.

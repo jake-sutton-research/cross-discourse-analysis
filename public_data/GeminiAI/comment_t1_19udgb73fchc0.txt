@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19udgb73fchc0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: JimmyTheCrossEyedDog
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:08.674590+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1yos1dv/comment/19udgb73fchc0/
+WORD_COUNT: 62
+
+----- COMMENT TEXT -----
+
+I don't see anyone dunking on Claude for naming their models after poetry forms. Do you reason about those forms before choosing a model? Probably not
+
+Of course - I assumed everyone does?
+
+Opus, fable and mythos are a little harder to decipher, but it's extremely obvious and intuitive that Haiku < Sonnet < the rest. Similar for Open AI's astronomical naming.

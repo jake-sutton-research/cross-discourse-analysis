@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_p8i2wre
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: ofrm1
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:51.865504+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1w97ssh/comment/p8i2wre/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+This is the part that made me roll my eyes:
+
+"I'm not claiming it's art. I'm claiming it's fun."
+
+"Every technique I picked up was just about giving myself more ways to express myself."
+
+Pick one.

@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_okzh2de
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: CharacterAI
+AUTHOR: NoWingPixy
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:55:09.428700+00:00
+URL: https://www.reddit.com/r/CharacterAI/comments/1t94h6b/comment/okzh2de/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+Got some good RPs on it, until I had the rude shock that the character just WON'T say dialogue.
+
+It was always in asterisks and a "x didn't say anything, there was no need to" or "x couldn't respond"
+
+Such a genuine garbage model.

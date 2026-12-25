@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o93mgpu
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: ponieslovekittens
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:59.170992+00:00
+URL: https://www.reddit.com/r/singularity/comments/1rmfrxb/comment/o93mgpu/
+WORD_COUNT: 55
+
+----- COMMENT TEXT -----
+
+Link is fine, but mods deleted the thread. I think I was only able to see it still because reddit still shows deleted threads to their authors to try to trick people into thinking they're still there even though nobody else can see them.
+
+Here's a screenshot of the thread before they got to it.

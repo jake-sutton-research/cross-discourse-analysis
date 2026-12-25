@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o224rh0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: AdditionalWeb107
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.839742+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o224rh0/
+WORD_COUNT: 149
+
+----- COMMENT TEXT -----
+
+You will eventually prevail - and they will eventually lose their jobs, especially those who think that 100% accuracy can be achieved with human in the loop. What load of crap.
+
+Brining reason in the discussion is super important right now. Thinking through first-principles is also super important. My only advice would be that you should exhaust the LLM route only because you can apply all the leverage in one place. For example, we've been able to create small LLMs (1.5B, 4B) that are exceptional at routing, orchestration and jailbreak detection especially for long-context windows. Some of the new workloads are just different and because of these nuances older techniques wouldn't be sufficient especially if the traffic patterns are agentic (which doesn't seem to be in your case). Our models are on huggingface, and some of our work is open source if you'd want to take a deeper look

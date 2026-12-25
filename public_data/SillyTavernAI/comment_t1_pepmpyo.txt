@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pepmpyo
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: drakonukaris
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.450198+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/pepmpyo/
+WORD_COUNT: 70
+
+----- COMMENT TEXT -----
+
+The mods should do it, I mean learning Sillytavern is hard enough for beginners, there's so many presets that I didn't know about until I found Sukino's page. I don't remember exactly what their name is on Reddit but this is the page. Probably should be linked too, I'm actually surprised it's been getting updated for so long. I always go here to check what new presets there is.
+
+https://sukinocreates.neocities.org/

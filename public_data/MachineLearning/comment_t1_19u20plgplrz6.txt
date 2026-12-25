@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u20plgplrz6
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: confused_cereal
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:37.130290+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yjh08x/comment/19u20plgplrz6/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+Tbh, reviewers are never meant to check if fraudulent experiments are conducted. It was always a "good faith" kind of thing. Which is quite amazing given how careers hinge on publication records.
+
+It's less so the process breaking than incentives being so heavily misaligned.

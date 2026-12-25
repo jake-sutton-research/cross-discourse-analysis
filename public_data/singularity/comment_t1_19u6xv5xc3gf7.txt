@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u6xv5xc3gf7
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Garden_Goblin_27
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.116058+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6xv5xc3gf7/
+WORD_COUNT: 91
+
+----- COMMENT TEXT -----
+
+Hell, I've been almost exclusively a Linux user for a VERY long time now (over 15 years at this point, likely longer).  I'm downright comfortable digging in the depths of my system....but it's really nice to just say "hey, rip out systemd-boot and replace it with an EFIStub with the same cmdline as the currently booted kernel" and have it done in 10 seconds rather than 10 minutes.  Is that good or bad?  I'm not sure anyone can really say yet, but damn if even that little time save isn't awesome.

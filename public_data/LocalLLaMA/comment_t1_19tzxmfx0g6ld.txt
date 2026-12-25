@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tzxmfx0g6ld
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: tekzer0
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.238200+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19tzxmfx0g6ld/
+WORD_COUNT: 62
+
+----- COMMENT TEXT -----
+
+You forgot the DL... They don't make them that big in single layer. Anyone want to buy a stack of 50gb and or 100gb BD-R/W DL? I'm just kidding but it keeps becoming relevant somehow and I really am tired of staring at the stacks I have because I thought it would be useful one day before all these massive hard drives..

@@ -1,0 +1,23 @@
+DOCUMENT_ID: t1_o7z6o4o
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: notboky
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.159856+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7z6o4o/
+WORD_COUNT: 181
+
+----- COMMENT TEXT -----
+
+if the premise is that the government is already not following the law (i.e ignoring the legal restrictions) then why would a usage policy matter?
+
+That's not the premise at all. The reason Anthropic (and others) insist on technical controls over legal fallback is the simple fact that legal restrictions are not sufficient or do not exist at all.
+
+There are no federal laws limiting the US military from using AI to make kill decisions or operate autonomous weapons. There are internal DOD policies, but they have sufficient flexibility in interpretation and no practical oversight.
+
+the government is the guarantor of contracts. either the law holds, in which case the law is the correct restriction, or it doesn't hold and then we have a different (much worse!) problem.
+
+I'm not sure what your point is here. This is about functional technical restrictions vs a meaningless PR weaselword contract which gives the DOD the green light to do whatever they want while pretending OpenAI are taking a stance.
+
+The law isn't "the correct restriction" if it has the potential to cause harm.

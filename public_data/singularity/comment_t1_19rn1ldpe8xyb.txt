@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rn1ldpe8xyb
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: gabrielmuriens
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.214593+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rn1ldpe8xyb/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+Not all TVs sold today are significantly subsidized by either ads or data collection. You can still find TVs that don't do either, as well as commercial TV sets.
+
+However, my guess would be $50 tops, per unit.

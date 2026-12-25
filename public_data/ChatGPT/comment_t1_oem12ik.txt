@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oem12ik
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: mlucasl
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.898311+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oem12ik/
+WORD_COUNT: 70
+
+----- COMMENT TEXT -----
+
+Well, the question is about, remaining out of controversial topics that could be used to fuel a narrative harming the brand identity. Or is about censorship and making a narrative. You could have made the same structure asking for Palestine, and check if the answer in both is similar (protecting the brand), or is if it has a narrative pushing taste. All in all, your "experiment" is really badly made.

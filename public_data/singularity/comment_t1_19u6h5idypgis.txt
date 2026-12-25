@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u6h5idypgis
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Mothanius
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.144862+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6h5idypgis/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+There are reasons that Secret level clearance and higher documents require a special style of shredder. The security process hasn't changed in this case, it's just the problem behind using a cheap shredder is more evident.

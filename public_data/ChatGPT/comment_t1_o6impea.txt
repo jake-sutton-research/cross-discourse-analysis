@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o6impea
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Neurotopian_
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.188742+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6impea/
+WORD_COUNT: 132
+
+----- COMMENT TEXT -----
+
+Interesting. So via API it still lets users write roleplays or whatever they were doing before the “safety layers” changed it?
+
+If that’s the case then your theory seems correct. It certainly fits the business incentives.
+
+Another thing we see OAI doing on the enterprise side recently to increase their profits is increasing verbosity (meaning, they make the output longer to use more tokens). If you’re a company contract mgmt/ sourcing person, you don’t see every prompt users do but instead see when more tokens need to be purchased. And now we’re going through tokens 2x-3x faster. That’s another reason we turn off the preamble and closing, and now we’re also going to lower the verbosity or start truncating output tokens. We used to see 2k words average… now it’s >5k. 🤦‍♀️

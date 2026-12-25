@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7tk684
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: redvelvetcake42
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.205722+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tk684/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+Welp, this is the trade for guaranteed bail out money to satisfy the investors. Congrats to Sam, he's going to have OpenAI drone strikes as his core principal in no time. May your name never be forgotten for the evil you helped create.

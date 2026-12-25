@@ -1,0 +1,14 @@
+DOCUMENT_ID: t1_19ud3zmh0z62s
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: DELETEROWS
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.982807+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19ud3zmh0z62s/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+I mean sort of?
+The AI isn't acting on it's own, so what you're afraid of is the capacity of said tool not the tool itself, it's the old "guns don't kill people, people do".

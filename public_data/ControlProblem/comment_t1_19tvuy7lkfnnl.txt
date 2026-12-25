@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19tvuy7lkfnnl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: muoshuu
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.895041+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tvuy7lkfnnl/
+WORD_COUNT: 75
+
+----- COMMENT TEXT -----
+
+Can they use their legs as leverage to push or pull something? Or are they better suited to tasks that involve flight or legs?
+
+Humanoid robots are designed to fill roles structured around human capability. Obviously a task-specific design will work better for a specific task, but for generalization in a world built for humans, a humanoid robot is ideal.
+
+I’m not endorsing Musk, but anyone arguing against the form factor is objectively ignoring reality.

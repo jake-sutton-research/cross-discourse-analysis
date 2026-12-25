@@ -1,0 +1,23 @@
+DOCUMENT_ID: t1_pehch1z
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: LivingUnglued
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.557160+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pehch1z/
+WORD_COUNT: 219
+
+----- COMMENT TEXT -----
+
+The IPO is a payoff for the private investors at this point. They’ll pull the same BS musk did to get it into index funds and retirement accounts forcing people to buy in.
+
+edit As someone below commented I was misremembered about the requirement to go public at X employees. It was actually that you had to report like a public company after you hit X investors. my bad
+
+It used to be that when you hit X employees you had to list publically. This forced a lot of tech companies like Amazon, Meta, etc to go public before they wanted to. That also was why early investors made so much money. Of course tech lobbied to change those regulations.
+
+Now a days all of the lucrative early investing happens in private markets. By the time the IPO happens a lot of the growth potential is already tapped.
+
+Look at Anthropics proposed 2 trillion dollar IPO. Where the actual Fuck is the growth potential in buying at that price. Sure I’d want to buy some stock of the AI companies if I had the means. But I’d be waiting for the damn bubble to pop first to actually see some upside.
+
+The debt levels and circular spending would make anyone with a brain want to steer clear for now.

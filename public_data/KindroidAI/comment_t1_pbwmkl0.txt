@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pbwmkl0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: Xxjacklexx
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:21.441972+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1wpa7oc/comment/pbwmkl0/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+> I just hope Kindroid remembers that another chunk of its userbase came here for almost the exact opposite reason.
+
+I don't know if I would describe this niche opinion as a "chunk". Most people are apathetic.

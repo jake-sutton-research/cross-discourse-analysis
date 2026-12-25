@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19tvcziqmniwz
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Elvarien2
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.912749+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tvcziqmniwz/
+WORD_COUNT: 96
+
+----- COMMENT TEXT -----
+
+I have seen factory demo's of bipeds doing factory line stuff. Nothing great and remarkable but that's okay. It could work half the speed of a human and then it is still superior because no wage, works 24/h etc etc.
+
+Right now they are building infrastructure to mass produce these at an even higher rate then they already are.
+
+This tech does not need to be perfect it just needs to be roughly half as good as a human and it's already good enough to replace people and be wildly profitable for both seller and user.

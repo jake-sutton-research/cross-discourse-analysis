@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ue10qqlrhc4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: MehZhure
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:50.000012+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19ue10qqlrhc4/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+I'm fine with it when I am given the same level of access to AI I already have, but with their systems. So... where's my account with limitless API tokens? Until I see that... hard pass to the "AI Safety". May as well surrender all my weapons too... for safety of course... 🤣🤣🤣

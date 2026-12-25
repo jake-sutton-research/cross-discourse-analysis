@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19tzb41qn2ov7
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: NewDad907
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.283047+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19tzb41qn2ov7/
+WORD_COUNT: 51
+
+----- COMMENT TEXT -----
+
+Even with laws and rules about them in the future the cat is already out of the bag; Pandora’s box is now open.
+
+Just like with digital music and video files, no matter how much they try to regulate it it always persists and finds a way.
+
+So will local models.

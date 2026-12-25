@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u1do27k438h
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: geearf
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.261110+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19u1do27k438h/
+WORD_COUNT: 49
+
+----- COMMENT TEXT -----
+
+It was very interesting as a refresher thank you!
+
+One thing I'd tweak though is calling Ollama and co engines, just before saying they use llama.cpp underneath which you also called an engine. I've never used Ollama but my understanding is that it's more of a wrapper around llama.cpp?

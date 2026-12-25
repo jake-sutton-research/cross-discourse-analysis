@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o6labcc
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: NoAvocadoMeSad
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.180451+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6labcc/
+WORD_COUNT: 49
+
+----- COMMENT TEXT -----
+
+Yeah I've been using Gemini to help me make a game and for the past week it tries to frame everything in reference to that
+
+Doesn't matter how often I tell it I'm not currently working on that, it'll bring it back into the mix within a few messages

@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_pd26js8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: irrharm12
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:04.168309+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1wu7dqd/comment/pd26js8/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+It has gotten to the point with handling its anti-slop failures (when you ban a phrase and it still goes through but the model realizes it and handles it halfway) that they are in character now.
+
+https://i.imgur.com/Gzz7X6P.png
+
+https://i.imgur.com/qdNuq0T.png
+
+The banned phrases: 'there's a difference' and 'not nothing'.

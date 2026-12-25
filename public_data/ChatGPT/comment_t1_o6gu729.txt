@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_o6gu729
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Ringrangzilla
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.190995+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6gu729/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+You got a good eye for details. And your right. My numerous typos in that prompt is actually all because of a prompting technique I used at the time called D.D.S.E:
+
+Dyslexic
+
+Drunk
+
+Sleep deprived
+
+English not being my native language

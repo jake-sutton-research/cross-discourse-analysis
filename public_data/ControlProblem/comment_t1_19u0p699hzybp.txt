@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u0p699hzybp
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Zerokelvin99
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.829366+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u0p699hzybp/
+WORD_COUNT: 160
+
+----- COMMENT TEXT -----
+
+Brother those are appliances, homeboy said he wanted to be able to text a robot to get a package. I get he didnt say hes home maybe they are at work but that is lazy af. You are telling me it is an inconvenience to grab a package. Also this isnt a static appliance, its robot with sensors, cameras and the ability to connect to devices. People are all against flock cameras, why would you essentially want one in your house? You think that footage while its in the corner just disappears into the ether? Do you think it wouldnt have facial recognition? Your not going to read the ToS and understand what exactly is recorded. I get it, this sounds like some sort of dystopian conspiracy theory but we have seen that when big tech has an opportunity to get info they will. If they can sell you out they will so why would a robot be any different?

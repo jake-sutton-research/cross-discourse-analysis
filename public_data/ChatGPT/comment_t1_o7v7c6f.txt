@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7v7c6f
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: ALARGH
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.053669+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7v7c6f/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+I don't understand their reliance on AI. Maybe I'm using it wrong, but I asked it to extract a shopping list from 5 recipes I gave it and it missed 3 ingredients... How can they rely on it for weapons/war?

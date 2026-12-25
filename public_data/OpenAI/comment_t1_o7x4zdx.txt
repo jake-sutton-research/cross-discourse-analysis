@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7x4zdx
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: ominous_anenome
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.072929+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7x4zdx/
+WORD_COUNT: 101
+
+----- COMMENT TEXT -----
+
+The Anthropic thing was just political theater. OpenAI did a better job lobbying and probably didn’t hurt that a cofounder made a large personal donation to some PAC. Red lines around domestic surveillance and autonomous weapons are the same as what Anthropic wanted
+
+Trump appeals to his base by “owning the lib company” while getting a similar deal with someone else. People on reddit get fooled by this (because of course they do) and start painting Anthropic as the good guy despite the fact that they have a direct contract with Palantir and wanted the same restrictions that OpenAI actually got

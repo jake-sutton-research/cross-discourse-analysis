@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19txih1xy7eyo
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Urabraska-
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.863921+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19txih1xy7eyo/
+WORD_COUNT: 71
+
+----- COMMENT TEXT -----
+
+You're forgetting the sub fees as well. Buying it is one thing. But gotta add the sweep service to your monthly fee. Then the wash service, dusting service and so on. If people think it will be a one and done deal they're not thinking very far and have short memories. Remember when Elon tried charging people a monthly fee to use features that people already paid for in their Teslas?

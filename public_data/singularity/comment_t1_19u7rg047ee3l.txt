@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u7rg047ee3l
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Kind-Paint222
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.098677+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u7rg047ee3l/
+WORD_COUNT: 52
+
+----- COMMENT TEXT -----
+
+By accessibility I mean more people can achieve this goal, without getting a degree in computer science and spending months working on it, or by hiring a team of engineers and spending a ton of money… you just need a half ass prompt and a $200 subscription, that’s pretty impressive to me.

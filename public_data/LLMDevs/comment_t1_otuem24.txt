@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_otuem24
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: Odd-Restaurant-1696
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.263935+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/otuem24/
+WORD_COUNT: 56
+
+----- COMMENT TEXT -----
+
+If a tag like that works as a prompt towards Claude that means anyone can reasonably copy and paste that verbatim to have the same effect. I highly doubt Claude will listen to something like that regardless.
+
+I'm more interested in Claudes response to that prompt than of OPs conversation. Where is Claudes response to that?

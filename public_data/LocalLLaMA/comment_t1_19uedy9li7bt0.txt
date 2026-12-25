@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19uedy9li7bt0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: Kodrackyas
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:50.000739+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19uedy9li7bt0/
+WORD_COUNT: 92
+
+----- COMMENT TEXT -----
+
+They are fucking doomed, the benchmarks that you see around of people creating games etc yeah is cool but ppl do not understand that opus 4.5 for example was great too in real life usage and guess what....
+
+We can run an equivalent in local now... They are fucked, local LLMs will make the bubble pop, I'm using more my Qwen 27b than Claude now, opus 5.5 is too unreliable you never know what version was provided to you
+
+Fuck them, LLMs have hit a ceiling they are not scaling exponentially anymore

@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o7tue3v
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Phylaras
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.202283+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tue3v/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+Yea, this just gave me the moral reason to dump ChatGPT totally.
+
+Was already moved over to Claude for tooling and was going to scale back to $20 / mo on GPT.
+
+Now I'll just go to zero.

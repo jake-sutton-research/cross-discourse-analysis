@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_o7wa43n
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: TFATFA123
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.025878+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7wa43n/
+WORD_COUNT: 99
+
+----- COMMENT TEXT -----
+
+I would like to reply to this to urge others to, in Lieu of this change, also consider switching to OLlama. I set it up recently along with Open WebUI and the Memory Persistence component. It was easier than I expected. It took around 40-50 minutes all in with Memory persistence giving me some trouble.
+
+This mitigates environmental concerns since it’s all run locally. I personally do this and switch over to Claude(used to be ChatGPT) for heavier tasks.
+
+——————————————————
+
+Would you like me to make it funnier, friendlier, or more professional? (Jk I put this in here myself)

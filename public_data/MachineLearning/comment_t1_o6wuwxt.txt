@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o6wuwxt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: nonotan
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:40.841968+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1rc3nez/comment/o6wuwxt/
+WORD_COUNT: 202
+
+----- COMMENT TEXT -----
+
+The problem goes beyond them being saturated. With the training data of large models these days essentially being "every single bit of data we managed to get our hands on, legally or illegally, with zero human curation or oversight because that's not practically possible at all given the magnitudes involved", alongside that training data invariably not being shared by the corporations training these models, what clearly happens is that any benchmark being released pretty much instantly suffers from data leakage, as has been demonstrated many times (by papers showing that these models that supposedly "mastered" these benchmarks get dramatically lower scores if you change up the questions a little)
+
+IMO, the real "bitter lesson" that ML still hasn't learned is that benchmarks are only any good for hindsight evaluation. If you come up with a new benchmark that is designed sensibly, the results existing models get on it are probably very meaningful. Once it's out there, there's no way to distinguish real signal from data leakage, overfit, etc (note that the papers mentioned above exposing certain modalities of demonstrable leakage/overfit are themselves prone to being trained on once they're published, making it look like "that problem got better", except it really hasn't!)

@@ -1,0 +1,32 @@
+DOCUMENT_ID: 4a124e2878ba07a8
+SOURCE_TYPE: institutional
+PLATFORM: web
+ORGANISATION: US Government
+SOURCE_CATEGORY: government
+DOCUMENT_TYPE: html
+TITLE: NIST Special Publication (SP) 2400-102 E2026 (Draft), Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations
+AUTHOR: Author Apostol Vassilev; Author Alina Oprea; Author Alie Fordyce; Author Xander Davies; Author Maia Hamin
+PUBLISHED_DATE: 2026-11-09
+COLLECTED_AT: 2026-12-24T15:46:49.708152+00:00
+URL: https://csrc.nist.gov/pubs/sp/2400-102/e2026/ipd
+WORD_COUNT: 211
+
+----- DOCUMENT TEXT -----
+
+Date Published: November 9, 2026
+Comments Due: December 18, 2026 (public comment period is CLOSED)
+Email Questions to: 
+                            
+                                [email protected]
+                            
+The public draft of NIST Special Publication 2400-102e2026, Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations, is now available for comments. This edition builds on the historical NIST AI 100-2 series.
+This NIST Special Publication on Super Intelligence (SI) establishes a taxonomy of attacks and mitigations and defines terminology in the field of adversarial machine learning (AML). Taken together, the taxonomy and terminology are meant to inform other standards and future practice guides for assessing and managing the security of SI systems by establishing a common language for understanding the rapidly developing AML landscape.
+The focus of this edition is on the attacks on Agentic SI Systems and corresponding mitigations - see Section 4 of the report. The SI Attacks Taxonomy Index is updated as well with the new Agentic SI Attacks Taxonomy index, to facilitate efficient content navigation within the document and enable fine-grain referencing.
+NIST is specifically interested in comments on and recommendations for the following topics:
+The public comment period for this draft is open through December 18, 2026.
+None selected
+                    Supplemental Material:
+None available
+                        Related NIST Publications:
+                        Document History:
+11/09/26: SP 2400-102 E2026 (Draft)

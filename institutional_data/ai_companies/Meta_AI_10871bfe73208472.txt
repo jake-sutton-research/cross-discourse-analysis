@@ -1,0 +1,92 @@
+DOCUMENT_ID: 10871bfe73208472
+SOURCE_TYPE: institutional
+PLATFORM: web
+ORGANISATION: Meta AI
+SOURCE_CATEGORY: ai_companies
+DOCUMENT_TYPE: html
+TITLE: Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future
+AUTHOR: Facebook company
+PUBLISHED_DATE: 2026-12-18
+COLLECTED_AT: 2026-12-24T16:03:38.743070+00:00
+URL: https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being
+WORD_COUNT: 1567
+
+----- DOCUMENT TEXT -----
+
+This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone and embedded across our apps and products.
+Muse: The AI Agent That Works for You
+Personal Superintelligence for Everyone
+We launched Muse, the world’s first personal AI agent. Muse doesn’t just answer questions, it actually does the work for you and connects to apps you already use every day. Have it fill out forms, send invites for a party, or sell your car for the best price.
+The Models Behind Muse and Meta AI
+We launched more than a dozen AI models within the Muse family, starting with Muse Spark, our flagship model purpose-built for our products. It’s used within Muse and Meta AI along with specialized models trained using our frontier model Muse Wonder to bring capabilities like Active Memory and Active Focus to our products.
+Your Muse, Your Way
+We developed ways to customize your Muse.
+- Muse Charm is the first device made for your personal AI agent, with your Muse front and center. Hand off a task and your Muse gets it done.
+- Design a shopping hub, school dashboard, trip planner, and more with Muse Spaces.
+- Think out loud and give your Muse a voice.
+Bring Your Ideas to Life With Muse Video 2 and Muse Image 2
+We introduced Muse Video 2 and Muse Image 2, our most capable models for creating and editing videos and images. Build full stories scene-by-scene with synchronized sound, dialogue, and consistent characters. You set the creative direction and Muse works as your creative partner to get it done.
+Muse for Small Business
+In September, we announced Muse for Small Business to help the over 500M small businesses on Meta’s apps grow and run their businesses. Give Muse a goal like finding customers or managing inventory, and it gets it done. Muse connects to Meta Business Manager, Canva, HubSpot, QuickBooks, and more to turn insights into action.
+The Future Is for Everyone
+Mark laid out his vision for a positive AI future in which personal superintelligence improves lives and empowers individuals. We’re building on this vision to help ensure the future is for everyone – not just by advancing technology, but by supporting education, economic opportunity, and sustainable communities so everyone can share in the benefits.
+Data Centers, Sustainability, and Community Investment
+Creating Jobs and Supporting Our Data Center Communities
+We’re building industry-leading AI data centers to help deliver personal superintelligence for all. We launched America’s Workforce Academy to provide free, paid training and guaranteed job placement for skilled workers to build and grow this infrastructure. And our grants programs continue to provide direct funding to schools and nonprofits in the towns where we operate data centers.
+Sustainability and Energy Advancements
+We continued to advance clean energy and low carbon solutions for our data centers with:
+- Three nuclear energy agreements to support up to 6.6 GW of reliable energy by 2035
+- Several long-term purchase agreements to bring clean manufacturing to the industries that support our data centers
+- Two partnerships to help deliver reliable power with space solar and long duration storage
+A Look Inside Our Data Centers
+We gave developer creator Tom Shaw an inside look at our AI infrastructure to debunk some common myths about data centers.
+- AI-optimized closed-loop cooling helps us save water and conserve energy.
+- We’re building new infrastructure to supply enough energy and shield consumers from the costs.
+- Our data centers are ushering in thousands of jobs across construction and operations.
+Expanding Silicon Solutions to Power AI Workloads
+We expanded our chip partnerships and advanced our custom silicon to support the future of AI.
+A Pair of Glasses for Everyone
+A New Era of VR Is Here
+We introduced Meta VR Glasses, which bring virtual reality to a pair of lightweight glasses you can comfortably wear for hours. With a 5K micro-OLED display, intuitive navigation, and Muse integration, you can immerse yourself in an IMAX film or courtside game from home. The open sides and passthrough camera keep you aware of your surroundings.
+Meet Our Latest AI Glasses
+Experience our newest line of AI glasses, Meta Glasses, designed to offer even more choices for style, fit, and price. Explore more than 50 pairs across five unique frame shapes including collections designed by Kylie Jenner and LISA. Take photos and videos hands-free to capture the moment and stay present.
+Listen and Talk Hands-Free With Ray-Ban Meta Audio
+We released our first-ever audio glasses, with our lightest frame and longest battery life in the iconic Ray-Ban style. Built for all-day wear, you can listen to music, make a call, or talk to your AI assistant on the move. Shop 23 color and lens combinations, with a wide range of prescription compatibility and maximum comfort.
+New Ways to Use Meta Ray-Ban Display
+We expanded Meta Ray-Ban Display glasses to more people and added new features.
+- Hands-free navigation for cycling and public transit
+- Personalized holograms for video calls
+- A suite of new experiences available through Explore, a new on-glasses app
+- Capture and relive videos in Dolby Atmos with spatial surround sound
+Supporting Blinded Veterans With Free AI Glasses
+Meta is partnering with the Blinded Veterans Association to donate free Ray-Ban Meta glasses to every blind veteran in America. We’re also providing hands-on training to ensure recipients feel confident using our AI glasses to read documents, navigate their surroundings, and live more independently.
+Enhancing Our Apps
+Meta One: Our New Subscription Service
+We introduced Meta One, a new subscription service that offers higher AI usage, enhanced expression features, and professional tools across Instagram, Facebook, WhatsApp, Edits and Meta AI. Our core apps and everyday Meta AI remain free — Meta One just gives you more, with plans for individuals, creators, and businesses.
+More Ways to Connect and Create on Facebook
+- We launched Seller, Forum, and Creator Studio to give Facebook Marketplace, Groups, and creators dedicated apps.
+- Grow your audience and earn more with the Creator Fast Track program.
+- The free Facebook verified badge lets you know you’re connecting with a real person.
+- Shape your Feed and Reels algorithm to see more of what you love.
+Threads Overtook X in Monthly Actives
+Threads continued to grow as we introduced more ways for people to curate and control their Feed.
+- We made it easier to find, start, and join communities, no matter how niche.
+- Our Dear Algo update lets you tell your Feed what you want to see more or less of, in your own words.
+New Ways to Share on Instagram
+- Share moments as they’re happening with Instagram Instants.
+- Bring your creative ideas to life with new Edits features like Edits Assistant, support for carousels, and a highly-requested desktop app.
+- Instagram for TV is on more devices, so you can enjoy content from your favorite creators on the big screen.
+Additional Features and Protections on WhatsApp
+- You can now reserve a username on WhatsApp.
+- Take audio and video calls directly from WhatsApp Web and invite anyone, even if they aren’t on WhatsApp.
+- We made it easier to organize Events on WhatsApp, with invites for everyone — even friends not on WhatsApp — and a centralized Events Home to manage your plans.
+Protecting Teens on Our Apps
+Setting the Industry Standard for Protecting Teens
+We agreed with 52 bipartisan attorneys general to create stronger protections for teens on Instagram and Facebook. This agreement will add strict daily time limits, muted notifications during school, new controls for parents, and more. We urged TikTok and YouTube to join us so teens can be consistently protected across the apps they use most.
+Partnering With Parents on AI
+We’re helping parents understand how their teen interacts with AI. Parents can now see what their teen asked Meta AI in the last seven days and access expert guidance on how to talk with their teen about AI. We also launched the AI Wellbeing Expert Council to help ensure our AI experiences are safe and age-appropriate.
+Expanding Teen Protections and AI Age Assurance Worldwide
+We’re expanding our use of AI to strengthen our age detection technology, so we can place more teens in Teen Account protections and remove more profiles belonging to those who are under 13. We also expanded 13+ content settings globally to limit age-inappropriate content on Teen Accounts across Instagram, Facebook, and Messenger.
+Fighting Sextortion and Flagging Signs of Distress
+We continued working with law enforcement to fight sextortion scammers, removing over 1.8 million suspected sextortion accounts in three months. We launched new alerts for parents if their teen interacts with a possible sextortion scammer, repeatedly tries to search for suicide or self harm on Facebook or Instagram within a short period of time, or asks Meta AI about hurting themselves.
+Looking back on 2026, we made leaps in AI, evolved our apps, and set new standards for protecting teens online. From building the superintelligence models behind Muse, to creating American jobs, and launching brand new apps, 2026 was one of our most ambitious years yet. As we head into 2027, we’re continuing to innovate so that the people who use our apps and products can stay connected.

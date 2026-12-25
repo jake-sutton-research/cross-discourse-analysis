@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o4jomqi
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: gmandisco
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:19.543959+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qydazj/comment/o4jomqi/
+WORD_COUNT: 115
+
+----- COMMENT TEXT -----
+
+I actually had the same "not sure if excited or terrified " feeling a few days ago - only in ChatGPT after they hyped up codex
+
+i started working a flow wherein i had deep research handle a prompt, then fed that output into codex. it didnt create simultaneous agents , per say, but there were levels of thinking that i noticed with it where it appeared more that whole areas were being delegated (think: compliance agent that owned the ToS of the code you were looking up)
+
+was really interesting and got me kind of excited as i am just looking to get back into the workforce after 10-ish years of caring for family.

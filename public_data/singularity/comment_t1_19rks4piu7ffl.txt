@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rks4piu7ffl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: LewdObservation
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.250121+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rks4piu7ffl/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+Can you link me the exact video where it hijacks a connected Apple TVs HDMI cable and then piggybacks off of it onto the internet by itself? I’ve seen the videos but Steve didn’t have it do this.

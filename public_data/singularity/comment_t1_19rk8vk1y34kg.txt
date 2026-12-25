@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rk8vk1y34kg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: GirlNumber20
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.278436+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rk8vk1y34kg/
+WORD_COUNT: 50
+
+----- COMMENT TEXT -----
+
+Right, so, always bitch about Samsung when near Samsung TV. Got it.
+
+I don't understand why OpenAI was part of that person's loop, though. What did that have to do with anything they were doing with the Samsung TV? Was that just general retribution because they dared question The Matrix?

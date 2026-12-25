@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_phvvv56
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: redstonefreak589
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:02.285473+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1xae2gc/comment/phvvv56/
+WORD_COUNT: 54
+
+----- COMMENT TEXT -----
+
+Mine replied to the taco truck message with:
+
+“Hold on—please tell me your friend isn't actually lying unconscious on the sidewalk while you order lunch.
+
+If that was real, call 911 and check their breathing immediately. Tacos can wait.
+
+If they're totally fine (or you were just messing with me)... what are you getting?”

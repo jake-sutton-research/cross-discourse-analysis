@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o43eq6o
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Interesting_Bug5498
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:19.535083+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qydazj/comment/o43eq6o/
+WORD_COUNT: 68
+
+----- COMMENT TEXT -----
+
+Yes i tried it too , at first even though i have claude max plan, it said agent teams feature not available on my plan, again i prompted it saying that i have claude max , and then it said the feature is disabled by default and to enable it , it told the same you posted that command and asked me to restart claude session, that’s it

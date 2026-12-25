@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rn0rda5bffl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: gabrielmuriens
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.216250+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rn0rda5bffl/
+WORD_COUNT: 63
+
+----- COMMENT TEXT -----
+
+Sure, just check Chatgpt, they’ll tell you the truth.
+
+Yes? The thing with more general knowledge about every topic than the overwhelming majority of humans will ever have about any topic will tell you the truth to a closer approximation than anyone but a top expert of that very topic can. I mean, why would it lie about fucking TVs and LCD panels?

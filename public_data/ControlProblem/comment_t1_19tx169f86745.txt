@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tx169f86745
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Due-Technology5758
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.907614+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tx169f86745/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+But replacing those 30 humans with 30 bipedal robots is unlikely to be a better financial decision than replacing them with a big fucking rectangle that's all internally automated and works faster than either other option.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rl4jdhgdo80
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: killertortilla
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.262543+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rl4jdhgdo80/
+WORD_COUNT: 64
+
+----- COMMENT TEXT -----
+
+It's not that I don't believe my phone is listening to me, it probably is. But why is whatever algorithm that's meant to target me with ads SO FUCKING BAD AT IT. I get so many ads for things that have zero relevance to me. Female hygiene products, hair growth cures, etc. I wouldn't mind getting some ads with topics I'm actually interested in.

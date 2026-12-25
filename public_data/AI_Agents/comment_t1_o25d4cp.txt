@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o25d4cp
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: mrripo
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.881341+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o25d4cp/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+I completely agree with this as an AI engineer. However, from a business perspective, the priority is to ship faster to the market. They don’t want to spend time training models or iterating extensively. This is what I’ve consistently heard from CTOs, VPs.

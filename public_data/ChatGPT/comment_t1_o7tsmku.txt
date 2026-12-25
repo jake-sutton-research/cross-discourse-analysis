@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_o7tsmku
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Gloomy_Nebula_5138
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.016361+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7tsmku/
+WORD_COUNT: 139
+
+----- COMMENT TEXT -----
+
+Sam Altman’s post is saying they got a new deal with the department of defense, basically replacing Anthropic. What’s weird is he claims they have the same two red lines prohibiting mass surveillance and autonomous AI based weapons. But why would Pete Hegseth and Donald Trump agree to that? Didn’t they just say that these prohibitions are a national security risk and all that?
+
+And then I learned that Greg Brockman, cofounder of OpenAI and and the current President, made the largest ever donation to Trump’s MAGA super PAC, at $25 million. And Jared Kushner has most of his wealth in OpenAI.
+
+In other words, the Trump administration was bribed by a company, OpenAI, into destroying its main competition, Anthropic. This is blatantly corrupt but also probably illegal in many ways.
+
+I suggest you all cancel your ChatGPT subscriptions.

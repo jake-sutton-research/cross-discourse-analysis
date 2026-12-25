@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19szxa47eeaub
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: aisafety
+AUTHOR: Sorry_Business_2209
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:44:01.205697+00:00
+URL: https://www.reddit.com/r/AIsafety/comments/1xyki1s/comment/19szxa47eeaub/
+WORD_COUNT: 67
+
+----- COMMENT TEXT -----
+
+How do we compete with China without them? Remember War of the Worlds? Newspapers were losing ad money to radio. They played up the panic, then used it to argue radio couldn’t be trusted. Now imagine the scare works, but only Western radios stop playing War of the Worlds. The Chinese radio still plays it. What harm have we prevented, and whose radio have we just sold?

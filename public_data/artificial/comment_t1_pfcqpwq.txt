@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pfcqpwq
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Critical_Cap_120
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.717285+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pfcqpwq/
+WORD_COUNT: 46
+
+----- COMMENT TEXT -----
+
+Maybe in the future but not now, in 3d, the models still suck. You can get okay motion in a single plane with opus 5.5 and astra but that takes hours for very basic animations, nevermind anything complex or moving along more than a single plane.

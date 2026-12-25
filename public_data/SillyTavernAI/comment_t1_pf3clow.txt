@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pf3clow
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: mephalasweb
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.459366+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/pf3clow/
+WORD_COUNT: 57
+
+----- COMMENT TEXT -----
+
+I usually don't comment here - I'm still new to ST after using only KoboldCPP for years until a few months ago - but god do I appreciate this! ST is still a bit overwhelming for me, so it's just super nice to find a single source for the cool stuff I keep hearing about. Thank you!

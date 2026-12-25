@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19txh1lbs19c5
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: InSight89
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.807549+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19txh1lbs19c5/
+WORD_COUNT: 83
+
+----- COMMENT TEXT -----
+
+essentially you spent 20k on the robot
+
+Honestly, the future concerns me. Particularly with subscription services. We are already seeing vehicle manufacturers starting to do it now. Spend $60,000+ on a vehicle and subscribe for additional features the car you own already has built into it but has been electronically disabled.
+
+I can see a future of home robotics capable of a magnitude of services, but you'll be required to subscribe to each one of them even after paying $10,000+ to buy one.

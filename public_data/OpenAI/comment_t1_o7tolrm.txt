@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7tolrm
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: inserterikhere
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.194927+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tolrm/
+WORD_COUNT: 81
+
+----- COMMENT TEXT -----
+
+Doesn’t surprise me, they needed this way more than Anthropic did. Big AI wants to IPO with the largest valuation, and in my opinion, OpenAI has nothing in their portfolio to even come close to xAI/SpaceX. Google has the world’s data, Elon can deploy data centers in space, ChatGPT has? Clawdbot? It’s a joke, and it’s ironic that the company founded on the idea of developing safe AI for the benefit of humanity, has accepted a deal that breaks those fundamentals.

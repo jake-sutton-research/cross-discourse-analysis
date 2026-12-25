@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19s6eawxl4jgh
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: Zachattackrandom
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:35.251528+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1xogtx2/comment/19s6eawxl4jgh/
+WORD_COUNT: 63
+
+----- COMMENT TEXT -----
+
+This isn't LLM? This is just normal AI which has been a thing for a while with OCR, e.g. look at apple notes or any of the other million apps that automatically detect math equations and put solutions after the = or convert it into digital notes, or circles / shapes into their clean form, etc. Only the very last overview is LLM

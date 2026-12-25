@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u6osltx7tgj
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: RCIntl
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.142398+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6osltx7tgj/
+WORD_COUNT: 62
+
+----- COMMENT TEXT -----
+
+Yeah, funny thing is ... even before the invention of AI, I was slightly paranoid about this. Whenever I would shred anything important, I would split the pile into several bunches and put them into different garbage bags and put them out on different days. That way no one ever had any one whole document if someone was determined enough to try.

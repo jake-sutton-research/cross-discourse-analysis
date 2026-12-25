@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pf99lmc
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Ideabile
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.741400+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf99lmc/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+Ok can any of you port AOE2 and CS:Whatever to work on Mac.
+
+I am tired of playing OpenRA because I got cheap friends that do not wanna install windows in VM and buy a game…

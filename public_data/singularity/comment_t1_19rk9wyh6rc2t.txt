@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rk9wyh6rc2t
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Cormophyte
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.278807+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rk9wyh6rc2t/
+WORD_COUNT: 78
+
+----- COMMENT TEXT -----
+
+The big AI providers will often take some action or another when they think you're hacking with AI. They really don't want a situation where something rage-inducing gets popped using their service. Same thing happened to Huggingface when they were getting hacked by Anthropic and tried using AI to figure out what was happening. Got flagged for hacking. Doesn't mean anything. 
+
+I wouldn't assume this guy's actually onto something until someone else reviews what he thinks he has.

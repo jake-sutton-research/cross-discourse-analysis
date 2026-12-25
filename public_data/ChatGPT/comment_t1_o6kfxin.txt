@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o6kfxin
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: sufficientgatsby
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.180808+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6kfxin/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+I like to throw in the occasional deepseek. It's really good at making lists, which comes up more often than you'd think. And it's less stingy with its response length than a lot of other current AIs.

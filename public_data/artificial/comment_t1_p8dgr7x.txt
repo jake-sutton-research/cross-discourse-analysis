@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_p8dgr7x
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: _MUY
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:30.334669+00:00
+URL: https://www.reddit.com/r/artificial/comments/1w953sx/comment/p8dgr7x/
+WORD_COUNT: 207
+
+----- COMMENT TEXT -----
+
+This is not even remotely true and it demonstrates a lack of an understanding of how these systems work. The opposite of what you are asserting is true. Image generation systems can generate any arbitrary output that matches the vector placement values of a series of input token recovered from a prompt. The relational aspects of the values in the weights are derived from the meaning of the input data, which can contain infinitesimal partial information that can be recovered by the math from other parts of the data set to recreate anything that could exist but does not exist within the data set. That is why hallucinations happens and why distillation is possible: imputation between representative values means that the excoriated values had informational overlaps within the rest of the set. It’s like people who learn a language entirely from implied and contextual meaning, never reading definitions. They fill in the gaps.
+
+What does, specifically, and unfortunately, require training on illicit materials, is the construction of systems which prevent the creation of those sorts of materials. Enabling keyword only protections is not enough, and baking safeguards directly into the weights means that you have to teach the weights the thing that needs to be safeguarded against.

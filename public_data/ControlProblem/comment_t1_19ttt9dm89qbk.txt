@@ -1,0 +1,14 @@
+DOCUMENT_ID: t1_19ttt9dm89qbk
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Low_Engineering_3301
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.916532+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19ttt9dm89qbk/
+WORD_COUNT: 65
+
+----- COMMENT TEXT -----
+
+Its not the end goal that is absurd its the numbers. Tesla sold 10 million cars over 18 years and now they are going to sell several billion robots who albeit cost roughly half in 10 years?
+I can reasonably claim that someday I will be able to own a house, I would be rather dubious if I claim someday I will own 100 houses.

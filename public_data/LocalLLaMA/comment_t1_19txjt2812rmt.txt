@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19txjt2812rmt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: AnticitizenPrime
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.213056+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txjt2812rmt/
+WORD_COUNT: 46
+
+----- COMMENT TEXT -----
+
+I've turned the weights of GLM 5.3 Flash into a catchy song, and am teaching groups of schoolchildren to sing it. When they have children of their own, they will sing the song to them, and thusly GLM 5.3 Flash will become part of ancestral memory.

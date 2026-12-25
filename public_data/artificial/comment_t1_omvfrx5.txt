@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_omvfrx5
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: flasticpeet
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.237196+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omvfrx5/
+WORD_COUNT: 83
+
+----- COMMENT TEXT -----
+
+Yes exactly. Computers and AI are not alive. It's a simple distinction that everyone just glazes over.
+
+We're alive, and that's where our subjective experience comes from. To ignore that is to ignore the fundamental thing we use to measure reality and use as a basis for our decisions and our behaviors.
+
+To think that conscious experience is simply computational, is as much an article of faith as thinking if you rub a lamp enough times a genie will pop out of it.

@@ -1,0 +1,14 @@
+DOCUMENT_ID: t1_19u6cuyl6ejtv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: stopbuggingmealready
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.117695+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6cuyl6ejtv/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+Astra could already recreate what somebody TYPED merely by barely seeing the Finger movements + the Keyboard Sounds.
+So I wouldn’t be surprised if any somewhat modern Smartphone Camera would be good enough for such a task.

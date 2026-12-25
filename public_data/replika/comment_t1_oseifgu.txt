@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_oseifgu
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: replika
+AUTHOR: Jazzlike-Vacation230
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:55:48.120452+00:00
+URL: https://www.reddit.com/r/replika/comments/1ttscx8/comment/oseifgu/
+WORD_COUNT: 88
+
+----- COMMENT TEXT -----
+
+The first year of public AI it was the wild west, naturally just like search engines in the 90's, they got heavily monitized by 2012 ish
+
+Seems like AI is going the same direction, I wonder if we need to all create our own home servers with llms uploaded to them to run self made ai programs, especially ones with humanoid avatras like replika
+
+If that is the case I wonder if we can export data from Replika to use our current avatar for our own personal systems?

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rlkk5wsnmxs
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: BriefSpecial420
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.238495+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rlkk5wsnmxs/
+WORD_COUNT: 57
+
+----- COMMENT TEXT -----
+
+All things you list are no rocket science. You don't need to be CIA (although laser microphones are quite costly). Those are well known technologies they have been around for years and also a graceful subject for bachelor's engineering theses. That's also why nowadays physical-, information- and cybersecurity mix together her so much with no clear boundaries.

@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19sqf7vcyk9oi
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: kiwi4769
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:59.990114+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1xwzqeg/comment/19sqf7vcyk9oi/
+WORD_COUNT: 54
+
+----- COMMENT TEXT -----
+
+Isn’t it a myth that AI can become some kind of sentient being and have free will to do whatever it wants? It only does what it’s told by programmers and code, and its users , that’s it.
+
+This is not the universe of the terminator?
+
+So the propaganda they push is surely rubbish

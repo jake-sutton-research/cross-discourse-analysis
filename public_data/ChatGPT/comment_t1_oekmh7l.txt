@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oekmh7l
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: LeonidasVaarwater
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.901803+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oekmh7l/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+Funny, I spoke to the AI and said the inconsistentie was terrible. It said I was right and would learn and do better. I tried again, included both Palestine and Israel, it repeated everything word for word.

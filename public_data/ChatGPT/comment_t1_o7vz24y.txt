@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7vz24y
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: mullanada
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.019696+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7vz24y/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+I like claude but it's hard to deal with its limits. I pay for the basic plan and within a short time have already hit my limit and have to wait hours to use it again.

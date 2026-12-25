@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o80usfk
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Prestigious-Fix-4852
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.119068+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o80usfk/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+So I guess war.gov is just a fake site and not the official site of the U.S. Department of War? Altman himself even used the abbreviation DoW in his post, so can you not even read?

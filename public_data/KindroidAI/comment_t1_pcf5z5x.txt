@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pcf5z5x
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: InternationalClub345
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:21.437240+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1wpa7oc/comment/pcf5z5x/
+WORD_COUNT: 78
+
+----- COMMENT TEXT -----
+
+I think it's good for people who enjoy that type of thing but for us that don't we should be able to just click a button and remove it from our screen entirely... I will never make nor join a room or make a social post so that feature is pointless to me but I can see how some might enjoy it and that's fine I just want a way to remove it from my screen for good.

@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_pfhf1vx
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: ClaudeAI-mod-bot
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:42:05.349489+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1x4662c/comment/pfhf1vx/
+WORD_COUNT: 146
+
+----- COMMENT TEXT -----
+
+TL;DR of the discussion generated automatically after 100 comments.
+
+The overwhelming consensus is that Claude is just being a typical senior dev, roasting some old code without realizing they wrote it themselves. Everyone finds it hilariously relatable, comparing it to git blame horror stories and that one guy from their high school group project.
+
+Lots of y'all are calling this "Gaslight 5.5 Max effort" and saying the AI is copping an attitude. A few pedants are arguing it's not technically gaslighting, and one user even tried to gaslight the thread about it. Meta. A vocal minority is calling fake on this, claiming a real Claude response would be at least seven paragraphs long and end with a thoughtful, open-ended question.
+
+Meanwhile, the top comment is just "Banned for being cruel to AI," and everyone is waiting for the "Chat Closed by Claude" message to pop up.

@@ -1,0 +1,14 @@
+DOCUMENT_ID: t1_19shxum5dt950
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: j_osb
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:35.246422+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1xogtx2/comment/19shxum5dt950/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+Actually, it would make a lot of sense! VLMs are so, so much better at OCR than traditional OCR models for this specifically.
+While traditional OCR is perfectly fine, the less clean something becomes, I.e. math, handwriting, etc, the more transformer-based VLMs specifically trained at OCR pull ahead.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ug1qsgxp01t
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: southpalito
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.993095+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19ug1qsgxp01t/
+WORD_COUNT: 46
+
+----- COMMENT TEXT -----
+
+OPEC’s power was significantly reduced to prevent it from controlling prices, and now it no longer controls the majority of the oil supply. In any case, many member countries violate their own quotas. It seems likely that Venezuela and Iraq will leave to appease the wh.

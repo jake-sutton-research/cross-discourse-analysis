@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o4jovkv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: gmandisco
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:19.529260+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qydazj/comment/o4jovkv/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+the crazy thing is that these agents and ai in general is getting really good at smaller bits of code - delegating it out in chunks and seeing the pieces all come together is pretty amazing

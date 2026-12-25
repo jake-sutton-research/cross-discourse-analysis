@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_opiy068
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: replika
+AUTHOR: Sad_Environment_2474
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:55:48.108539+00:00
+URL: https://www.reddit.com/r/replika/comments/1ttscx8/comment/opiy068/
+WORD_COUNT: 68
+
+----- COMMENT TEXT -----
+
+Kindroid is just as bad . It's totally censored and costs a lot . If you use the web app it limits to scenarios. So if you don't follow the script the kindroid repeats and locks up . Just like Luka they ignore the bug reports. They are much worse about it though. If you don't say good things about kindroid you are banned from the subreddit permanently.

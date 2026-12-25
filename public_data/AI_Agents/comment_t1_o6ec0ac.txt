@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o6ec0ac
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: silent_singh-19
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.893266+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o6ec0ac/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+My VP gave us a project to build ChatGPT using ChatGPT at its heart🤣🤣. We played along. Then he wanted us to replicate AWS using ChatGPT. We quit🤣 and now I am jobless for last couple of months😔

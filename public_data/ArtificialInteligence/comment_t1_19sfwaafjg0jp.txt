@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19sfwaafjg0jp
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: YobaiYamete
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:32:26.349376+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xscxhx/comment/19sfwaafjg0jp/
+WORD_COUNT: 81
+
+----- COMMENT TEXT -----
+
+Why are people spamming this wrong info all over this thread, AHHHHH
+
+ALL stats have tipped minimum wage, which means if your base pay + tips do not equal minimum wage for the state, the company HAS to pay you minimum wage instead
+
+So if state minimum wage is $15 and your employer is paying $2.13 an hour + tips, if you get $0 in tips then the employer HAS to pay you $15 an hour instead for the hours worked

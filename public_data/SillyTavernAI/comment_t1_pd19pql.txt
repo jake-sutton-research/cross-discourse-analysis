@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pd19pql
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: DetryX_
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:04.177349+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1wu7dqd/comment/pd19pql/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+This is pretty funny but at the same time so frustrating... It's a good model but I swear no matter what I try, can't make it past even mild non-con stuff. Sometimes it just outright refuses general nsfw content too...

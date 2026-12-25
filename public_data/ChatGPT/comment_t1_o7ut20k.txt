@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o7ut20k
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Alexander_Russo
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.023974+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7ut20k/
+WORD_COUNT: 139
+
+----- COMMENT TEXT -----
+
+This feels less like a call to cancel OpenAI and more like an advertisement to anyone right-wing on here to support OpenAI.
+
+I don't know how you'd reframe it to not appeal to the right for the reasons anyone else would be deterred, but I'm starting to notice supporting AI feels like a right-wing position, and combined with my observation over the past year that "Callout" posts or other beware style content is serving as unintentional advertisement for these things that leads to them being supported by people who otherwise wouldn't have discovered them, all I can really see is OpenAI receiving an influx of support from trump, maga, republicans, conservatives, etc after this.
+
+Maybe I'm just being paranoid but I feel like this is a reasonable concern if the intention is to punish this brand/corporation for displeasing us.

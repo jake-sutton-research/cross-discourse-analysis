@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7yd4rt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: boyuber
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.146587+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7yd4rt/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+They flat out said that they don't want to use 'legal and governmental actions' and instead use 'reasonable agreements'.
+
+They asked nicely and are going to agree to play dumb when the government uses the technology to surveil and kill American citizens.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rku374nz5yc
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: whoknowsifimjoking
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.205965+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rku374nz5yc/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+You can record, you just can't send the recording to a third party without consent. What you can do is have a software that recognizes barking and then sends data that there was in fact barking.

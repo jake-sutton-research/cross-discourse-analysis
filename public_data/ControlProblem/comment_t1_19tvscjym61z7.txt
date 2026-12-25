@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19tvscjym61z7
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Boner4Stoners
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.891150+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tvscjym61z7/
+WORD_COUNT: 112
+
+----- COMMENT TEXT -----
+
+Yes, it’s drone swarms that pose the real threat, not bipedal robots.
+
+For the resources to build a single bipedal robot, you could produce on the order of hundreds if not thousands micro-suicide drones, which could be carried into theater on larger mothership drones. Each carrying a single explosive charge, just enough to reliably blow a hole through somebody’s medulla oblongata — Imagine a swarm of fast flying dragonflies who if you allow any single one of them to make contact with your head, you die. Importantly, pretty much all of this tech already exists, and is on some level already being built and tested.
+
+If anything, Elon’s robots are the distraction.

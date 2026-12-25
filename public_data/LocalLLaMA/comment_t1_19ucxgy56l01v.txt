@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19ucxgy56l01v
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: hapliniste
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.986852+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19ucxgy56l01v/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+They didn't ever do the first two so no. Anthropic pride themselves on how closed they are.
+
+Openai did release gptoss I guess, but being named openai is a bit of a joke. Things changed quite a bit since day 0

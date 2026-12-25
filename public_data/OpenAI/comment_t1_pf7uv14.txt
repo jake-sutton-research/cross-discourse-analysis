@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pf7uv14
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: halcyonPomegranate
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.576720+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pf7uv14/
+WORD_COUNT: 77
+
+----- COMMENT TEXT -----
+
+Seems to me that the broken design in the bug bounty programs is that you first submit the exploit and then they decide whatever they want to pay. There should be a trusted party in the middle so that you first claim what the exploit can do, then they make an offer and you decline if they lowball you and the trust withholds the money if the exploit doesn’t work. Probably the verification is the difficult part.

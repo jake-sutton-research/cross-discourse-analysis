@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oa6j4a7
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: OptimusDu
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.060433+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/oa6j4a7/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+That's is just a bunch of whataboutism. If I don't like what ChatGPT is doing as the product of a company, I can opt out. I don't have to also give up everything on your list of demands.

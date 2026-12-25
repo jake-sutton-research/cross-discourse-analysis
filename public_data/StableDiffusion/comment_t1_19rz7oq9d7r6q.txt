@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19rz7oq9d7r6q
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: 0xghostface
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:41.656355+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1xka3rd/comment/19rz7oq9d7r6q/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+Reminds me of Not Another Teen Movie when the guy looks at a picture of himself and says
+
+I was so young and stupid back then
+
+And then camera zooms out and it’s a picture of himself looking at the picture of him 😂

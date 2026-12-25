@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o6ga24e
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Gimriz
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.201300+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6ga24e/
+WORD_COUNT: 50
+
+----- COMMENT TEXT -----
+
+If I need to engage in conversation and not look something up I strongly recommend Sesame. They have best model for talking, incredible, I use it when I need to have background Convo while doing something and I want it to keep me accountable for doing such thing. Incredibly helpful.

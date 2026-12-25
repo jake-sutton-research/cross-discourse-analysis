@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o8z9tvq
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: SunriseSurprise
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:59.178179+00:00
+URL: https://www.reddit.com/r/singularity/comments/1rmfrxb/comment/o8z9tvq/
+WORD_COUNT: 69
+
+----- COMMENT TEXT -----
+
+Grok was really wrong about something. Musk didn't blow $44B on X to stroke his fragile ego. He blew $44B on Twitter because his hand was caught in the cookie jar manipulating the stock and he went far enough with his fake attempt to buy Twitter that he was forced to go through with it. Regardless of stock price, it was realistically worth nowhere near $44B at that time.

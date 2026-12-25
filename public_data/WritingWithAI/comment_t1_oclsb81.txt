@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_oclsb81
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: WritingWithAI
+AUTHOR: UnluckySnowcat
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T19:00:45.421156+00:00
+URL: https://www.reddit.com/r/WritingWithAI/comments/1s43uod/comment/oclsb81/
+WORD_COUNT: 58
+
+----- COMMENT TEXT -----
+
+I believe it's been shown you can input parts of the Bible and these things will pop back it's 100% AI generated. Obviously it isn't.
+
+It's partly because AI was trained on classics, but...
+
+Could this example be because there's so much talk of weather? Or, could that be another factor in why it claimed it's AI generated?

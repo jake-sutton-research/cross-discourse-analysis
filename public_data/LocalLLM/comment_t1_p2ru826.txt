@@ -1,0 +1,14 @@
+DOCUMENT_ID: t1_p2ru826
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: PicassoOnPause
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:41.416991+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1vk5pjt/comment/p2ru826/
+WORD_COUNT: 66
+
+----- COMMENT TEXT -----
+
+Well i have information in the git readme about the model and LoRA ranks, the dropputs, target modules, and a few other hyperparams. https://github.com/ThorOdinson246/whatisit-nl2sh#training-setup
+I haven't actually published scripts for training and the assembled dataset yet. Yes, I am thinking on a more technical write-up, maybe even broadening the experiment and doing a study on this, but I only released this as a tool for now.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19trmd1zk5v7l
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: ZaikoRz
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:14.512165+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1yf2s42/comment/19trmd1zk5v7l/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+I've always been a GLM user ever since I switched back when DS 3.2 came out.
+
+I don't even know what to use these days; I'm not a Gemini user because I spend as much as I can on my Nanogpt subscription.

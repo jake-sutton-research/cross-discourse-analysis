@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o4woh8j
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: mandelbrotians
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.890601+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o4woh8j/
+WORD_COUNT: 94
+
+----- COMMENT TEXT -----
+
+One of the main challenges we’ve faced while working with AI agents in production is ensuring observability and logging as we scale. Data models are often poorly defined, and everyone simply dumps text there, making debugging extremely difficult. Engineers’ jobs then becomes plumbing. Let alone managing cost, infrastructure, etc. The issue with all this hype is that people tend to overlook system design. Generative AI and large language models have led people to forget that, ultimately, you need to be able to manage hardware, and that’s where the reality hits you in the face.

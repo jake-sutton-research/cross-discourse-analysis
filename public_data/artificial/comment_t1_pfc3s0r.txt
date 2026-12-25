@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pfc3s0r
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Extreme-Seaweed-5427
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.715614+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pfc3s0r/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+"These days you can just have the AI play the game"
+
+So what you're saying is we can get enjoyment just by having AI play for us and we can all go back to working like a slave that we all are in this Matrix

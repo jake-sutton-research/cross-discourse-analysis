@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_oe4anya
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: anonymooseantler
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:32.332032+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1sbhal2/comment/oe4anya/
+WORD_COUNT: 67
+
+----- COMMENT TEXT -----
+
+We’re basically entering the phase where:
+
+Powerful AI is becoming local-first, not cloud-first
+
+Powerful AI is always going to be cloud-first because cloud hardware is always going to dwarf what you've got at home
+
+By the time we can run Opus on-device, there will be a model that is 200x as good as Opus and you're at a disadvantage if you're not using that new SOTA model

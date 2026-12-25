@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19txey4w2ykck
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Michael_0007
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.843817+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19txey4w2ykck/
+WORD_COUNT: 71
+
+----- COMMENT TEXT -----
+
+how about just getting a robot to help you move and lift stuff....I had to put up a fence this last year. Having someone who could just hold stuff for me when I'm putting the screw in would be great sometimes.. I know people with Cerebral palsy, a robot who could help them 24/7 would be a great asset for assistance living. It's now just a 'oh, we're building Wally' thing.

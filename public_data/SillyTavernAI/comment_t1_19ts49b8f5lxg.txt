@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ts49b8f5lxg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: toothpastespiders
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:14.489054+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1yf2s42/comment/19ts49b8f5lxg/
+WORD_COUNT: 68
+
+----- COMMENT TEXT -----
+
+The most surprising thing to me is that GLM hasn't picked up "chef's kiss". For a while I was using claude to try to get more subjective takes within factual datasets. Anything slightly exceptional was chef's kiss or provided a masterclass. Worse, it was so common that I had to be really carefully pruning them because the result would just become my very own unique new slop post-training.

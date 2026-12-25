@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19txllfp1zhpg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: ttkciar
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.220282+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txllfp1zhpg/
+WORD_COUNT: 60
+
+----- COMMENT TEXT -----
+
+You have to be careful with your math to ascertain how large your HDD can be without incuring undue risk of two more drives failing while rebuilding the array, but RAID is a far cry from being "useless".
+
+The more accurate criticism is that RAID is not a complete replacement for backups. It can provide a degree of redundancy, though.

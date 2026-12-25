@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_phugaez
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: siazdghw
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:02.255150+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1xae2gc/comment/phugaez/
+WORD_COUNT: 52
+
+----- COMMENT TEXT -----
+
+Flash models for you.
+
+Might get abused but AI services should automatically bump you up to their frontier model if they detect a very serious and urgent situation, as well as hardcode a warning that you need to call emergency services for help (they sorta do this but it's a bit flaky)

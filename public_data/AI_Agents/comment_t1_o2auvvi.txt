@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o2auvvi
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: LastDayz123
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.864999+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o2auvvi/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+IT`s not just them saying and projecting that "we are using AI" its we are using openai we are using anthriopic, MCP`s langchain, we are using everything AIIII - this is a testament to the great worth and value of our company

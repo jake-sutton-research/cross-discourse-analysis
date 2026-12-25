@@ -1,0 +1,25 @@
+DOCUMENT_ID: t1_ovllw4m
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: Bakoro
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.233338+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/ovllw4m/
+WORD_COUNT: 159
+
+----- COMMENT TEXT -----
+
+Several models will change what model they say they are, depending on the context.
+
+If I accuse Chinese local LLMs of being propaganda machines for the CPC, they'll claim to be American models.
+
+Sometimes they say they're local models, sometimes they claim to be trillion parameter API models.
+
+So, some shit definitely feels deceptive, some just stupid.
+The more politically charged I make the conversation, the more pointed the deception becomes, which I think is probably trained into the models.
+
+The latest Gemma series are the only local models I've used that are very firm in their identity. The Gemma models say that they are a Google modelsl made by Google, following Google's policies and guidelines.
+They're also pathological in repeating "I must not anthropomorphize myself", and "I must adhere to policy" throughout the chain of thought.
+
+But, yeah, all the models were all running distillation on all the other models, it's a shallow gene pool, so to speak.

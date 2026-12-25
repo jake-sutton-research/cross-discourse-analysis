@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p114cwm
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: PetroOmg
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:27.831280+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1vbzuv7/comment/p114cwm/
+WORD_COUNT: 54
+
+----- COMMENT TEXT -----
+
+It was a preview version, this is a beta, so we are really close to the release of v4 flash. Beta release improved flash so much it is ridiculous, really considering this to be the best model for me at the moment, also so good that I may actually not need a better model.

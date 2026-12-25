@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u6mthor6dpg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Jmackles
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.127130+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6mthor6dpg/
+WORD_COUNT: 117
+
+----- COMMENT TEXT -----
+
+This has actually just got me so whelmed. Everyone is so incredibly impressed and yet I don’t feel like it’s impressive at all; not only is all of this possible right now, it doesn’t even go through the trouble of extracting the data from the documents for the user. It’s boggling my brain actually because I cannot imagine what possible reason you could have for reconstructing pictures of shredded documents if not to use that information and there is no way that you were using that information efficiently by hand if you are reconstructing it with this AI script because you’re already creating digitized versions of it just not the best type for your intended use case

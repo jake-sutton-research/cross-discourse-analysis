@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oemryf9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: RMAPOS
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.881601+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oemryf9/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+Can't argue with being worried about the nightmare that social media is. Comment sections on instagram, facebook, youtube and the likes are absolutely horrifying - as are the depths of degenerate communities finding likeminded people and echo chambering each other into madness.

@@ -1,0 +1,34 @@
+DOCUMENT_ID: b904110e863b7224
+SOURCE_TYPE: institutional
+PLATFORM: web
+ORGANISATION: European Commission
+SOURCE_CATEGORY: european_institutions
+DOCUMENT_TYPE: html
+TITLE: AI Omnibus enters into force
+AUTHOR: 
+PUBLISHED_DATE: 2026-07-27
+COLLECTED_AT: 2026-12-24T15:49:13.562616+00:00
+URL: https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force
+WORD_COUNT: 316
+
+----- DOCUMENT TEXT -----
+
+The AI Omnibus, proposed as part of the digital omnibus package on 19 November 2025, delivers a targeted simplification of the AI rulebook while preserving strong safeguards for people’s safety and fundamental rights.
+It supports innovation and competitiveness by easing compliance for smaller businesses, extending timelines, expanding testing and experimentation opportunities, and providing greater legal clarity for companies developing and deploying AI in Europe.
+The updates introduce:
+Innovation support
+- Support for growing companies: Some measures previously reserved for SMEs are extended to small mid-cap companies (SMCs), helping more businesses benefit from a proportionate approach
+- Testing and experimentation: Expands access to regulatory sandboxes and introduces an EU-level regulatory sandbox, giving companies more space to develop and test AI systems under regulatory supervision
+Extended timelines
+- High-risk AI systems in Annex III: Rules apply starting 2 December 2027
+- High-risk AI embedded in physical products (machinery, toys, lifts, etc.) in Annex I: Rules apply starting 2 August 2028
+Reduced administrative burdens
+- Simplification for SMCs: Extends simplified legal obligations for SMEs to small and mid-cap companies
+- AI literacy: Previous AI literacy requirement for companies is simplified, with the Commission and the Member States taking a stronger role in promoting AI literacy
+- EU database registration: Simplifies obligation to register exempted AI systems in the EU central database
+Safety and fundamental rights
+- Ban on nudification apps: Prohibits AI systems that generate non-consensual sexually explicit and intimate content or child sexual abuse material
+- Bias detection: Allows for the processing of special categories of personal data to detect and correct bias
+AI governance alignment
+- Extended enforcement powers: The AI Office will have extended oversight of certain AI systems, including those built on general-purpose models and embedded in large online platforms and search engines
+- Legal and procedural clarity: Clarifies interplay between the AI Act and other EU laws and simplifies procedures for conformity assessment bodies

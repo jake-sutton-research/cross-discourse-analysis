@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_phtpj5x
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: aiArt
+AUTHOR: UnableReaction4943
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T19:00:23.294691+00:00
+URL: https://www.reddit.com/r/aiArt/comments/1xaejep/comment/phtpj5x/
+WORD_COUNT: 72
+
+----- COMMENT TEXT -----
+
+Prompt for those who were asking:
+
+generate a blurry, grainy image of [character name and other stuff like location, weather, what they are doing etc] taken from distance. similar vibe to big foot photo, smth that would circulate around as an urban legend
+
+Made with GPT 6 Extra High, some pics needed small adjustments, like I asked to make Venom image a bit darker and make Batman one taken from more afar

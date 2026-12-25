@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_pesh3qq
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: ANONYMOUSEJR
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.468696+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/pesh3qq/
+WORD_COUNT: 63
+
+----- COMMENT TEXT -----
+
+Excellent work on compiling all of this!
+
+I was curious about FF's newest release, FF6.
+
+How does it differ from the previous iteration? I recall Greg mentioning the teletine thing, but it somehow flew over my head.
+
+Is there some resource somewhere that better explains things or do I just bite the frog Frankenstein and do an analysis myself with AI to start?

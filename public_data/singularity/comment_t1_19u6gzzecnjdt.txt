@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19u6gzzecnjdt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: fikis
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.113482+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6gzzecnjdt/
+WORD_COUNT: 61
+
+----- COMMENT TEXT -----
+
+It's reminding me of the...Snowcrash? (idk some Neal Stephenson book) thing where they are spying on folks by collecting the electromagnetic energy from the cables connecting the CPU to the monitor.
+
+Between this and the brain scan shit (reconstructing images from brainwaves, etc), at some point we're just completely past the point of any expectation of privacy at all.
+
+Wild times.

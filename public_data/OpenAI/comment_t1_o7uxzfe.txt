@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7uxzfe
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: ConjurersOfThunder
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.073772+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7uxzfe/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+Have y'all read the paper from the guy that wrote the Pentagon definition of "semi autonomous weapon" to be super duper vague about what "human intervention" is?
+
+The Pentagon PLANNED to lie about this today, years ago.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u46krjuk7ls
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Zerokelvin99
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.847936+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u46krjuk7ls/
+WORD_COUNT: 60
+
+----- COMMENT TEXT -----
+
+My dogs stay home, i pay someone to interact them and take them out when im gone. The thing you described is sad. You want your dog to only interact with a robot while you are gone rather than a human. Also if you arent home hows the trash piling up? Your not taking the trash out before you leave?

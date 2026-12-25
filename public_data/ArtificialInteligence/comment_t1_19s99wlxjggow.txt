@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19s99wlxjggow
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: DoggoDadagon
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:28.079356+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xpt7o2/comment/19s99wlxjggow/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+To be fair AI was already out in the world at the time, in the film industry, we were using OpenAIs model (before chat gpt, it was extremely dumb) when the final season was airing.

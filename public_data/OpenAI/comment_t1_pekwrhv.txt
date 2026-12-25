@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pekwrhv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: PaleCommission150
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.559632+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pekwrhv/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+I think these companies are banking on physical AI to be the killer app for AI. If we can get millions or tens of millions of androids doing useful work and becoming mainstream it can push their valuations in the tens of trillions of dollars over time.

@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_o7tyv3d
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Stinky_Flower
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.208560+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tyv3d/
+WORD_COUNT: 59
+
+----- COMMENT TEXT -----
+
+"domestic mass surveillance". I'm old enough to remember the WikiLeaks & Snowden drops.
+
+US performed mass surveillance on UK, Australia, Canada, & New Zealand (plus everybody else).
+
+UK performed mass surveillance on US, Australia, Canada, & New Zealand (plus everybody else)
+
+Etc.
+
+Then, FVEY members all shared their findings with each other. They TECHNICALLY all avoided DOMESTIC mass surveillance.

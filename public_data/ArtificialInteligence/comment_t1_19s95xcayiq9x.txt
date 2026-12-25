@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19s95xcayiq9x
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: ithinkitslupis
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:28.075875+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xpt7o2/comment/19s95xcayiq9x/
+WORD_COUNT: 64
+
+----- COMMENT TEXT -----
+
+Basically a perfect parody of idiot tech megacorps and startups.
+
+Spoilers but eventually the technology the main characters invented leads to an AI system that becomes more powerful and cracks all encryption. So the main characters shut it down and purposefully tank their own company so people think their technological breakthrough is actually a dead end and won't rediscover its applications for dangerous AI.

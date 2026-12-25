@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oelepp2
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: BenFoldsFourLoko
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.871784+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oelepp2/
+WORD_COUNT: 63
+
+----- COMMENT TEXT -----
+
+I'm aware. None are as generally controversial though, and if you think mentioning Italy to the average person immediately makes them think of Meloni or Mussolini's grand daughter or something, I don't know what to say. It's very online or politics addicted or octogenarian, and I say that as someone whose reddit activity is over 90% spent in a politics daily discussion thread.

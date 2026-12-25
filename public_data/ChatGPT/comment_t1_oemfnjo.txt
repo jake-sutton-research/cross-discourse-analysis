@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_oemfnjo
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: gointhrou
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.882877+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oemfnjo/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+You just defeated your own argument all by yourself.
+
+Books are biased and/or wrong, therefore, they get outdated. AI gets its information from books. Therefore, AI is biased and/or wrong just as much as the books you put your trust in are.

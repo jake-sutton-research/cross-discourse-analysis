@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19txlpel8vl9f
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: sibilischtic
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.275213+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txlpel8vl9f/
+WORD_COUNT: 68
+
+----- COMMENT TEXT -----
+
+Remember to keep the software to run it on there too.
+
+Disk is : bootable to linux or something? Has source and binaries for the engine to run it. Make sure there is a build for arm too. Source and binaries for a harness. The model. Prompts and other data could be a nice addition
+
+Then go through and make sure you can run it on its own

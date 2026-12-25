@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_phwcvrf
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: dptgreg
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.469461+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/phwcvrf/
+WORD_COUNT: 112
+
+----- COMMENT TEXT -----
+
+Frankenwire, AKA Telewire TRP (Tag Recall Prompting).
+
+Basically utilizes YAML, wireframe syntax and telegraphic prompting. Essentially, combining a handful of prompt techniques that makes the prompt mathematically minimal with regards to token cost while making it just clear enough for directions and avoiding ambiguity. While also utilizing XML tags that are recalled in the chain of thought.
+
+The technique works fairly well. I managed to shrink FF 5.4 into 2k tokens using this method (no Internal States, which will be FF 6 Micro) if i ever get the determination to finish it (it's in alpha but i havent worked on it in a month TBH. Lots of family stuff (vacations, holidays etc)

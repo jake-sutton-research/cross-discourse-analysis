@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19tx1w84wkyv8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Flat-Wishbone-2551
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.860512+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tx1w84wkyv8/
+WORD_COUNT: 66
+
+----- COMMENT TEXT -----
+
+It’s also going to be recording everything it sees and hears inside your home and sending that back to Elon (who already has all your government supplied data) and he and his buddies will do god knows what with it.
+
+Yes I understand phones are already likely doing this, but why invite more surveillance from people who are clearly NOT looking out for your best interests.

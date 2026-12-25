@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o6xm3qj
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: kekkodigrano
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:40.850478+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1rc3nez/comment/o6xm3qj/
+WORD_COUNT: 131
+
+----- COMMENT TEXT -----
+
+Have you realized that the acceptance rate is constant, right?
+
+Sure the number of papers accepted are higher because higher is the number of people working in the field.
+
+Given that, I do think the prestige of having an accepted paper is going down, but not because there are more papers accepted (the difficulty to get in is the same), but because the entire field has changed. 10 years ago, and maybe also 5, the correlation between paper accepted to a conference and impactful works was higher, because random lab and researcher with relative small compute could innovate architectures, dataset or metrics. Nowadays it's just more difficult doing so, meaning that a lot of papers are addressing small niches that often just self-substain the academic community without having real world relevance.

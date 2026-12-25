@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_otxjmce
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: darksteelsteed
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.237300+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/otxjmce/
+WORD_COUNT: 96
+
+----- COMMENT TEXT -----
+
+So assuming that this prompt actually originated from Anthropic and not something rogue hijacking the conversation, isn't reverse hacking or attempting a prompt injection that may cause damage to the remote system (users context cache) considered a criminal offense in most countries? I mean purposefully doing harm via an exploit is not legal. The amount of dodgy shit companies get away with now is insane. This is literally like endpoint security or firewalls hacking the target back. Until now, nobody dared to just do this as they knew it was illegal. But now just anything goes.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19ucz9wzm7se8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: Lallis
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.961835+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19ucz9wzm7se8/
+WORD_COUNT: 61
+
+----- COMMENT TEXT -----
+
+This is a fairly new corporate structure so it's hard to say how exactly courts would resolve disputes. 
+
+It's true that the PBC structure protects Dario. It protects him from shareholders suing him. I'm just saying this to make clear Dario doesn't have to get massive returns for investors no matter what they demand or want. They invested in a PBC.

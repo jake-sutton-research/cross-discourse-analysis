@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7tm1wv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Brave-Turnover-522
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.188664+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tm1wv/
+WORD_COUNT: 57
+
+----- COMMENT TEXT -----
+
+Please note that he doesn't say they will be outright forbidding the use of domestic mass surveillance and autonomous weapon systems. Just that there will be prohibitions on those systems. They will exist, but they'll slap some guardrails on them and call it good. We're still getting the dystopian future here, this is not the good ending.

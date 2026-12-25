@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rkhs8pi4sma
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: play_hard_outside
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.224422+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkhs8pi4sma/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+TVs are majestic in their size, brightness, color gamut, refresh rates, and (usually comparative low) prices.
+
+My $1,500 TV is a dramatically better viewing experience (for movies and family gathering situations) than my $5,000 monitor.

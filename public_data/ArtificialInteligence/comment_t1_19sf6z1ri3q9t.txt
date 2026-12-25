@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19sf6z1ri3q9t
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: ____DEADPOOL_______
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:32:26.347195+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xscxhx/comment/19sf6z1ri3q9t/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+I smelled that bullshit right from the beginning and put zero effort into that first interview, lol. I was mostly curious about how they did things and went through with it. But good thinking. I'll do more of those interviews just to poison their dataset.

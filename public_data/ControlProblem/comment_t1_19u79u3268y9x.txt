@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u79u3268y9x
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: --Anneke--
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.814122+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u79u3268y9x/
+WORD_COUNT: 61
+
+----- COMMENT TEXT -----
+
+The robots you talk about need stupendous amounts of top notch hardware than you need to redo your home to accommodate it. And still it will constantly break stuff. Be lost and error out all the time. The smarter they are the more dumb shit they will do, like throwing away the baby or pets. It's gonna be hilarious for us.

@@ -1,0 +1,14 @@
+DOCUMENT_ID: t1_19udczsth37gl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: DELETEROWS
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.984547+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19udczsth37gl/
+WORD_COUNT: 65
+
+----- COMMENT TEXT -----
+
+Yes but that would still in many ways be a capability problem; would you be afraid if it had a 100% verified proof of being able to categorize a threat and execute every time 100% correct force of action?
+I just think that the issue is less about the "ai" and more we are giving it more powers than it's actually capable of (cognitive function).

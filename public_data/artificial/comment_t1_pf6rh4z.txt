@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pf6rh4z
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: BullockHouse
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.714186+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf6rh4z/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+There is genuinely a really big spread on how hard different things are, and it's unintuitive. Right now the money is on software engineering and it's pretty tractable, so that's where the progress is happening (and math, which is extremely tractable but no money).

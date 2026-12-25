@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_omymb3g
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: One-Elderberry-488
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.232482+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omymb3g/
+WORD_COUNT: 70
+
+----- COMMENT TEXT -----
+
+I read your post and I basically see you aligned with what he said. Yes you can use AI to do things faster, but you still need that human element (the curation as you put it) to generate new IP.
+
+You could also just completely replicate a well known IP easily, with or without AI. It's just that it won't sell unless it's got a unique piece of engaging IP.

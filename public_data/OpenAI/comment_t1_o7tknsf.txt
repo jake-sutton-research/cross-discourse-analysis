@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7tknsf
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: bot_exe
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.220945+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tknsf/
+WORD_COUNT: 81
+
+----- COMMENT TEXT -----
+
+OpenAI is basically saying "you can use our models and we trust you won't do these things."
+
+Which they know is literally false, otherwise the whole kerfuffle with Anthropic would make no sense from the DoD's point of view. So this is a cynical lie by Sam Altman and he probably knows it's not even convincing, he is far too gone now. He is just like Elon lying in your face even when he knows you already know he is lying.

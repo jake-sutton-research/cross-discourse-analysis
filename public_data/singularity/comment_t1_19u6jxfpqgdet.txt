@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u6jxfpqgdet
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: xSTSxZerglingOne
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.101846+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6jxfpqgdet/
+WORD_COUNT: 51
+
+----- COMMENT TEXT -----
+
+GPT 10 will be able to create a FTL ship that can fly around the universe reconstructing a perfect history of the entire universe and run it in simulations until it has experienced every sentient life that has ever or will ever exist. Is that what we are already? Who knows?!

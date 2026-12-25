@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u6p2iip8w68
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: microdosingdayquil
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.135101+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6p2iip8w68/
+WORD_COUNT: 56
+
+----- COMMENT TEXT -----
+
+You could have done this with normal algorithms years ago. Edge matching is not the most difficult thing in the world. Ideal security for shredded documents has always involved either super-fine shredding, not disposing of shredded documents all at once and instead throwing out portions separately, or both. Or additional destruction but that goes beyond shredding.

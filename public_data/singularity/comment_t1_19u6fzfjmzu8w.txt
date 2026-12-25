@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u6fzfjmzu8w
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: cableshaft
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.143770+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6fzfjmzu8w/
+WORD_COUNT: 46
+
+----- COMMENT TEXT -----
+
+Shredding never stopped anyone motivated enough from being able to reconstruct the documents. Shredding only slows down the process and makes it so most people aren't going to bother.
+
+Even this seems like a pain in the butt, even if it's faster than doing it manually.

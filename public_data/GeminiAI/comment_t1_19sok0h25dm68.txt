@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19sok0h25dm68
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: Electronic-Image8673
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:19.454148+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1xwusve/comment/19sok0h25dm68/
+WORD_COUNT: 64
+
+----- COMMENT TEXT -----
+
+Meanwhile all Gemini can do is tell me it's plan over and over and never execute it. I've had it run into the rate limit after telling me the plan and me confirming it 5 times in a row. Literally editing a simple document and it can't even start the job. If it wasn't free with my 5tb of storage I wouldn't use it.

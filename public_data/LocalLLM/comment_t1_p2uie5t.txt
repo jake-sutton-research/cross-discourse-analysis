@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p2uie5t
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: Reindeer_Repulsive
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:41.408793+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1vk5pjt/comment/p2uie5t/
+WORD_COUNT: 76
+
+----- COMMENT TEXT -----
+
+Nice numbers for the size. Given the fine-tune is specifically for shell syntax, have you tried pairing it with a GBNF grammar in llama.cpp to constrain generation to valid shell grammar? That tends to kill a chunk of the remaining failure modes (unbalanced quotes, bad flag syntax) for free since it's a decoding-time constraint rather than something the model has to learn, and at 1.5B those are probably still a meaningful share of your InterCode-ALFA misses.

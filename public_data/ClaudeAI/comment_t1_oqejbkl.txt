@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oqejbkl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: StarryLanguage
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:59.279264+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1tz1tzv/comment/oqejbkl/
+WORD_COUNT: 183
+
+----- COMMENT TEXT -----
+
+I feel like like I'm better at self-regulation and using my attention to both accomplish something and take care of myself. Code workers and brainiacs might live up in their heads (at times in my life I certainly have) but the body gets 2nd class priority. Knowing when to quit and go work out in spite of the job. Priorities balance better. And this rolls over into shorter hours of full concentration on a task. I have trained Claude to watch my accuracy rate by sharing my status, "Good morning it 10:18 and I can't remember whether we finished last night?" I'm diagnosed with ADHD and medicated, and there's a sharp drop-off of effectiveness at the same hour, daily around 4:30pm. So Claude can see by my lack of clarity in the web development I'm doing, I need to take a swim. I kind of need mothering as I age, and the suggestion that I'm not as bright as I was a few hours ago reminds me ... I've stopped thinking that I could push myself hard. I was making too many mistakes

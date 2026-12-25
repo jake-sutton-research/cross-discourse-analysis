@@ -1,0 +1,266 @@
+DOCUMENT_ID: b3c9d1dcf3fa2c97
+SOURCE_TYPE: institutional
+PLATFORM: web
+ORGANISATION: European Union
+SOURCE_CATEGORY: european_institutions
+DOCUMENT_TYPE: html
+TITLE: Need help?
+AUTHOR: 
+PUBLISHED_DATE: 2026-07-08
+COLLECTED_AT: 2026-12-24T15:51:57.177300+00:00
+URL: https://eur-lex.europa.eu/legal-content/EN/HIS/?uri=oj:L_202601744
+WORD_COUNT: 772
+
+----- DOCUMENT TEXT -----
+
+×
+Skip to main content
+EUR-Lex
+Access to European Union law
+This document is an excerpt from the EUR-Lex website
+You are here
+EUROPA
+EUR-Lex home
+Regulation - EU - 2026/1744 - EN - EUR-Lex
+Help
+Export PDF
+Print
+Menu
+Use quotation marks to search for an "exact phrase". Append an asterisk (
+*
+) to a search term to find variations of it (transp
+*
+, 32019R
+*
+). Use a question mark (
+?
+) instead of a single character in your search term to find variations of it (ca
+?
+e finds case, cane, care).
+Search tips
+Need more search options? Use the
+Advanced search
+Document 32026R1744
+Help
+Export PDF
+Print
+Procedure 2025/0359/COD
+COM (2025) 836:
+         		Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulations (EU) 2024/1689 and (EU) 2018/1139
+         as regards the simplification of the implementation of harmonised rules on artificial intelligence (Digital Omnibus on AI)
+Completed
+(Adopted act:
+32026R1744
+)
+Type:
+Ordinary legislative procedure (COD)
+More information about this procedure
+Less information about this procedure
+What is an Ordinary legislative procedure
+Legal basis:
+Commission:
+12010E114
+-A114
+;
+12010E294
+-A294
+EuroVoc thesaurus:
+innovation
+;
+small and medium-sized enterprises
+;
+artificial intelligence
+More
+Less
+new technology
+;
+harmonisation of standards
+;
+digital literacy
+;
+data protection
+;
+market approval
+;
+personal data
+;
+smart technology
+Directory code:
+13.10.30.00
+Industrial policy and internal market
+/
+Industrial policy: general, programmes, statistics and research
+/
+Research and technological development
+Type of the competence conferred on the EU:
+Shared competence
+More details on European Parliament - Legislative observatory website
+​
+Please enable javascript to display the timeline.
+Council of the European Union
+Council of the European Union
+European Parliament
+European Parliament
+Economic and Social Committee
+Economic and Social Committee
+European Commission
+European Commission
+European Committee of the Regions
+European Committee of the Regions
+European Central Bank
+European Central Bank
+For a detailed overview of the procedure, please visit the EU Law Tracker.
+EU Law Tracker
+Steps of procedure 2025/0359/COD
+Reverse Order
+Expand all
+/
+Collapse all
+Publication in the Official Journal
+Date of publication
+24/07/2026
+CELEX number of the main document:
+32026R1744
+Signature
+European Parliament & Council of the European Union
+European Parliament & Council of the European Union
+Signature by the President of the EP and by the President of the Council
+08/07/2026
+First reading
+European Parliament
+European Parliament
+EP position at first reading
+EP position at first reading
+52025AR4240
+;
+52025AE3929
+16/06/2026
+CELEX number of the main document:
+52025AR4240
+;
+52025AE3929
+EP decision on amendments to the legislative proposal
+EP decision on amendments to the legislative proposal
+52026AP0098
+26/03/2026
+CELEX number of the main document:
+52026AP0098
+Council of the European Union
+Council of the European Union
+Approval of the EP's first reading position by the Council (adoption of the legislative act)
+Approval of the EP's first reading position by the Council (adoption of the legislative act)
+52025AE3929
+;
+52025AR4240
+29/06/2026
+Procedure:
+Ordinary legislative procedure (COD)
+Documents:
+PE 30 2026 INIT
+ST 10752 2026 ADD 1
+ST 10752 2026 ADD 2
+ST 10752 2026 INIT
+ST 10825 2026 INIT
+CELEX number of the main document:
+52025AE3929
+;
+52025AR4240
+Opinions
+European Committee of the Regions
+European Committee of the Regions
+European Committee of the Regions’ opinion
+European Committee of the Regions’ opinion
+52025AE3929
+;
+52025AR4240
+07/05/2026
+Responsible body:
+Commission for Economic Policy
+Rapporteur:
+Pehr GRANFALK
+Procedure:
+Ordinary legislative procedure (COD)
+Plenary session:
+171
+Plenary date:
+06/05/2026 -
+                              					07/05/2026
+Documents:
+COR 2025-04240
+CELEX number of the main document:
+52025AE3929
+;
+52025AR4240
+European Central Bank
+European Central Bank
+European Central Bank opinion
+European Central Bank opinion
+52026AB0010
+;
+52025AR4240
+;
+52025AE3929
+13/03/2026
+CELEX number of the main document:
+52026AB0010
+;
+52025AR4240
+;
+52025AE3929
+Economic and Social Committee
+Economic and Social Committee
+European Economic and Social Committee opinion
+European Economic and Social Committee opinion
+52025AE3929
+;
+52025AR4240
+EESC internal procedure
+18/03/2026
+Responsible body:
+Section for the Single Market, Production and Consumption
+Rapporteur:
+Heiko WILLEMS
+Co-rapporteur:
+Angelo PAGLIARA
+Procedure:
+Ordinary legislative procedure (COD)
+Plenary session:
+604
+Plenary date:
+18/03/2026 -
+                              					19/03/2026
+Documents:
+EESC 2025-03929
+CELEX number of the main document:
+52025AE3929
+;
+52025AR4240
+Proposal
+European Commission
+European Commission
+Adoption of legislative proposal by the Commission
+Adoption of legislative proposal by the Commission
+52025PC0836
+19/11/2025
+Leading person:
+Henna VIRKKUNEN
+Leading service:
+Directorate-General for Communications Networks, Content and Technology
+Decision mode:
+Oral procedure
+Addressee for formal act:
+European Parliament ; Council of the European Union ; National parliaments
+Addressee for mandatory consultation:
+European Economic and Social Committee ; European Committee of the Regions
+Legal basis:
+12010E114
+-A114
+;
+12010E294
+-A294
+Procedure:
+Ordinary legislative procedure (COD)
+Documents:
+COM/2025/836/FINAL
+CELEX number of the main document:
+52025PC0836

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rlkyukj9zoj
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: [deleted]
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.263575+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rlkyukj9zoj/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+They don’t constantly listen but they do track everything you do, everything people around you do, and build complex profiles that predict and observe you, they don’t need to listen to your every word, they already watch everything you do and cross reference everything.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_ocnt4ix
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: WritingWithAI
+AUTHOR: Acceptable_Durian868
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T19:00:45.423501+00:00
+URL: https://www.reddit.com/r/WritingWithAI/comments/1s43uod/comment/ocnt4ix/
+WORD_COUNT: 55
+
+----- COMMENT TEXT -----
+
+I don't think the OP meant it in this way, but the human cost is that people are falsely accused of cheating/plagiarism through no fault of their own.
+
+I watched my daughter write an essay by hand and helped her edit it, and when we submitted it through her uni it came up 90% AI.

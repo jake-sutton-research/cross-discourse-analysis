@@ -1,0 +1,23 @@
+DOCUMENT_ID: t1_peskmk4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: SilencedLover
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.477301+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/peskmk4/
+WORD_COUNT: 177
+
+----- COMMENT TEXT -----
+
+Sorry for not including it but honestly can you blame me? I just saw it now.
+
+It needs to have memorable visuals. Currently it just shows a GitHub page. Like let's say I included it, how can I make it a cute chibi like I did with other presets' mascots?
+
+The title also doesn't catch me. It should include the preset name, not say "hey uhh... here's my uhhh...personal preset. 🥺"
+
+Man maybe I'm blind but I didn't even see the preset's name in the body and on GitHub it was "that'slife". Say I recommend your preset somewhere, how are they find it without asking me who made it first?
+
+This is important. Please cut "I don't care if you think it's trash, slop, etc lol. It's what I use and I like it!" I know what you're trying to do but this is very off-putting. Especially on your first time posting the preset and especially on the body
+
+Edit: also your page is private so we can't even find it if we clicked your profile. Awesome!

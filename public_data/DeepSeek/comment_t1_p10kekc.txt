@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p10kekc
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: sweatierorc
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:27.833677+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1vbzuv7/comment/p10kekc/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+What is the math on the cost ? How much money do you save when using Deepseek ? Does deepseek actually makes money or are they subsidized like American company ? Does anybody have any kind of hard data ?

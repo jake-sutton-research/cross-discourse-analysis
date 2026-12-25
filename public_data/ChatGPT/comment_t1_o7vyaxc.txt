@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7vyaxc
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Leila-Lola
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.028958+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7vyaxc/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+Aren't they probably getting the mother of all government contracts now, along with all sorts of exclusive training data?
+
+I think that message pops up because it's generally good for customer retention, not from some kind of actual desperation

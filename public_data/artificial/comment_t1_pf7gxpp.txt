@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pf7gxpp
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: [deleted]
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.732476+00:00
+URL: 
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+If you think it’s not new that effectively any older game without an insane amount of code can be decompiled and played in your BROWSER in a short amount of time with very little human effort, youre crazy

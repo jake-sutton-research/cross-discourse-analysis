@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p8ak76l
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: abajinn
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:30.340532+00:00
+URL: https://www.reddit.com/r/artificial/comments/1w953sx/comment/p8ak76l/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+That isn’t the argument. He literally trained grok USING illegal materials. Regardless, don’t make excuses or legal justifications for this disgusting exploitative evil. Protect the victims whose exploitation is now being used to churn out derivative works of harm.

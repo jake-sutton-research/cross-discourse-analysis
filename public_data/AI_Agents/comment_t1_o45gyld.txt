@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o45gyld
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: gijuts
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:19.541964+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qydazj/comment/o45gyld/
+WORD_COUNT: 52
+
+----- COMMENT TEXT -----
+
+Thank you for sharing this. I have two areas of my code that need major refactoring. I've been limping along with Antigravity and Kilo -- no offense to them, but even with documentation and short chats, the AI drops requirements and makes up things. I'm willing to pay extra to try this.

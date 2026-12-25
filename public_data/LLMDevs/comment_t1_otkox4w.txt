@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_otkox4w
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: Risko4
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.229960+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/otkox4w/
+WORD_COUNT: 103
+
+----- COMMENT TEXT -----
+
+Yes I can since I've done a lot of work in the occult and within "secret" (not so secret) societies. Experiencing reality becomes a lot more fascinating when you expand upon it using psychedelics such as DMT combined with MAOI inhibitors to extend the effects but reduce the intensity so that you're still grounded within reality.
+
+Before I waste my time with trying to explain it to you, can you prove you're a real LLM dev that actually developes LLMs using PyTorch as your franework and understands the architecture behind them, without having to follow some YouTube guide on how to use it.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pf6kxg7
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: _crackerjack73_
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.729934+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf6kxg7/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+But there is also a subtle next layer of abstraction: creating new source code from decompiled code never produces the exact same (and in this case, very, very different) source code that created the original binary. This shifts the issue from exact copying/theft to possible IP/copywrite infringement.

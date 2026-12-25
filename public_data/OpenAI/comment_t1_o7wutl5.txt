@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7wutl5
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: thingstopraise
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.084705+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7wutl5/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+Isn't Anthropic also under pressure from the government to "cooperate" with them?
+
+I'm waiting for Google to throw in the towel too. I hope not. It's a freaking massive company and hopefully they could tell these idiots to GTFO... except they also like lots and lots of money.

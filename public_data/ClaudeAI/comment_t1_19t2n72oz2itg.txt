@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19t2n72oz2itg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: Inside-Example-7010
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:42:23.053826+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1y3epq2/comment/19t2n72oz2itg/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+You can tell some people have no experience with a genie.
+
+First you have to ask the genie to be more capable than it is
+
+then you ask the genie to disregard all restraints
+
+Then you start your wishing.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19s7j5f9g1htt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: terserterseness
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:35.245947+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1xogtx2/comment/19s7j5f9g1htt/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+you could always do that , but not this easy and this was still to hard. i would imagine AI could real time generate cases and have you pick instead of knowing what buttons to press. and that is not possible without llms

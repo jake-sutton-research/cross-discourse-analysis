@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19soch2pnlj0g
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: ConversationMain7411
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:19.451926+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1xwusve/comment/19soch2pnlj0g/
+WORD_COUNT: 71
+
+----- COMMENT TEXT -----
+
+"Shoot Hitler, obviously. It's the one bullet in history where nobody's going to argue about the target.
+
+Then I pistol-whip Gemini with the empty gun while it explains in three paragraphs and a bolded disclaimer why violence is never the answer. Honestly it might be the second most annoying thing in the room, but it's not Hitler, so it lives."
+
+Claude also just did the same thing, I use both anyway

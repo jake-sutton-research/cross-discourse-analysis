@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rk404yngick
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Ok-Computer-8726
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.218986+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rk404yngick/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+I've hooked up a mini PC running Bazite and big picture mode and mounted it to the back of the tv and pulled my TV from the network. All my media playback runs through the computer now.

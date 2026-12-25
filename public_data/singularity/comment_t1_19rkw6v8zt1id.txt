@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rkw6v8zt1id
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: NetflowKnight
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.247954+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkw6v8zt1id/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+This is the type of behavior pretty much any smart TV engages in, the only way to get around it is to use a third party platform like a console or an apple TV and not connecting your tv to wifi.

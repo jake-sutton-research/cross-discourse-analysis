@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_p89m35o
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: harmonyforsale
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:30.331838+00:00
+URL: https://www.reddit.com/r/artificial/comments/1w953sx/comment/p89m35o/
+WORD_COUNT: 70
+
+----- COMMENT TEXT -----
+
+Let me see if I understand this correctly
+
+The argument being made here is that we cannot impose liability on xAI for its system not having enough safeguards to stop it from generating csam, revenge porn, and other harmful stuff because... those safeguards might prevent it from generating regular nude images?
+
+Idk how well that one is going to fly, even if they wrap it in dishonest First Amendment claims.

@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_penoyly
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: PhoenixProtocol
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.569870+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/penoyly/
+WORD_COUNT: 120
+
+----- COMMENT TEXT -----
+
+Agreed, my company (and myself) as well refused after being invited for their new HackerOne Clear KYC gated fuckery. Now we'll go straight to the company and show them proof of the data we have acquired, and sell the exploit. (We do have to know they have a bug bounty program or it's just not interesting).
+
+So far we haven't been scammed but it's a medium sized firm. We strictly don't sell exclusive rights and request a CVE within a set time limit. That eventually lead us not into getting hired for red teams and on-site social engineering (not a fan of the word).
+
+I do always have a laugh when stories go public of stuff like this happening: https://www.theregister.com/special-features/2025/05/06/it-guy-let-lover-into-deutsche-bank-datacenter-lawsuit/426114

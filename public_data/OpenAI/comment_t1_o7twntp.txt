@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7twntp
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: slirkster
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.152949+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7twntp/
+WORD_COUNT: 46
+
+----- COMMENT TEXT -----
+
+that's not my reading of dario's post i guess https://www.anthropic.com/news/statement-department-of-war
+
+it seems like he says "we wanted these two conditions (surveillance / autonomous weapons) added on top of 'any lawful use'" and it sounds like altman is saying those principles are in the agreement they got.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oplnun9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: WritingWithAI
+AUTHOR: Alexamazone
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T19:00:41.580870+00:00
+URL: https://www.reddit.com/r/WritingWithAI/comments/1qpiulx/comment/oplnun9/
+WORD_COUNT: 94
+
+----- COMMENT TEXT -----
+
+Seeing as literally nearly everything i see here seems to be an automated message, i'll just say some off the top of my head, Janitor.ai is fine, a bit limited but a nice community. There's Sakura.fm, it works pretty well, i don't use it much but that's mostly because i forget it exists. Chub.ai is a thing, though it became a bit more expensive lately There USED to be figgs.ai but they shut down, they were nice though. And i think Yodayo still exists..? That should be pretty much good enough for a starter.

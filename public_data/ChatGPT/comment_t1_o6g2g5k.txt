@@ -1,0 +1,25 @@
+DOCUMENT_ID: t1_o6g2g5k
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: AutoModerator
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.200908+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6g2g5k/
+WORD_COUNT: 106
+
+----- COMMENT TEXT -----
+
+Hey u/Willy_B_Hartigan,
+
+If your post is a screenshot of a ChatGPT conversation, please reply to this message with the conversation link or prompt.
+
+If your post is a DALL-E 3 image post, please reply with the prompt used to make this image.
+
+Consider joining our public discord server! We have free bots with GPT-4 (with vision), image generators, and more!
+
+🤖
+
+Note: For any ChatGPT-related concerns, email support@openai.com - this subreddit is not part of OpenAI and is not a support channel.
+
+I am a bot, and this action was performed automatically. Please contact the moderators of this subreddit if you have any questions or concerns.

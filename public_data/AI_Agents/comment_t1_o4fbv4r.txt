@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o4fbv4r
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: L_Alive
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:19.537387+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qydazj/comment/o4fbv4r/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+thats exactly what im thinking, i've been meaning to figure out a better way to prevent context drift. Still trying out ideas. BMAD and other frameworks like openspec and speckit are kind of there to help achieve this so I think thats a better approach than spinning multiple agents for a brownfield project

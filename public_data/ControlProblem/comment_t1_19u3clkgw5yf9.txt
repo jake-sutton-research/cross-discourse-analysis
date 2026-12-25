@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u3clkgw5yf9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: D-Smitty
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.824159+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u3clkgw5yf9/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+The issue really being pointed to here is not having any income. A job exists to provide the former. Obviously the government and society would have to manage the ramification of many jobs being obsolete. Otherwise modern society ceases to exist.

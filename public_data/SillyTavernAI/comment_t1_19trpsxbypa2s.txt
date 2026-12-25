@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19trpsxbypa2s
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: LackMurky9254
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:14.508033+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1yf2s42/comment/19trpsxbypa2s/
+WORD_COUNT: 60
+
+----- COMMENT TEXT -----
+
+It's funny. I haven't been using GLM much lately, but I run it through RimTalk, a Rimworld mod that makes your characters use speech contextually- tons of fun.
+
+So I barely have even noticed the lawyer talk as my space-faring wolfgirl mega-corporate wage-slave mercenaries talk this this anyway, but with wolf puns and 'awoo' interspersed, so it actually fits perfectly.

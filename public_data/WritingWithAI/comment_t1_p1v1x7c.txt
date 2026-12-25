@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p1v1x7c
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: WritingWithAI
+AUTHOR: ZookeepergameLiving1
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T19:00:49.344095+00:00
+URL: https://www.reddit.com/r/WritingWithAI/comments/1vg3xfs/comment/p1v1x7c/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+There's two type of people who use ai to write: those who write a draft. Use ai to enhance it and give feedback back then read over it and double check and edit. Then theres those who just copy and paste without going through it.

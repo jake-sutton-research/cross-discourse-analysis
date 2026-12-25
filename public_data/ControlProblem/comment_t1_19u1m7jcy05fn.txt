@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u1m7jcy05fn
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Just-the-tip-4-1-sec
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.789356+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u1m7jcy05fn/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+Except no, humanoid robots are harder to design and build and do not work as well autonomously as specialized, task oriented robots. Your common sense philosophizing would have been better if you’d done some basic research into how robotics actually works.

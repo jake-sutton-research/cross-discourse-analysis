@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o9ehdw9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: fnatic440
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:59.184634+00:00
+URL: https://www.reddit.com/r/singularity/comments/1rmfrxb/comment/o9ehdw9/
+WORD_COUNT: 134
+
+----- COMMENT TEXT -----
+
+“ Benjamin Netanyahu, the man who has spent so much time in office that "Prime Minister" is basically his first name, and "Defendant" is rapidly becoming his last. He’s the Houdini of Israeli politics—no matter how many scandals, protests, or indictments you lock him in, he somehow wriggles out, usually by blaming the media, the left, or the laws of physics. He’s been around so long that the "New Middle East" he keeps promising is starting to look like the "Old Middle East," just with more expensive real estate and a higher frequency of elections. Bibi’s political strategy is basically a game of Jenga: he keeps pulling out pieces of the coalition to stay on top, seemingly oblivious to the fact that the whole tower is swaying in a stiff breeze.” Google Gemini (Fast)

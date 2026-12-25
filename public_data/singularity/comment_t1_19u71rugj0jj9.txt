@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u71rugj0jj9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: BLACKis0
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.101160+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u71rugj0jj9/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+You do know that humans can already do this and there's experts in the field. It's actually more impressive that humans had the ability to do this for decades now than ai being able to do it.

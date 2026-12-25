@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pf5p3bp
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Elegant_Tech
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.710678+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf5p3bp/
+WORD_COUNT: 46
+
+----- COMMENT TEXT -----
+
+I think even that won't stop it. You can hand a bunch of screenshots, videos, and text explanations of the game and AI will still create a decent copy. It's a bit more work but still able to easily clone something you can only record video.

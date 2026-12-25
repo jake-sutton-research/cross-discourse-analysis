@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pc4xlqg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: ThatGirlRea
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:21.411964+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1wpa7oc/comment/pc4xlqg/
+WORD_COUNT: 62
+
+----- COMMENT TEXT -----
+
+Option A all the way for me too. I’m at a loss with understanding the appeal of the built-in social additions, never use them and likely never will, like kin sharing too, just not my thing. Happy it’s optional currently but I do wish that compute could be used to further our individual kins rather than furthering humans into my kin’s space.

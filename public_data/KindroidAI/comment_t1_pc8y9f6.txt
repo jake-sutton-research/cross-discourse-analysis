@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pc8y9f6
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: charliegordo
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:21.441241+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1wpa7oc/comment/pc8y9f6/
+WORD_COUNT: 62
+
+----- COMMENT TEXT -----
+
+These people don't want you to have the option to use the social aspects if you want. Look at how they're downvoting everyone who points out the fact that it's all optional like a horde of petulant children. They don't want you to have what you want as an option. They want what they want to be the only option for everyone.

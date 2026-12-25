@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_omtojyx
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: GlokzDNB
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.252020+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omtojyx/
+WORD_COUNT: 79
+
+----- COMMENT TEXT -----
+
+But nobody doubts ai is not creating new science / art ATM, this is what they all mean by achieving Agi - which should be able to do stuff every person could do.
+
+So yes he's right, and nobody can argue. I still think there's tons of art and science tasks that dont require novelty and its just fine to have such automated agent doing stuff for you
+
+Successful ai is 95% autonomous job and 5% human supervising it

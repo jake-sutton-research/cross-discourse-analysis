@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o6j3ovj
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Aazimoxx
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.185799+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6j3ovj/
+WORD_COUNT: 70
+
+----- COMMENT TEXT -----
+
+it has a lot less fluff in the output
+
+I just use ChatGPT Codex for that. 98% of my OpenAI usage is now through Codex, whether I'm asking actual code related things, questioning the motivations of a Marvel character, finding out how to service a particular air conditioner unit, or whatever else I would normally ask ChatGPT.
+
+It's ChatGPT without the lobotomy and the forced 20 pieces of flair. 👍

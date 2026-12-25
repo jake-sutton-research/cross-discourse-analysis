@@ -1,0 +1,18 @@
+DOCUMENT_ID: t1_19u4d9tlnsa6a
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Elvarien2
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.909921+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u4d9tlnsa6a/
+WORD_COUNT: 85
+
+----- COMMENT TEXT -----
+
+99% of the time you are correct and that is why in those 99% of cases that is exactly what we see in just about any factory.
+
+But sometimes the human body is simply well suited to a task.
+And that's it. Or some factories built with humans would be extremely costly to rebuild for other robotics and then swapping humans with humanoid robots is cheaper.
+
+99% of the time you don't want humanoid robots but the other 1% it's really nice to have them.

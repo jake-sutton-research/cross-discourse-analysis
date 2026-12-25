@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19thj6nh25zfo
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: FirefighterOk3832
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:34.771526+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yagojy/comment/19thj6nh25zfo/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+honestly yeah, TempleOS doesn't have a network stack out of the box, so you'd have to talk to the host over serial/COM1 or a shared FAT32 file, then have a small HolyC loop inside TempleOS execute whatever .HC files the model writes.

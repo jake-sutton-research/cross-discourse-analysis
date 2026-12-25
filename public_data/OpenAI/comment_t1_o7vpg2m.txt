@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7vpg2m
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: DocHollidaysPistols
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.062936+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7vpg2m/
+WORD_COUNT: 49
+
+----- COMMENT TEXT -----
+
+Sam Altman will do anything to make OpenAI profitable.
+
+See the cynic in me sees this as him getting OpenAI so intertwined in the gov that it becomes too big to fail and when the inevitable happens and OpenAI runs out of money, the gov will bail it out.

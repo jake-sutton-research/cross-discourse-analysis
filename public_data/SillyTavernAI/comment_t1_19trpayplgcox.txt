@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19trpayplgcox
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: No_Map1168
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:14.496080+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1yf2s42/comment/19trpayplgcox/
+WORD_COUNT: 55
+
+----- COMMENT TEXT -----
+
+"Hm, you did X. Most people would do Y or Z, but you... you just came out and did X."
+
+Idk if it's the exact syntax but I hope you know the specific slop I'm talking about because I've seen it on most cheap-ish models and all presets and it makes me want to vomit

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pfadcwn
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: QuinQuix
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.582481+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pfadcwn/
+WORD_COUNT: 75
+
+----- COMMENT TEXT -----
+
+This is absolutely correct.
+
+And being a hardware enthusiast who managed to snag a rtx 6000 pro and has a bit of ram to go with it (I can technically run glm 5.3 flash at acceptable quant and speed, like q5) I agree that the lure is enthusiasm mostly. I still use chatgpt, Claude and gemini on the side. Local can't compete with Frontier. I see it as hobby and insurance (and eventually potentially business)

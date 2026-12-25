@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19rn2hpqftzhh
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Ok_Fee8525
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.214935+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rn2hpqftzhh/
+WORD_COUNT: 81
+
+----- COMMENT TEXT -----
+
+Try 15-40 ARR per person minimum for a start.
+
+Vizio’s hardware division had a $7 million loss, while its data and platform division (which sells the data) had a net profit of $150 million before Walmart acquired rhem.
+
+Their CTO literally calls it out in black and white - "This is a cutthroat industry. It's a 6% margin industry. The greater strategy is I really don't need to make money off of the TV. I need to cover my cost."
+
+https://www.businessinsider.com/smart-tv-data-collection-advertising-2019-1

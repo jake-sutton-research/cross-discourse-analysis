@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_oe3oket
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Chupa-Skrull
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:32.313621+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1sbhal2/comment/oe3oket/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+You now have a frontier-level AI model running 100% locally.
+
+It's basically equivalent to Qwen 3.5 in similar param ranges, calm down. It's a nice model. It's nothing new or special (paradigmatically, anyway, and to be clear, I like it a lot!)

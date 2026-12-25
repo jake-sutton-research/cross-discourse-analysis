@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rkks4h4yjms
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: cathexis08
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.209342+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkks4h4yjms/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+I think there is usually also an arbitration clause so it skips the court pretty much entirely. It wouldn't surprise me if the venue selection was also targeted towards a court that was friendly to the company.
+
+Is all of this deeply terrible? Yes.

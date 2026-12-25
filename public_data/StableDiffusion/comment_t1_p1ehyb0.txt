@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p1ehyb0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: martinerous
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:55.741986+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1ve4ja4/comment/p1ehyb0/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+It seems, quite a few people had the same "inverted" idea floating on their minds. 😂 I had it yesterday in the "normal Will Smith thread" when we did not have H3 yet. There's also another one https://www.reddit.com/r/StableDiffusion/comments/1ve3wgr/spaghetti_eats_will_smith_minimax_h3/ and it mentions also an older similar one with Wan.

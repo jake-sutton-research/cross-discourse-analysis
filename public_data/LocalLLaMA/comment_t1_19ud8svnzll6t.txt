@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ud8svnzll6t
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: meikawaii
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.976529+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19ud8svnzll6t/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+Believe it or not they have a lot to lose from your 230 per month, considering that they haven’t profited a single dime as of yet and the valuation is purely based on growth multiples.

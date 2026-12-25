@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7v394q
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: DontRefuseMyBatchall
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.079250+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7v394q/
+WORD_COUNT: 58
+
+----- COMMENT TEXT -----
+
+The “productification” of LLMs has become a serious issue in the industry as it now has to navigate proving “engagement” while being as accurate as possible.
+
+They literally programmed hyper-Google search and forced it to use customer service-speak as a top priority once it came time for public release. Really think about what that says about folks lmao.

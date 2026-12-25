@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7zxg6p
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Darnell2070
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.030488+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7zxg6p/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+Bro OpenAI does not care about your individual subscription. Like a small percentage of people will cancel, but the majority of the people not chronically using Reddit won't care. Probably won't even be a rounding error.
+
+But congratulations on your morals.

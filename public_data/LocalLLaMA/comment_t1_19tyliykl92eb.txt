@@ -1,0 +1,14 @@
+DOCUMENT_ID: t1_19tyliykl92eb
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: pipacho
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.230954+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19tyliykl92eb/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+> We also periodically recalculated MD5 checksums (nowadays it would be SHA2 checksums) of drives' data,
+You can use XXH3, if you don't have risk of rewrite your data by malicious attackers. It's very quick.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o22x5wv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: AdditionalWeb107
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.842370+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o22x5wv/
+WORD_COUNT: 66
+
+----- COMMENT TEXT -----
+
+I'll be honest, I am not sure if we explicitly evaluated our router on MCQA (checking with our lead scientist now for more details) - but there are several large datasets used in our study that significantly overlap with that set of tasks. For the full evaluation method and approach you can also read our published paper here (this is for routing, not multi-agent orchestration)
+
+https://arxiv.org/pdf/2506.16655

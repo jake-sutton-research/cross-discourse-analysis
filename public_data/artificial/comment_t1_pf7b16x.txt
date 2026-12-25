@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pf7b16x
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: makinenxd
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.714808+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf7b16x/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+I made a "dev build version" of a game in UE5 in 3 days with just wiki data and old gamefiles, the server/game logic was serversided so AI managed to do those with just what I could find online.

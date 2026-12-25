@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7wb4ph
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Califrisco
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.063332+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7wb4ph/
+WORD_COUNT: 58
+
+----- COMMENT TEXT -----
+
+So many of the post apocalyptic stories I have read use a rogue/mistaken AI analysis to trigger the nuclear apocalypse that ends the world. With the serious lack of AI guardrails that we have witnessed, would an autonomous AI launch of ballistic missile seem an unreasonable fear at this point? Especially with these 🤡at the “Department of War”.

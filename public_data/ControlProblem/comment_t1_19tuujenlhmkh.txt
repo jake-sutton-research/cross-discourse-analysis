@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19tuujenlhmkh
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Tasangi
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.778663+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tuujenlhmkh/
+WORD_COUNT: 99
+
+----- COMMENT TEXT -----
+
+Not dumb, but rather designed to fit our Human world. The ideal robot does not require additional tools to move it up stairs or ladders. It would accompany a person. Be able to fit into an apartment. Navigate the kitchen without further necessity. One day it is responsible for car maintenance. The other day it supports swapping out a 2nd story window. It's logical to make something in our image. Added bonus is it's a lot easier on the eyes.
+
+That being said, I also believe Optimus reobots will be subpar to other models we already see out there.

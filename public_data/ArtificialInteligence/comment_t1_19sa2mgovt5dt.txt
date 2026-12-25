@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19sa2mgovt5dt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: [deleted]
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:28.120641+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xpt7o2/comment/19sa2mgovt5dt/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+I stopped watching Silicon Valley after some time as I realized he failed to understand UX. It's satire, but it was such an extreme that I just couldn't stand watching it. Absolute moron characters drive me off shows these days.

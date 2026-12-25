@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p8im0av
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: DarthWeenus
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:30.329118+00:00
+URL: https://www.reddit.com/r/artificial/comments/1w953sx/comment/p8im0av/
+WORD_COUNT: 74
+
+----- COMMENT TEXT -----
+
+I don’t wanna sound like I’m pro whatever. But from my reading this is a complicated issue and needs to be dragged through lower courts till one finally gets brought in front of the Supreme Court. To litigate what it means. Who knows how that’ll play out. But as it stands the ways the laws are written is tricky to say what is is. Generative stuff was never imagined when they designed our laws.

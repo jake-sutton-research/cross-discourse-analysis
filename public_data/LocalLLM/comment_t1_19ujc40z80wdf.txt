@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19ujc40z80wdf
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: alphapussycat
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.873853+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19ujc40z80wdf/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+tbh, makes more sense to have the X scale as "bandwidth required" than just "vram required. You don't need 128gb vram to run deepseek.
+
+e.g. glimmer will be about as fast as deepseek, yet it's pictured as much easier to run.

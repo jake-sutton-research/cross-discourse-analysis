@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o7tlshr
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Latter-Mark-4683
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.140419+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tlshr/
+WORD_COUNT: 159
+
+----- COMMENT TEXT -----
+
+Yeah, the proof is in the details of the actual contract. From the way he is saying it here, it sounds like OpenAI is going to allow them to use their LLM to survey American people and have autonomous weapon systems.
+
+They put in the word “mass” surveillance, so they could say this isn’t surveilling everybody, it’s just looking for the bad guys. And they put in the words, “human responsibility”, because the government agreed that somebody would be responsible for the autonomous weapon systems, but it doesn’t mean the human is doing the targeting and making the final kill decision. It’s just saying a human is responsible.
+
+These are weasel words in the contract so the government gets what it wants and Sam Altman gets to pretend like he’s keeping the safeguard in place. ChatGPT is totally going to let the US government survey the American people and build autonomous weapon systems with their LLMs. End of story.

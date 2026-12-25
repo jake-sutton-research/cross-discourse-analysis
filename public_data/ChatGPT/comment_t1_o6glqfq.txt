@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o6glqfq
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: who_am_i_to_say_so
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.183645+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6glqfq/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+It’s INFURIATING.
+
+I asked for a list of 10 things and it gave three good things, then went on to discuss the 7 other things that aren’t as good and why they suck, 80% of the wall of text. All bs, all fluff.
+
+I was like, thanks?

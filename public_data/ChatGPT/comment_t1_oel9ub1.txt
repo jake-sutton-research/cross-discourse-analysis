@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oel9ub1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Trzlog
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.884957+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oel9ub1/
+WORD_COUNT: 83
+
+----- COMMENT TEXT -----
+
+Talking to an AI is somewhat like trying to talk to Trump. Who the fuck knows what position it'll have 5 minutes from now. If I talk to a colleague, I know he'll have the same opinion and behave the same way he did last week, last month and most likely even last year. Individual humans are incredibly consistent in their beliefs and behaviour over long periods of time. Even if that consistency is "blindly repeat what Fox News tells me to believe".

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19ts45c9dvo74
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: Ok_Strategy_2420
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:14.481965+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1yf2s42/comment/19ts45c9dvo74/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+I unironically think people glazing Claude are coming from a weird point of elitism in a way. Because it's the most expensive, it must be the best.
+
+But when I tried Claude, I'll be real, I wasnt impressed. Especially with the memory of it.

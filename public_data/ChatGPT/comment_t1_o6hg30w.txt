@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o6hg30w
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: stetslustig
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.177265+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6hg30w/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+I'm convinced it hallucinates exactly as much, just in a harder to detect way.  Which is, of course, much worse. Ask it about a complicated topic that you know well, it is exactly as clueless as it always was, it's just better at selling what it says.

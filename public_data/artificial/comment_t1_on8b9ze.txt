@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_on8b9ze
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: McXhicken
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.261121+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/on8b9ze/
+WORD_COUNT: 121
+
+----- COMMENT TEXT -----
+
+But it does put the tools for creativity, formerly limited to a talented few, into the hands of the less talented masses.
+
+It enables my 10 year old daughter to get inspiration and create "original" stories and art and try out ideas much quicker that she would else have been. And my 12 year old son is able to make his own computer games with the assistance of AI.
+
+It's a great tool for the creative mind by reducing the skill and knowledge required to achieve your goal, but that lack of skill and knowledge is what would have either kept them ever attempting to try for those goals, or, in the best scenario, driven them to new knowledge and skillsets.

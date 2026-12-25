@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19rks3r550nhc
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Duane_
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.281810+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rks3r550nhc/
+WORD_COUNT: 110
+
+----- COMMENT TEXT -----
+
+I would like to remind everyone that there's a really rudimentary conspiracy theory that devices - both software and hardware - are required to have some form of backdoor in case of a 'government-level emergency'.
+
+AI excels at finding them because you can't bullshit a portable mini-brain that has access to everything on a device and knows when things are, and are not, functioning.
+
+This happened over the weekend with PHP. Global backdoor revealed, shuttered 40% of the internet because some older websites use an old version of PHP that can't/won't be patched.
+
+This will happen with every physical device that doesn't require some form of encryption to do so.

@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19txlhslf33vl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: adude00
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.218954+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txlhslf33vl/
+WORD_COUNT: 88
+
+----- COMMENT TEXT -----
+
+The problem is not RAID itself, is the growing size of hard drives: the chance of encountering an error during a rebuild is extremely high on big arrays.
+
+Nobody uses RAID anymore: except the cheapest NAS, every storage solution is using some sort of next gen file system (Raid1 doesn't count of course, it's just a dumb copy).
+
+Also, silent data corruption is a thing, and RAID do not protect against it: OP itself was manually performing checksums when any modern file system would do that for you.

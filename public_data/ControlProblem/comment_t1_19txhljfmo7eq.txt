@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19txhljfmo7eq
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Fun-Count-6090
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.863170+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19txhljfmo7eq/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+no one knows the cost of the robots yet so lets not jump to conclusions, paying for cleaners for the rest of your life vs the lifespan of 1 of these robots, the cost could be either fractional or slightly more, but it all depends.

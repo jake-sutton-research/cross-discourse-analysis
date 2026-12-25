@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_otea4je
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: SpacePusseh
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.255896+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/otea4je/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+Yes, I could regenerate the response and the chat was working fine after that. Didn't try replying to that message directly though. Still waiting on what support says, will update the post when they reply.

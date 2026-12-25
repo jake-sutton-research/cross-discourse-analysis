@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_oe8e826
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: am2549
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:32.328112+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1sbhal2/comment/oe8e826/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+Thats very cute buddy but any company that has 10 entities with an IQ of 100 will be crushed by a company that has 10 entities with an IQ of 2000. One doesn't even have to be smart to understand that.
+
+Any requirement is based on an environment.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rp8d7of6odd
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: rainer_d
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.287767+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rp8d7of6odd/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+That’s probably why a guy at work burned through 10b tokens on our own hardware reverse engineering some game.
+
+There’s no chargeback yet, so it’s like living in the chocolate factory (or a coke stash house, depending on your view).

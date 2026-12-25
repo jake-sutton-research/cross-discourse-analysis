@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pezct2z
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: Elion_Kaervalen
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.473346+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/pezct2z/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+Does anyone know if there is a YouTube video describing all of these. My adhd brain isn't letting me read all this properly so I'd love to watch something that compares them or even listen to something like that.

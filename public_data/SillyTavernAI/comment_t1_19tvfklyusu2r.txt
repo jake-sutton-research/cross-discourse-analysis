@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19tvfklyusu2r
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: Solembumm3
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:14.513036+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1yf2s42/comment/19tvfklyusu2r/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+No, DV4.1 Flash already showed how much degradation for everything it will cause.
+
+I want it to at very least equal to good Flash models at RP and writing. Current best Gemma is way below low end flash at this tasks.

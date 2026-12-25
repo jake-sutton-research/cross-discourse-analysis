@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rkknq5vmpy9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: f0rtunatef0rbles
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.195842+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkknq5vmpy9/
+WORD_COUNT: 98
+
+----- COMMENT TEXT -----
+
+Oh, its not "snuck" in there. Its clearly stated on the TOS on their webpage (that's down 78% of the time) in...
+
+Paragraph 417, Section 32-A, Subsection 69BAB, Clause (iv)(b), Article 12.7.3, Division C, Chapter 849, Part II, Schedule 6, Appendix XIV, Annexure B-17, Footnote 293, Page 4,827, Line 13, Sentence 6, Word 42, and the third comma following the second semicolon in the final paragraph of Amendment 7.3.9(b)(ii), as further clarified under Supplemental Provision 18-C, Addendum 42, Subparagraph 6(d)(iii), and the binding interpretation of the Terms of Service as amended, revised, supplemented, restated, reformatted, renumbered, etc. etc.

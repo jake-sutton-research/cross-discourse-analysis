@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_p2sy794
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: radarsat1
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:41.420279+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1vk5pjt/comment/p2sy794/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+on the one hand, fun project, useful, etc. On the other:
+
+I've been googling "tar extract gz" for about ten years.
+
+Come on now.. you haven't been able to remember "tar -xzf" for how long now? Sorry, but I don't believe you.

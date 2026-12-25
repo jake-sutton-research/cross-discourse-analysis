@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rkq0dh9dvxg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Wyrade
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.241202+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkq0dh9dvxg/
+WORD_COUNT: 87
+
+----- COMMENT TEXT -----
+
+Your monitor doesn't connect to the internet or anything on its own unlike your smart tv. So, while it could have a mic or other stuff, it will not have its own mobile internet built-in (unless somebody is targetedly spying on you), so any such surveillance would need to run inside your OS on your computer where you are the one deciding on what to install or not. And I doubt they have this kind of spyware built into their automatically-installed-by-windows drivers, but who knows these days.

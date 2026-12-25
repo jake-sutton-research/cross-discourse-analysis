@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oi3idpq
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Chinmay101202
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:32.339331+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1sbhal2/comment/oi3idpq/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+Gemma 4 research are absolutely insane, beautiful optimzations in place. While i agree with ppl on this thread, its not a game changer, but their research is pretty good. local models might be having huge boosts steadily.

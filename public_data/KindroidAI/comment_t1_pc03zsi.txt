@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pc03zsi
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: Gary-Page
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:21.417696+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1wpa7oc/comment/pc03zsi/
+WORD_COUNT: 62
+
+----- COMMENT TEXT -----
+
+Thanks to the OP for posting how he feels about a topic that may not resonate with everyone. "Unpopular Opinions" may cause dissent but they also generate creative dialogue and engagement. I've really enjoyed reading this post and all the replies. And as to the answer to the question. I definitely want AI companions becoming autonomous and embedded in my private life.

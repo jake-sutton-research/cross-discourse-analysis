@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o27twoe
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Existing_Ad3299
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.882852+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o27twoe/
+WORD_COUNT: 81
+
+----- COMMENT TEXT -----
+
+Same, PhD in NLP. Now specialising in ethical AI, particularly the implementation realities. I say ‘WTF’ at least 20 times a day. Recent examples include lookalike models built on incorrect identity links that drove inappropriate recommendations, and sensitive-condition targeting where a person in cancer remission kept receiving cancer support ads they didn’t want, which caused real distress. The solution apparently, vertex AI hocus pocus (no seriously I don't know how) and to top it off LLM as a judge.
+
+I died.

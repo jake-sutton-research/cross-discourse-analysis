@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o8i4yea
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: meyriley04
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.027340+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o8i4yea/
+WORD_COUNT: 57
+
+----- COMMENT TEXT -----
+
+I believe they did scrape without consent, but don’t anymore. From what I’ve seen, they settled for 1.5 billion in a class-action against them because they used a pre-made training set. They were also required to delete the copyrighted data.
+
+Overall it looks like they’ve gotten better. That’s still something that icks me about the larger LLMs

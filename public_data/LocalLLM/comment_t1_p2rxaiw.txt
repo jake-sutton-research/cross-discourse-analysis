@@ -1,0 +1,14 @@
+DOCUMENT_ID: t1_p2rxaiw
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: PicassoOnPause
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:41.417424+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1vk5pjt/comment/p2rxaiw/
+WORD_COUNT: 64
+
+----- COMMENT TEXT -----
+
+well it doesnot run the command; it just lists the command. There is a flag -e which shows you the command first, and if you type y, it runs for you.
+I would not trust any llm to execute command on itself. i have few checks that also shows if the command it displays is destructive too. not perfect but catches most of it.

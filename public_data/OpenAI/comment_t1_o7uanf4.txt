@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7uanf4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: [deleted]
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.068130+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7uanf4/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+Created, stole, oversaw while it scraped the data of every human alive in the last 30 years or so, vastly degrading our experience of the internet while giving rise to misinformation at an unfathomable scale.
+
+Tomayto tomahto.

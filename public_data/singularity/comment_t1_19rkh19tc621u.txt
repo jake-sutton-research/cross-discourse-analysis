@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rkh19tc621u
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Immersi0nn
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.219693+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkh19tc621u/
+WORD_COUNT: 78
+
+----- COMMENT TEXT -----
+
+Not a defense of this behavior
+
+All these modern TVs ship with absolutely busted fucking firmware. I've had HDMI issues constantly with some models. You know those Samsung frame art tvs? If you don't update them, art mode freaks the hell out and crashes to home, or leaves a very nondescript error message on screen. You have to force it completely off to not have it sit there at full brightness. Only fix is to update it. Ridiculous.

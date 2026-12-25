@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oen5frp
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: PhaseExtra1132
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.892679+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oen5frp/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+I think some data has shown that it will use all metrics it has of you like you’re location to also tailor responses. So maybe this dude is chatting from like Germany. Where the Ai legally won’t say anything negative about some places

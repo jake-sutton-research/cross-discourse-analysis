@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_otlkzls
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: hipster_hndle
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.260817+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/otlkzls/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+this is bullshit. share the thread or it didnt happen. this is prompt injection attempt. notice they dont post what was said above or below or share the chat.. because its obvious. you made a llittle injection routine to get attention. how meh.

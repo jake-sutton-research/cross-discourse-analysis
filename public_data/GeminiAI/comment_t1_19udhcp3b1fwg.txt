@@ -1,0 +1,14 @@
+DOCUMENT_ID: t1_19udhcp3b1fwg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: Outrageous_Let5743
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:08.675006+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1yos1dv/comment/19udhcp3b1fwg/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+A fable is a myth, and that covers mostly more than one book. So Haiku < Sonnet < Opus < Fable holds.
+There is no good way to order the atomic elements; like why is neon the best model and not argon.

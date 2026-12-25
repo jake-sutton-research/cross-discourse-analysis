@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_omumoq8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: rick79etal
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.254004+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omumoq8/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+Since the AI hallucinations started since few years back with LLMs, Massive Layoffs, Misinformation, and plethora of fear driven beliefs.
+
+This guy finally nails it.
+
+Thank you for showing the mirror.
+
+"Creativity is forward looking" Wordd 🤝🤝

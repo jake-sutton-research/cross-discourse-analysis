@@ -1,0 +1,20 @@
+DOCUMENT_ID: t1_19u87m4yb3vmr
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: CuriousSpiral42
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.134789+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u87m4yb3vmr/
+WORD_COUNT: 193
+
+----- COMMENT TEXT -----
+
+Even before AI I had a paranoid mindset and tended to use the shredder only for mildly sensitive stuff.
+
+Anything with SSN or banking info I shred by hand for the parts with sensitive info, divide in 3 piles as I went. 1 pile to recycling, one to garbage, one put in the work trash. Garbage pile is usually mixed with the cats litter.
+
+Note:
+My identity's already been stolen once through one of the online hacks, unfortunately the data horse has left the barn even if I pretend to close the gate by manually shredding paper.
+
+I realize that even in the AI era it's likely that no one will ever care about me or my data enough to go through the trash and reconstruct it (far more convenient to exploit a hack online and catch many people than it is to go through one person's trash in a relatively poor neighborhood). But this both satisfies the paranoia itch, and I find tearing paper to small pieces in general to be a calming act (some evenings I'll grab my old high school notes to tear apart a sheet of them for therapy).

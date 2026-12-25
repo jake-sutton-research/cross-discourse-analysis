@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ty692or4qcg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: mCProgram
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.230257+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19ty692or4qcg/
+WORD_COUNT: 90
+
+----- COMMENT TEXT -----
+
+couldnt you run a similar process on tape drives just at a larger time scale? archive.org clearly has the experience here but i'd imagine especially for archive grade tape storage that the decrease in storage speed would be counteracted by the rate of decay so it evens out, or at least the decrease in price would allow for raid 6 or similar on tape drives to allow for recovery when there is decay (especially because i presume this kind of errant decay isn't strictly indicative of a total drive failure).

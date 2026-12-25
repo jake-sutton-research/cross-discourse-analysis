@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19txlknmj29uq
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: gigglegoggles
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.217441+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txlknmj29uq/
+WORD_COUNT: 87
+
+----- COMMENT TEXT -----
+
+Saying people use raid 1 (mirroring) does not reinforce your counter point about people using raid.
+
+I think the person you were replying to was implying that informed people who are serious about being able to rebuild drives are not using raid these days, which mirrors my experience.
+
+I’m totally open to being wrong here though and that would inform my world view a bit! Still, I would not take a dare to go make your assertion on datahoarder and not get a million “well ackshually” replies.

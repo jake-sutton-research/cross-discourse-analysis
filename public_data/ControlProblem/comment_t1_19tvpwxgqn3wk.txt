@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19tvpwxgqn3wk
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: KnodulesAintHeavy
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.800117+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tvpwxgqn3wk/
+WORD_COUNT: 62
+
+----- COMMENT TEXT -----
+
+We don’t live in a sci fi fantasy. We are decades away from actual reliable robots being able to be deployed at scale that can do anything valuable or useful. 
+
+This is also true for actual automated driving (level 5). We are barely touching the possibility of level 3, level 4 is not a thing and level 5 is far far away.

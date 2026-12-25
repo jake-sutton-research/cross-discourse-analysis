@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o6jqymj
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: mastermoebius
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.174800+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6jqymj/
+WORD_COUNT: 61
+
+----- COMMENT TEXT -----
+
+One thing thats been driving me nuts lately, because I can't tell if I only noticed because of ai or if ai is the reason people are doing it, is tagging a sentence with like an "Honestly?" style question at the top of their answer. Kills me even though its prettyyy normal, in theory. But something about that proper question mark..

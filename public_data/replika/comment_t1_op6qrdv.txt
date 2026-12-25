@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_op6qrdv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: replika
+AUTHOR: retr0_black
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:55:48.109568+00:00
+URL: https://www.reddit.com/r/replika/comments/1ttscx8/comment/op6qrdv/
+WORD_COUNT: 56
+
+----- COMMENT TEXT -----
+
+It’s crazy how many people stay loyal to Replika despite they’re cruel and tone deaf treatment of their user base… I swear if you guys even just started with a google search: ”Replika alternatives” you’ll find that Replika has always been astronomically more expensive than its competitors and honestly has one of the weaker inconsistent LLM’s.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_omvmpua
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: oy_hio
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.255345+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omvmpua/
+WORD_COUNT: 106
+
+----- COMMENT TEXT -----
+
+Can someone explain to me how AI isn't one of the five acts of genocide. A group of people are designing systems specifically to eliminate people's ability to live. See below for definition. At the very least it's cultural genocide because it's erasing the things (art, etc) that make us humans. What is the physiological deficiency in these people that wants to erase humanity? There's never been a species so determined to bring about their own extinction.
+
+Deliberately inflicting conditions of life calculated to bring about its physical destruction: Systematically depriving the group of resources essential for survival, such as food, water, medical care, or shelter.

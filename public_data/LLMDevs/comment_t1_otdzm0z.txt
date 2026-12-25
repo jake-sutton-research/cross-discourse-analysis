@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_otdzm0z
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: latkde
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.248445+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/otdzm0z/
+WORD_COUNT: 120
+
+----- COMMENT TEXT -----
+
+That does look like an example of a jailbreak attempt, not like a legitimate warning. There is absolutely no reason for Anthropic to inject such fragments into the context.
+
+LLM models are known to hallucinate stuff, and to sometimes regurgitate parts of their training data. It is likely that Anthropic models are trained on jailbreak attempts to make them more resistant against them. Unusual model behaviour becomes more likely when the context contains repetitive text or when the conversation gets very long. Because LLMs are inherently text completion models, it's also possible for an LLM to complete not just their response but also a plausible next user input – and jailbreak attempts have non-zero likelihood, given the model's training data.

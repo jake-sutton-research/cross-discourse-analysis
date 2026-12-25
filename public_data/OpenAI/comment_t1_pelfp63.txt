@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_pelfp63
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Ciiceeroo
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.586625+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pelfp63/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+For such a breach, typically companies reward around 50-250k in reward.
+
+Reward does not have to compete with vad faith actors, but has to be enough that they won’t risk giving it ti bad faith actors.
+
+A bad faith actor might give closer to a million for this

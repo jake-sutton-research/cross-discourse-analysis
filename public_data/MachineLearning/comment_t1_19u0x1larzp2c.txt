@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u0x1larzp2c
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: kkngs
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:33.747417+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yj9jnm/comment/19u0x1larzp2c/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+Yeah, I ported my own 2018 legacy CNN product to PyTorch a couple of years ago.  It's...nice.  A lot of the research type ideas I had wanted to to try in the past but couldn't because the framework was fighting me are just straightforward with PyTorch. Shame I'm working on other stuff now.

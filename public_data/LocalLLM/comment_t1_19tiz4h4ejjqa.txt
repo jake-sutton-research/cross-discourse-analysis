@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19tiz4h4ejjqa
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: keepthepace
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:34.768278+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yagojy/comment/19tiz4h4ejjqa/
+WORD_COUNT: 111
+
+----- COMMENT TEXT -----
+
+Temple OS is a complete operating system that was coded by a schizophrenic genius who said he got the specification from God himself. And God has very specific ideas about the appropriate protocol you should use to move serial data. Or about the maximum size that an executable file should have. Wikipedia describes it "as a Biblical-themed lightweight operating system (OS) designed to be the Third Temple from the Hebrew Bible."
+
+Some people jokingly or seriously, (but mostly jokingly), keep the legacy alive and the family is on the fence about it.
+
+If you've never dug into what's called esoteric programming languages or esoteric systems, you're on for quite a ride.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7unp1p
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Hinaloth
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.020025+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7unp1p/
+WORD_COUNT: 58
+
+----- COMMENT TEXT -----
+
+Yeah that doesn't make sense to anyone living in the real world, not an investor. OpenAU's choice makes them seem like sellouts at best, while Anthropic looks principaled at worst.
+
+I'm sure in the investor species, this is a big positive nice for OpenAI since they get gov business, but that's not how actual humans feel for sure.

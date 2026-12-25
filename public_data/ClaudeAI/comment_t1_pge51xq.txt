@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pge51xq
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: Annual-Advisor-7916
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:42:05.352740+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1x4662c/comment/pge51xq/
+WORD_COUNT: 92
+
+----- COMMENT TEXT -----
+
+My proudest moment of coding is, looking at 3 month old code from a small-ish project that was halted and was now to be finished while trying to figure out what I did there and how many days it will take to finish it, only to realize method for method that everything was already implemented. I have no recollection of doing it but given I was the only one with access to code (and the only developer), I must have done it. Was way before AI too...
+
+I still ride that high

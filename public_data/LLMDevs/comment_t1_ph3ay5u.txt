@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_ph3ay5u
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: com-plec-city
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:03.252714+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1x76vtw/comment/ph3ay5u/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+I know something similar exists for over a decade, but I hate to see someone actively working on this.
+
+Having my live scrutinized like this... can't even browsing mindlessly for something in a store without looking like I'm planning a crime.

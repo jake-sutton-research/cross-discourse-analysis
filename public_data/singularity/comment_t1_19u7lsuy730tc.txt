@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u7lsuy730tc
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Property_6810
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.138352+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u7lsuy730tc/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+That's the real value I've found in ChatGPT. There are a million things we have all the tools to do, we might not even know we have the tools though. ChatGPT is great for finding the right tool for your problem and pretty good at using those tools.

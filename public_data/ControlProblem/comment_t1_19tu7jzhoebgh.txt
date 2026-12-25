@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tu7jzhoebgh
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: ApprehensivePay1735
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.945391+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tu7jzhoebgh/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+Why wouldn't i let the humanoid robot built by the mercurial and unhinged guy who's AI called itself mecha hitler into my home? Now if you'll excuse me i heard he opened a new torment nexus in my neighborhood and i can wait to be its first customer.

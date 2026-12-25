@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o4d1l7l
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: WritingWithAI
+AUTHOR: TemmieYoo
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T19:00:41.585226+00:00
+URL: https://www.reddit.com/r/WritingWithAI/comments/1qpiulx/comment/o4d1l7l/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+I honestly use Grok.
+
+I use ChatGPT for the story and if I want something spicy. I just copy paste the entire chapter to Grok and tell it to generate the spicy scene LMAO it works really good

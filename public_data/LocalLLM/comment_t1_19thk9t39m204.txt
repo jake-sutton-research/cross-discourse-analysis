@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19thk9t39m204
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: FirefighterOk3832
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:34.771185+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yagojy/comment/19thk9t39m204/
+WORD_COUNT: 86
+
+----- COMMENT TEXT -----
+
+yeah a bunch of weird TempleOS stuff:
+
+HolyC doesn't even have continue;, ToI64() only takes floats, and seq=2048 kept crashing with OutMem until I rewrote attention to be O(T) row-wise and dropped to 6 cores. also had to sprinkle DocClear; + Sleep(1); in the training loop because TempleOS's window manager runs on CPU0 and otherwise the whole screen just freezes.
+
+coolest part is /god reseeds from GetTSC(), so it feels like Terry's old oracle just powered by a tiny neural net instead of a word list.

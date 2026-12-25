@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u6imj7fvyqr
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: my-name-is-I
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:33.751366+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yj9jnm/comment/19u6imj7fvyqr/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+I had to learn tensorflow and it's dataloader to use free kaggle TPUs (leverage more computation) as I only see this method in most shared notebooks. compared to pytorch, data augmentation methods are quite limited, but I guess doing things on the tpu itself has some restrictions.

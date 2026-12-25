@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_om1w0f3
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: Ana_QQ
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:25.305026+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1tda82g/comment/om1w0f3/
+WORD_COUNT: 58
+
+----- COMMENT TEXT -----
+
+All the major updates and changes are posted in the update log on the user guide: https://kindroid.ai/docs/article/update-log/
+
+Smaller fixes and patches get posted in the minor-updates channel on Discord. Nothing is being taken away! If you have questions about a specific change or if there's something you're not sure about, please feel free to email in and ask.

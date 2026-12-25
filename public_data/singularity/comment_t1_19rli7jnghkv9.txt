@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rli7jnghkv9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: cmmedit
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.236131+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rli7jnghkv9/
+WORD_COUNT: 73
+
+----- COMMENT TEXT -----
+
+My favorite mic for doing temp VO in things is an old pair of Sony studio headphones that are over 30 years old. Plugs right into my mixer input and it works. VO is a little warmer when I use those instead of an actual pro-sumer mic. Little post work and studio quality sound. I'm sure 3 letter agencies have even better things on their end to sweeten any audio they scoop up.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oecm3l3
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Batxolotl
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:32.330300+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1sbhal2/comment/oecm3l3/
+WORD_COUNT: 108
+
+----- COMMENT TEXT -----
+
+As a complete newbie, I am wondering about that, actually. How secure and private are local models in reality? How sure can we be they're not extracting and sending data from us to their parent companies? With Google being one of the providers and it's modus operandi relying heavily on user data management and analysis I don't see why they'd suddenly drop their strategy and decide to publish a tool with no hidden motif. Are the companies creating those open source local models really not getting anything out of it? What is the chance they left some back door for Data collection and other privacy and security issues?

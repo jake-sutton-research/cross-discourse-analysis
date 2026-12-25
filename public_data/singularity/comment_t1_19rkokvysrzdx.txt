@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rkokvysrzdx
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: DesertedDenizen
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.255511+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkokvysrzdx/
+WORD_COUNT: 74
+
+----- COMMENT TEXT -----
+
+At this point all companies and individuals or collectives like privacy advocacy groups should start running the largest open source models that they can and reverse engineering all of their devices for these security concerns because if the public doesn't address the vulnerabilities, an unknown malicious actor will use them to attack the general public, or private corporation, as these devices are ubiquitous and the vulnerabilities exist whether or not someone makes them public.

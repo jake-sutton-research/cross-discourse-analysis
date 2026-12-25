@@ -1,0 +1,18 @@
+DOCUMENT_ID: t1_otemrzj
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: GenLabsAI
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.256644+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/otemrzj/
+WORD_COUNT: 126
+
+----- COMMENT TEXT -----
+
+Also claude might be portraying the user role in a SFT turn.
+When Anthropic finishes training a model, they make sure that safety training like this is the last thing they do before they deploy so it goes on top of all the previous data.
+Sometimes the LLM can get confused whether it's the LLM or the user, and it might start acting like the user.
+Since the last thing that it was trained on was malicious prompts, and since that training run usually has a high "reward", it could blurt this out...
+
+But to be honest I've not seen this happen for more than a year actually, the LLMs have gotten so much better at not doing things like this so this is really surprising

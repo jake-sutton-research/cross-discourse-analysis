@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_pf765ey
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: vladStojDatura
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.738866+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf765ey/
+WORD_COUNT: 136
+
+----- COMMENT TEXT -----
+
+You still need the original data files (eg 3D models, textures, audio) to play these games.
+
+These AI models only reverse engineer the source code and cannot (yet) create high quality material, game-ready assets.
+
+This brings the whole argument down comparably, in legal terms, to using an emulator with a ROM file (ie you still need the actual binary data to run the enulated game on your computer).
+
+I suspect, legally speaking, such decompiled games will get similar legal treatment as ROMs (ie at best, publishers will turn a blind eye or say if you own the original game then you can play the web-browser port).
+
+The currently illegal part in all of this, and what Kotaku does not mention, is uploading and sharing the original GAME ASSETS with these ports. Thats a big no no.

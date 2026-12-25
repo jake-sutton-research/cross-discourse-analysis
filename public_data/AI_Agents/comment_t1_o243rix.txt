@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o243rix
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: LastDayz123
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.878846+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o243rix/
+WORD_COUNT: 84
+
+----- COMMENT TEXT -----
+
+You clearly did not understand the madness of their requirement... Its not that they were asking me to make a tool call for anomaly detection they were asking me to calculate a time series RRD graph data (past data) and compare it with new data via LLM and then LLM should tell us if he sees anomaly in the new data... As i already mentioned they wanted me to drop years of RAW network telemetry data to prompt and ask LLM to detect anomalies...

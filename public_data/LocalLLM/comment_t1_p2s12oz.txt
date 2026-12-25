@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p2s12oz
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: PicassoOnPause
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:41.418882+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1vk5pjt/comment/p2s12oz/
+WORD_COUNT: 61
+
+----- COMMENT TEXT -----
+
+yeah this is definitely a limitation, and thanks for this, I alone have been handling eval so, it definitely could do something like this. I have some checks, but yeah they donot cover everything I am trying to incorporate more checks in the future, maybe a lightweight classifier, or using model itself to rate itself. i will definitely work on this.

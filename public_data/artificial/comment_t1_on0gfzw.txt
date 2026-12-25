@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_on0gfzw
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Hot_Mix_6940
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.259762+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/on0gfzw/
+WORD_COUNT: 106
+
+----- COMMENT TEXT -----
+
+I want to agree but he's making a blanket argument that AI tools are doing the creativity on their own. The reality is that humans are using creativity tools as augments. There will be new creations... BUT will it be better than just pure human creation? Not so sure. I think it's certainly making the process faster for artists / designers that use it well and know where it's strong and weak. The tricky part will be knowing how to not over rely on the tool for creative output and executives making dumb assumptions about what AI can do - which leads to layoffs. Bad call.

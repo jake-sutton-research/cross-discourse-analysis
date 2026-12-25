@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7tshux
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: willieb3
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.204302+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tshux/
+WORD_COUNT: 62
+
+----- COMMENT TEXT -----
+
+This is so shitty. This is gonna be fucking annoying to migrate everything from openAI to Claude. I just don't understand how we're okay with letting AI have autonomy over the decision to end a life, it's not at that level yet. Not to mention they are just openly admitting to using this tool for mass government surveillance on their own citizens????

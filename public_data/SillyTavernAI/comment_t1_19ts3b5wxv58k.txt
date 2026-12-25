@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19ts3b5wxv58k
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: JustSomeGuy3465
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:14.506703+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1yf2s42/comment/19ts3b5wxv58k/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+Distillation from anthropic models is still THE most destructive thing that happened to RP and creative writing so far. A lot of chinese models suffer from it, but none of them to the parody levels of GLM.
+
+The cancer started spreading with 5.x. Now it's just unusable.

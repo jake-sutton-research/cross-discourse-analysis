@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o6nxo3y
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: YippieWippie
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.195774+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6nxo3y/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+If I had a dollar for every time I heard ChatGPT say “no fluff” or “you’re not broken” I would have enough money for a fancy steak dinner. Seriously, even with custom instructions and constant reminders in chats they STILL say that shit.

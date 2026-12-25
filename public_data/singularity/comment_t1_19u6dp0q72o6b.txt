@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19u6dp0q72o6b
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: FriendlyGuitard
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.119539+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6dp0q72o6b/
+WORD_COUNT: 80
+
+----- COMMENT TEXT -----
+
+That's the stuff that always annoyed me at my company.
+
+First, they only shred the important stuff, so really if you can unshred it, you have a neat bag of all the cool stuff is stored.
+
+Second, they use a third party company, and it's not handled like secure shit like cash - so I don't think you need more than a couple of pint at the pub for the driver to save you the bag from the management floor.

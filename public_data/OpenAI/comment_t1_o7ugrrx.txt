@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7ugrrx
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: DrDespondency
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.071312+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7ugrrx/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+As is the trajectory of this technology. I feel like what we had was akin to the early internet, the sweet joys of eye opening tech. And then, alas the value is understood and it all gets rather serious.

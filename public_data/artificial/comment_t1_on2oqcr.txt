@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_on2oqcr
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: travelingWords
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.260796+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/on2oqcr/
+WORD_COUNT: 80
+
+----- COMMENT TEXT -----
+
+Google: what are good games made by take two in the last 5 years?
+
+Here are two highly acclaimed games published by Take-Two Interactive that were released in the last 5 years:
+
+NBA 2K24 (2023): Developed by Visual Concepts and published by 2K, this installment features crossplay capabilities and 'ProPLAY' technology, providing authentic gameplay animations.
+
+Tiny Tina's Wonderlands (2022): Developed by Gearbox Software and published by 2K, this chaotic Borderlands spin-off combines first-person looter-shooter action with tabletop RPG elements.
+
+LoooooooooooL

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o6i2pgj
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Stormlightlinux
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.159382+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6i2pgj/
+WORD_COUNT: 81
+
+----- COMMENT TEXT -----
+
+Being an expert in the technology does not equal having a good framework for addressing the philosophical question of whether what that technology is doing counts as intelligence. Completely different disciplines.
+
+Edit: it's like asking an astrophysicist if going through a wormhole that transfers you would transfer your soul from a Christian perspective. The astrophysicist is the expert on black holes, but if you care about the Christian concept of a soul, the right person to ask is probably a theologian.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_phumy1l
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: Vivians_Basement
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:02.280290+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1xae2gc/comment/phumy1l/
+WORD_COUNT: 46
+
+----- COMMENT TEXT -----
+
+ChatGPT did the same thing when I casually mentioned I could barely breathe with chest pain and other shit. I thought it was being dramatic saying to go to the ER immediately and I almost died 2 days later cause I was being hard headed. 😭

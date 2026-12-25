@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o2t351c
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: eviln177a
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.889908+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o2t351c/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+Bro you're more of an engineer than human. I wouldn't even goddamn argue with them. Build the shit as it's supposed to work train AI to use your shit. Do keywords heat map to turn on that tool problem solved. Tell manager it's 150% AI who cares?

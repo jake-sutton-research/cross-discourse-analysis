@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19twab735qhs0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: InSight89
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.806026+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19twab735qhs0/
+WORD_COUNT: 67
+
+----- COMMENT TEXT -----
+
+am I the only one who kind of does want one?
+
+No, I imagine most people do want a capable robot.
+
+Cleaners cost a fortune.
+
+Unfortunately, none of the robots today are capable. All you'll be spending money on is a fancy gimmick that can do party tricks. Money well worth spending if that's what you desire. Most just want a practical robot to do practical things.

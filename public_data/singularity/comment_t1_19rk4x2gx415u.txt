@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19rk4x2gx415u
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Jabba_the_Putt
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.243535+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rk4x2gx415u/
+WORD_COUNT: 66
+
+----- COMMENT TEXT -----
+
+I wonder if its all in the fine print when you first set the tv up...and in confusing jargon of course.
+
+"by using this device you allow Samsung and its partners to serve you targeted ads using data collection via our embedded hacking cyber agent that you also allow us to unleash on your home network"
+
+what was the south park episode??? YOU SAID WE COULD!

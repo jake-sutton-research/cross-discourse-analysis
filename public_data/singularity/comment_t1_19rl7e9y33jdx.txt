@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rl7e9y33jdx
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: FaceDeer
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.201980+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rl7e9y33jdx/
+WORD_COUNT: 50
+
+----- COMMENT TEXT -----
+
+If there's a law against it then there's a law against it. The ToS doesn't override that, and you can't simply assume "they're a big company so they must know the law and are following it." Plenty of big companies have wound up being successfully sued for breaking the law.

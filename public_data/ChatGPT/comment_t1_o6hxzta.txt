@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o6hxzta
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: stilltwerkin
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.158124+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6hxzta/
+WORD_COUNT: 92
+
+----- COMMENT TEXT -----
+
+yea, related, i think that's partially why my comment was such a quip and borderline arrogant. it seems everyone just spews anything, as if it's facts. i've literally dedicated my entire professional career to NLP, so i was just leaving a quick comment to express 'nah, believe me, it's intelligent [although of course flawed in many ways]'
+
+it's all good. this account was intended as a throwaway whenever i made it a few years ago. i'm slowly posting less and less these days, unless something strikes a nerve or seems interesting ¯_(ツ)_/¯

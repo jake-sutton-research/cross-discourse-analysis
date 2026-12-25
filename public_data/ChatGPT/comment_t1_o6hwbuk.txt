@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o6hwbuk
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: stilltwerkin
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.168394+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6hwbuk/
+WORD_COUNT: 190
+
+----- COMMENT TEXT -----
+
+exactly! also, someone left an earnest question, which now seems to be deleted. they asked why do models hallucinate if they're so-called intelligent. here's the response i tried to leave before being informed the comment was deleted:
+
+"great question! i think the term 'hallucinate' is a bit of a misnomer. since nearly all frontier LLMs operate in an auto-regressive, next-token prediction manner, there's nothing really anchoring their outputs to reality. so, in some ways, 100% of what a language model emits is a 'hallucination' -- or, rather, a sheer guess.
+
+one could also ask, "if LLMs are intelligent, why do they often make mistakes [in many different ways]?". my answer to that would be that it's not necessary to be an omniscient oracle in order to constitute being intelligent. i'm ignorant as shit about tons of stuff. i know a few domains very well, but i am flawed with incorrect knowledge and bad intuition about so many fields (history, politics, religions, tons of sciences). yet, i'm a fairly accomplished scholar, and many people would consider me 'intelligent' despite my 'hallucinations' about the vast majority of everything outside of my field."

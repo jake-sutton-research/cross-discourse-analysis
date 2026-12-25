@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_o27p0ey
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: OmnySync
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.835546+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o27p0ey/
+WORD_COUNT: 99
+
+----- COMMENT TEXT -----
+
+One useful angle is separating output correctness from reasoning behavior.
+
+Instead of asking “is the answer right?”, you log how the model reasoned in a structured, inspectable way (what evidence it considered, what constraints applied, what inference steps were taken).
+
+Over time, you can detect anomalies as deviations in reasoning patterns — e.g., missing steps, overconfident inference with weak evidence, or unusual compression — even if the final answer looks plausible.
+
+That kind of record becomes a feature source for downstream checks (human review, Bayesian confidence scoring, or cross-model comparison) without needing access to model internals or private chain-of-thought.

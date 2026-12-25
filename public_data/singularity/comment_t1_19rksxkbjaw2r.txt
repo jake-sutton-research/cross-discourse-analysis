@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19rksxkbjaw2r
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: confusing_roundabout
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.282519+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rksxkbjaw2r/
+WORD_COUNT: 57
+
+----- COMMENT TEXT -----
+
+They're all fucking ghouls.
+
+I have an LG TV. After the scandal about recording, I read the terms and conditions and they explicitly state that they will record your children's voices to train their AI models, and it's the buyer's responsibility to inform everyone in the vicinity of the TV that they are being recorded.
+
+Fucking ghouls.

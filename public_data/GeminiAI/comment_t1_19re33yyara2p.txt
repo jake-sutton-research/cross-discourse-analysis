@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19re33yyara2p
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: LnTc_Jenubis
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:02.270344+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1xae2gc/comment/19re33yyara2p/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+Did it consider the use of the plane's onboard wifi as an explanation for why you could chat with it, but had no telecommunications to call air control? Also, did it at least try to walk you through communicating through the airplane's communication system?

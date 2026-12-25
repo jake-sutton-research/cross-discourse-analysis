@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7tltfv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: BlankedCanvas
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.148010+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tltfv/
+WORD_COUNT: 56
+
+----- COMMENT TEXT -----
+
+Yes, but that wasnt the real issue. DoW wanted the model safeguards off regardless of the agreement. Seems like SAMA has agreed to turn off the safeguards on a trust me bro basis.
+
+That’s like saying I promise to not steal your money but can you stack them on the table pls and then bugger off

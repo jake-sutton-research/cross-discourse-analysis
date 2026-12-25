@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o6jphy1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: OtherButterscotch562
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.171793+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6jphy1/
+WORD_COUNT: 73
+
+----- COMMENT TEXT -----
+
+No, it's company policy to do "Yes, Man." It's so annoying that I literally don't even want to ask GPT anymore, and to make matters worse, YouTubers are using it to write scripts for their In the videos, it's always the same speaking style: "here's the painful truth," "brutal," "it's not X, it's Y."
+
+OpenAI, creating SEO robots, if only they were Terminators of the future, at least they would have more creativity.

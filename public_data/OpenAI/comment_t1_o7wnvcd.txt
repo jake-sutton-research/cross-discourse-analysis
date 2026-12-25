@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7wnvcd
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: bot_exe
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.194179+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7wnvcd/
+WORD_COUNT: 85
+
+----- COMMENT TEXT -----
+
+I have used chatGPT, Gemini and Claude for years now. Claude has been superior for a while now, at least when it comes to raw intelligence, avoiding hallucinations, pushing back on nonsense and being concise. It also has a higher context window compared to chatGPT (it can remember longer conversations and you can upload longer documents), however that means you have to manage the rate limits more carefully on Claude, specially when using Opus, you can burn tokens very fast and hit the rate limit.

@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19twh7cy6uzk4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Pretty-Balance-Sheet
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.881133+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19twh7cy6uzk4/
+WORD_COUNT: 116
+
+----- COMMENT TEXT -----
+
+No. We've not given up privacy on that level yet and I'm happy to have my head in the sand. Fuck bringing a real time mobile monitoring robot into my house for the sake of adding a tiny amount of convenience.
+
+We're a decade from having personal robots that can fix cars and plumbing and are as capable as people want. And when those things do finally come along I'll STILL pass.
+
+Wealthy nations have solved most of the convenience problems already. I don't churn butter or wash clothes by hand or scrub stone floors. The tradeoff of saving another 5% of meanial work is not worth it to me at all and won't ever be.

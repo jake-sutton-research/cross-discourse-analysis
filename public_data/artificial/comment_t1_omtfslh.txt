@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_omtfslh
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: dlrace
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.251598+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omtfslh/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+creativity does not occur ex nihilo, it comes from what we know via experience. it's built on being able to look at what we know (backwards looking) in interesting ways. AI will have no trouble with novelty in this way. It's just whether or not its productions will be subjectively appealing to us.

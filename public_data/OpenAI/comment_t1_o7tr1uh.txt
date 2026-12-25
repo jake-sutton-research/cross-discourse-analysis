@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7tr1uh
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: One-Arrival-8298
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.227500+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tr1uh/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+Reassuring from a man who almost never says a truthful thing. OpenAI desperately needs money, and to set the company up for govt bailouts when they go bankrupt. The high moral principles from Altman just more bullshit.

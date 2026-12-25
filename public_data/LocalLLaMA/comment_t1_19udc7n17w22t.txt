@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19udc7n17w22t
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: Something-Ventured
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.990513+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19udc7n17w22t/
+WORD_COUNT: 58
+
+----- COMMENT TEXT -----
+
+Worse than that.  BlackBerry had profit and got wiped out by a sea change.
+
+These guys are spending capital today like either hyperinflation is coming or global GDP will quintuple — there are not enough sources of revenue to justify the spend. Period.
+
+It’s bubble economics and the insanity is such every fund must have an AI play.

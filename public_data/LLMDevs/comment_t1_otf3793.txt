@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_otf3793
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: hellokittyxcat
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.274401+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/otf3793/
+WORD_COUNT: 55
+
+----- COMMENT TEXT -----
+
+Okay. Insider reports are coming in, we have till the end of the fucking month to make llm, they are being pressured by the goverment to stop releasing API keys in order to prevent LLM use, they are dling ID verification. not only that but they ate getting rid of tags now fuck. its over.

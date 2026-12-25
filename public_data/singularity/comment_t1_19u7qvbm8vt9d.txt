@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u7qvbm8vt9d
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: ToughHardware
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.110124+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u7qvbm8vt9d/
+WORD_COUNT: 56
+
+----- COMMENT TEXT -----
+
+i think you hit the nail on head on the resolution side. to do this high quality matchines, we are going to need higher resolution inputs. either need to get better source, or need to do some AI upscaling prior to passing it over to the matching algo.
+
+you rock, thanks for the work so far!

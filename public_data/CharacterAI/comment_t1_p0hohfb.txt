@@ -1,0 +1,14 @@
+DOCUMENT_ID: t1_p0hohfb
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: CharacterAI
+AUTHOR: Top-Grapefruit-8498
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:55:20.872594+00:00
+URL: https://www.reddit.com/r/CharacterAI/comments/1v9xtnl/comment/p0hohfb/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+the characters in the prompts : cold, rude, quirky, dangerous, scary, ectera
+the character after two texts : kisses you, wants you, changed only for you, eyes softened, smile softened, you are mine, princess, baby girl, i want you, burn the empire down, without permission

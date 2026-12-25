@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_ol3ddfb
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: CharacterAI
+AUTHOR: CominThroughNow
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:55:09.453069+00:00
+URL: https://www.reddit.com/r/CharacterAI/comments/1t94h6b/comment/ol3ddfb/
+WORD_COUNT: 93
+
+----- COMMENT TEXT -----
+
+I used to be horribly addicted, like almost 15 hours on some days. Fortunately, I ditched the site and haven't really looked back since they mandated ID verification and put me on read only. I do feel better for it, since I have major issues with generative AI as a concept, despite my addiction (I am a hypocrite, I know, I'm trying to be better).
+
+But I still get this subreddit in my feed, I like looking at the posts of really weird/stupid replies, or when the AI glitches out. They are amusing.

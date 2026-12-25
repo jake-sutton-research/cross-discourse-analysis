@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7wev7v
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: bobbymcpresscot
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.026659+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7wev7v/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+Because nobody is being held to any sort of truth standard and anything said on Twitter is something not said under oath. People don’t like the optics, and shareholders are getting spooked, so they are just telling Altman to lie or be destroyed.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19txg5gn9g38j
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: Peppy_Tomato
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.249172+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txg5gn9g38j/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+Just like the crypto folks store to decrypt later, you should archive the models you can run with the computers of 2030. So, archive the 120B, or 600+B models, because in 5 to 10 years, 256GB of memory will be table stakes.

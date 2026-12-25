@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19u0w90o20o82
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: soraki_soladead
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:33.738447+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yj9jnm/comment/19u0w90o20o82/
+WORD_COUNT: 159
+
+----- COMMENT TEXT -----
+
+seems like tf struggled with product-level mismanagement more than anything. it tried to be everything to everyone, especially when pytorch entered the scene, creating whiplash for users with each new recommended way of doing things ("estimators" if anyone remembers those, keras, tf1/2, tf.contrib, etc).
+
+this might be an unpopular opinion but i actually quite liked tensorflow 1 with its explicit graphs, especially when it came to performance optimization. my biggest complaint about pytorch has always been the “magic”, from a software design perspective, behind things like .backward(). it makes for easy reading but hides a ton of implicit state. jax’s functional design made state and data flow much more explicit and consequently easier to reason about.
+
+part of why i think both pytorch and jax have been successful is their opinionated designs. neither was particularly apologetic for what it was. in the case of jax, libraries were able to pick up the mantle of higher-level abstractions and differentiate themselves.

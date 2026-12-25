@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rly0orhnjkz
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: noizDawg
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.247069+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rly0orhnjkz/
+WORD_COUNT: 61
+
+----- COMMENT TEXT -----
+
+It’s interesting, GPT was just telling me that it’s not true (screenshots); it said it only detects what you’re watching from the audio and matching that to known shows, etc. Which honestly makes a lot of sense, because it’s a lot easier and cheaper to match an audio signal than using AI to sort and look through screenshots taken every second…

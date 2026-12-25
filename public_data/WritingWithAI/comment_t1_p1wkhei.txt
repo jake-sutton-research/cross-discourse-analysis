@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p1wkhei
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: WritingWithAI
+AUTHOR: [deleted]
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T19:00:49.348785+00:00
+URL: https://www.reddit.com/r/WritingWithAI/comments/1vg3xfs/comment/p1wkhei/
+WORD_COUNT: 80
+
+----- COMMENT TEXT -----
+
+Lmao. One of my students used AI and when I started reading the paper, I had an inkling it’s AP crap. However, I don’t like to blame. Instead, I ask them to talk to me about their ideas and there’s generally a catch there. But this student kept denying “outside help” and I almost felt bad but as I went to the end of the page, under citations, it had a prompt and the citation had ChatGPT in it. 🤦‍♀️

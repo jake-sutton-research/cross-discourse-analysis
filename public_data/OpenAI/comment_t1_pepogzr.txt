@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_pepogzr
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Spenraw
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.579413+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pepogzr/
+WORD_COUNT: 68
+
+----- COMMENT TEXT -----
+
+That's the only thing that will protect humanity is it still being in the working class hands
+
+And it's why they are suddenly screaming slow down and it's dangerous
+
+The internet is just as dangerous in a smart person's hands for any goal
+
+It's propaganda that people are going to hack governments with their own models to try and take away tools for people having their own models

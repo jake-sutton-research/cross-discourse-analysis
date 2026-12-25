@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19u7orh4wm2g5
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Rengar_Is_Good_kitty
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.095746+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u7orh4wm2g5/
+WORD_COUNT: 121
+
+----- COMMENT TEXT -----
+
+I got what you meant. My point is the "good" stuff you want is already happening. AlphaFold won a Nobel Prize for predicting protein structures. AI models have hit gold medal level at the maths olympiad. Labs are using it for drug discovery right now. Nobody is choosing between that and summarizing emails. It's the same tech doing both.
+
+And "useless" is just your opinion. Summarizing documents saves people hours at work. Someone running a food truck might actually want help with a menu. You not needing something doesn't make it useless. That's what I meant by good being subjective.
+
+I wonder, can your reading comprehension understand all this? Probably not, but its funny seeing the rubbish people like yourself say.

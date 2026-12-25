@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o4weru7
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: transfire
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:19.545806+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qydazj/comment/o4weru7/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+Are they actually talking to each other? Or are they just reporting to the agent that spawned them?
+
+Having them talk to each seems a little strange …’each of them would have to keep track of what the others are up to.

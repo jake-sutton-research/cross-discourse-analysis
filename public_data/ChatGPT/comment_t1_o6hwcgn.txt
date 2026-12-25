@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o6hwcgn
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: shadovvvvalker
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.188081+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6hwcgn/
+WORD_COUNT: 68
+
+----- COMMENT TEXT -----
+
+Tinfoil hat time.
+
+OAI is happy to offload the chatbot function to third party wrappers who can pay the API fees and take the brunt of everything.
+
+Doing so doesn't hurt their use case and argues for the viability of their product. Meanwhile they can paste so many safety layers onto their bot that they face no risk and anything that happens they can blame the wrapper builder.

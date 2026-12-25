@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_otvzcsw
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: SpacePusseh
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.268336+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/otvzcsw/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+Oh, I understand and I agree that the request itself is reasonable. When I made this post, I didn't expect it to suddenly blow up, I just saw something weird and hoped someone would have some answers haha

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19sf108fow539
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: emveevme
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:32:26.348533+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xscxhx/comment/19sf108fow539/
+WORD_COUNT: 51
+
+----- COMMENT TEXT -----
+
+The lowest is Wyoming and one other state IIRC, which has a minimum wage of like $5.25 - but the federal minimum wage is $7.25, which sorta takes priority over the state law.
+
+Although, $7.25 in 2026 is apparently $4.46 in 2007 when that minimum wage was set, so... fun fact?

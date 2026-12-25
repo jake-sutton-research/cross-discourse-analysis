@@ -1,0 +1,23 @@
+DOCUMENT_ID: t1_p2vyhb8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: phil_lndn
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:41.423864+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1vk5pjt/comment/p2vyhb8/
+WORD_COUNT: 98
+
+----- COMMENT TEXT -----
+
+what a great idea! i got Codex to code me a version of this that uses my local llm endpoint, works really well. on my version, you press enter to run the command or esc to exit.
+
+Codex wrote it in GO with the endpoint info hard coded and the binary statically linked, that way - i can just copy the binary on to a new machine and have it work. i called the binary 'c' to minimise typing, lol.
+
+e.g.
+
+philip@34nra:~$ c restart the mail server
+
+systemctl restart postfix
+
+Press Enter to run, or Esc to abort:

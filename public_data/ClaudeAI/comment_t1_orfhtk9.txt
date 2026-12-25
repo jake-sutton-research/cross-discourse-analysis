@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_orfhtk9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: AnonymousHipopotamu5
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:59.280865+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1tz1tzv/comment/orfhtk9/
+WORD_COUNT: 91
+
+----- COMMENT TEXT -----
+
+Is this like in the middle of a prompt for a project or strictly for personal social wellness? Because I think both are actually nice, I can just see if going off topic too fast.
+
+An aside I haven't been able to fix~ I use a bit of every LLM model, one thing that really grinds my gears is going over solutions for a problem and eventually the chat just breaks down giving the wrong info/ code fixes and I wonder if this would be a good reset sort of thing.

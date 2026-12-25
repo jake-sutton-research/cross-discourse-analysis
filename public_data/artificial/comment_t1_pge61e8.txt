@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pge61e8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Chesterlespaul
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.714523+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pge61e8/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+Why even have releases - all games will be AI generated. If someone makes a cool game then you just give it to your AI and get to play too. Or you can create and mod your own very easily.

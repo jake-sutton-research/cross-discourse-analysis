@@ -1,0 +1,23 @@
+DOCUMENT_ID: t1_on0c1xd
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: TheWrongOwl
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.250964+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/on0c1xd/
+WORD_COUNT: 175
+
+----- COMMENT TEXT -----
+
+Prompt an AI with lyrics you've written yourself, backed up by a recording of yourself playing and singing...
+
+... and apart from everything else, you may have given up your rights on the material and they could use it in their viral next ad without you seeing a single penny/cent or even be named at all.
+
+I presume it could even be possible that YOU'd have to pay writer's fees to THEM for playing your own song.
+
+.
+
+If you can play an instrument (I presume guitar or piano), you have the ability to create a bass and a drum track and/or even more, by firing up Audacity or any other sound recording program (best version of course: a professional DAW) and add additional tracks this way.
+
+It's never been easier to be able to record Music than today - and there's always the possibility to connect with other musicians who can add to your recording, which would make it much more than being a recording of yourself accompanied by sterile formulaic emitionless AI slop.

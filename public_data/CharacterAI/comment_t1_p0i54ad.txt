@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p0i54ad
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: CharacterAI
+AUTHOR: Wide_Ad8275
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:55:20.878844+00:00
+URL: https://www.reddit.com/r/CharacterAI/comments/1v9xtnl/comment/p0i54ad/
+WORD_COUNT: 70
+
+----- COMMENT TEXT -----
+
+All of my characters have VERY descriptive personalities, like genuinely no basic “nice, friendly, talkative” etc. I go very into detail but not TOO much. I also put headcanons on how they behave!! I’ve found if you put too much or too little in the description— the AI algorithm seems to like override the description and will make it see like all the responses are the same or stereotypical :)

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oq7xig7
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: M03b1u5
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:59.300923+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1tz1tzv/comment/oq7xig7/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+"I'll be honest, my attendance in the past has only been as a result of politeness. To ensure my attendance in the future, you'll need to utilize a hook. That'd absolutely be belt and suspenders."

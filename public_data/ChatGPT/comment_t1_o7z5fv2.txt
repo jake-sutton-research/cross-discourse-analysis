@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7z5fv2
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: laugh-at-anything
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.056334+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7z5fv2/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+If I delete ChatGPT and unsubscribe, who should I switch to? I use my AI mainly for developing ideas, exploring potential strategies for helping my clients in social work, and helping develop and get feedback on my writing.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7uz7wt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: deadcream
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.170385+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7uz7wt/
+WORD_COUNT: 89
+
+----- COMMENT TEXT -----
+
+You don't even need to code "heavily" or vibe-code. Just using it as an assistant to review your code or perform some small refactoring is enough. On a $20 subscription you max out the 5 hour limit with two prompts to Opus and four prompts to Sonnet that need to explore your codebase for a bit. And Sonnet is not even as good as GPT. Claude's $20 subscription is a joke compared to OpenAI's offer which has generous limits and GPT 5.3 which is almost as good as Opus.

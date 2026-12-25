@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19rl8h5seckbl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Active_Lemon_8260
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.285702+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rl8h5seckbl/
+WORD_COUNT: 78
+
+----- COMMENT TEXT -----
+
+People are so stupid
+
+The technology has to always be on, how else would it know to respond to your voice when you say “hey Alexa”
+
+It’s on but only listening for a keyword, if it’s not it just deletes the data.
+
+You can huff and puff and say “I don’t believe you!!” But that’s how it works. Amazon isn’t storing hundreds of millions records of conversational text just to spy on you, go outside and touch grass.

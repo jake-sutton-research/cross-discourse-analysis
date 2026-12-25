@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o6luo5w
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: wetsod
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.195412+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6luo5w/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+Oh my gosh, I thought I was the only one that got this! Last week it was telling me to breath every time I asked it a question about a situation and it was absolutely infuriating. Made me try Claude for the first time.

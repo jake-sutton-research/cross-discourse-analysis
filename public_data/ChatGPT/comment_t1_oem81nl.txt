@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oem81nl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: PhaseExtra1132
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.877569+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oem81nl/
+WORD_COUNT: 70
+
+----- COMMENT TEXT -----
+
+The fact that it has to make a whole paragraph is very interesting. Seems like in built even in the Chinese models there’s some “anti criticism of Israel” bias. Probably due to all the English writing conflating that with potential fears of anti semetic issues from people who can’t separate politics from people. Wonder if there’s other bias that we can probably find by running this through other contentious topics.

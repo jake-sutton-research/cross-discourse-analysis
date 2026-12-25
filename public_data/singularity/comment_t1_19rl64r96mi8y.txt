@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rl64r96mi8y
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Numeno230n
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.201640+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rl64r96mi8y/
+WORD_COUNT: 60
+
+----- COMMENT TEXT -----
+
+But your agreement to the terms means an awful lot, legally speaking. Not the heart extraction bit, but the allowing the company record telemetry from your tv. That's not an unreasonable thing for a smart device, and their lawyers are probably backed by plenty of case law. Keep in mind these things passed muster at the patent office as well.

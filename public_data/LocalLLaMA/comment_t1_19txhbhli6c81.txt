@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19txhbhli6c81
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: badsectoracula
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.240856+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txhbhli6c81/
+WORD_COUNT: 108
+
+----- COMMENT TEXT -----
+
+Also, if that's frying you go check out "LTO-10"
+
+Tapes are much more fickle than CDs as they're affected a lot by environment conditions (e.g. the recommended temperature for long term storage is usually between 10 to 15 Celsius -or 10 to 25, depending on the tape- when placed inside a protective cabinet and need stable low humidity). Companies that store tapes usually have them in controlled environments.
+
+I did consider tapes for my own backups once upon a time but quickly realized that it wont work where i live (summers can get easily over 35 degrees and winters... well it is around 7 degrees right now :-P).

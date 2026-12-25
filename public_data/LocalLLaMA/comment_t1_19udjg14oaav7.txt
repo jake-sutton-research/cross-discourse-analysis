@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19udjg14oaav7
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: TopChard1274
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.963788+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19udjg14oaav7/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+I don't think it's anything else but a publicity stunt. And I always chuckle when I remember Dario saying something among these lines: "the responsible development of advanced AI for the benefits of humanity", sure, sure

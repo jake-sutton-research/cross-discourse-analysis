@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rlpshi1jpb9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: SmokyTyrz
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.276680+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rlpshi1jpb9/
+WORD_COUNT: 157
+
+----- COMMENT TEXT -----
+
+Folks, try looking stuff up before believing everything you read.
+
+No, this story is not true. It is a viral piece of internet fiction (a satirical or sensationalized sci-fi scenario) that spread across communities like Reddit's r/singularity. ​Here is why it doesn't hold up: ​The "OpenAI Ban" Paradox: The premise claims a user was reverse-engineering local TV firmware, yet got banned by OpenAI for it. OpenAI's account suspensions are tied to its cloud API or ChatGPT usage, not offline firmware analysis of household electronics, making the narrative logically disjointed. ​Sensationalized Tech Tropes: The story combines several classic tech-dystopia tropes—stealthy background listening (dogs/babies), hardware hijacking (borrowing soundbar mics), and corporate overreach—designed to trigger viral outrage rather than report an actual verified security breach. ​While modern smart TVs do collect usage telemetry and display targeted ads, the specific narrative of a hacker uncovering an active on-device AI surveillance network and subsequently getting banned by OpenAI is fabricated internet lore.

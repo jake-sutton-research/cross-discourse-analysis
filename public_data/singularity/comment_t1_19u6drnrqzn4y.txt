@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u6drnrqzn4y
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Distinct-Question-16
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.136514+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6drnrqzn4y/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+This is naive computer vision problem. You align the pieces and compute features on the edges then do a feature match. Then a step to discard false correspondences, or optimizing all content using ransac or similar.

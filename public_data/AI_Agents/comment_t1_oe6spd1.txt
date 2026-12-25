@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_oe6spd1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Klutzy-Smile-9839
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:32.323144+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1sbhal2/comment/oe6spd1/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+Good points.
+
+I would argue that it is in the best interest of technological innovations that there exists incentives to produce better data, better AI model and better AI hardware.
+
+How will there be any incentive for these, without AI fontier model companies makinf profits?

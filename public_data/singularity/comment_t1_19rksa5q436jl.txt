@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rksa5q436jl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Bright-Pilot-3970
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.262205+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rksa5q436jl/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+I’ve had this argument before. Everyone is like, it’s the algorithm. So when I talk to my mom on the phone about something I have never looked up and get ads the next day about it, the algorithm knew that’s what I wanted.

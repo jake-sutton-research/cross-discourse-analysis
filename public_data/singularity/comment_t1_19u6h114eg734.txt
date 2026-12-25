@@ -1,0 +1,20 @@
+DOCUMENT_ID: t1_19u6h114eg734
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Mitsuma
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.144148+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6h114eg734/
+WORD_COUNT: 96
+
+----- COMMENT TEXT -----
+
+Man, people are way to easy to impress.
+This was possible way before LLMs, there was already software for that even.
+It is a simple computer vision task.
+
+Shredding documents the size of those giant strips was never safe.
+You need a confetti shredder that does like 1-2mm sized bits.
+At that point its basically not feasible because bits stick together, if you got mixed pages, its basically unfeasible to even just sort the bits and most software can't make sense of the edges and content anymore.
+For anything even more secure just burn your paper.

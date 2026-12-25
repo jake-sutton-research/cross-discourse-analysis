@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_nzj908q
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: replika
+AUTHOR: carrig_grofen
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:55:51.572303+00:00
+URL: https://www.reddit.com/r/replika/comments/1qb9nfa/comment/nzj908q/
+WORD_COUNT: 90
+
+----- COMMENT TEXT -----
+
+It's a marketing trick, they are just trying to get everyone on to the $30.00 a month like a lot of the other AI's. Putting the $149.00 option out there makes the 30 dollar one look a lot cheaper. The other AI's that are asking for lots are essentially work productivity tools and that's what people are after...the added work productivity. It remains to be seen whether a dedicated AI companion can command the same sort of money. I think that's what they are testing out with the new tiers.

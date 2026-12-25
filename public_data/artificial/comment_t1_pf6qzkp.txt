@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_pf6qzkp
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Magacommunist3873
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.719730+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf6qzkp/
+WORD_COUNT: 93
+
+----- COMMENT TEXT -----
+
+Record all data? Lol what are they gonna do other than record the actual game play. This is reverse engineered though the actual game machine code, so all they are doing is translating machine code back to pre compiled code, which by the way is not one shotted, they used reverse engineering tools to essentially brute force and check against the actual game code.
+
+This isn't taking gameplay and asking AI to recreate COD. Streaming does not require sending the actual software to your computer.
+
+The future is either cloud or new laws.

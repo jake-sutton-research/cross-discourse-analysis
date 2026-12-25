@@ -1,0 +1,14 @@
+DOCUMENT_ID: t1_p2r9kiq
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: PicassoOnPause
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:41.411767+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1vk5pjt/comment/p2r9kiq/
+WORD_COUNT: 46
+
+----- COMMENT TEXT -----
+
+yeah , i agree. Its just for those few things you know a command exist , but cant find it.
+Honestly, it was more about a learning opportunity for me with LLMs, and all. But i felt something cool came out of it, so i shipped.

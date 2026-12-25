@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p2sp59v
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: PicassoOnPause
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:41.404026+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1vk5pjt/comment/p2sp59v/
+WORD_COUNT: 49
+
+----- COMMENT TEXT -----
+
+i have few details on my readme. https://github.com/ThorOdinson246/whatisit-nl2sh#training-setup . I am thinking of writing a detailed techincal doc in the future, to be released on the github. I have a ton of research doc for this, i wil lcompile and put my findings with dataset in the near future.

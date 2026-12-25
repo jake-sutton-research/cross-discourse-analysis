@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o6hqr8l
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Clear_Broccoli3
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.172591+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6hqr8l/
+WORD_COUNT: 100
+
+----- COMMENT TEXT -----
+
+It's not lying because it's not capable of truth. It just strings together tokens that fit the prompt, and it decides which tokens to use based on pattern recognition and the tokens you used in your prompt. Anything it says that is true is just a statistical probability that it landed on that result.
+
+Idk, over the last few months I've tried to stop using words like lying or intelligent or dumb when it comes to LLMs. ChatGPT is just a fancy calculator that uses language instead of numbers, except instead of storing rules it stores likelihood of any result.

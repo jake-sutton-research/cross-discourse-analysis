@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pejtxys
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Toothpasteweiner
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.591379+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pejtxys/
+WORD_COUNT: 66
+
+----- COMMENT TEXT -----
+
+You'd think that at the level they hype models like Astra, and how they blow tens of millions on dumping out unverified Lean proofs, that they'd have the most rock-solid security from autonomous always-on agentic pen test and patch iteration. And yet, a hole allowing complete and unlimited access to their SaaS offering. I read about another where someone got access to their internal GitHub repos.

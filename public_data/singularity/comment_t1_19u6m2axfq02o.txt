@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19u6m2axfq02o
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: blake12kost
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.118898+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6m2axfq02o/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+It’s hilarious you’re trying to discount this demo.
+
+What’s with this recurring “whatabout-ism” stance with AI or even tech in general?
+
+I don’t understand these folk’s mindsets. This tech will only evolve. Anyone care to explain?

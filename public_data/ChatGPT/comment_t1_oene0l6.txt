@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oene0l6
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: _HiWay
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.875006+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oene0l6/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+if you have a decent GPU install the base LLM on your machine you can uncover where it's masked on front end vs backend. Basic queries will take frustratingly long but you can quickly find where censorship lives.

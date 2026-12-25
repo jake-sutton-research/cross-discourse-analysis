@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19tzb3ftj5gf4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: morphlaugh
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.241604+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19tzb3ftj5gf4/
+WORD_COUNT: 71
+
+----- COMMENT TEXT -----
+
+Think it's an implementation of Reed-Solomon GF(2^16) where they split the files into small chunks (instead of 1 file = 1 archive like PAR1 did), and use this computed RS matrix to generate a parity volume across ALL of those chunks in the set.
+
+As for RS, the best write-up on reed-solomon is, in my opinion, the one that Backblaze published, many moons ago. A quick web search should find it.

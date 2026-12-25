@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19sfkf1pfruf5
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: stop_banning_me_omg
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:32:26.353745+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xscxhx/comment/19sfkf1pfruf5/
+WORD_COUNT: 85
+
+----- COMMENT TEXT -----
+
+If you think about it, this is the same thing you'd be doing with a human during an initial phone call. They ask about your salary expectations, position expectations, when can you start, and to tell them something about your history.
+
+Yes, you can ask about the company too. But TBH they will tell you bullshit anyway so what's the point? If you want real insider information you need to talk to someone working for the company, preferably in the same role you're applying for.

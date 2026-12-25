@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19uknk1uq92ow
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: Rough-Measurement988
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.877230+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19uknk1uq92ow/
+WORD_COUNT: 102
+
+----- COMMENT TEXT -----
+
+I agree that some higher quants could be also included but this is initial v0.1 version so there is a chance that they will be included… Did you try newest DS 4.1 flash with Sushi 2.7bpw quants? I recently did and I would not say that the model has no intelligence. Actually in my private coding benchmark it is on pair with Openrouter FP8 version which surprised me. At least on High. Most probably on Max or in context more than 200k would be a difference but still it is fully usable. No tool call issues or abnormal hallucinations with 40-50 tok/s.

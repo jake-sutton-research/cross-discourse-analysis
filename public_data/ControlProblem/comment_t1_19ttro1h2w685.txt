@@ -1,0 +1,14 @@
+DOCUMENT_ID: t1_19ttro1h2w685
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Low_Engineering_3301
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.902845+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19ttro1h2w685/
+WORD_COUNT: 65
+
+----- COMMENT TEXT -----
+
+I just don't know how they can out perform traditional industrial robots that are far quicker at tasks than humans.
+I know the human shaped robot's cheat sheet of being able to use training data off human workers but its going to take a lot of requirements of agile one off jobs to make up for the inefficiencies of bipedal movement in a factory floor.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19s9h7yi2ah6o
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: CarelessMango1604
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:28.099429+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xpt7o2/comment/19s9h7yi2ah6o/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+Even the opening opening graphic before every episode is so accurate. Like in the beginning there's apple, microsoft, Amazon, facebook. Then later uber & Lfyt balloons are fighting. Then facebook acquires oculus. They showed the current tech landscape through them

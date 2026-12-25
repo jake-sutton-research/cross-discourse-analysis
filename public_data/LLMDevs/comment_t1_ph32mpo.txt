@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_ph32mpo
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: gob_magic
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:03.247682+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1x76vtw/comment/ph32mpo/
+WORD_COUNT: 51
+
+----- COMMENT TEXT -----
+
+These have existed for 15+ years. Anonymous heat maps to check attention on isles and footfall. Better maintenance schedules and loads of other benefits.
+
+No personal data is collected tho there are some sleazy companies using anonymous ID to track purchases, back when online advertising started picking up (e.g., ominichannel marketing).

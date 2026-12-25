@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7v3f23
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: dxdementia
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.038846+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7v3f23/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+anthropic, Claude ai, said no to mass surveillance and autonomous weapons. open ai said yes. he used narcissist language to obfuscate the agreement, but you if you read it as someone who knows narcissists, you can see what is really happening.

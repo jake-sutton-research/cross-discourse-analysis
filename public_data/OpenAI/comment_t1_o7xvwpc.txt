@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o7xvwpc
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Budget-Researcher559
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.089188+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7xvwpc/
+WORD_COUNT: 105
+
+----- COMMENT TEXT -----
+
+I recommend typing out some instructions for what you want it to do or not to do and copy pasting that with whatever first question you have. Start out with general stuff then just keep adding anything that it does that annoys you.
+
+Like: "Be practical above all. Give short, precise answers. Don't make lists unless specifically asked to make a list. Don't be overly supportive or fake emotions. Never use emojis or em-dashes. Don't talk like an edgy teenage girl."
+
+It forgets some of them over time and doesn't always follow it, but it makes a hell of a difference. Makes it actually usable.

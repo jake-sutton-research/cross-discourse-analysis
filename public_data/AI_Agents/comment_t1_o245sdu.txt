@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o245sdu
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Harotsa
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.851416+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o245sdu/
+WORD_COUNT: 107
+
+----- COMMENT TEXT -----
+
+The max output is hard coded so it will work 100% of the time. I’ve also done pretty extensive testing with this style of setup and looked at the probability distributions of each logit.
+
+If you look at the probability distributions for tokens with logit bias, you sometimes get some probability outside of what you’ve biased for, but the probabilities are so low it’s like the chance of a molecule quantum tunneling though a wall. So for all practical purposes the other logits have 0 probability. Also even when you see other tokens having probabilities it’s like “True” and one of your bias tokens was “ True”.

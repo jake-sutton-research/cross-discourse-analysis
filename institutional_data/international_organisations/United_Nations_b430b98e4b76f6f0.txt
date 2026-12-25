@@ -1,0 +1,45 @@
+DOCUMENT_ID: b430b98e4b76f6f0
+SOURCE_TYPE: institutional
+PLATFORM: web
+ORGANISATION: United Nations
+SOURCE_CATEGORY: international_organisations
+DOCUMENT_TYPE: html
+TITLE: Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President
+AUTHOR: 
+PUBLISHED_DATE: 2026-12-15
+COLLECTED_AT: 2026-12-24T15:56:06.941945+00:00
+URL: https://news.un.org/en/story/2026/12/1169009
+WORD_COUNT: 783
+
+----- DOCUMENT TEXT -----
+
+Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President
+Artificial intelligence (AI) has immense potential to accelerate development, but growing inequalities in access and mounting safety concerns threaten to undermine its benefits, the UN General Assembly heard on Tuesday.
+At an informal meeting convened by General Assembly President Khalilur Rahman, Member States, scientists, civil society representatives and leading technology companies – including Google and Anthropic – discussed how to harness the revolutionary technology while managing its risks.
+This comes at the same time as over 11,000 people from 160 countries are meeting in Nairobi this week to discuss the risks and promises of AI at the Internet Governance Forum (IGF).
+With more than one billion people now using AI every week, Mr. Rahman stressed that the challenge was to ensure that everyone could benefit from the transformation.
+Yet high-income countries account for 77 per cent of global data centre capacity, compared with less than 0.1 per cent in low-income countries. Women are also marginalised, being about 20 per cent less likely than men to use AI and accounting for only two in ten of those building it.
+Meanwhile, risks ranging from disinformation and cybersecurity threats to job insecurity and threats to children’s safety are emerging faster than safeguards can be developed.
+“Let us be clear-eyed about the risks. Ambitious about the opportunities. Determined to leave no country behind,” the President of the General Assembly said.
+The language divide
+Beyond inequalities in access to digital infrastructure lies another divide: language.
+Of the more than 7,000 languages spoken worldwide, AI systems perform well in only a handful, explained Professor Martha Palmer, co-chair of the UN’s Independent International Scientific Panel on AI.
+The consequences can be life-threatening. In one instance, she noted, an AI system translating medical information into Tigrinya – a language spoken by seven million people in Eritrea and northern Ethiopia – translated “you have been given IV antibiotics” as “you have been given IV insecticides.”
+This gap also poses a threat to local languages and local cultures as it pushes younger generations further and further away from them, in favour of dominant language systems.
+Investing in locally developed datasets and teams of language experts could help address these shortcomings at relatively low cost, she said.
+AI for development
+Speakers highlighted how AI is already helping address development challenges, including in countries with limited technological infrastructure.
+In Tanzania, patients screened for diabetic retinopathy using AI who received immediate results were nearly twice as likely to follow up on treatment, Professor Martha Palmer noted.
+David Bledin, representing Google, noted that the company’s AI-powered flood forecasting technology provides warnings to 700 million people, while its AlphaFold system has made information on more than 200 million protein structures freely available, reaching four million researchers in over 190 countries.
+But access to technology alone is insufficient, experts stressed, underscoring the need to invest in skills, governance frameworks and local datasets.
+Communities at the centre
+Jamila Venturini, representing the digital rights organisation Derechos Digitales, warned that the transformation is being driven by a handful of corporations and States, often without adequately consulting affected communities.
+She highlighted documented cases in Latin America of elderly women in extreme poverty being excluded from welfare programmes, children subjected to facial recognition in schools and individuals wrongfully detained following erroneous AI-generated identifications.
+She called for greater civil society participation in decisions about how AI is deployed, alongside more investment in open-source technologies.
+Safeguards struggling to keep pace
+As AI systems become increasingly powerful, speakers warned of two particularly concerning risks: their deliberate misuse, including to develop biological weapons or carry out cyberattacks, and the possibility of humans losing control over increasingly capable systems.
+Jeff Bleich, representing Anthropic, called for independent safety evaluations, government testing rights and clear safety thresholds before advanced AI models are released.
+He noted that Anthropic – parent company of Claude – has taken steps to slow down the development of AI and make it safer, including recently pausing the general release of new frontier models in order to improve misuse classifiers. The company also reportedly delayed pre-training the next model by several weeks to strengthen security and alignment.
+Yet he stressed that no company or country can regulate AI sufficiently by itself and that stakeholders need to collaborate through international organizations and summits.
+Meanwhile, more than 35 countries have backed the Call for Control of Frontier AI Models, advocating mandatory safety testing before deployment, independent evaluations, common standards and shared incident reporting, the Deputy Minister for Foreign Affairs of Norway said on behalf of the group.
+The UN, speakers noted, could play a critical role in bringing together scientific evidence, coordinating existing initiatives and building international consensus on safeguards.

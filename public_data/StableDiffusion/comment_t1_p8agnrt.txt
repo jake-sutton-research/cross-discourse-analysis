@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p8agnrt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: rs1408
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:51.867154+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1w97ssh/comment/p8agnrt/
+WORD_COUNT: 66
+
+----- COMMENT TEXT -----
+
+I think as long as studios control distribution they'll have more leverage than artists. There's no shortage of talented artists willing to put their work out there, but only a handful of big studios who can put the final product onto screens and steaming platforms. The only exception here are the YouTube creators and social media stars who leverage Big Tech to reach their audiences directly.

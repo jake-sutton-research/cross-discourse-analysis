@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19tv2hh7wsd4z
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Dubious-Decisions
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.779524+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tv2hh7wsd4z/
+WORD_COUNT: 188
+
+----- COMMENT TEXT -----
+
+A wheelchair can generally navigate those spaces. Humans have plenty of ways to adapt wheeled mobility to the existing world. Legs and walking and balance and all of the extra joints and motors and power requirements are just total inefficiencies to what end?
+
+Anthropomorphic hardware and software sells. Look at all the idiots that think ChatGPT is "alive" or "conscious" or "their girlfriend." Is grandma gonna buy a home robot that looks like a little golf cart with arms, or one that she can dress up like Sean Connery? Unfortunately, it's not the optimal form factor.
+
+A properly designed robotics platform for consumer use MIGHT be designed to be human like from "the waist up", with hand-like effectors and perhaps a human-like face with expressions, etc. But the bottom half could easily be interchangeable for doing yard work (tracks), cleaning (indoor wheeled chassis), climbing stairs and ladders (legs), etc.
+
+The problem is that Elon has the imagination of a 10 yr. old and the thought never occurred to him to do anything but build a humanoid robot. Not one actually purposefully designed for specific roles and use cases.

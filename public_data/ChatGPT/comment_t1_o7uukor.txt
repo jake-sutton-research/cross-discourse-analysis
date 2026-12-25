@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7uukor
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: velicue
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.038506+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7uukor/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+Psyop from OpenAI competitor. Basically Sam is clever so Dow agreed OpenAI with the terms Anthropic wanted but Anthropic is stupid and made it public. Now they lost and want to use this psyop to kill their competitor OpenAI

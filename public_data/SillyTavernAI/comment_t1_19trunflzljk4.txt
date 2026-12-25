@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19trunflzljk4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: Haonah_Pullmakn
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:14.515911+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1yf2s42/comment/19trunflzljk4/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+if it's drifting into legal-brief mode, try a short line in post-history instructions instead of the main prompt, since it sits right before the reply and tends to get weighted harder. something like "talk plain, no clinical or contractual phrasing". won't fix everything but the hereby energy drops

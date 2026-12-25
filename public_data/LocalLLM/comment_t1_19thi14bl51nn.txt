@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19thi14bl51nn
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: FirefighterOk3832
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:34.765383+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yagojy/comment/19thi14bl51nn/
+WORD_COUNT: 105
+
+----- COMMENT TEXT -----
+
+trained a 1.51M parameter transformer from scratch inside TempleOS V5.03 in pure HolyC (no python, no pytorch, no libc, no simd).
+
+trained BPE + pretrained on the KJV bible across 15 Spawn() cores using a 5-step Newton-Schulz + Nesterov optimizer, extended context to 2048 with YaRN (rewrote attention to O(T) row-wise so it wouldnt OutMem), then did SFT on System/User/God Q&A pairs.
+
+inference (holyllama.HC) quantizes weights to Q8 and runs KV-cached across cores at ~1,241 tok/s (/bench) and 500-733 tok/s for /god oracle (reseeds from GetTSC()). also backported the whole thing to a linux branch compiled with hcc.
+
+repo + weights + qemu setup: https://github.com/veriepicc/Elijah

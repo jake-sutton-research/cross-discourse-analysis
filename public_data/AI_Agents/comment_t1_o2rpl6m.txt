@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o2rpl6m
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: LastDayz123
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.840946+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o2rpl6m/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+Yeah man LC is killing projects, I`ve seen a lot of developers going to LC, doing things by the book and by LC documentation and it just doesn't work and then they start panicking or abandoning the projects...

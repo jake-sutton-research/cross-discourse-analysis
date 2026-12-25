@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_pesxjp2
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: SilencedLover
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.464500+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/pesxjp2/
+WORD_COUNT: 136
+
+----- COMMENT TEXT -----
+
+I STILL understated your enthusiasm about Gemma 4 😭
+
+Thank you for reading this whole thing! Those are fair criticisms. I was trying to cover 14 of these without making the post even longer but I ended up giving some more attention than others. Maybe I'd go more in-depth next time
+
+The idea of doing individual, more opinionated community posts in the future sounds good. There's a lot I couldn't really get into much depth here.
+
+About Voyage, I need to be honest here... I didn't test it that extensively like say RF or Writer's block. But I'll try to get at least 20-50 (or more) turns after I make a card I'm thinking about.
+
+Thanks for catching the typo I'll fix it! And I'll add your presets lineages post at the end of my post

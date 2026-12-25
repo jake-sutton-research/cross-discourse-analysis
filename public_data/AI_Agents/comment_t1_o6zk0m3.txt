@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o6zk0m3
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Previous_Escape3019
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.893792+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o6zk0m3/
+WORD_COUNT: 108
+
+----- COMMENT TEXT -----
+
+Unfortunately.... that's very common. I understand very much the problems, I work on problems that require reasoning to be verified and accurate. So the only answer is neuro-symbolic AI, and because its wrapped around a chatbot usually (because people don't know and will never know how rules engines works) I succeed in making a bit of hype around it. But really the main piece is the rules/reasoning system not the LLM, the LLM is the plumber, while the pipes are the symbolic AI. So my advice, make a system that just configure your rules for traffic detection, which an LLM as interface and you're good to go ;)

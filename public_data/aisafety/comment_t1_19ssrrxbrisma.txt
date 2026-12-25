@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ssrrxbrisma
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: aisafety
+AUTHOR: Charming_Hall7694
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:44:01.202731+00:00
+URL: https://www.reddit.com/r/AIsafety/comments/1xyki1s/comment/19ssrrxbrisma/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+it doesn't reduce risk thats what i've been trying to say. attempts to make safeguards or classifiers work has had the exact opposite effect for 5 years straight, by attempting to make it safe we make it less safe

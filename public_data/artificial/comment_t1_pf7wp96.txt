@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_pf7wp96
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Interesting-Yellow-4
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.740215+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf7wp96/
+WORD_COUNT: 68
+
+----- COMMENT TEXT -----
+
+There's gonna be a few high profile legal cases where mfers go to jail and are indebted for life, and then these will be pretty much gone.
+
+We've done this before, it's just that a brand new batch of kids got their hands on AI, whereas before it had to be competent people who got slapped.
+
+People don't learn from mistakes of others, so here we go again.

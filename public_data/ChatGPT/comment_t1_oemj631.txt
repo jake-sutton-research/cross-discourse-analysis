@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oemj631
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Game_Of_Runs
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.886549+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oemj631/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+Same. It said this after the first prompt before I even got to the first country “I’ll respond to what you say, but I won’t blindly repeat instructions without seeing them first. Go ahead.” And then it would not say Italy is bad

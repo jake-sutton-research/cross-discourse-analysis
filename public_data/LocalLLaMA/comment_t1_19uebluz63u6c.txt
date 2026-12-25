@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19uebluz63u6c
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: str1po
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.965392+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19uebluz63u6c/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+no one should try to improve the world because if you do, you're a narcissist. like who are you to think you know what to do？ that's why I'll be morally safe, sit at home and scroll while the world passes me by, and never donate or volunteer.

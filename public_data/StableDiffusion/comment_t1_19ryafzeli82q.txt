@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19ryafzeli82q
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: Geodesic22
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:41.648936+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1xka3rd/comment/19ryafzeli82q/
+WORD_COUNT: 82
+
+----- COMMENT TEXT -----
+
+I joke about nostalgia for the early models just about every day, there was a jankiness to them that was just so amazing and I love looking at early generations I made
+
+Still remember the first image generator I used, it was called DALL-E mini but then openAI got word and they had to change the name to Craiyon, I think it was hosted on Hugging Face
+
+Really wish those early models like DALLE-2 were released open weight after they were deprecated

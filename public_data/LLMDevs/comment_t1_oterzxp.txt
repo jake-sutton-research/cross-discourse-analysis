@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_oterzxp
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: Dsphar
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.249871+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/oterzxp/
+WORD_COUNT: 70
+
+----- COMMENT TEXT -----
+
+I get that. But the processed prompts living in kv cache are not plain text. They have been, well, tokenized and processed.
+
+Tell me how a QA engineer can look into a kv cache without some way to massage the data?
+
+If you migrate to a new kv cache system, a creative QA engineer would prefer a simple prompt to check/verify that cache over developing a custom kv interpreter, no?

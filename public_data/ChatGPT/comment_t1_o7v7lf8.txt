@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7v7lf8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: CMDR_BitMedler
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.020591+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7v7lf8/
+WORD_COUNT: 52
+
+----- COMMENT TEXT -----
+
+I'm more interested in how the admin expects both all government agencies and any companies tied to any company that does business with the gov to purge Anthropic from their systems.
+
+It's the most egregious form of overreach and illustrates perfectly their disdain for the "free" (well, anything really, but especially) market.

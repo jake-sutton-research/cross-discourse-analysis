@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p0ztmrw
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: OXXXiiXXXO
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:27.838574+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1vbzuv7/comment/p0ztmrw/
+WORD_COUNT: 78
+
+----- COMMENT TEXT -----
+
+Well to be honest virtually NO Chinese models are open source either. Yes they have released a lot of open weights for the ai models, which is awesome, but none of these including ANY DeepSeek ai models are open source. I hate that I have to post that clarification because I was on the other side of the disagreement in other AI forums, but this post seems a little too political for this information to not be clarified.

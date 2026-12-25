@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u6u9e8ek3he
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: Confident_Bee8187
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:33.744333+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yj9jnm/comment/19u6u9e8ek3he/
+WORD_COUNT: 61
+
+----- COMMENT TEXT -----
+
+If I want to make things fast, I don't even need to learn Rust, and besides, R can pretty much communicate well with C and Fortran, even C++ could, which makes R code much faster. But then, it's still nice to learn Rust but not for everything ML -- R, Python, Julia already have their place and much easier to use.

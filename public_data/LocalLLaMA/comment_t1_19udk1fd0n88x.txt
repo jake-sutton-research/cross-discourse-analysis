@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19udk1fd0n88x
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: moonlitpawprints
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.978302+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19udk1fd0n88x/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+This sounds really cool. If AI genuinely has the impact we all the expect, I hope people start thinking more about "alternative" business structures like this.
+
+Do you have a website? Would love to keep tabs on this.

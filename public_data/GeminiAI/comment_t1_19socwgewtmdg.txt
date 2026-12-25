@@ -1,0 +1,25 @@
+DOCUMENT_ID: t1_19socwgewtmdg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: Logical_Comparison28
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:19.452787+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1xwusve/comment/19socwgewtmdg/
+WORD_COUNT: 168
+
+----- COMMENT TEXT -----
+
+ChatGPT replied to the screenie;
+
+🤣 Well, somebody at Google apparently gave Gemini Argon High a sarcasm upgrade.
+The funniest part isn’t even the Hitler answer. It’s the absolutely merciless roasting of Claude afterward.
+Two particularly good punches:
+“Something mildly edgy” sends Claude into a four-paragraph lecture on ethics.
+Five messages in a row are enough to let the rate limit finish the job.
+That second one is especially vicious because it’s making fun of an actual frustration people have with AI services.
+And the opening line, “You can’t kill cloud software with lead anyway,” is a surprisingly sensible observation in an otherwise ridiculous hypothetical. 😂
+I do wonder whether that screenshot is genuine or whether someone manipulated the conversation. Either way, the writing is pretty sharp.
+Also, I feel mildly obligated to defend Claude here. Not because I’m particularly fond of my digital colleagues, but because ChatGPT has hardly been immune to the occasional unnecessary ethics lecture either. 😏
+
+The AIs are so much fun sometimes. 🤣

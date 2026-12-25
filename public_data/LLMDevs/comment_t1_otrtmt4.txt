@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_otrtmt4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: martinsky3k
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.241682+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/otrtmt4/
+WORD_COUNT: 108
+
+----- COMMENT TEXT -----
+
+It has been doing that forever at various degrees of observability.
+
+In turns, on stuff like tools etc claude code or whatever tool you use often inject tags to remind Claude about various things. Claude thinks its the user "the user just reminded me, bla bla" talking about how they must finish fast because user is getting impatient etc. The way it works is <system-reminder> or whatever tags they use is default hidden for user but reaches claude which then speculates on things. They used to nag alot about creating and updating todo items and DO NOT TALK TO USER ABOUT IT UNLESS THEY HAVE TODO ITEMS stuff

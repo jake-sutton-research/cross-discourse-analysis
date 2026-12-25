@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_otvx9up
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: Odd-Restaurant-1696
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.265599+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/otvx9up/
+WORD_COUNT: 97
+
+----- COMMENT TEXT -----
+
+That's not what you said in the post body... So you knew you didn't have it yet implied you did but didn't want to search for it.
+
+Also, Re: proof or didn't happen, you're just looking for attention - I can see why you would think that. I won't provide a larger context of the chat for two reasons - I'd have to find where it happened again because I had more long chats within the project
+
+"I'd have to find where it happened again"
+
+Which implies you did reply to it and didn't regenerate the response.

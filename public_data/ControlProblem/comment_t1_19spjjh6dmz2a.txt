@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19spjjh6dmz2a
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Altruistic-Rice-5567
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:59.988624+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1xwzqeg/comment/19spjjh6dmz2a/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+Aside from a lot of scifi fiction (written specifically for popularity of drama and conflict) we have absolutely no evidence that AI will cause any sort of extinction. And no, the experts do not agree.

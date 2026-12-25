@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ucyeeu8enb7
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: the_aimboat
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:50.006327+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19ucyeeu8enb7/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+It's not always like this in everything. There are competitors and there are collaborators. There are bad actors and good actors. Every environment has a mix of both. If there was only competitors, human civilization wouldn't even exist. Also, it's a very bad look to be predatory like that in the Computing field.

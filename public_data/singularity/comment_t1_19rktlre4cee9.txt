@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rktlre4cee9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Majestic-Coat3855
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.250458+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rktlre4cee9/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+I don't remember the specifics but I've seen something recently about Samsung owning the patent of the tech that lets your offline Samsung TV connect to nearby Samsung products to route its telemetry back to HQ that way

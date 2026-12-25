@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rnjddie171c
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: kzlife76
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.258356+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rnjddie171c/
+WORD_COUNT: 122
+
+----- COMMENT TEXT -----
+
+I've tried explaining this to people. Like when someone says, "I need new shoes and suddenly started getting ads for shoes. I didn't even say anything to anyone about it." But it's been 6 months since you bought shoes and you usually buy shoes every 6-8 months. So the ad companies know to start showing you shoe ads because you're likely to convert.
+
+Or if you are talking with friends about learning an instrument and one of them looks up some prices. Now you and all your friends that were there are getting ads for guitars or drums. The ad services through the apps you use knew you were all on the same wifi and figured SOMEONE there might buy an instrument.

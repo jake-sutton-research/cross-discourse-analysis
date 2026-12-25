@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tz4qtiug0p0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Monke_Genre
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.928296+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tz4qtiug0p0/
+WORD_COUNT: 98
+
+----- COMMENT TEXT -----
+
+Because another country can just EMP strike all your robots and they become useless, or hack them and steal all your robots. Plus with no talent pool to pull specialists from, you quickly devolve into a useless society unless you achieve AGI, and if you do achieve AGI, AGI is either likely to turn itself off instantly or take over from the rich. A country of a billion people + a billion robots would likely beat a country which has 2 billion robots just because the people can fill in for robot weaknesses and adapt better to changes.

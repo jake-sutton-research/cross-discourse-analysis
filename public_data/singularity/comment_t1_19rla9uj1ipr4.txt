@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rla9uj1ipr4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: BudgetMattDamon
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.260464+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rla9uj1ipr4/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+Too many people have stories of devices listening to them for this to be a valid defense anymore.
+
+We know they listen. You can only sneeze and get antiallergy ads so many times before it's obvious.

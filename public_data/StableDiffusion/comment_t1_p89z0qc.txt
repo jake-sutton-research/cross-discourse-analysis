@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p89z0qc
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: squired
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:51.874218+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1w97ssh/comment/p89z0qc/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+Yes, you can keep going if you have the VRAM. People claim to lose coherence completely at 30s though, or maybe 45s. There is also a method/custom node that stitches 5s videos together into an infinite stream that is useful though tends to be quirky.

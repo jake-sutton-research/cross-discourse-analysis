@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o6jpu2c
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: goonie814
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.179174+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6jpu2c/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+ChatGPT did use to do that at times and it still gets hung up on certain things. I mentioned once that I had a tight bum (literally the muscle on one side was tight from sitting too long) and it kept being like, “And because your bum is tight” and mentioning it 💀

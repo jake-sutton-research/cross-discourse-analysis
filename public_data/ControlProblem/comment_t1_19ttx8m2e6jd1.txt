@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ttx8m2e6jd1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: kayama57
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.939327+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19ttx8m2e6jd1/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+Just like the idea of catching a rocket with chopsticks. Since it didn’t work the first time they imagined it then obviously that meant it will never work until suddenly it’s every single launch ending in a successful catch

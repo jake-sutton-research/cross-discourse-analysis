@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o6jtv9q
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Aazimoxx
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.186235+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6jtv9q/
+WORD_COUNT: 173
+
+----- COMMENT TEXT -----
+
+It's generally more literal and narrower in scope, with regards to how it interprets and deals with queries, unless it's specifically told to be broad etc. Usually that's a good thing, though it can take some adjusting (you can still be pretty vague and have it work out what you want most of the time lol). It also adheres to user instructions far, far better than the chatbot! 😉
+
+Probably the main downside is less ability to access live websites since a bunch of things use CloudFlare or other protections these days to block bots, I've seen ChatGPT run into issues there too but either it doesn't have it as often (maybe better use of cached fetches?) or it's simply better at glossing over failed accesses. In my case I set up my Codex (installed on desktop as per www.codextop.com) with a portable install of Chromium, which it's able to access via CDP - this bypasses CloudFlare, Akamai etc anti bot measures even if I occasionally have to tick a box myself 👍

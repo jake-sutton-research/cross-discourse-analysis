@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19tse37imjkn8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: Krid5533
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:14.484885+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1yf2s42/comment/19tse37imjkn8/
+WORD_COUNT: 70
+
+----- COMMENT TEXT -----
+
+This is why I dislike distillation, especially from what I saw in Kimi and GLM models.
+
+I look at how they think and go, oh cool, its paying attention to my instructions in a really nuanced and intelligent way, then I read the ass output and realize that the model was only aping the patterns of intelligence with none of the actual intelligence of the model it was distilled from.

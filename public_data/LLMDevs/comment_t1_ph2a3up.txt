@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_ph2a3up
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: GOOD_NEWS_EVERYBODY_
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:03.254516+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1x76vtw/comment/ph2a3up/
+WORD_COUNT: 114
+
+----- COMMENT TEXT -----
+
+while i agree, you could still oversell the ever loving shit out of this service to any number of analytics firms with money to burn.
+
+only issue i see is that gamestop and a number of other companies in simon's malls already integrate with milesight, camlytics, storetraffic, and shoppertrak to name some i've worked with.
+
+they corroborate their data with some brokers that tap into credit/debit purchase history + location/lingering in store + biometrics like height, age, gender, etc.
+
+get's fuckin creepy fast but you've probably consented to it more times than you can count without knowing it. (don't shoot the messenger, i just build corpo shit in exchange for my simulated freedoms lol)

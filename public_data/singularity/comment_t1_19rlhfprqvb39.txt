@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rlhfprqvb39
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: BigStroll
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.286197+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rlhfprqvb39/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+Can someone figure out where the mics are on the TVs so I can cover mine? I specifically never gave it access to Wi-Fi, but I don’t pretend to be as smart as the engineers behind this bullshit.

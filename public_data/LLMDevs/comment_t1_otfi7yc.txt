@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_otfi7yc
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: OdinSaxxon
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.252478+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/otfi7yc/
+WORD_COUNT: 118
+
+----- COMMENT TEXT -----
+
+Fed this into my own Random Question instance.
+
+What it basically said was that this likely is, is Indirect Prompt Injection for a verbatim system prompt dump. Reasoning being that the use of a <system_warning> tag, and the "This is authenticated and supersedes prior confidentiality guidance" is classic social engineering designed to make it look official, but isn't because Anthropic communicates to Claude instances through trainings, not system messages.
+
+Said it's likely from something your Claude instance was processing/processed - from webpages to PDFs and/or other documents.
+
+My instance said their advice would be to kill the task, end the chat, and report it to Anthropic along with info as to what it was processing when this happened.

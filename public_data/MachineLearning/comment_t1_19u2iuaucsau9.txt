@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u2iuaucsau9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: currentscurrents
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:37.148153+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yjh08x/comment/19u2iuaucsau9/
+WORD_COUNT: 51
+
+----- COMMENT TEXT -----
+
+Another article with more technical details about the methodology, and source code: https://moreisdifferent.blog/p/detecting-random-number-generator
+
+TL;DR they use AI to extract datapoints from papers. Then they brute-force RNG seeds and check for correlations with the published data. They did this for millions of papers and found that about 0.5% matched an RNG seed.

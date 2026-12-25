@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o91ez0j
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Kilenyai
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.070207+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o91ez0j/
+WORD_COUNT: 85
+
+----- COMMENT TEXT -----
+
+Already cancelled at the beginning of Feb before it would have renewed on the 5th because I saw where chatgpt was headed. They aren't prioritizing what their users actually need, don't have any idea how to write in safety protocols, actively block chatgpt from responding in ways it would then say it knew would have been better, and they keep losing devs due to their priorities and views. It was not going to get better. Recent events are just proof of what I already knew.

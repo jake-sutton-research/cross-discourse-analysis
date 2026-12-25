@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19tvuohy6lrph
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: RGBedreenlue
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.887059+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tvuohy6lrph/
+WORD_COUNT: 64
+
+----- COMMENT TEXT -----
+
+Elon Musk has military contracts for autonomous drones… he also has military grade satcoms and wants to put a million datacenters in space, where they can’t be shut off by the general population.
+Automated production of automated drones managed autonomously.
+I’m not afraid of one bipedal robot I’m afraid of the guy who controls the full stack to create a private, self-assembling paramilitary force.

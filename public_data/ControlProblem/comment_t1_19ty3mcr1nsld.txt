@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ty3mcr1nsld
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Wooden-Broccoli-7247
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.821904+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19ty3mcr1nsld/
+WORD_COUNT: 71
+
+----- COMMENT TEXT -----
+
+Let’s say he hits his $50k purchase price (highly unlikely being its Elon Musk saying it), there will almost 100% be a monthly subscription fee. Not to mention some financing program so people can afford them, so more like $60-$70k. Plus maintenance on the robot. You could hire someone today for $20 an hour to do the same tasks and actually still spend less money than owning one of these robots.

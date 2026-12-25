@@ -1,0 +1,25 @@
+DOCUMENT_ID: 24aa1c3d8773ebc1
+SOURCE_TYPE: institutional
+PLATFORM: web
+ORGANISATION: Microsoft AI
+SOURCE_CATEGORY: ai_companies
+DOCUMENT_TYPE: html
+TITLE: Microsoft Certified: AI Transformation Leader
+AUTHOR: 
+PUBLISHED_DATE: 2026-12-11
+COLLECTED_AT: 2026-12-24T16:01:05.191378+00:00
+URL: https://learn.microsoft.com/en-us/credentials/certifications/ai-transformation-leader
+WORD_COUNT: 288
+
+----- DOCUMENT TEXT -----
+
+As a candidate for this Microsoft Certification, you should understand how to recognize opportunities for AI transformation, identify the right AI tools and resources, plan for AI adoption, optimize business processes, and drive innovation by using Microsoft 365 Copilot and Foundry Tools.
+This Certification is designed for business decision-makers at all levels who are responsible for guiding transformation and innovation within their teams or organizations. In this role, youâre expected to demonstrate AI fluency, strategic vision, and the ability to lead AI adoption across teams and functions but are not expected to write any code.
+As a candidate for this Certification, you should be able to evaluate AI opportunities, champion responsible AI practices, and align AI investments with business goals. You need experience leading adoption or change management in a business context. You must also be familiar with Microsoft 365 services, Microsoft Foundry, and general AI capabilities.
+Important
+The English language version of this certification will be updated on January 11, 2027. Review the study guide linked in the Certification resources section for details about upcoming changes.
+Note
+Microsoft has updated the product name Microsoft 365 Copilot to Microsoft Copilot. During this transition, some exam questions may continue to use Microsoft 365 Copilot when referring to the product. Unless the question specifically refers to licensing, interpret these references as Microsoft Copilot. The Microsoft 365 Copilot name remains applicable to the license.
+[!TIP]
+A new Practice Assessment experience is available on AI Skills Navigator that more closely aligns with the exam experience.
+You can also take the legacy Practice Assessment on Microsoft Learn at Practice Assessment | Microsoft Learn. Please note that legacy Practice Assessments on Learn are no longer being updated. We strongly recommend using the new experience.

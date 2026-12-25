@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_pfcl8j4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: DigitalApeManKing
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.735656+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pfcl8j4/
+WORD_COUNT: 101
+
+----- COMMENT TEXT -----
+
+Ok, this repo contains a large list:  https://github.com/SubmitGame/awesome-decomp-games#decompilations
+
+Most of these games are older, and most aren’t 100% decompiled and recreated yet, but keep in mind that this trend is only like a week or two old. 
+
+And, anecdotally, I’ve been using Opus to decompile some 2010-era games for myself and it does a good job (albeit it needs some back-and-forth).
+
+You can also just Google this topic to find plenty of articles and videos describing how this works and giving examples. 
+
+I’m confused why you’re being so skeptical when you can see, with your own eyes, that this is happening.

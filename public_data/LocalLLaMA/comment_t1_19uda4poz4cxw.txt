@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19uda4poz4cxw
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: evilwizzardofcoding
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.994724+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19uda4poz4cxw/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+Yeah, pretty much. It's a classic innovator's trick, get to the top first, then make sure no one else has a chance to beat you. As long as the regulations hurt the little guys more than they hurt you, you stay winning.

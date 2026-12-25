@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o6kvtla
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: joevarny
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.170794+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6kvtla/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+I like ASI. Artificially stupid inteligence.
+
+In the scifi I got it from, they made them so they weren't abusing real AIs that deserve rights.
+
+In this world, they made their pretend AI more stupid to prevent lawsuits.

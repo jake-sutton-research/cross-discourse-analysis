@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u09eqz2r4hw
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: RGBedreenlue
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.890319+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u09eqz2r4hw/
+WORD_COUNT: 75
+
+----- COMMENT TEXT -----
+
+for simulation: wouldn’t be surprised, he’s awfully esoteric about it. may give him a reason to treat us like numbers, or a moral grand strategy. could go either way.
+
+if roko’s basilisk elon musk’s personal idea of hell? it would be a motivating factor, but i think he has a stronger motivation than against-punishment. maybe it would even slow him down, or give him motivation to cooperate against datacenters and AI on a global scale.

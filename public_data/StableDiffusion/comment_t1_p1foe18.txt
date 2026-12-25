@@ -1,0 +1,18 @@
+DOCUMENT_ID: t1_p1foe18
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: xTopNotch
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:55.737788+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1ve4ja4/comment/p1foe18/
+WORD_COUNT: 87
+
+----- COMMENT TEXT -----
+
+This model is like the best of LTX and Wan together + another leap forward from both checkpoints.
+It's truly a revolutionary model.
+
+What I'm the most impressed by is how strong it can reconstruct characters from just one character sheet image, a 10 sec video performance capture of the facial expressions and body language, and a audio reference of the voice.
+
+Like this model might've made character lora training fully obsolete now. Perhaps a light training is still beneficial, because references do add to sampling time.

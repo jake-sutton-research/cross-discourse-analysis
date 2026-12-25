@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rk4gnpddiht
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: matthewpepperl
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.222090+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rk4gnpddiht/
+WORD_COUNT: 59
+
+----- COMMENT TEXT -----
+
+Not completely powerless you just have to self host everything on something like jellyfin and block the tv from the internet using a firewall and only allow it access to your jellyfin server. Then it doesn’t matter how many ais or mics they have as they cant send any of it back. Either way this is what i do.

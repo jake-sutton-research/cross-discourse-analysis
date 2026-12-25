@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19rkojptdpjhc
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: PremedicatedMurder
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.258708+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkojptdpjhc/
+WORD_COUNT: 109
+
+----- COMMENT TEXT -----
+
+The thing is people have been trying to catch their phones doing this for years. So far, no one has been able to prove anything. If anything, it seems unlikely because if your phone was always listening it would blow through your data plan in hours. You would be able to tell from data usage and battery usage.
+
+On a TV, these things are much easier to hide. Nobody checks their TV's data usage on their wifi.
+
+And really TV"s were able to get away with it for so long because we were all busy trying to catch our phones doing it. We were looking in the wrong place.

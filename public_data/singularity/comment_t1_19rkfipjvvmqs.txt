@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rkfipjvvmqs
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: RoyalCities
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.238828+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkfipjvvmqs/
+WORD_COUNT: 122
+
+----- COMMENT TEXT -----
+
+It's insane that so many have gone full orwellian. Any tv with always on listening actually violates Canadian PIPEDA but that's also because Canadian privacy laws are stronger than in America and require 2 party consent - but they know courts are slow AF and they can make money in the meantime.
+
+Just an aside as well - LG TVs have a dev mode and can load up homebrew. I've been having Claude make me a new YouTube app that does ad blocking. I suggest people look into it because I legit had no idea you can load up your own custom programs on LG units without needing to jailbreak them. Only found out after they too were caught secretly recording everything.

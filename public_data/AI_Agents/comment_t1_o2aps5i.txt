@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o2aps5i
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: LastDayz123
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.884310+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o2aps5i/
+WORD_COUNT: 107
+
+----- COMMENT TEXT -----
+
+Well said, It turns out knowing how to navigate the AI hype is going to be one of the core skills of an AI Developer... It`s insane when you think of it, you take an "AI" fw/package/product do everything by the book and by their official documentation, and the thing just doesn't work, then you go and google more about that product to check if other devs are having the same issue and you find out that that product received 100 millions of usd and that its valuated ad 300 mil. Its like that not a single AI investment or acquisition had a technical due diligence audit...

@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19rljkv2pvc2s
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: PlayfulSurprise5237
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.238160+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rljkv2pvc2s/
+WORD_COUNT: 124
+
+----- COMMENT TEXT -----
+
+Man if you knew what the CIA was capable of... Some of the things I've seen in regards to digital spying is just fucking unreal. Like that device theyve got where they can literally just get near a cable with the device and see whats on the screen...
+
+They have microphones that work by light.. literally just how light bounces of a surface and reflects back contains data to read vibrations, like off of glass and shit. This is well documented and has been tested by youtubers.
+
+Or what about people who have found out how to map shit in your house with wifi signals, how they bounce and come back, sort of like echo location. Also well documented and already done by people.

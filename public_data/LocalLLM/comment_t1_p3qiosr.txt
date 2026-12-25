@@ -1,0 +1,14 @@
+DOCUMENT_ID: t1_p3qiosr
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: PicassoOnPause
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:41.410369+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1vk5pjt/comment/p3qiosr/
+WORD_COUNT: 68
+
+----- COMMENT TEXT -----
+
+the llama.cpp it comes with is cpu build so it wont work out of the box. if you build with a backend for npu, then you can point it at the setup and your build. whatisit setup --bin-dir /path/to/your/build.
+but honestly, its already like a half a sec on CPU, so i dont know if there is much to gain with NPU aside from few mins of battery.

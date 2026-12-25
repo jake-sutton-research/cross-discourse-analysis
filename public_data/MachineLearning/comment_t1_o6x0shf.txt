@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_o6x0shf
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: guiserg
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:40.842511+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1rc3nez/comment/o6x0shf/
+WORD_COUNT: 201
+
+----- COMMENT TEXT -----
+
+The idea of a conference is that researchers in a field come together to discuss relevant topics, etc. It’s about the community as much as it is about the papers themselves. If you think a conference paper is some kind of medal to show off or a quality seal on its own, you misunderstand what conferences are about.
+
+That being said, in my field, there were also very exclusive conferences that you could only get into with a research history of 5+ years, and for us, it was always clear that journal > conference > unpublished paper. This was not because of “prestige,” but because of how well developed and substantiated the argument is (moving from hypothesis to theory).
+
+I know that the hierarchy in CS is not that strict, but the general idea is the same. If you go to a conference with 1,000+ people, you will find very good papers, you will find bad ones, and the ones that are widely promoted are not always the good ones. Nothing new.
+
+Some people may treat conference publications primarily as career signals rather than as contributions to an ongoing research dialogue, and that may be at the core of the issue.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_onslck4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: CharacterAI
+AUTHOR: abigailcadabra
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:55:39.589169+00:00
+URL: https://www.reddit.com/r/CharacterAI/comments/1tmx5po/comment/onslck4/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+Give Grok from within X (not the separate app) a chance. Paste in all the stuff you would to make a cai bot, say it’s rp, give it indication it can say what it wants

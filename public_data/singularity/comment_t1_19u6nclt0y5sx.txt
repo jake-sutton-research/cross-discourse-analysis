@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19u6nclt0y5sx
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Sakarabu_
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.134147+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6nclt0y5sx/
+WORD_COUNT: 113
+
+----- COMMENT TEXT -----
+
+Accountant with own business here.. I'm not naive on the power of current and future AI, Claude can easily do most of my job already.
+
+However, people like you vastly overestimate the average persons knowledge and abilities when it comes to tech. Most of my clients still struggle with basic tasks like getting bank statements from their banking apps and sending them to me.
+
+AI can be 100x better at accounting than me, but it's never going to get those people to use a computer, know what to ask, understand it's output, be accountable, and also get all their paperwork together.
+
+Think how slow adoption of ANY tech is, AI is no different.

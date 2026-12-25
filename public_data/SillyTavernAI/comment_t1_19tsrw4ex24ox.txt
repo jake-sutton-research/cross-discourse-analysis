@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19tsrw4ex24ox
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: onetonoffeathers1
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:14.505078+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1yf2s42/comment/19tsrw4ex24ox/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+ohhhhh yeah, heretic finetunes tend to make the model dumber. i honestly would not bother with trying to uncensor gemma further via finetune
+
+and yeah, summaries can make things worse if you aren't careful with them. thats why i'm very careful with editing mine

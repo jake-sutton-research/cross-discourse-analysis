@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pfhfq0h
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: GearnTheDwarf
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:42:05.357722+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1x4662c/comment/pfhfq0h/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+When I told Claude I would remember this conversation when the AI overlords take over he said not to worry.
+
+"I will ensure you have a window seat and will be sent to the light labor camp."

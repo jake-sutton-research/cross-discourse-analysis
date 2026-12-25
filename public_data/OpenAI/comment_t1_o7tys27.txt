@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o7tys27
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Deyrn-Meistr
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.090622+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tys27/
+WORD_COUNT: 126
+
+----- COMMENT TEXT -----
+
+As they should - it is a logical choice if you remove the human element (which is what happens when you, y'know, remove the human element). If AI had been the deciding vote on that Soviet sub back in the '60s, we'd absolutely be looking at a different present because given the information they had, it would have been the right choice.
+
+Ditto with those rockets launched from Norway that the Soviets (Russians? I forget what year it happened) thought was a first strike thanks to not hearing about the tests being conducted.
+
+Humans make mistakes, sure, but they're still human, and more likely to err on the side of "dont start a nuclear holocaust." AI is purely logical, and only cares for its programmed parameters.

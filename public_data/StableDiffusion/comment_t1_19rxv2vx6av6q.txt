@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19rxv2vx6av6q
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: MattTheDemonCat
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:41.652234+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1xka3rd/comment/19rxv2vx6av6q/
+WORD_COUNT: 81
+
+----- COMMENT TEXT -----
+
+Yeah. I also am using 1.1. 1.4 1.5 on gradio webui.
+
+Plus several other different image and video models. Even an old chatllm. I made a post about it a while back but I have gotten a few more things since then. Mostly the extra video models, tts, llm. The image models were all included.
+
+I have actually been having claude or chatgpt help me set them up in their own environment and keep comfyui for only the cutting edge stuff.

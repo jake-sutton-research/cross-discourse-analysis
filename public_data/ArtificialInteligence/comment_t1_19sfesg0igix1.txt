@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19sfesg0igix1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: madogvelkor
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:32:26.323223+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xscxhx/comment/19sfesg0igix1/
+WORD_COUNT: 84
+
+----- COMMENT TEXT -----
+
+Yeah, that's one issue for large employers. It's been a complaint of managers that candidates aren't screened well before getting to them, and they end up wasting their time interviewing people. But companies don't want to triple the number of recruiters they have on payroll just to do screenings.
+
+So the AI can do that, and spit out a report with a score. They also give managers a transcript as well as the option to watch the interviews of the top scoring candidates themselves.

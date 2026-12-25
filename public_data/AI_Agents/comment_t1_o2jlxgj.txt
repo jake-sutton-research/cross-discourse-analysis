@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_o2jlxgj
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Majinsei
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.870360+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o2jlxgj/
+WORD_COUNT: 123
+
+----- COMMENT TEXT -----
+
+I just wanted to point out that you're missing something important:
+
+Yes, an LLM is great for sentiment analysis, but a dedicated sentiment model can save us thousands of dollars, be faster, maintain data security, and reduce the accuracy rate from 70% to 95%. Would you rather spend thousands of dollars on that or $10 on the other option?
+
+Nobody cares if you're right~ they only care about how you sell it best~
+
+And let them ask you for weird things~ just say: yes, it has very advanced AI (actually: you did what you wanted and used a $1 billion LLM to provide the final information in natural language).
+
+Just make a chatbot and you're done. Underneath, it's 95% backend and 5% LLM~

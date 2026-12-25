@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rkzvciqb1sy
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Rude-Explanation-861
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.284360+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkzvciqb1sy/
+WORD_COUNT: 49
+
+----- COMMENT TEXT -----
+
+Is it possible to make a phone app that will constantly make random ultrasonic noises that would drown out the real life noise? Please someone with ibdustry expertise confirm if TVs can hear sounds that are not audible by people and I will get Claude to make this app.

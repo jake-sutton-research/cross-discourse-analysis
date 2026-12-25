@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_oeehti2
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: houseofmates
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:32.331054+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1sbhal2/comment/oeehti2/
+WORD_COUNT: 209
+
+----- COMMENT TEXT -----
+
+youre confusing a local weights file with a web-connected service. when you run a model like gemma locally using something like ollama, youre executing code on your own hardware. you can literally pull the ethernet plug or disable your wifi and the model will function exactly the same. it is physically impossible for a model to 'leak' data to a server when there is no network path to that server.
+
+as for why companies do this, its about ecosystem dominance and developer mindshare, not a 'hidden motif' for data scraping. google releases open weights so that developers build apps using google’s architecture rather than meta’s. if everyone builds on your architecture, you set the industry standards. it’s a long-term play for market influence, not a short-term data grab.
+
+the idea of a 'backdoor' in an open-weights model is technically nonsensical. the community inspects the inference code and the network traffic. if gemma or llama or local qwen models were making unauthorized pings to external servers, it would be flagged within minutes by the thousands of researchers monitoring their packets. they run on your hardware entirely. they don't communicate with the 'parent' because the point of a local model is that the parent is no longer part of the equation.

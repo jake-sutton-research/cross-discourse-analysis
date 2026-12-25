@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_on1hf6s
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: beezlebub33
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.239716+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/on1hf6s/
+WORD_COUNT: 87
+
+----- COMMENT TEXT -----
+
+You need a creative person at the top, with a vision. Without that, it is derivative.
+
+The same is true in any large scale creative endeavor. To make a good, original movie, you need someone with an original idea and the vision of how to create it. The rest of the people do not need the vision, they just need to do (well) what they are told to implement the ideas.
+
+So, you have a person with a vision and the implementation is done 95+% by AI.

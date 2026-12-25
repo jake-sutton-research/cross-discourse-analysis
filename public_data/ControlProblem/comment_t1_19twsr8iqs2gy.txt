@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19twsr8iqs2gy
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Blond-Bec
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.851030+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19twsr8iqs2gy/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+Lots of assumptions there.
+
+First we have to believe 30k will be the consumers price (remember the Cybertruck was announced at 40k$ and released at 60k$) then that software updates will be free/no monthly subscriptions and finally that the robot won't need maintenance/never break up.

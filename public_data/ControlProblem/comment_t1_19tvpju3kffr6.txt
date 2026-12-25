@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19tvpju3kffr6
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: delveccio
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.805174+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tvpju3kffr6/
+WORD_COUNT: 97
+
+----- COMMENT TEXT -----
+
+At the risk of being downvoted into oblivion, am I the only one who kind of does want one? Cleaners cost a fortune. I have cobbled together dishwashers roombas etc. to keep things nice but if this thing could just … handle all that? Or I could text it to bring in a package at the door, or things like that - wouldn’t that be kind of awesome? And that’s just for starters.
+
+I don’t even like Elon (you’re welcome to verify I’m no bot. I don’t hide anything) - but we really don’t like robots now?

@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o8gihy3
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Jesse-359
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.200082+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o8gihy3/
+WORD_COUNT: 130
+
+----- COMMENT TEXT -----
+
+The problem is that AI is perfect for surveillance and control. It's a dictator's wet dream - a literal panopticon that can reach directly into the life of every man, woman and child in your society and basically read every word they ever write or speak. That can track every step they take, and flag them the moment they even think of stepping out of line.
+
+It's incredibly painful how little people have thought through why so much money is being spent on AI despite the fact that it looks set to do nothing but lose hundreds of billions of dollars.
+
+It's because it isn't a tool for making money - it's the ultimate tool for establishing total control of humanity. If AI comes to fruition, freedom is dead. Forever.

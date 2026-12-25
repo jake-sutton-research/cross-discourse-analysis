@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u0ay2yrypnl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: makingnoise
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.244343+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19u0ay2yrypnl/
+WORD_COUNT: 113
+
+----- COMMENT TEXT -----
+
+I've heard one retro computer collector claim that those caddie (case) drives have held up better than the common tray drives because the tray eject mechanism is more mechanically complicated and has a belt that degrades in addition to laser diode and capacitor degradation that impact all CD drives over time. Though most retro folks lean toward the tray drives for a variety of reasons. The caddies wear out as well, though by the 1990s were basically standardized between manufacturers.
+
+Don't get me started on slot-based drives. While they had the largest "cool" factor back in the day, they are the least likely to still work today and are extremely complicated to repair.

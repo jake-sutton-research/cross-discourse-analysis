@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pep4cp5
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: Rhone33
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.449228+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/pep4cp5/
+WORD_COUNT: 64
+
+----- COMMENT TEXT -----
+
+Reddit only allows subs 2 pinned posts, which this sub uses on the weekly megathread and the latest ST version.
+
+That said, IMO it would make sense to replace the ST release pin with a post that has links to multiple posts. Imagine a pinned posts that has links to latest ST, latest versions of popular presets, particularly helpful posts like this one, etc.

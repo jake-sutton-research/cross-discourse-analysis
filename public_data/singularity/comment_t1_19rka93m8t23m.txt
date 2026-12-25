@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rka93m8t23m
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: nemzylannister
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.232899+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rka93m8t23m/
+WORD_COUNT: 66
+
+----- COMMENT TEXT -----
+
+As an avid openai hater I don't blame them here. They're very likely scared about a lawsuit here and just doing what little they can present in court. Don't fall for headlines like these. One banned account doesn't matter. The real thing to look out for is whether they have put up much stronger guardrails against RE. If they do then that's the real bad one.

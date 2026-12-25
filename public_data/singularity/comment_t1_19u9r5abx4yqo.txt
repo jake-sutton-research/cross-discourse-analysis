@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u9r5abx4yqo
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: CptnYesterday2781
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.137932+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u9r5abx4yqo/
+WORD_COUNT: 150
+
+----- COMMENT TEXT -----
+
+TLDR: The post title is misleading and should be named: "GPT 6.3 used to build an app that does xyz..." instead of "GPT 6.3 does XYZ..."
+
+Not trying to dunk on AI and it defintely is amazing on verifiable tasks. But it's still a major difference between implying that AI can bootstrap itself to do the task presented in the post vs helping to build an application and selecting and implementing known computer vision algorithms to solve the problem. The latter is also amazing and I have been using Claude Code to knock out so many mini tools and apps fro myself that I would've otherwise taken me years to build. It's just not the same thing, and people who don't understand software engineering would easily attribute what the app does to what AI does, which is not true and gives a false perception of what AI is capable of.

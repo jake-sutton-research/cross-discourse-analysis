@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o23a1dt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Ninja-Sneaky
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.844912+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o23a1dt/
+WORD_COUNT: 101
+
+----- COMMENT TEXT -----
+
+Recently worked on a project that had to build upon another that was made entirely from claude .md documents.
+
+They had stellar delivery times, but their design docs were evidently too loose, as soon as I had to work from it I inversely inherited as debt all the time they saved.
+
+The AI can code whatever you ask it to do, but the design docs need to be very well planned/specific (costs time) or it can spit a loose script that has no principles no interfaces, cannot be ported, very little resilience lots of failure modes, everything you can think of

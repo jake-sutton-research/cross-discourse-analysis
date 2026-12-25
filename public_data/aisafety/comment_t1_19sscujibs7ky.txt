@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19sscujibs7ky
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: aisafety
+AUTHOR: DadAndDominant
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:44:01.199151+00:00
+URL: https://www.reddit.com/r/AIsafety/comments/1xyki1s/comment/19sscujibs7ky/
+WORD_COUNT: 180
+
+----- COMMENT TEXT -----
+
+I get your frustration. I spent years interested in nets, then went into college where I learned about them, trained them, built them from the ground up, then I found a job in the field, then next...
+
+I come to a bar with a friends, we end up talking about AI. Conversation gets to AI risks. They say they hate how its taking jobs, about fake news, etc. I agree. I say it's fundamentally dangerous technology - and I want to talk about alignment, reward hacking, my experiences and what they would mean in a scale...
+
+I get a smug look. "You watch too much matrix bro, sure it has some issues, but its not like skynet" I hate it. No, the risk is it getting sentient and telling itself it must kill us all. Every time some "big escape" happens its just - yes, agents pursue their terminal goals, we knew this for YEARS. They not gonna stop just because a human would stop in the same situation.
+
+Well, I try to avoid talking ai safety with people now.

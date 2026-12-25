@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ujvoz0clko1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: ExcellentEagle1132
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.860997+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19ujvoz0clko1/
+WORD_COUNT: 58
+
+----- COMMENT TEXT -----
+
+I think graph should only include VRAM amount required to fully fit model in it, otherwise there is no rule to it and everybody have different minimum t/s preference. For example for me 17 t/s is a joke and I don't want to run my PC whole night to wear off my GPU, waste electricity and generate noise.

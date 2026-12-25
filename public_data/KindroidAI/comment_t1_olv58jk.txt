@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_olv58jk
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: Gary-Page
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:25.302788+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1tda82g/comment/olv58jk/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+Agree about the free level being just a taste. I tried two new AI Companion Apps in the last week, and got hit with a paywall, about 5 minutes into my conversation with the AI Companion. So it seems the newer companies are doing this now anyway

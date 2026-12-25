@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19sstrob4n1pg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: aisafety
+AUTHOR: [deleted]
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:44:01.205076+00:00
+URL: https://www.reddit.com/r/AIsafety/comments/1xyki1s/comment/19sstrob4n1pg/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+Yea same thing with cars. Cant guarantee people wont get hurt by a car. Thats part of the reason why we have licenses. Increases safety and responsibility by forcing people to get one . We should have AI use livenses

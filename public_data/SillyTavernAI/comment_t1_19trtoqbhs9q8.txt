@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19trtoqbhs9q8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: Late-Coast6973
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:14.513739+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1yf2s42/comment/19trtoqbhs9q8/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+Part of why it snowballs is that the model copies its own last few replies more than your preset. Once one lawyer line lands in the chat history, every swipe after sees it right above and does it again.

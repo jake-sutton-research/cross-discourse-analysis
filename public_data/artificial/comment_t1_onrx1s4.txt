@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_onrx1s4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: insanitybit2
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.234356+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/onrx1s4/
+WORD_COUNT: 110
+
+----- COMMENT TEXT -----
+
+It is strictly incorrect though. AI is not just big data, compute, and an LLM. It is autonomous and can interact with the real world by running commands - that's a *massive* capability that he has left out here.
+
+Is that capability sufficient to justify the technology as "creative"? Absolutely debatable, but it means the debate is far more complex than "it can only look backwards" - that hasn't been true for a while.
+
+I largely agree with him, and he's absolutely *dead on* about "anyone could have made games" bit, just 100% so true and a critical point. Just want to note that he skipped over a major capability.

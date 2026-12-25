@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u1emm2kvbvl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: www3cam
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:37.146581+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yjh08x/comment/19u1emm2kvbvl/
+WORD_COUNT: 54
+
+----- COMMENT TEXT -----
+
+If you are going to make a slightly obnoxious comment like this, maybe you should read the post which makes clear that the first commenter was sarcastic when referring to Scandinavians and was clearly talking about Chinese/asian names as not a single Scandinavian name seems to be mentioned and all the names are Chinese/asian.

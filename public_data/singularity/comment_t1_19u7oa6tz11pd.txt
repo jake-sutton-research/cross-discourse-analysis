@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u7oa6tz11pd
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Optimaximal
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.137288+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u7oa6tz11pd/
+WORD_COUNT: 57
+
+----- COMMENT TEXT -----
+
+In 2016 this would be absolutely unthinkable
+
+Computers have been doing pattern recognition like this for decades. It was mostly a problem of computational power vs lead time on expected results - an old Pentium could probably do it with the right software, but it would likely take an absurdly impractical amount of time to do it.

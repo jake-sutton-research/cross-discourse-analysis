@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oeko4ec
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Garchompisbestboi
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.902512+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oeko4ec/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+A while ago I was messing around with copilot and noticed that whenever I asked what the current president's second wife accused him of, it would always cut itself off mid-answer then refuse any further questions until I restarted the session.

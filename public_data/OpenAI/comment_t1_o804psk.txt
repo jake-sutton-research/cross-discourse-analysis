@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o804psk
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: ThrowawayProllyNot
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.200789+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o804psk/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+Random question: are there any tools for possibly importing any data to Claude when making the switch?
+
+Feel like I've seen a way to export data from ChatGPT, so I may do that and then delete it…

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o42pcvk
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Overall_Zombie5705
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:19.524113+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qydazj/comment/o42pcvk/
+WORD_COUNT: 64
+
+----- COMMENT TEXT -----
+
+Wild times.
+
+This feels like the first real glimpse of what day to day dev work might look like soon less typing, more orchestration. I can see this being amazing for refactors and large boring tasks, but also kinda scary how fast it went from “copilot helps” to “team of agents just ships it.” Curious how it holds up on messier codebases over time.

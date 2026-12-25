@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19udb737282pt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: ibruno_dev
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:08.678731+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1yos1dv/comment/19udb737282pt/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+The Google's new models names are a trick to reduce the pressure on new models I guess. If you see Gemini 3.5 Pro and Gemini 4 Pro, the distance between numbers could look like a huge improvement, rather than 10 or 15%. So Gemini 4 Argon decouples these evolution expectations in our subconscious

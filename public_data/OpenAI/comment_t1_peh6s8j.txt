@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_peh6s8j
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: PossibleVariety7927
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.573862+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/peh6s8j/
+WORD_COUNT: 83
+
+----- COMMENT TEXT -----
+
+I still feel like 2m isn't enough for the top prize. The private intelligence community would pretty much pay infinite money for something like a lockdown bypass, or no click takeover, of the world's most popular phone. It is generous though, all things considered... Compared to how stingy other companies are, 2m is generous for someone who's hardcore white hat.
+
+Not me though. If I had that solution, I'm going to the CIA and collecting 20m, then rationalize it as serving my nation.

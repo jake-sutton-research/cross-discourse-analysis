@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o6w8k5m
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: AffectionateLife5693
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:40.849484+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1rc3nez/comment/o6w8k5m/
+WORD_COUNT: 80
+
+----- COMMENT TEXT -----
+
+Yes and no.
+
+Yes, just as OP said. No, because in such a situation, papers in lower-tier conferences are simply dismissed, despite the fact that many of them may be just as solid. In this sense, conference prestige is playing an even more important role than the true contribution of the paper.
+
+This is sad, but we need to cope with it until someone influential enough (e.g., LeCun) is fed up and initiates some major revolution in the peer-review system.

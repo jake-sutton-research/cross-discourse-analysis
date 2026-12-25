@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pf8ypvr
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Hubblesphere
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.726965+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf8ypvr/
+WORD_COUNT: 52
+
+----- COMMENT TEXT -----
+
+This is a silly take. There is no dead end for local. The shift will be to large and efficient MOE models that can be called quickly, or community hosted GPU inference. So many ways to build new architecture that can allow large model compute locally or shares across network more efficiently.

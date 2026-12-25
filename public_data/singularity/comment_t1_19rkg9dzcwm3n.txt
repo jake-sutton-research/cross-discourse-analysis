@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rkg9dzcwm3n
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: alternativepuffin
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.234484+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkg9dzcwm3n/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+I try not to think about the fact that a speaker is just a microphone in reverse and could potentially be used as a listening device. Because there's only so much shittiness I can handle.

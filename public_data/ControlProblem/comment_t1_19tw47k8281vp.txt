@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tw47k8281vp
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Zerokelvin99
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.820238+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tw47k8281vp/
+WORD_COUNT: 54
+
+----- COMMENT TEXT -----
+
+So lazy im American and see the Wally future coming because somebody thinks its cool to text a robot to get a package. You'll probably use it to take care if any animals you have to right? You dont need to walk or play with your dog! I can just text this robot to

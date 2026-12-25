@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7tme0v
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: ladyamen
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.190968+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tme0v/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+lol now he doesnt even pretend anymore with the "safety" propaganda and openly declares "the world is dangerous" reason enough to make our AI dangerous. LOL there is no ceiling of fraud with this guy

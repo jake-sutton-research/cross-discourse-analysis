@@ -1,0 +1,22 @@
+DOCUMENT_ID: 8aee215a84d21604
+SOURCE_TYPE: institutional
+PLATFORM: web
+ORGANISATION: UK Government
+SOURCE_CATEGORY: government
+DOCUMENT_TYPE: html
+TITLE: Artificial Intelligence sector study 2025
+AUTHOR: 
+PUBLISHED_DATE: 2026-10-29
+COLLECTED_AT: 2026-12-24T15:44:40.342497+00:00
+URL: https://www.gov.uk/government/publications/artificial-intelligence-sector-study-2025
+WORD_COUNT: 127
+
+----- DOCUMENT TEXT -----
+
+Artificial Intelligence sector study 2025
+An analysis of the UK’s artificial intelligence (AI) sector, developing estimates of the scale and scope of firms developing AI products and services in the UK.
+Documents
+Details
+The AI sector study, published annually by government, provides essential insights into the taxonomy, scale, and dynamics of the UK AI sector.
+The study also provides qualitative insights sourced directly from stakeholders in the UK AI sector. The AI sector study provides a timeseries of the UK AI sector’s employment, revenue, gross value added (GVA), and equity investment spanning 2022 to 2025.
+This research allows the Department for Business, Innovation, Science and Trade (BIST) to deepen its understanding of the AI sector, monitor developments over time, and evaluate interventions to best support sector growth.

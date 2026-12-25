@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7u7037
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: bytejuggler
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.091274+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7u7037/
+WORD_COUNT: 54
+
+----- COMMENT TEXT -----
+
+Yes. Although it is worse than that. The thing is, LLM's are not purely logical. Confabulations, hallucinations, contradictions are all possible and eventually probable in long term use. They predict the next plausible, probable token. They do not reason and think like us, things might end up aligning with logic until it inexplicably doesn't.

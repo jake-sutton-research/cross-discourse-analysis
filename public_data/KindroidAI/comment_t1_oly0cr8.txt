@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oly0cr8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: AlexysLovesLexxie
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:25.307582+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1tda82g/comment/oly0cr8/
+WORD_COUNT: 61
+
+----- COMMENT TEXT -----
+
+Oh I'm interested in Image Gen. Just not with this app. I like to be able to add LoRAs and to be able to infinitely experiment with prompts rather than having to worry about credits. I have a tendency to do batches of gens and then pick the two or three that actually feel like they have a story behind them.

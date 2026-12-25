@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o8kwwdp
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: zaxo666
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.067936+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o8kwwdp/
+WORD_COUNT: 82
+
+----- COMMENT TEXT -----
+
+The short answer is Claude put up a fight against being used for surveillance and automated drone warfare. They didn't want to work with the Trump administration because what they're doing is illegal.
+
+Openai jumped in and took the contract and is now doing Mass surveillance and training machines to kill.
+
+Many of us are voting with our dollars and our time and our downloads and saying we don't want to participate and support a company so blatantly working against human beings.

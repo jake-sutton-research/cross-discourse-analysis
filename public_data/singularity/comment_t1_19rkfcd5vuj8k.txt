@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rkfcd5vuj8k
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: one-man-circlejerk
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.211452+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkfcd5vuj8k/
+WORD_COUNT: 60
+
+----- COMMENT TEXT -----
+
+This is the analogy I like to use. Imagine if some guy was hired to go through your phone, noting down all your contacts, reading your messages and browser history. He follows you around all day, writing down the places you go and what you buy. He'd be facing criminal charges. Yet because it's done in the background, nobody cares.

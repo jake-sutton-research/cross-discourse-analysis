@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ttz3m0fua2s
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: kayama57
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.940130+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19ttz3m0fua2s/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+Show me one human being who ever made a home run out of every single play every single time since birth and then you can return to measuring your eleventh finger against starship from your car if you want to

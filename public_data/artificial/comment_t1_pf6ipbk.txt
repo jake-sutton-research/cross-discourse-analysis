@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pf6ipbk
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: PhilosophyforOne
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.722928+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf6ipbk/
+WORD_COUNT: 63
+
+----- COMMENT TEXT -----
+
+I think the argument is overblown because 1) it would cost companies a lot of money and compute to do that, since they’d have to host it and 2) the consumers woumd have to go for it, which they’ve shown they wont and 3) ai has significantly reduced the moat most software has, so it’s too late to pull something like that off.

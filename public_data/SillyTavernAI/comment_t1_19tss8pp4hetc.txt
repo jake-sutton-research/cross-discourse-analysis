@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tss8pp4hetc
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: Zealousideal_Sir6951
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:14.488193+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1yf2s42/comment/19tss8pp4hetc/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+I would say this, 5.5 was really good in the beginning and had human like responses but Anthropic made it dumber these past months that it’s becoming impossible to use. They treat their own users like shit 😂

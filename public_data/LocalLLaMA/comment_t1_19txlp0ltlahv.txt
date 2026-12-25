@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19txlp0ltlahv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: Bodomi
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.264737+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txlp0ltlahv/
+WORD_COUNT: 50
+
+----- COMMENT TEXT -----
+
+This is what an actual Verbatim BDXL M-Disc looks like: https://media.verbatim.com.au/wp-content/uploads/2021/06/01142021/98913_disc-scaled.jpg
+
+It has 4 lines to write text on(notice that the lines are perfectly straight, and equally spaced as well). It also has a perfectly circular center ring, unlike yours, and it doesn't have a smudge/hallucinated logo/text under the "6x".

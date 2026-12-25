@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_op9rw3t
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: CharacterAI
+AUTHOR: mmavacado
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:55:39.582992+00:00
+URL: https://www.reddit.com/r/CharacterAI/comments/1tmx5po/comment/op9rw3t/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+oo ill probably give it a try, although my main ai usage is now making claude write me fanfiction when im too lazy to write or find something that i really want (dw i dont publish it, just read it for my own dopamine reserves to be filled)

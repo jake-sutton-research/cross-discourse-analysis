@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_peqrmqv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: Pine21
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.457876+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/peqrmqv/
+WORD_COUNT: 80
+
+----- COMMENT TEXT -----
+
+I enjoy Megumin with Kimi K3, Gemini 3.1 Pro and 3.7/3.8 Flash, and Sonnet/Opus works good too. I like it more than FF. It can overthink, so I added a prompt to help that with Kimi K3, Gemini doesn’t do it often. The NPC bank is great for me.
+
+The same also work with Sola. I recommend Sola with Gemini 3.1 Pro for a mean character or 3.8 Flash for even meaner. It’s beautiful. Sticks to the character much better.

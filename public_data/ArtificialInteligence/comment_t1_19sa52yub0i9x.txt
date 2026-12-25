@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19sa52yub0i9x
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: Azicald
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:28.061914+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xpt7o2/comment/19sa52yub0i9x/
+WORD_COUNT: 76
+
+----- COMMENT TEXT -----
+
+It’s a lot like Sammy A’s line about RAM, except Sam’s infamous RAM line was a lot harder to figure out for most folk as to why it was a good thing that they wouldn’t get to have any
+
+Basically ‘we want to use as much RAM as possible to create AGI so no one needs to work and we can all have abundance’ vs ‘screw you all, none of you deserve anything, games are stupid’

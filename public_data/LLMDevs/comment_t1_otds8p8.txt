@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_otds8p8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: Dsphar
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.270560+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/otds8p8/
+WORD_COUNT: 154
+
+----- COMMENT TEXT -----
+
+Doesn't seem fishy to me, well at least from an attack perspective.
+
+It just sounds like they are adjusting how things are handled on the backend. Basically, an old history/memory system they were using, they are not using anymore. But they cant just shutdown all the instances which were still using the old one because then people like you would be screwed.
+
+So instead, they created a way to perform a "live migration" on your session. Meaning, they are upgrading your data to stop using the old way and start using the new way.
+
+It's often a very difficult thing to do on large deployed systems.
+
+Where it can become a problem: while the migration is likely designed to happen without you even noticing, there will be impacts, subtle ones. Users can pickup on those small changes in behavior, and not realize why things changed, and get frustrated with the inconsistency of the system.

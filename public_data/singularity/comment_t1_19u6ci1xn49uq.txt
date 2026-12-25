@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u6ci1xn49uq
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: BrattWhitney
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.121491+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6ci1xn49uq/
+WORD_COUNT: 61
+
+----- COMMENT TEXT -----
+
+Let's see how the AI reconstruct after I burn the shredded bits and scatter the ashes at 10 different lakes.
+
+Jokes aside, the biggest problem to me is 6.3 Astra being able to figure what was typed on the phone just via finger movement is crazy. Someone is going to use this and figure out the login password for the phone.

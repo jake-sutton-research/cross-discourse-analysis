@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19ttx6xgrd3ep
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: ddesideria89
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.944561+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19ttx6xgrd3ep/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+so musk is shooting for a world domination and building out infrastructure for it: space rockets, network, datacenters, robots.
+
+He is guaranteed to fail, but the question is how?
+
+The most benign is bankruptcy if the tech is not there in time, but what if he fails by succeeding (and unleashing the terminator)?

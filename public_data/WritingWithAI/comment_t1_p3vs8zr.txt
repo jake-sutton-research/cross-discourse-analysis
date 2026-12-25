@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p3vs8zr
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: WritingWithAI
+AUTHOR: porky11
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T19:00:49.342541+00:00
+URL: https://www.reddit.com/r/WritingWithAI/comments/1vg3xfs/comment/p3vs8zr/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+I actually wish I got this kind of feedback. Mine always gets longer. Changing the system prompt didn't really help yet. It's mostly the model, I guess. DeepSeek is better in that regard, but it's not as good in coding.

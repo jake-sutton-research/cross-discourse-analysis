@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rxuog1bu8o4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: blastcat4
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:41.657784+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1xka3rd/comment/19rxuog1bu8o4/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+Those old models sure had an interesting concept of gravity. They loved shooting people up into the air, space.
+
+I do miss those days because all we see now are videos made by people trying to emulate hollywood movies.

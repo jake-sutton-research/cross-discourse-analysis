@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u2uo15u2odg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: yoshiK
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:37.141158+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yjh08x/comment/19u2uo15u2odg/
+WORD_COUNT: 70
+
+----- COMMENT TEXT -----
+
+Thing is, you can set a uniform prior, or on zodiac sign or on country, there are pretty strong theorems that tell you it doesn't matter in the end. That is to say, the important thing is the quality of the individual paper and if you refuse to read papers from one country then you are going to throw away a lot of signal interdependent on which country that is.

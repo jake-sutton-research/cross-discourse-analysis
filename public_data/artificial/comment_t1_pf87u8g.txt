@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_pf87u8g
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: StickStill9790
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.727368+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf87u8g/
+WORD_COUNT: 79
+
+----- COMMENT TEXT -----
+
+You forgot the “yet”.
+
+Companies want money, and serving hardware that needs to be updated yearly is far more profitable than selling software for 10$ a month. Once they start selling AI cards they’ll improve yearly and sell for like 10K at first, and then in a decade they’ll be as commonplace as iPhones.
+
+The only way we get the future you mentioned is if the government tries to regulate it. Otherwise dollar signs will win in the end.

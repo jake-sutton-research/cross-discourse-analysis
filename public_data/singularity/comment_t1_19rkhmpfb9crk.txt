@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rkhmpfb9crk
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: play_hard_outside
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.277403+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkhmpfb9crk/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+Don't let the TV touch the internet. Use a device you trust, which works for you and not its manufacturer. Examples: Apple TV, Mac mini, your own PC (running Linux, not Windows). Plug it in with HDMI and let YOUR computer access the internet instead of Samsung's.

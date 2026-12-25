@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_o27sxgv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: ServeAlone7622
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.867557+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o27sxgv/
+WORD_COUNT: 122
+
+----- COMMENT TEXT -----
+
+So what you do in those cases is hold your nose and find a place to insert the LLM that won’t cause many problems.
+
+One example is the RRD dump. I’d use the specialized model for the heavy lifting and have the LLM comment about it. Maybe have an LLM crank out the code and then you focus on debugging and dialing it in. 
+
+Everyone one of your issues here is just that you know the things they don’t and you have to just realize that…
+
+These guys just honestly don’t know. This is nothing new. Dilbert’s PHB has been around since as far back as I can remember. Just nod as you sip your coffee and go on about your day.

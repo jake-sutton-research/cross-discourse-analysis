@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o91x4vv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Anen-o-me
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:59.172011+00:00
+URL: https://www.reddit.com/r/singularity/comments/1rmfrxb/comment/o91x4vv/
+WORD_COUNT: 56
+
+----- COMMENT TEXT -----
+
+Not true, I'm a libertarian and literally wouldn't care. The reason a "Obama post" might be removed is because it has nothing to do will the singularity, we don't encourage political discussion here. Musk is not a political figure / politician and grok is obviously singularity related.
+
+A comment disparaging Obama no one would care about.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rld9e6s2cip
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: GnistAI
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.266444+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rld9e6s2cip/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+The software to operate your hardware is part of the hardware. Whatever the TOS says. Unless said software runs on someone else’s server, you should be free to do whatever you please with it on your own device.

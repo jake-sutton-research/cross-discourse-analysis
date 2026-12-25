@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7tw2n8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: NoBullet
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.035126+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7tw2n8/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+Anthropic denied the US department of defense to use Claude for military use. Afterwards, OpenAI said yeah we sold our soul awhile ago you can use our shit to kill people and spy on Americans.

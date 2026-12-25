@@ -1,0 +1,14 @@
+DOCUMENT_ID: t1_19tv9rjnpdnk1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Low_Engineering_3301
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.897282+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tv9rjnpdnk1/
+WORD_COUNT: 108
+
+----- COMMENT TEXT -----
+
+Or the idiots that didn't think Elon would be able to land people on Mars by 2021 or that doubted they could drive across America on autopilot by 2016 or that tesla roofs would be cheaper than traditional roofs or that his Newyork to Washington hyperloop wasn't a year from completion.
+If you think that musk is going to sell 350x more robots in the next ten years as he sold cars in the last ten I want what you are smoking. Nobody is doubting robots are useful, but they are observing that tesla robots are not going to become the most successful consumer product of all time.

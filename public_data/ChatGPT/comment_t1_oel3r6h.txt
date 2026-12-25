@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oel3r6h
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: kylo-ren
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.870696+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oel3r6h/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+Ok, but ChatGPT is not transparent about why it acted differently for different countries. It could be bias, it could be censorship, or it could be to avoid controversy. At least Qwen gives you more information about why it acted this way. More informations is always better.

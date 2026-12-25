@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tljp3llob43
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Traditional_Pie_8262
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.873850+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/19tljp3llob43/
+WORD_COUNT: 102
+
+----- COMMENT TEXT -----
+
+honestly, this is one of the biggest reasons i feel the ai engineering space is getting a bit frustrating. there's a huge difference between understanding how to use an llm and actually understanding the engineering behind it. the hype is moving faster than the fundamentals, and somehow knowing how to connect a few apis is becoming a substitute for real technical knowledge. i think people who genuinely understand both traditional software engineering and ai will be the ones who stand out in the long run. don't give up on your backend experience just because the market is obsessed with ai right now.

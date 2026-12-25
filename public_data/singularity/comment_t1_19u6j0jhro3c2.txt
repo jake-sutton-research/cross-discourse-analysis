@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u6j0jhro3c2
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: diff2
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.106286+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6j0jhro3c2/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+in the future, ai will just digitally reconstruct the timeline, so it doesn't matter if anything was ever destroyed, or private etc. We'd just basically have a "view only" time machine and can see whatever documents they were before they were destroyed.

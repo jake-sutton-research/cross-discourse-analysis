@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tvf1q95q9tw
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: TokenReply
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:14.520858+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1yf2s42/comment/19tvf1q95q9tw/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+GLM is another family of chat models you can pick in SillyTavern, like Gemini is. If you're curious, we've got glm-5.2-free and glm-5.3-flash-free at no cost on every account, so it's an easy one to try!

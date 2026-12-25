@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ts1k3g167nl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: TAW56234
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:14.516835+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1yf2s42/comment/19ts1k3g167nl/
+WORD_COUNT: 46
+
+----- COMMENT TEXT -----
+
+I tried but it's SOOOOOOO bad about "You don't get to X" "-And you know it.", and "That's not how it works" That I've developed the same visceral for Deepseek. It does it less in 4+ but it explicitly ignores me saying to not prompt that

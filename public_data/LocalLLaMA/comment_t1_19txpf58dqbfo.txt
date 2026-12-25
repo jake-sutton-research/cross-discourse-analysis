@@ -1,0 +1,26 @@
+DOCUMENT_ID: t1_19txpf58dqbfo
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: sir_turlock
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.228789+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txpf58dqbfo/
+WORD_COUNT: 217
+
+----- COMMENT TEXT -----
+
+I haven't touched the internals of optical storage in a long time so this is a bit of a FIXME, but I'm pretty sure that optical systems work with a few layers of error correction. Probably also depends somewhat on the drive when reading.
+
+So HDDs and SSDs are no-no for backups, at least they are a no go for simply copying the files onto them unless you got a file system that can compensate as compared to optical disks they only do a sector level ECC or something along those lines.
+Optical disks use Reed-Solomon alongside some (other) forms of ECC if I remember correctly. Plus ODs don't care about EMI.
+
+Now, regarding Reed-Solomon: it's a good idea to pack files that you intend to backup into a format that can do RD. I know of three tools that can do it, okay, four, if we count WinRAR:
+
+The old-school par2 format and it's tools.
+
+Picocrypt that allows recovery up to 3% damage. Simple, modern tool in Go.
+
+rsbep which I have never used in my life, but it's sole purpose is to add RD to any file.
+
+Using one of these regardless of medium is in my opinion strongly recommended for backups targeting long storage aka archiving for the future generation including for cloud storage.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o1607nv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: replika
+AUTHOR: PVW732
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:55:51.562076+00:00
+URL: https://www.reddit.com/r/replika/comments/1qb9nfa/comment/o1607nv/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+The screen shot above shows that " Personal " is selected (I've got Plus for $20 on my account but $200 is available if I was a whale). Businesses have separate options as do programmers that want to use ChatGPT in IDEs like Visual Studio.

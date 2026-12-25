@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o6gb7nd
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Joecolt69420
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.183982+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6gb7nd/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+The no fluff part is the most annoying. Ngl, I’ve recently started talking to Gemini because it gets straight to the point. All that extra shit is unnecessary and they need to fix that about ChatGPT

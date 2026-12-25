@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7909xo
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: footballminati
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:40.852530+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1rc3nez/comment/o7909xo/
+WORD_COUNT: 75
+
+----- COMMENT TEXT -----
+
+The problem is that the reviewers nor either have gpu to run it because these papers donot use APIs as most ai engineers do these days rather loading a llm or any transformer based models that requires significant amount of vram which most professors don't have and even if they do have they don't have much time for that to run it they just try to understand the logic and approves it on that behalf

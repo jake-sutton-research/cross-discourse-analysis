@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tzwnhwudxlt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: tekzer0
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.224169+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19tzwnhwudxlt/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+Beet use case for this stack of BD-R/W DL 50GB? I'm tired of it taking up space. Might have used them but got a case several years back that didn't have any drive bays so I just kind of forgot about it till this post..

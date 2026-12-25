@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_omuthym
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Meritz
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.242185+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omuthym/
+WORD_COUNT: 137
+
+----- COMMENT TEXT -----
+
+In practice, that's just not true. In fact, you're more likely to get novelty out of an AI because it simply doesn't operate like a human brain. Most obvious examples are engineering projects that use AI to create end results that work, but look like they were designed by an alien (which, in essence, they were).
+
+Like this: https://www.metal-am.com/leap-71-and-farsoon-reveal-ai-designed-hypersonic-precooler/
+
+Look at that. It looks almost organic. And it works. That's not something you'd get from purely human powered innovation.
+
+In art, the main issue is that most common users use AI to replace their own imagination and creativity, but because the users lack in that department in the first place, their instructions default to plagiarizing existing popular works.
+
+Put the AI in the hands of an actually creative person and you can get some pretty wild results.

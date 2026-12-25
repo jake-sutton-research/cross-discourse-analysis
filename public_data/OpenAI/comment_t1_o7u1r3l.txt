@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7u1r3l
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: bronfmanhigh
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.175711+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7u1r3l/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+i was already on the fence about keeping it, had it since they launched plus, but ive been using claude max 5x for essentially everything now already. easy thing to tip me over the edge

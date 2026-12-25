@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o6jb1v2
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Dismal-Square-613
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.182115+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6jb1v2/
+WORD_COUNT: 68
+
+----- COMMENT TEXT -----
+
+Nah, Gemini has its own quirks (no fluff, the smoking gun, you caught me there... same stupid things), but it comes across as "less human" which is good because at no point you are losing sight that it's just a glorified search engine that creates code when you ask it to in a second and other useful stuff. ChatGPT triggers to me a very "intellectual uncanny valley" reaction.

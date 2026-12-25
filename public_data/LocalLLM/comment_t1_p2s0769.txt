@@ -1,0 +1,16 @@
+DOCUMENT_ID: t1_p2s0769
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: 00shichi
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:41.418222+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1vk5pjt/comment/p2s0769/
+WORD_COUNT: 56
+
+----- COMMENT TEXT -----
+
+> whatisit find the largest docker volumes
+docker volume prune
+
+expected: docker system df -v, the prune will just remove unused dockers. Also does your safety checker doesn't include docker commands? out of scope for the checker? it does flags stuff like rm -rf / though. Good stuff, hopefully better in the future, starred your repos

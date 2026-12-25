@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pf86nla
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: beerdude26
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.726692+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf86nla/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+Local models work and are very impressive. They'll only get better with time. To get the most out of them, you do need to be more hands-on and ideally still be a software dev. Pure vibe coding locally doesn't work at this point for large code bases

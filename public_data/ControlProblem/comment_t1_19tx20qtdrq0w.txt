@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tx20qtdrq0w
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Zerokelvin99
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.833026+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tx20qtdrq0w/
+WORD_COUNT: 103
+
+----- COMMENT TEXT -----
+
+It happens all the time, I dont get why being against robots who will have cameras, spying on you while all they are doing is mundane tasks is such an awesome thing. I clean my house, do my laundry, get my packages, walk, play with my dogs, do all my chores and guess what? It isnt that big of a deal. I dont need a robot, I dont really think its that great. For someone with mobility issues, or inability to do these task I get it could be a huge help, but a healthy human who can do these things its lazy.

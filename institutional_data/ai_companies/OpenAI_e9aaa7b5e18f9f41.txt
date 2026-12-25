@@ -1,0 +1,25 @@
+DOCUMENT_ID: e9aaa7b5e18f9f41
+SOURCE_TYPE: institutional
+PLATFORM: web
+ORGANISATION: OpenAI
+SOURCE_CATEGORY: ai_companies
+DOCUMENT_TYPE: html
+TITLE: Research
+AUTHOR: 
+PUBLISHED_DATE: 2026-12-11
+COLLECTED_AT: 2026-12-24T15:58:11.006303+00:00
+URL: https://openai.com/research
+WORD_COUNT: 135
+
+----- DOCUMENT TEXT -----
+
+OpenAI
+Pioneering research on the path to AGI
+We believe our research will eventually lead to artificial general intelligence, a system that can solve human-level problems. Our mission is to ensure that AGI benefits all of humanity.
+We advance the science of AI through research on frontier models, reasoning, multimodal systems, and safe deployment.
+GPT
+OpenAI’s GPT series models are fast, versatile, and cost-efficient AI systems designed to understand context, generate content, and reason across text, images, and more.
+Visual
+Our research on visual and multimodal AI has led to advances in image generation, vision-language understanding, and models that can reason across images and text.
+Audio
+Our research on applying AI to audio processing and audio generation has led to advances in speech recognition, real-time speech generation, and models that can listen and respond simultaneously.

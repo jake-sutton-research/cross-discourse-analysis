@@ -1,0 +1,16 @@
+DOCUMENT_ID: t1_19u6hs0z59bz5
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: r1Rqc1vPeF
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.149130+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6hs0z59bz5/
+WORD_COUNT: 58
+
+----- COMMENT TEXT -----
+
+Been done before:
+
+Iranian revolutionaries painstakingly reconstructed hundreds of shredded American diplomatic documents, piecing them together by hand. The reconstructed documents became known as the US Embassy Tehran Hostage Crisis documents or simply the Iran Hostage Documents.
+They were subsequently published in numerous volumes, with the Iranian authorities using them to support allegations of American interference in Iran.

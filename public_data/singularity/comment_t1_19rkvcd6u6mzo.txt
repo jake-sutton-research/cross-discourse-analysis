@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rkvcd6u6mzo
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: project-shasta
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.258026+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkvcd6u6mzo/
+WORD_COUNT: 75
+
+----- COMMENT TEXT -----
+
+The amount of data you can get by just using JavaScript on a web page alone is frightening. There is/was a page that I sadly forgot the URL about that showed you every event it was listening on, and it was a TON. More than enough to do digital fingerprinting easily.
+
+I love how far computer science has brought us, but the dark patterns that are possible with today's tech is just plain evil stuff.

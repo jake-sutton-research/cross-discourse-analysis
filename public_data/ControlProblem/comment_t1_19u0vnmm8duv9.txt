@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u0vnmm8duv9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: DontListenToMe33
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.932218+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u0vnmm8duv9/
+WORD_COUNT: 90
+
+----- COMMENT TEXT -----
+
+That’s definitely a part of their problem, but there are others. Outside of the U.S., Chinese EVs are much cheaper at a similar quality. Inside the U.S., there are a lot more EV options (though Model Y is still relatively good value for the money, which is why it sells pretty well). Then there’s the fact that they just don’t have any new + good products. The Cybertruck was a huge failure, and the robo-taxi and Optimus robot stuff seems like it’ll never be profitable (or just doomed to failure).

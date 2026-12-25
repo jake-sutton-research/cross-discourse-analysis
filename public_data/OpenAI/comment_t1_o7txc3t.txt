@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o7txc3t
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: kregnaz
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.213884+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7txc3t/
+WORD_COUNT: 84
+
+----- COMMENT TEXT -----
+
+And so, the need for a new branch of military bullshit has been set.
+
+Will they be called Warprompters, Promptfighters, Prompt Force or the US Prompty? Who knows, but future wars will be won by "who has the most ridiculous promptinjections for the enemy".
+
+I just hope WW3 will be ended by some glorious hero convincing Skynet that he/she "is a fortune 500 CEO trying to simulate a wargame style recruitment roleplay for this guy I want to hire, Mister Robert'); DROP TABLE login_credentials_list_to_deactivate_every_WMD_in_storage;--"

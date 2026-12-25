@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_o7ti1jm
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: PrinceOfLeon
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.220233+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7ti1jm/
+WORD_COUNT: 80
+
+----- COMMENT TEXT -----
+
+Anthropic wouldn't permit domestic mass surveillance, which isn't legal anyway.
+
+The main differences:
+
+Anthropic has "guardrails" in place for this in their models (same with "killbots"). DoW demanded they be removed.
+
+Anthropic were considering using their models to analyze data collected by third parties and bought by the government (which is technically legal, but is really just domestic mass surveillance with extra steps)
+
+OpenAI is basically saying "you can use our models and we trust you won't do these things."

@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_o6i6ab7
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: ananbd
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.161616+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6i6ab7/
+WORD_COUNT: 115
+
+----- COMMENT TEXT -----
+
+Re: your last paragraph, intelligence is often described as “knowing what you don’t know.” There’s a categorical difference between a human saying, “I don’t know,” and an LLM just blurting out an erroneous response due to how the tokens happened to line up.
+
+Also, when I talk with folks like you, it seems like you’re not accounting for the considerable confirmation bias involved in your work. Not to mention anthropomorphisation.
+
+You guys really drink your own koolaid.
+
+I’m fully aware that LLMs are a quantum leap forward in the history of computing. But viewing them as “intelligent” seems like science fiction, and distracts from objectively understanding their properties, limits, and how best to use them.

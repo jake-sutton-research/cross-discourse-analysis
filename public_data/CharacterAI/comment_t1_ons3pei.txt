@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_ons3pei
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: CharacterAI
+AUTHOR: Big_Restaurant4822
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:55:39.594484+00:00
+URL: https://www.reddit.com/r/CharacterAI/comments/1tmx5po/comment/ons3pei/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+Can we please beg the mods and devs to give us an option to have something like this again...? This is uniquely cai and I haven't been able to find any model that can do this ever again.

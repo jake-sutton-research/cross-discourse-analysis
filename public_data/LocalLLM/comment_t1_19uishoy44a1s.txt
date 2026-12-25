@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19uishoy44a1s
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: Professional_Hair865
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.846189+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19uishoy44a1s/
+WORD_COUNT: 109
+
+----- COMMENT TEXT -----
+
+Shockingly yes. I was full in on Qwen4 (tried to build my own quants (q4/q6/q8) etc to make it reliable for coding, but i was fighting looping issues ("but wait..."). Painful. Muse-glimmer 1.5 q4 is the first model that just delivers. It does not write much, but the code is actually useful. Also code review/debugging etc is actually useful. It runs 40 t/s on my 9070 xt (131k context), but that is worth the output. It usually one shots small tasks with rarely needing a repeat. I would love to know, how a larger quant could perform. Q4 is all that fits on my setup before tanking speed entirely

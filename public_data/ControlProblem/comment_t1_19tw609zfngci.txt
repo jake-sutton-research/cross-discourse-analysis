@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19tw609zfngci
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: wavykanes
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.848676+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tw609zfngci/
+WORD_COUNT: 50
+
+----- COMMENT TEXT -----
+
+Honestly what weirds me out is how so many ppl envision indentured servitude as the big value prop. Plus, profit maximization means the long term average price ends up just below opportunity cost of a person you pay to do your chores.
+
+That just seems so… underwhelming of an advancement

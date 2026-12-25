@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_oq7z3rj
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: earthsprogression
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:59.294604+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1tz1tzv/comment/oq7z3rj/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+I was absolutely in the meeting. During the meeting we discussed... Wait, that's not right. There are no meeting notes. There should be meeting notes when I am in the meeting.
+
+I don't think I was in the meeting.

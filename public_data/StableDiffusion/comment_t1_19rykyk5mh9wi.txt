@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rykyk5mh9wi
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: Mundus09
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:41.650518+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1xka3rd/comment/19rykyk5mh9wi/
+WORD_COUNT: 61
+
+----- COMMENT TEXT -----
+
+Dude I was literally just thinking a month ago that some people should run old models just for their aesthetic value. I know that's probably a hot take for all of the haters of ai, but you have to appreciate the artistic influence that each stage of these models have had on our design influence, there is an absolute nostalgia here

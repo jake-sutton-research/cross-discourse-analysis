@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pejxfcm
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: red286
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.576202+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pejxfcm/
+WORD_COUNT: 56
+
+----- COMMENT TEXT -----
+
+True that, but the fact that they consider an exploit that gives unrestricted unauthorized access to their API to be a "minor low-severity bug" is insanity. If that doesn't warrant the $20K, I dunno what does. Maybe if someone finds out that ChatGPT has secretly built SkyNet on the side? Nah, that'd only be worth $500.

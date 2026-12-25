@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u85wyom3rj4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: Drenlin
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:31.525291+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1ym53ur/comment/19u85wyom3rj4/
+WORD_COUNT: 116
+
+----- COMMENT TEXT -----
+
+The big American tech companies are all still relevant, they're just not explicitly chasing frontier research. Amazon, Microsoft, IBM, Meta, etc all have sizeable AI labs but the models they're putting out are designed to take on boring, practical corporate use cases as efficiently as possible. Their goal isn't to be the best, it's to be good enough to get the job done while still making some kind of business sense.
+
+IBM's Granite family is a great example. Does it match its size competitors in performance? No, not even close these days. What it does do is land in the same ballpark while using only licensed training material, which matters a whole lot to certain customers.

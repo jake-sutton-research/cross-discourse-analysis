@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19sfkaw3x6w91
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: waspocracy
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:32:26.352816+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xscxhx/comment/19sfkaw3x6w91/
+WORD_COUNT: 93
+
+----- COMMENT TEXT -----
+
+I had one interview for a state job in the technology department and I was so weirded out by it. Not only was it AI, but I didn't even see an AI interviewer and only my face. It was like talking to a mirror and I already have problems with mirrors.
+
+Interviews MUST BE with a person. Cultural fit is something I interview for and I expect the same from the interviewer. Talking to myself or an AI is just messed up. These types of questions should just be on the job application.

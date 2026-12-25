@@ -1,0 +1,30 @@
+DOCUMENT_ID: t1_19rn8bsircz4z
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: gabrielmuriens
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.215917+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rn8bsircz4z/
+WORD_COUNT: 168
+
+----- COMMENT TEXT -----
+
+a mess of AI Slop
+
+Is it a mess? Then that's my formatting.
+Is it slop? Why? It is factually correct and a good explanation of industry dynamics.
+
+Talking about LCD TVs and panels in 2026 lmfao. At least distinguish AHVA/VA/TN/IPS from OLED/QLED and things like dimming zones.
+
+This discussion was about cheap TVs. Budget TVs don't have IPS nor OLED panels. But the economics will work the same for all of these in common price ranges.
+
+With things like configurable Chroma 4:4:4 subsampling and low input latency gaming modes at 120hz or above on modern TVs the gap is basically non existent
+
+Those are not budget TVs.
+
+The market for monitors with similar standards is much smaller. It is still not just a question of taking the same panel and putting it in a different case then calling it a monitor.
+
+Even signage and video conferencing stuff in offices rarely use IPS monitors.
+
+Because those are commercial TV use cases, not monitor use cases? Exactly the point.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19txk6zplpjs4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: Turkino
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.251612+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txk6zplpjs4/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+Torrenting as an archive is way too volatile too. You pretty much have to either be the host of it or hope someone keeps seeding for it.
+
+I know I've been looking for things like anime series and whatnot from 20 years ago that is just impossible sometimes to find a torrent for.

@@ -1,0 +1,29 @@
+DOCUMENT_ID: t1_o6vkszd
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: linearmodality
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:40.847326+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1rc3nez/comment/o6vkszd/
+WORD_COUNT: 93
+
+----- COMMENT TEXT -----
+
+This is a good example of Betteridge's law of headlines.
+
+Is Conference prestige slowing reducing?
+
+No. People still really want to publish at and attend the prestigious conferences. Papers published there are still highly cited.
+
+Does acceptance still mean the same thing?
+
+No. It used to mean the paper was good, worth reading; now it doesn't.
+
+Is anyone actually able to keep up with this volume?
+
+No. Obviously no human is reading ten thousand manuscripts.
+
+Are conferences just turning into giant arXiv events?
+
+No. Conferences are much too high-latency to behave like arXiv.

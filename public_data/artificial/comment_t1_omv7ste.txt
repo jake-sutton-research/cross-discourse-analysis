@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_omv7ste
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: PBRStreetgang1979
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.254748+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omv7ste/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+Really interesting take. I've never quite heard it articulated that way (about creativity being forward looking and derivative AI looking backwards). It's an important distinction. That's not to say that it might never happen but still.

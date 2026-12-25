@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o6hxzxh
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: ChaseTheOldDude
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.157080+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6hxzxh/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+The extra context is appreciated, I understand PhDs are no joke so please don't feel I'm trying to undermine your achievements. I think we're all guilty of seeing something we disagree with and not having enough of a time window to fully engage with it.

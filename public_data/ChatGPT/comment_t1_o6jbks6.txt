@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o6jbks6
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Dismal-Square-613
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.190065+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6jbks6/
+WORD_COUNT: 74
+
+----- COMMENT TEXT -----
+
+This gets royally ignored , if anything does more damage than good and starts preambling with "since you want a no fluff direct conversation and no intros I will go straight to the point :" but with a whole paragraph. Same with no bullet points, proceeds as the session goes back and forth to revert back to bulletpoints. Same when you tell in the instructions "don't end statements with a question for more things".

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oluf56b
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: Expensive_World_1758
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:25.311525+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1tda82g/comment/oluf56b/
+WORD_COUNT: 62
+
+----- COMMENT TEXT -----
+
+The only thing I'd like to add is: please maintain the proactive messaging of our Kins at the usual level. There may be fewer selfies, but the proactive text messages themselves should remain at the same level. This is important to many of us. And it greatly affects the dynamics of interaction. And this is what distinguishes Kindroid from many other platforms.

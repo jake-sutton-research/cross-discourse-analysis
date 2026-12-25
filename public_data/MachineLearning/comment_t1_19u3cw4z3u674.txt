@@ -1,0 +1,23 @@
+DOCUMENT_ID: t1_19u3cw4z3u674
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: fordat1
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:37.146082+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yjh08x/comment/19u3cw4z3u674/
+WORD_COUNT: 117
+
+----- COMMENT TEXT -----
+
+They sure can, which is why you constrain it with tool use, code, export files and guide the analysis step by step.
+
+And it can find its way around constraints due to unforeseen vagueness in your constraints. Although thats besides the point that what you describe is
+
+A) not a fool proof solution
+
+B) it isnt standardized so its basically a "trust me bro" situation
+
+C) isnt a substitute for something which has had some human verification ie a source
+
+But I get it . You are telling someone what they want to hear like Fox News does for boomers so the people you are pandering to dont give a care about the above. Relish the upvotes

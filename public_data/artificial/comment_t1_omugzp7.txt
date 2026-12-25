@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_omugzp7
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: HemlocknLoad
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.250649+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omugzp7/
+WORD_COUNT: 203
+
+----- COMMENT TEXT -----
+
+Where that argument meets it's match is in regard to creative works that are a hybrid of human intention and creativity with AI used to help realize those.
+
+I use AI music as an example because I'm experienced with it. Prompt an AI with "make a song in X genre about X topic" you're 99.9% of the time getting back slop with cliché-filled, meaningless lyrics and a sterile soundscape with glossy pop sheen. Prompt an AI with lyrics you've written yourself, backed up by a recording of yourself playing and singing a song to base things on and you can get results where those human elements, intentionality and such, remain present. The lyrics will have an authentic human perspective, the melody will be much more likely to illicit emotion because it was crafted by a person who had to feel their way through creating it in the first place. This assumes a level of musical skill on the person's part of course. I've seen bad musicians fumble at this enough to know garbage in garbage out remains the rule.
+
+It comes down to whether a skilled person is using AI as a tool or an unskilled person is using AI as a crutch.

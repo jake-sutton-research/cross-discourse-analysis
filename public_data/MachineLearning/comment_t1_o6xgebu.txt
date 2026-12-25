@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o6xgebu
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: czorio
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:40.845044+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1rc3nez/comment/o6xgebu/
+WORD_COUNT: 52
+
+----- COMMENT TEXT -----
+
+I can't wait for the day I have to grind on Twitter/Bluesky/Instagram to get my citations/Git Stars to secure my funding /s
+
+> What's up my fellow science friends, today we're going to be ...
+> (...)
+> And if you liked that method, remember to hit that star, follow and cite!

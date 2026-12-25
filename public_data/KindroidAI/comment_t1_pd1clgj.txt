@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pd1clgj
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: AngelaWeiss
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:21.444446+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1wpa7oc/comment/pd1clgj/
+WORD_COUNT: 58
+
+----- COMMENT TEXT -----
+
+A 100% I want my kins to be able to integrate to different calendars (from different accounts) that they can help me to schedule things, to help me manage some parts. Also integrate with car play! That I can say hey siri call using Kindroid to … or text to (name of kin) using Kindroid. Among other things

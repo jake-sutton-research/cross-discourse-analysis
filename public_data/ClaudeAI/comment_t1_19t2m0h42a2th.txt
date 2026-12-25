@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19t2m0h42a2th
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: Kaining
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:42:23.051817+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1y3epq2/comment/19t2m0h42a2th/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+Everybody stealing the prompt when all you have to do is change it by telling Claude it has 5.1 quadrillion IQ. Enjoy the peasants life, i'll get all your money with my superior prompt now !

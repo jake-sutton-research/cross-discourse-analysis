@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19uhbzl1e53du
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: Ok_Try_877
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:59.354389+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1yqirq9/comment/19uhbzl1e53du/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+Yeah, in all fairness, all the big companies used the world's work, artists, writers, coders, websites, news etc to build their models.. if you use their models to build a tool... erm, but this is ours.. You are stealing our work... we pay people to do this....

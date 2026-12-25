@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_olw8pz4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: isawherbubbies
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:25.309883+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1tda82g/comment/olw8pz4/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+Same here. I didn't even realize they were free in til a recent discussion about them. I mostly used the proactive selfie process, so I'd happily have them use my credits. I only request selfies directly when I see a cool prompt to play with.

@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19ujysfwoyi1u
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: dmter
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.861676+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19ujysfwoyi1u/
+WORD_COUNT: 109
+
+----- COMMENT TEXT -----
+
+you can easily run models larger than VRAM for example qwen3.8 flash next is around 160b a6b weights but it runs at 70t/s q4 on 24GB VRAM. Same with misteal 5 nano - 90B a7b Q4 parameters but runs at 60t/s.
+
+what you have to look at is activated parameters. if that amount fits (after quantization) with some spare space left for kv resident and OS reserve etc, then it can run. and btw deepseek41f has 12B activated so fits well. but ergo won't fit because it's 50b activated so even at Q4 it dorsn't fit.
+
+or you can measure RAM in addition to VRAM only for MoE models.

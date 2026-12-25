@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pet4wbq
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: quacknut
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.474858+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/pet4wbq/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+If you tap the picture, then tap the comments bubble, the description will condense down and lose all of its formatting on mobile. You have to click on the post directly to see the formatting.

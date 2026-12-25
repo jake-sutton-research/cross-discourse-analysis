@@ -1,0 +1,23 @@
+DOCUMENT_ID: t1_o76yk0h
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Hotaru_Zoku
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.161157+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o76yk0h/
+WORD_COUNT: 64
+
+----- COMMENT TEXT -----
+
+So no one with a formal education has ever:
+
+Been wrong
+
+Perceived through bias
+
+Had a narrative they preferred that just happened to reinforce the economic and social value of said education
+
+Abused the authority those pieces of paper give them
+
+I admit it. I want to live where you do. At least academically, it sounds like a flat improvement on where I am.

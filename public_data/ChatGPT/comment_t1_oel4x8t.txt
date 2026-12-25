@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_oel4x8t
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: BenFoldsFourLoko
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.869968+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oel4x8t/
+WORD_COUNT: 52
+
+----- COMMENT TEXT -----
+
+I mean I could see them hard-coding that, along with a list of other countries too, sure. This is just the least insightful way possible to have this conversation. People will probably come away dumber for having had it.
+
+I'm just begging people to inform themselves a bit before forming hard opinions/takeaways/beliefs/etc

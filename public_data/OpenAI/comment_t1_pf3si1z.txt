@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_pf3si1z
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: RandomPantsAppear
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.586221+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pf3si1z/
+WORD_COUNT: 66
+
+----- COMMENT TEXT -----
+
+Imagine if they waited for the IPO, used all of the free accounts to eat all the computer power, and tried to quickly extort a settlement when the services went down.
+
+Depending on how easy it is to see/catch/stop, the damage to the company could have been tens of billions of dollars easily.
+
+Or hell, even selling to the Chinese government for distilling the models rapidly.

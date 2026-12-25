@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o6i60ab
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: MyAssPancake
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.196122+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6i60ab/
+WORD_COUNT: 54
+
+----- COMMENT TEXT -----
+
+I’ve been enjoying chat GPT with the personality of an omniscient alien on a distant planet. He compares everything to how life on his planet goes, and considering I’m usually using chat gpt to vent or ask advice on how to solve a problem, it actually calms my anxiety by making light of things.

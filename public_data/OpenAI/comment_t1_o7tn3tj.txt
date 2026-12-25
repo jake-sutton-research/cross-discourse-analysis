@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7tn3tj
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: bipannually
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.141985+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tn3tj/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+Cansomeone ELI5 and tell me how exactly autonomous weapon systems are going to be using AI? Genuinely unsure what that really means - and at this point am afraid of finding out the answer since apparently GPT is on board.

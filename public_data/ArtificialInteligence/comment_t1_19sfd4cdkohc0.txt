@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19sfd4cdkohc0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: To-To_Man
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:32:26.329342+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xscxhx/comment/19sfd4cdkohc0/
+WORD_COUNT: 110
+
+----- COMMENT TEXT -----
+
+A smart company may actually invest into AI infrastructure to have a central host to pull from instead of buying tokens from a datacenter. However they are still limited on scale and will eat through electricity.
+
+Although, the amount of companies who actually become self sufficient and don't outsource an established AI corp is vanishingly small. So they pay by the token. And it's usually an arrangement that 1000ish tokens or so is like, 20$. With the major caveat that you have no idea the token cost of an operation until it's already finished. And the harder a model thinks, the more tokens it burns before providing any meaningful output.

@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_ocpvcs3
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: WritingWithAI
+AUTHOR: Last_Lawfulness_1736
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T19:00:45.422721+00:00
+URL: https://www.reddit.com/r/WritingWithAI/comments/1s43uod/comment/ocpvcs3/
+WORD_COUNT: 129
+
+----- COMMENT TEXT -----
+
+This is the perfect example of why perplexity-based detection doesn't work. Shelley's writing style in Frankenstein long compound sentences, formal register, consistent vocabulary level, structured paragraph transitions — is exactly what LLMs were trained to produce. The detector isn't detecting AI, it's detecting "writing that looks like the training data."
+
+The irony is that modern AI writing sounds formal and polished because it was trained on formal, polished writing from the 1800s and 1900s. So now the original source material gets flagged as AI because it matches the patterns that AI learned from it. It's circular.
+
+The 4.9M views on that tweet tell you everything about how much trust people have lost in these tools. When a 200-year-old novel fails the test, the test is broken not the novel.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rkzs2kg5yw2
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Naustis
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.265027+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkzs2kg5yw2/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+Doubt. It is normal to have something pop-up when you Google it or search for something on the internet.
+
+But this often happens when you didn't even stat searching yet. I mean it is most likely just Google doing that with their apps rather than Android itself.

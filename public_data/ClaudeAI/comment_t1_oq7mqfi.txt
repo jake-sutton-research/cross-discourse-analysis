@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oq7mqfi
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: Medium-Theme-4611
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:59.292400+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1tz1tzv/comment/oq7mqfi/
+WORD_COUNT: 55
+
+----- COMMENT TEXT -----
+
+"I likely said that I was in the meeting at 5:00 PM because I always attend meetings. After further review, I discovered I was not in that meeting. That's on me. Is there something about the meeting yesterday you wanted to discuss? I can suggest ideas for the current project or how to budget it."

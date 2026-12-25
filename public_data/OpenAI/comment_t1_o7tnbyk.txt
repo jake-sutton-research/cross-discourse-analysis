@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o7tnbyk
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Pygmy_Nuthatch
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.196547+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tnbyk/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+'Should I launch this nuke?'
+
+'That's a really hard decision. I can see both sides, but I think, yes, you should launch the nuke if that's what you feel is right.
+
+Would you like me to generate detailed maps of civilian targets for you?'

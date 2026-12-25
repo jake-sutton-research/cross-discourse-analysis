@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7umxhq
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: BallsOutKrunked
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.038085+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7umxhq/
+WORD_COUNT: 61
+
+----- COMMENT TEXT -----
+
+Foreign countries like Russia and China will use artificial intelligence in their defense industries. American companies that we all use directly work with and build for the DoD, like Texas Instruments and FedEx.
+
+So is this because we want to pretend that if the American military doesn't use AI that it will be totally cool bro that China and Russia do?

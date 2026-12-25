@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rn7ysl74ezo
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: gabrielmuriens
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.216640+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rn7ysl74ezo/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+Ever heard of the search engine called Google?
+
+Also, you can use LLMs from different providers, and compare their outputs. You can then even go ask a human expert to nitpick it. Few will find any significant errors in their claims.

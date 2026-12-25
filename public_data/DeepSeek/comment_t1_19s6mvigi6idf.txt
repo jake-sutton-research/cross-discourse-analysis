@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19s6mvigi6idf
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: kappakai
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:35.252368+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1xogtx2/comment/19s6mvigi6idf/
+WORD_COUNT: 88
+
+----- COMMENT TEXT -----
+
+For those that don’t understand Chinese, I think, from what I can hear, she doesn’t mention AI functionality until maybe the last 30 seconds. The digital board stuff isn’t new.
+
+Edit: Watched it again. My Chinese isn’t that great but I’m pretty sure up until 0:36 seconds left, she’s explaining some of the functionality of the board. At 0:36 she transitions into the AI functionality. This sounds like a product demo for the board itself, highlights several features, including AI, but it doesn’t sound like everything is AI.

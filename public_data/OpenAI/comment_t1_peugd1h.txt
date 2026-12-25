@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_peugd1h
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Malkiot
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.581042+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/peugd1h/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+I don't think the models run at a useful size and speed on normal consumer hardware. And no, at this point, with its price tag, I don't consider the 5090 consumer hardware anymore. Even 5080s and 5070Ti are ridiculous at current pricing.

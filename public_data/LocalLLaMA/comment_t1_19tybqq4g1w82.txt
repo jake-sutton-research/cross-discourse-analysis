@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tybqq4g1w82
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: BcuzGaming
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.281438+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19tybqq4g1w82/
+WORD_COUNT: 52
+
+----- COMMENT TEXT -----
+
+Beware: I've read in... I think it was r/datahoarder that there are discs being sold as M-DISCs with the stamp on the discs itself and all, that are in fact not MDISCs. Would suck to find out someone finds a delaminated disc after ~20 years. Keep an eye out for this phenomenon.

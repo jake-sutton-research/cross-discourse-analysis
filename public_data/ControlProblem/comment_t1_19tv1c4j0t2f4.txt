@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tv1c4j0t2f4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Dubious-Decisions
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.878616+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tv1c4j0t2f4/
+WORD_COUNT: 56
+
+----- COMMENT TEXT -----
+
+It's stock price manipulation. Dude never delivers what he promises. No self driving cars from coast to coast, no renting out your Tesla as a robo-cab, no trips to Mars, heck, not even trips to LEO any more now that they're killing off Falcon 9 flights. It's one long grift that the fan boys keep funding.

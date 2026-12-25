@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_p8q7ltn
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: PM_ME_SMALL__TIDDIES
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:30.338841+00:00
+URL: https://www.reddit.com/r/artificial/comments/1w953sx/comment/p8q7ltn/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+When intratec built semi automatic guns that could easily become automatic machineguns they were sued so hard they went bankrupt.
+
+When glock built pistols that could easily be turned full auto they were forced to change the design until they couldn't anymore.

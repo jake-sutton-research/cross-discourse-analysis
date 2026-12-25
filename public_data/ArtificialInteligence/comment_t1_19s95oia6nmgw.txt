@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19s95oia6nmgw
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: Arthropodesque
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:28.070843+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xpt7o2/comment/19s95oia6nmgw/
+WORD_COUNT: 59
+
+----- COMMENT TEXT -----
+
+There's an HBO show called Silicon Valley (2014-2019) that is awesome. It's hilarious, but accurate in the way it depicts tech bro culture, startups, software devs, etc. AI becomes a thing in the last season. It's made by Mike Judge who made King of the Hill, Office Space, Idiocracy, etc. He was a software engineer, etc. Smart, funny guy.

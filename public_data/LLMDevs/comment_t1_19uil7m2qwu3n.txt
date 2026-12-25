@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19uil7m2qwu3n
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: ThisNameIs_Taken_
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:59.359324+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1yqirq9/comment/19uil7m2qwu3n/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+Typical bs from big corporations (mainly in US). Steal whatever you can first, than blame others and "fight for safety". It's been always the 'american way' I guess. Take whatever you can, than defend it like it was always yours.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pehxd0y
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: phylter99
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.556266+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pehxd0y/
+WORD_COUNT: 63
+
+----- COMMENT TEXT -----
+
+It's what, and hour and a half in tokens if someone was trying to use AI to find these issues? It doesn't even pay for itself is someone happens to be using OpenAI's own tools for finding vulnerabilities.
+
+Also, where I live is pretty cheap so $300 might get someone half a month's rent here. Not everyone lives in San Francisco or Seattle.

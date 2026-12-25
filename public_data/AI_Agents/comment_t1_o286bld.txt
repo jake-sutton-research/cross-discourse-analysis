@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o286bld
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Ran4
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.866253+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o286bld/
+WORD_COUNT: 62
+
+----- COMMENT TEXT -----
+
+Where the fuck they got an idea that human is 100% accurate? Humans make errors all the time.
+
+People intuitively think that humans rarely do something wrong.
+
+I have trained a few ML modes that had like a 99.7% success rate, where the humans had 95.0%... but nope, despite hard data, "the model can't be trusted so we'll stick with our humans".

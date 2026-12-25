@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o2dd2a3
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: VRT303
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.875233+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o2dd2a3/
+WORD_COUNT: 62
+
+----- COMMENT TEXT -----
+
+You should write an anonymous blog post or something with that. It's so entertaining it might get enough traffic to have some side income.
+
+I did see an add once of an AI startup where the prompt was "write me a hello world script in python"... I don't know what they were thinking, that was before or shortly after Cursor got popular.

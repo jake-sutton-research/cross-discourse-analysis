@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_p88oo7v
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: VIDGuide
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:30.341806+00:00
+URL: https://www.reddit.com/r/artificial/comments/1w953sx/comment/p88oo7v/
+WORD_COUNT: 91
+
+----- COMMENT TEXT -----
+
+Not as clear cut as you think.
+
+I used grok imagine a fair bit when it was in its free phase, and before the filtering started to come in. It would go wildly inappropriately young all by itself very easily. You often had to literally prompt it to avoid that type of thing.
+
+Don’t get me wrong, I’m sure there was plenty of people using it intentionally that way, but it was very possible for that model specifically to spit out all sorts of weird stuff without being prompted to specifically.

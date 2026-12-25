@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19udd65jpvdz6
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: CondiMesmer
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.997775+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19udd65jpvdz6/
+WORD_COUNT: 50
+
+----- COMMENT TEXT -----
+
+I mean at least they're transparent that they just fucking hate open source and competition and china. I'm all for regulation that if your model relies on stolen copyrighted data, then you must be legally required to open-source and share its weights. This is basically effective altruism at its finest.

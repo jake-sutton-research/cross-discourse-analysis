@@ -1,0 +1,14 @@
+DOCUMENT_ID: t1_19u2pjfvjn8is
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: not_particulary
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:37.128356+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yjh08x/comment/19u2pjfvjn8is/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+Yeah so it might paradoxically mean that Nature is more reputable, because their transparency requirements mean that we're able to catch this kinda thing.
+Kind of like how open source software can often be more secure because it's publicly auditable.

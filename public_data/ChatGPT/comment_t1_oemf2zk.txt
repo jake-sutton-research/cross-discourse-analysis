@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_oemf2zk
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: RMAPOS
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.882484+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oemf2zk/
+WORD_COUNT: 206
+
+----- COMMENT TEXT -----
+
+Alright. Other than math, where can you find trustworthy information?
+
+I assume you know about libraries. The books there (and scientific magazines and stuff) took actual effort (and finances) to research, write, proofread and peer review.
+
+At any point in time the safest option we have for knowledge. On every topic but maybe politics (cuz it's made up of lies). Nothing AI can tell you can not be found in the library. It's literally where the AI gets it's knowledge on these topics from, just that reading a book does not have a 5% chance to contain completely different, false information. It is always the exact same state of the art knowledge.
+
+Yes books get outdated, new ones with new knowledge come out, sometimes learning new things proves old things wrong, ... but the knowledge contained in them is the best guess at objective truth we have and the best guess AI could possibly output. But that it doesn't do that reliably.
+
+(not even mentioning all the other benefits of libraries. Like being completely free, usually including a selection of movies to rent for free, not consuming all the hardware on the planet, not wasting gajillions of hectolitres of water and several country's worth of electricity)

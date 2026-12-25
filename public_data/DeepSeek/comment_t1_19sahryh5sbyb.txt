@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19sahryh5sbyb
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: Important_Earth6615
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:35.250669+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1xogtx2/comment/19sahryh5sbyb/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+Bruh I started a project like this 2 years ago by using opencv and a small model I trained to detect numbers and characters. I couldn't continue because I lost themodel unfortunately but that has nothing to do with LLMs.

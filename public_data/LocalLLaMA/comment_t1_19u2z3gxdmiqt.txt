@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19u2z3gxdmiqt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: Sawses
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.256923+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19u2z3gxdmiqt/
+WORD_COUNT: 115
+
+----- COMMENT TEXT -----
+
+The idea is more to download the really big, fancy open-weight models that require enterprise-level hardware right now, and back up the much smaller models that work on consumer hardware on a rotating basis. So if, for example, they start tracking or even banning distribution of these models, you've got something that's better than nothing.
+
+I've got like 50 TB of unused storage and am considering just keeping a suite of these on-hand. As I upgrade my setup, I'll be capable of running more and better models even if no new models get released.
+
+This isn't worth the hassle if regulators don't start controlling LLM distribution...but better to have it and not need it, y'know?

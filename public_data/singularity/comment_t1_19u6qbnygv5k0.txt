@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u6qbnygv5k0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Far_Programmer_5724
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.123699+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6qbnygv5k0/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+No a purpose built tool is using tesseract to specify which dimensions or should direct scanning. Ai is just a general use. Less efficient and I can say that having used tesseract vs the other chatbots. More consistent and reliable

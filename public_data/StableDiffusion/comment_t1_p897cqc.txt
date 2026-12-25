@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p897cqc
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: Ok-Beyond244
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:51.871000+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1w97ssh/comment/p897cqc/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+I listen to a lot of AI videos and they all have a similar sound to their voices, kinda like a slight robotic high pitch. I'm hearing that here and the two characters in the beginning sound very similar if you listen close.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19ukqm32gqrxd
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: r2k-in-the-vortex
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.858001+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19ukqm32gqrxd/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+DMix-Q2_K quant, 32GB RAM, nothing from SSD. Right proper potato from 2020 or so. But I put headless debian on it that really only runs llama.cpp and nothing else.
+
+Q4 runs at like 6tps, but I dont see that haircut worth the little extra quality.

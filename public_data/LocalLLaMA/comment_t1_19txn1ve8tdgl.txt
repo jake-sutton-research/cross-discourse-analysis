@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19txn1ve8tdgl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: EvolvingDior
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.272654+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txn1ve8tdgl/
+WORD_COUNT: 67
+
+----- COMMENT TEXT -----
+
+GGUFs assume an engine that can run inference on that format. Safetensors are universal and can be converted to other formats.
+
+You're gonna be pretty SOL when you realize that half the processes that you rely on (Unsloth, Gyro) to convert the files are proprietary and cannot be replicated in a field-expedient manner.
+
+Probably should also mirror https://github.com/IST-DASLab
+
+vLLM, sglang, llama.cpp, Strata, et al are also needed.

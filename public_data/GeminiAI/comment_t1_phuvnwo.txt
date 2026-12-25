@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_phuvnwo
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: sukpao
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:02.276966+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1xae2gc/comment/phuvnwo/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+I don't think it can since it doesn't know your address (or maybe it does 😨), plus people talk with it for fun all the time so the police would get useless calls 24/7 if the AI mistook everything for an actual emergency

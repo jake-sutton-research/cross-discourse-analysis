@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19re8m6x9dmbo
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: dptgreg
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.471738+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/19re8m6x9dmbo/
+WORD_COUNT: 84
+
+----- COMMENT TEXT -----
+
+I just may play early if its possible.
+
+With DLSS 5 on GTA 6 I'll have to wait and see how the tech progresses performance wise. But as of now by undervolting / overclocking my 5080 I have 4090+ performance so I'm running Witcher 3 with Ray Tracing and Lecram + RHI Shortfuse x2 DLSS passes and I'm getting absolute beauty at a playable 60fps (frame gen x2). Here is a link to someone else's screenshots that are comparable to my own experience: https://www.reddit.com/r/DLSS/comments/1x4mfow/witcher_3_trying_out_dlls5_on_my_4090_for_the/

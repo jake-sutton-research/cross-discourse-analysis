@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_p20zd23
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: WritingWithAI
+AUTHOR: Street_Point_1874
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T19:00:49.350055+00:00
+URL: https://www.reddit.com/r/WritingWithAI/comments/1vg3xfs/comment/p20zd23/
+WORD_COUNT: 130
+
+----- COMMENT TEXT -----
+
+The most revealing part isn’t simply that AI was used. It’s that the book apparently reached print without a basic final preflight.
+
+This is the AI equivalent of publishing an editor’s margin note or a “TK” placeholder. A search of the final PDF for phrases like “Would you like me to,” “I can now,” or “do that next,” followed by actually reading the proof copy, should have caught it immediately.
+
+One page doesn’t prove the entire book was generated, but it does prove that pasted model output was treated as finished prose without adequate review. That also makes the reader wonder about the less obvious mistakes that weren’t considerate enough to announce themselves. AI may help produce a draft, but the author still owns every sentence that goes to print.

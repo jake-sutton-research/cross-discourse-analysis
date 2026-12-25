@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o21tz2v
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Pitiful-Sympathy3927
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.871239+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o21tz2v/
+WORD_COUNT: 96
+
+----- COMMENT TEXT -----
+
+I'm very lucky to be one of the founders, and our CEO and I have been the driving force in our company to build Voice AI Agents in a way that lets you the developer focus on the task your agent needs to perform, and not the BS with ASR/TTS/LLM loops, AI Agents in general are more than a nebulous prompt, It's the orchestration and tooling that goes around it, allow you to drive your agents from business logic and not the other way around. This market will be very different in the next six months.

@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o7x8o4c
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: justUseAnSvm
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.143668+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7x8o4c/
+WORD_COUNT: 64
+
+----- COMMENT TEXT -----
+
+I agree with this.
+
+This deal with OpenAI isn't about putting LLMs into weapons systems, or really using AI for autonomous deployments, but instead to have Ai aid he largely administrative function of managing a military and prosecuting campaigns.
+
+Helping with surveillance, creating tactical plans, review strategies. If AI does is create reports, it will help with the mountain of paper-work the pentagon produces.

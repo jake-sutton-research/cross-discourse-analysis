@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19uhkiw8i8oyr
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: West_Throat_6677
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:59.358441+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1yqirq9/comment/19uhkiw8i8oyr/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+Willing to bet, with the private models / power they have (think they have) they are willing to go alone and forge the path to be ”the last company standing.”
+
+Private / corporate security forces are going to become small Delta Force ops.

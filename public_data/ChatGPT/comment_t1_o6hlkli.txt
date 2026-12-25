@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o6hlkli
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: enigmamonkey
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.198054+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6hlkli/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+I ended up just ignoring it (since it still persists).
+
+It could be my custom prompt. But when I see the “no fluff” fluff, I just glaze past it and get to the meat of the response.

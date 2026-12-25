@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7xvcso
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: Midjourney
+AUTHOR: Still-Status7299
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T19:00:02.889297+00:00
+URL: https://www.reddit.com/r/midjourney/comments/1rh1gjk/comment/o7xvcso/
+WORD_COUNT: 50
+
+----- COMMENT TEXT -----
+
+This is pretty damn good. I think there is a lot to be appreciated with AI art , with the right prompts it can generate wonderful images.
+
+I also love the ambiguity of this - i spent a few minutes thinking is that a tornado, or a raging distant fire

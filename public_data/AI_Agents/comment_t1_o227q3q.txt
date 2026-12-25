@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o227q3q
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: AI-builder-sf-accel
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.833676+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o227q3q/
+WORD_COUNT: 98
+
+----- COMMENT TEXT -----
+
+Engineering is always about building using the right tools. A lot of time right now the LLM is very good tool. But it is not for high scale applications, anomaly detection in time series data normally falls into that. As someone who has implemented both a ML based anomaly and LLM based anomaly detection (low volume) - both are possible and usually for different use cases.
+
+Engineering is still engineering but the world has changed, AI won't make a bad engineering organization better but it can make a good organization 10x better when it wields the tools correctly.

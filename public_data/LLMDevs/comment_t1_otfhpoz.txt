@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_otfhpoz
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: Dsphar
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.271320+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/otfhpoz/
+WORD_COUNT: 79
+
+----- COMMENT TEXT -----
+
+I dont think they intended this to be sent or seen by the user. It appears they simply migrated the users, and just wanted to confirm that live user sessions were indeed running on the new system. A quick random intercept to verify your deployment did as you expected.
+
+Have you ever intercepted live data on the backend to verify something without disrupting the user?
+
+Clearly you dont assume your session data is never seen by an anthropic employee...?

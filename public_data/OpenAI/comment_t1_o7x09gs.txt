@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7x09gs
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Chibi_Kaiju
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.173318+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7x09gs/
+WORD_COUNT: 51
+
+----- COMMENT TEXT -----
+
+nice, but my mind wasn't even at users getting targeted for their past interactions with ChatGPT but for ChatGPT to be used to scan all social media and gov info databases to put undesirables on a list for agencies to potentially act on. Like a stupidly confident precog from Minority Report.

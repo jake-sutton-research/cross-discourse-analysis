@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_oclcdb1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: WritingWithAI
+AUTHOR: CrazyinLull
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T19:00:45.427515+00:00
+URL: https://www.reddit.com/r/WritingWithAI/comments/1s43uod/comment/oclcdb1/
+WORD_COUNT: 74
+
+----- COMMENT TEXT -----
+
+No, because a lot of AI write similar to more modern writers. Frankenstein doesn’t even sound anything like AI. Also, no not all classic works get these results.
+
+You can just read and learn how they determine what is AI, or not. Some particular people just trigger it more than others and some people’s writing just sounds more AI than others do despite not using it. There are plenty of threads about that here.

@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_ocp158o
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: WritingWithAI
+AUTHOR: IfYaDontLikeItLeave
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T19:00:45.421968+00:00
+URL: https://www.reddit.com/r/WritingWithAI/comments/1s43uod/comment/ocp158o/
+WORD_COUNT: 99
+
+----- COMMENT TEXT -----
+
+Coming back to this after a post I read on Facebook, I seem to always give people the benefit of the doubt. Unless what im reading has the main characters' names changed completely... I just chalk it up to the author having more to learn.
+
+Example here: this is from Vampire Academy, a series written before 2010, and rated 4.8 on Goodreads. The author (who is a NYT best seller) had a simple mix-up of characters. It should read Lissa and Adrian, as Christian was the observer.
+
+Today, critics would claim the mix-up of characters was due to AI

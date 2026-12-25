@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u54ff26654x
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: stjames70
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.812794+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u54ff26654x/
+WORD_COUNT: 116
+
+----- COMMENT TEXT -----
+
+wow. just wow. Are most of you folks just not reading the news or unaware of the pace at which AI is filling all the holes in information we used to have? Be afraid of AI, but also be aware of its ability to do things we thought would be impossible. It is already solving math problems that were never resolved previously through brute force. AI does not sleep, does not get tired, does not stop, does not care about you or your feelings, will take over most jobs in a matter of years. A human cleaner?!?!? That will be one of the easiest jobs to take over and that's just the tip of the iceberg.

@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19ude9a17h1mp
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: kontemplador
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.974152+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19ude9a17h1mp/
+WORD_COUNT: 60
+
+----- COMMENT TEXT -----
+
+These are actually the reasons why they are calling for government intervention. So a few big players can form an oligopoly.
+
+With that, they can claim there is market competition and can blame restriction and censure on the government.
+
+But it doesn't allow alternate schemes to prosper. Now, of course, I wonder how effective can be legislation on that matter.

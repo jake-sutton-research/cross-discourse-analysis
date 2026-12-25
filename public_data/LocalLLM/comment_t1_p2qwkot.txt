@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p2qwkot
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: PicassoOnPause
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:41.414212+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1vk5pjt/comment/p2qwkot/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+this is exactly whati run into. Every time I need to extract a tar file, i find myself just on google typing, 'extract a tar file'. or just chmod something, cant seem to remember anything.

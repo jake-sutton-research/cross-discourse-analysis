@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_pepu9h9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Good_Educator_3719
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.579874+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pepu9h9/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+literally anyone with the hardware to run a chinese frontier model is doing this currently, and it really doesn't take that much.
+
+all of these models aren't going anywhere. we don't have to pay subscriptions for them. more and more people are going to learn how to use them.
+
+pandora's box is open.

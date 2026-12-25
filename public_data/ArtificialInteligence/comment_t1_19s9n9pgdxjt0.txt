@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19s9n9pgdxjt0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: Arthropodesque
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:28.082851+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xpt7o2/comment/19s9n9pgdxjt0/
+WORD_COUNT: 73
+
+----- COMMENT TEXT -----
+
+The way you precluded by saying "spoiler" is much appreciated by me. If ya want to have fun being fancy you can type this to •code reddit to cover your spoiler until it gets clicked . Text Spoilers (Comments & Post Body)
+
+• Markdown syntax: Enclose your text with at the start and at the end (e.g., your spoiler text here). Do not leave any spaces between the exclamation marks and the text.

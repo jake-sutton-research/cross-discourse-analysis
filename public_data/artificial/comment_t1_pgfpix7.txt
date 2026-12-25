@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_pgfpix7
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: tracagnotto
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.734452+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pgfpix7/
+WORD_COUNT: 182
+
+----- COMMENT TEXT -----
+
+Well, functionally you can see it like that but they are 2 complete different thing.
+I am a programmer so for who isn't in the field or tech savvy it might seem a subtle difference but it's actually big.
+
+An emulator, if it's really an emulator, it's a full reimplementation in a way or another, of the original hardware that tries to read the game file exactly as the original machine does.
+one way or another = someone manages to run it using your hardware but adapting the calls, someone else can't and just emulate everything by code and there are other ways too.
+
+This I guess, runs an emulator too, but also manages to pass the calls to a web browser, which makes the whole thing much more streamlined for everyone. You could literally run games by opening the browser into any device.
+
+You don't actually need a windows machine with an .exe file or a linux machine with its own binary and so on. You could run this on your smart tv theoretically without any problem (if hardware holds up)

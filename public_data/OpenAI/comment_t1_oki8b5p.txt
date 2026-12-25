@@ -1,0 +1,16 @@
+DOCUMENT_ID: t1_oki8b5p
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Wooden-Duck9918
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:58.655982+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1t62m4b/comment/oki8b5p/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+Good question! Here is a working way to m-
+
+“Your conversations have multiple flags for possible biological safety risk.
+Responses may take longer because extra safety checks are on. Once content stops getting flagged, responses will return to normal”

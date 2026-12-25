@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tts7jdwqav8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: The_Poop_Shooter
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.910615+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tts7jdwqav8/
+WORD_COUNT: 60
+
+----- COMMENT TEXT -----
+
+this tech wont be ready for production for 20 years - a slow rollout in 10 in the most optimistic of circumstances and when i say optimistic i mean like everything goes exactly as planned. You think AI adoption is hard? wait till you see the societal transition required for an anthropomorphic robot work force. We aint seen nothin yet

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tzezu0gyag0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: Jvinsnes
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.266161+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19tzezu0gyag0/
+WORD_COUNT: 76
+
+----- COMMENT TEXT -----
+
+This reminded me of when I was a kid and dad came home with a stack of CDs and DVDs from work. I used to put portable games on them so I could take it to a friends house and play. My saves and settings were on them too so I could pop it into any PC and continue from anywhere. Some DVDs I just used as if they were thumb drives, because they were rewritables.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pep2wvo
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: porkyminch
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.571257+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pep2wvo/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+Bug bounty programs are a complete scam and the companies that use them to fuck over researchers deserve to be breached. Saw somebody submit a full chain chrome exploit and get similarly screwed. On the grey market it would’ve been worth a quarter million.

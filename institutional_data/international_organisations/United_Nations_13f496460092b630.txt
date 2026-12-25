@@ -1,0 +1,25 @@
+DOCUMENT_ID: 13f496460092b630
+SOURCE_TYPE: institutional
+PLATFORM: web
+ORGANISATION: United Nations
+SOURCE_CATEGORY: international_organisations
+DOCUMENT_TYPE: html
+TITLE: Preliminary Report
+AUTHOR: 
+PUBLISHED_DATE: 2026-07-01
+COLLECTED_AT: 2026-12-24T15:56:09.283877+00:00
+URL: https://www.un.org/independent-international-scientific-panel-ai/en/preliminary-report
+WORD_COUNT: 218
+
+----- DOCUMENT TEXT -----
+
+The Preliminary Report of the Independent International Scientific Panel on AI: Evidence-based assessment of opportunities, risks and impacts of AI is a first-of-its-kind independent scientific assessment of the capabilities, emerging opportunities and risks of artificial intelligence. The Panel, composed of independent scientists and experts from all 5 UN regions, outlines trends in AI. Its central warning: current safeguards cannot keep pace with the growth of AI’s capabilities.
+It identifies a crucial evidence challenge for decision-makers around the world: policymakers need scientific evidence to effectively govern AI, but by the time the evidence is clear, it may be too late to act on it. In the report, the Independent International Scientific Panel on AI outlines its findings across seven key domains:
+- AI science, advances & trajectories
+- Societal applications: science, health, education & agriculture
+- Economic implications
+- Security, systems & environmental implications
+- Human rights, information & democracy
+- Cultural & individual flourishing, autonomy and child safety
+- Management, governance & reliability
+This Preliminary Report marks the beginning of the Scientific Panel’s work. The Scientific Panel will continue to deepen its evidence base through consultations, engagement with the scientific community, and thematic briefs on emerging or fast-moving issues. Its next annual report will inform the second Global Dialogue on AI Governance in May 2027 in New York.

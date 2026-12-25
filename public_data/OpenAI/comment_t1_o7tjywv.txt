@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7tjywv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Maixell
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.193394+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tjywv/
+WORD_COUNT: 60
+
+----- COMMENT TEXT -----
+
+The US government aren’t going to care about those principles of no mass surveillance or “human responsibility for the use of force”, whatever that means. The US government doesn’t care about the law whether national or international law. They do whatever they want and have done countless war crimes.
+
+I have an even bigger reason to not support ChatGPT anymore

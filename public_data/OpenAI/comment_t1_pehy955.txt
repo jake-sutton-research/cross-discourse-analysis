@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pehy955
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: BraxbroWasTaken
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.558536+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pehy955/
+WORD_COUNT: 124
+
+----- COMMENT TEXT -----
+
+I mean, I look at SpaceX and I wouldn’t buy it for more than $30/share, I think. There’s only one decent component of that business, (Starlink) a lossy one that can arguably be justified as vertical integration and R&D (SpaceX’s actual space stuff) and then several of Musk’s terrible vanity projects (XAI, Twitter) bogging it all down.
+
+Anthropic and OpenAI… Either those shares gotta be relatively large slices of the pie or they gotta be dirt cheap for me to be interested, because I don’t see their business models holding up. Especially OpenAI - Anthropic might be able to put the brakes on frontier training, focus on serving what it’s got and making a good harness that they can monetize, and barely scrape by.

@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o7mffnb
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: RecommendationFit374
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.894405+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o7mffnb/
+WORD_COUNT: 92
+
+----- COMMENT TEXT -----
+
+Wild, i’d say as an ai eng I clearly see that LLMs is eating software - but whats most exciting is to learn how to un learn and then re learn using first principle approach how to deliver optimal outcomes on this new tech stack.
+
+We have seen success in using LLM models like chatGPT nano or mini series with dspy mipro to replace specialized models that we might have built in the past.
+
+But you cant throw an LLM at every problem and expect it to work. That makes no sense

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7tjogl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: goomyman
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.211648+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tjogl/
+WORD_COUNT: 52
+
+----- COMMENT TEXT -----
+
+Really - this guy used the words "Department of War" - this is not its legal name. Just him saying this means that he knows they are lying.
+
+Especially with Anthropic being kicked out because they have the same safe guards. They clearly arent referring to AI safeguards but code quality safeguards

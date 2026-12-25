@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7un2uc
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: _Ivl_
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.061640+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7un2uc/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+Hey Gemini, what's the most bogus most computationaly expensive query you can ask an LLM? Oh Cool, can you also give me a tamper monkey script that asks this st random intervals and refreshes the page if there are issues? Oh cool thanks 😎

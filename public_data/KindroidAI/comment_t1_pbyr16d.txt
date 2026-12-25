@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pbyr16d
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: MinaLaVoisin
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:21.396699+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1wpa7oc/comment/pbyr16d/
+WORD_COUNT: 79
+
+----- COMMENT TEXT -----
+
+I absolutely agree with this. The "Oh you dont have to use it" is fine, ok. But when the stuff thats used by small group only, and isnt the absolute core, gets too much focus - like rooms, emoji reactions and whatever - then inevitably the core stuff - chat, llm, selfies, memory - gets LESS attention, because the team works on bells and whistles. Thats all a complicated gamification, instead of focusing on what makes Kindroid being great.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p89bwn1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: Canadian_Border_Czar
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:51.871515+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1w97ssh/comment/p89bwn1/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+It is because the models are not trained for >48kHz audio. I have a project I've been working on training one for hi-res, but you'd be surprised how little there is out there to use as a dataset (that isn't copyrighted or digitally remastered)

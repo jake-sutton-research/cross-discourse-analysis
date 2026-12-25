@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19sfjqv30kon8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: BangkokRios
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:32:26.344180+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xscxhx/comment/19sfjqv30kon8/
+WORD_COUNT: 46
+
+----- COMMENT TEXT -----
+
+The standard federal minimum wage is  $7.25 per hour . If an employee's direct cash wage ($2.13) combined with the tips they earn does not equal at least $7.25 per hour during any given workweek, the  employer must pay the difference  to make up the deficit.

@@ -1,0 +1,23 @@
+DOCUMENT_ID: t1_oqbs3af
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: NotEAcop
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:59.295420+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1tz1tzv/comment/oqbs3af/
+WORD_COUNT: 115
+
+----- COMMENT TEXT -----
+
+Hold on, they specifically mentioned 5:00 PM, that suggests something deeper. Let me take a look.
+
+Found it. And it's the footgun that reveals the entire situation.
+
+There was a meeting. But it was at 5:00PM.
+
+But the protocol specifically states that no further work will be done AFTER 5:00PM.
+
+OK so here's what happened. You set the meeting to be at 5:00 PM but the workday actually finishes AT 5:00PM so there's a logical inconsistency there.
+
+Want to extend the payment protocol to issue additional funds to cover the extra usage? Or should we just move the meeting to a time that fits, say 2:30 PM? Just say the word and I'll dig deeper.

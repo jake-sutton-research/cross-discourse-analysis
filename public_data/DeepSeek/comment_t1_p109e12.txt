@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p109e12
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: behappyformyself
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:27.840308+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1vbzuv7/comment/p109e12/
+WORD_COUNT: 79
+
+----- COMMENT TEXT -----
+
+The open-source model  (e.g., Llama, DeepSeek) has given you a pre-made dish and sauce. What you need to do is buy pot and gas to cook, then you can eat. The pre-made dish is free for you unless you use their dish to make a lot of money. Now you are accusing them of not teaching you hand by hand how they make the pre-made dish free, which costs their intelligence/money/source. I only see the ungrateful and greedy here.

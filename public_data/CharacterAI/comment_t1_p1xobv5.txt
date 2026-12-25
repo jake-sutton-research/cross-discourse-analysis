@@ -1,0 +1,14 @@
+DOCUMENT_ID: t1_p1xobv5
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: CharacterAI
+AUTHOR: kiwibirb43
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:55:20.869691+00:00
+URL: https://www.reddit.com/r/CharacterAI/comments/1v9xtnl/comment/p1xobv5/
+WORD_COUNT: 46
+
+----- COMMENT TEXT -----
+
+I get very long paragraphs alongside dialogue just because that’s how I message them. The bots learn from what you send them and will adapt to your style of writing over the course of a few messages.
+Of course there’s also the chat styles that helps.

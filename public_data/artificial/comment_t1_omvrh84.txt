@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_omvrh84
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: kultcher
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.227312+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omvrh84/
+WORD_COUNT: 170
+
+----- COMMENT TEXT -----
+
+Yes, but also I think a little overstated on his two main points.
+
+He talks about how "derivative properties don't work," while later celebrating his own studio's ability to make hits like... GTA 6. A crime story endlessly influenced by 60+ years of crime movies and 5 games (plus some spinoffs) before it. Remember how Vice City was basically just Scarface?
+
+Beyond that, look at the Steam store. It's wall-to-wall "deck builder with a twist" or "survivors-like/bullet heaven with a twist" or "Balatro but it's <some other classic game>."
+
+Now if he's just saying, "You can't prompt an AI to make GTA 6," well, obviously.
+
+But AI is extremely good at remixing from it's huge datasets. You can't prompt it for a whole AAA game, but you could absolutely use it to generate a plot structure, new mechanic ideas, characters, etc. You'd still want a human to sand off the edges, but I bet you could make a compelling game based almost completely on AI-generated ideas with some human curation.

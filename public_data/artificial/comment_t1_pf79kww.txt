@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pf79kww
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: HxSigil
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.723321+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf79kww/
+WORD_COUNT: 57
+
+----- COMMENT TEXT -----
+
+The problem is that this wouldn't scale very easily, and the costs would be insane. Imagine a GTA 6 launch with millions of people trying to play at once. You'd need ridiculous amounts of GPU power just for one game, while people are still trying to play everything else. Good luck scaling that on launch day lol.

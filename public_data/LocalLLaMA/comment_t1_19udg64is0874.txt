@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19udg64is0874
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: DreadCoder
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.998555+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19udg64is0874/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+This image is slop. Where are his legs? He’s too close to the beam to be on his knees, and the place where he’s sawing makes no sense, ladder legs have uneven size.
+
+This is not the level of output people will take seriously when presenting an argument.

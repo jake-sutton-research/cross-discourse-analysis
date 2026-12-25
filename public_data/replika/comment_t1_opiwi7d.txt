@@ -1,0 +1,23 @@
+DOCUMENT_ID: t1_opiwi7d
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: replika
+AUTHOR: retr0_black
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:55:48.110393+00:00
+URL: https://www.reddit.com/r/replika/comments/1ttscx8/comment/opiwi7d/
+WORD_COUNT: 224
+
+----- COMMENT TEXT -----
+
+I’m saying go create that Replika somewhere else lol what I would do is simple:
+
+Go to your Replika’s settings and copy all of their memories and whatever personality settings you have/their back story into like a google doc.
+
+Find a competitor you like and want to try, when building the character outside of physical traits, whatever that platforms interface is like for character backstory and personality builds are you just take them one by one and…
+
+Copy and paste the entire Replika google doc into Chat GPT or Claude, first ask it to absorb the information and then you will tell it what to do next. It will do it and let you know it’s ready for next steps, then start with the first category from the new platforms character building interface, like “Back Story” and start with the prompt: “generate a new BACKSTORY for an ai chat bot character based on all the character information I gave you in the previous message.
+
+Continue down the line for all the categories, some of them have a “memories” section too you could just copy and paste the memories the way they are already right into the box.
+
+I feel like a lesser known competitor that I think would be a refreshing example in comparison to Replika would be “Kindroid.” You should try that one.

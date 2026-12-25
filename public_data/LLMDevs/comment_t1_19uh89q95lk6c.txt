@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19uh89q95lk6c
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: Actual__Wizard
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:59.349206+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1yqirq9/comment/19uh89q95lk6c/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+It's a scam tech company. Between their executive masking off and acting like a fascist for "public relations purposes," their ladder pulling up moves, and the constant accusations of IP theft, it's clear that no reasonable human being should ever work with that company!

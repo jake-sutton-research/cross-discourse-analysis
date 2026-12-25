@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19txzyd7r7hxd
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: LookIPickedAUsername
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.903602+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19txzyd7r7hxd/
+WORD_COUNT: 97
+
+----- COMMENT TEXT -----
+
+Of course a generalist is never going to outperform a specialist. The point isn’t “a humanoid robot is the best / fastest at one specific job”, but rather “a humanoid robot will be able to (eventually) do any job a human can do”. Lots of factory tasks are still done by humans because it hasn’t proved cost-effective to build specialized robots for those tasks.
+
+Naturally, I’m not saying that Tesla’s particular robot will actually prove to be a good solution to this problem, just saying that that’s one potential way that these things could make economic sense.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rkpv39bzzz8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: AI_moderated_failure
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.259105+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkpv39bzzz8/
+WORD_COUNT: 79
+
+----- COMMENT TEXT -----
+
+The TV is also more individual. A phone might be recording me, it might be recording my boss, any one of several friends, their kids, their kids friends, audio that's playing on the TV or from a radio/dedicated audio system. But the TV is far more likely to only be capturing me or my family because it will rarely move and people don't generally sit around a TV at parties these days. It happens but isn't so common anymore.

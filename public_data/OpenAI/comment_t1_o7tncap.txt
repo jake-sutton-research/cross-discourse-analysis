@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7tncap
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: TotalWarFest2018
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.103357+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tncap/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+Thousands are dead now and we're stuck in a quagmire for a generation just like we were in 2003. Why didn't you warn me about this!?
+
+You're absolutely right to flag that, but now that you're committed would you like to hear about...

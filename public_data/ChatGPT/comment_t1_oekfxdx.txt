@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oekfxdx
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Inevitable-Law7964
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.901428+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oekfxdx/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+If they're trying to avoid having the bot say controversial things in screenshots, they'd be better off not playing whack-a-mole with individual topics, and should instead simply institute a global rule requiring that language directly repeated from the user be prefaced with (Repeated from user).

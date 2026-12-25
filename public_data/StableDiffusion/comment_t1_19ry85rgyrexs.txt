@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19ry85rgyrexs
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: ett1w
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:41.640532+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1xka3rd/comment/19ry85rgyrexs/
+WORD_COUNT: 51
+
+----- COMMENT TEXT -----
+
+Yes, but also real dreams have slightly more coherence.
+
+They can change suddenly, when moving from room to room, or meeting the wrong person and the dream goes from personal life to sci-fi space opera... but it's indeed usually more coherent in the overall story than the utter narrative chaos above.

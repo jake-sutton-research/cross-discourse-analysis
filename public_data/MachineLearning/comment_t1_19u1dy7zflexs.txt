@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19u1dy7zflexs
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: Bored2001
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:37.139012+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yjh08x/comment/19u1dy7zflexs/
+WORD_COUNT: 94
+
+----- COMMENT TEXT -----
+
+I had Claude find the country affiliation associated with these research papers (by first author and last author through their listed institutional affiliation in OpenAlex)
+
+48% of these papers originate form China by last author association. The U.S is 19%
+
+51% of these papers originate form China by first author association. The U.S is 17%
+
+I also had it estimate how many ML/AI papers come out of China in total and it's roughly 1.5-2x the U.S number. So Chinese affiliated authors do seem to be enriched in this dataset relative to U.S affiliated authors.

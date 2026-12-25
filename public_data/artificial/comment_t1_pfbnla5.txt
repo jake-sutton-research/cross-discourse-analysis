@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pfbnla5
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: wachuwamekil
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.722623+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pfbnla5/
+WORD_COUNT: 95
+
+----- COMMENT TEXT -----
+
+My conspiracy theory is this is the real reason there is such a tech shortage now. Think about what is possible in the hands of a home power user with multiple 5090’s using untraceable open models. I know it’s because of ram and speculation etc but the timing is interesting along with a heel turn by companies on talking points.
+
+AI has opened the doors to potential rapid collapse of all IP boundaries and mega companies are terrified. What is possible by an above average home user with second hand gear is wild right now.

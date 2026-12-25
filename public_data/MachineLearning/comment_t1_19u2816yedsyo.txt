@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19u2816yedsyo
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: fordat1
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:37.142014+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yjh08x/comment/19u2816yedsyo/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+Shouldnt you at least ask your LLM to source the calculations and post that?
+
+This is Joe Rogan "Lets ask perplexity" type of analysis.
+
+Its supposed to be used as an aid for research not to be the research

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7x6d1c
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: johnabbe
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.085490+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7x6d1c/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+This should be the new test for an AI. If you're not as smart as an old 1980s movie AI, you're not really intelligent yet, are you?
+
+Strange game. The only winning move is not to play.

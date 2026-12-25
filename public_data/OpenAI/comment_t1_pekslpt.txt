@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_pekslpt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: PhoenixProtocol
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.567702+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pekslpt/
+WORD_COUNT: 100
+
+----- COMMENT TEXT -----
+
+But selling an exploit is not the wrong thing to do. Yes if the colour gets into the hands of a threat actor it could have consequences, but that’s why big bounties exist.
+
+Exploiting an exploit for your own gain on the other hand isn’t allowed, but it’s heavily incentivised to sell them, and if companies don’t want to pay for it, it’s on them. 
+
+Why do you think Pegasus pays 5x what Apple Pay’s for zero days? Both legal, value is just higher at one over the other. There’s a reason companies have blue teams and hire red teams

@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19spm2snssxdv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: MYSTONYMOUS
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:59.976064+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1xwzqeg/comment/19spm2snssxdv/
+WORD_COUNT: 211
+
+----- COMMENT TEXT -----
+
+I am a senior programmer that makes software for the power grid. I've made software used at the highest levels of the U.S. government. I'm very familiar with both security risks and AI. I can tell you what these politicians are pushing is scary and it's going to have the opposite effect of what they want. A.I. is extremely dangerous, but not for the reasons they think.
+
+It is extremely unlikely AI is going to go rogue or pose any threat the to the human race on its own. For example, it is extremely unlikely that AI will ever attack the entire power grid on its own. 
+
+However, what is extremely likely is that AI will be used by a person or a foreign government to do so. These types of cyber attacks are already happening all over. 
+
+And the scary thing is, AI can find holes and vulnerabilities that no human can or could ever hope to defend against. That means that literally the only defense against this is to develop better AI to defend against cyber attacks and plug the holes - the very thing they're arguing against. They're arguing to leave the U.S. in an incredibly vulnerable situation. Who do you think would be behind such an agenda?

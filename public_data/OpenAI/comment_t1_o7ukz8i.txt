@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7ukz8i
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: [deleted]
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.129204+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7ukz8i/
+WORD_COUNT: 46
+
+----- COMMENT TEXT -----
+
+Trump declared them an enemy of the United States. Because they didn't want their AI used for mass surveillance systems and autonomous killing machines.
+
+I guess we can add the United States, along with China as the first likely country to destroy itself using Ai first.

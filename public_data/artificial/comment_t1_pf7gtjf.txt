@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pf7gtjf
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: NotYour0wl
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.723712+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf7gtjf/
+WORD_COUNT: 70
+
+----- COMMENT TEXT -----
+
+They could capture clicks and keystrokes on client side, map then to boundaries of widgets rendered on server side and then stream back video of an app that registered the event, however that will be laggy mess so user experience will certainly go down.
+
+Everything else, will be reversed 1:1. You can have app in 'cloud', but that usually means you get webassembly or some obfuscated javascript. Both fully reversible.

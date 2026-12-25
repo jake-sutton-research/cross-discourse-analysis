@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19sf9mtjk71z7
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: GooberMcNutly
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:32:26.333718+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xscxhx/comment/19sf9mtjk71z7/
+WORD_COUNT: 69
+
+----- COMMENT TEXT -----
+
+That's how I scrapped the last ai interview I ever did or will do. I just kept talking. Apparently, the script agent doesn't have a way to cut you off, so every question involved a 5 minute response. I doubt it could even hold it all in context, and it caused it to pause for up to 30 seconds to formulate its next response. There is so much winning...

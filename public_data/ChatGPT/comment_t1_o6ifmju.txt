@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o6ifmju
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Shark7996
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.176850+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6ifmju/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+Telling code to "not" do something is actually super inefficient, because now it has to check everything it does to see if it is "not" that. It's much more efficient to tell it what TO DO, because that's a much easier calculation.
+
+Anybody that works in SQL report optimization (hopefully) knows as much.

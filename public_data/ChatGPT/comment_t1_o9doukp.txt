@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o9doukp
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Mtbarden
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.071149+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o9doukp/
+WORD_COUNT: 86
+
+----- COMMENT TEXT -----
+
+Good opportunity to try out Claude anyways. I don't use it for much, just cross checking some consistency in my projects, and I haven't even subscribed to Claude yet since they don't even charge for features like document or image uploading. Maybe I'll run into data limits eventually, but so far so good.
+
+Unfortunately, our tax dollars will go to OpenAI bailouts the more they get in bed with the US Government, so at least for now we can bleed them until this admin is out.

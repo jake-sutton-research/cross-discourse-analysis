@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tx7gn5fs5fl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Thisguyishighh
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.882594+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tx7gn5fs5fl/
+WORD_COUNT: 54
+
+----- COMMENT TEXT -----
+
+Plus, all of your devices in your house are listening 24/7 and they all report back. You can move into the woods full unibomber style. That is really about the only option. They are even sharing your gps data with the car insurance companies so they can raise your rates. Theres really no escape.

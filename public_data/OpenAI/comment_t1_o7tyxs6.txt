@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_o7tyxs6
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: return_of_valensky
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.171138+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tyxs6/
+WORD_COUNT: 109
+
+----- COMMENT TEXT -----
+
+having been using the 2 for some time, Anthropic has just shot themselves out of a cannon in the last month, I feel confident saying opus 4.6 is the best model by a large margin (for now at least) but it's incredible.
+
+I was doing some stuff cross checking claude vs codex/chatgpt and claude was literally saying like "naw that's some vanilla bullshit AI trying to make your shit bland and boring like it is"
+
+and, I agreed with it. Claude has edge and seems to understand nuance and detail better than the other models. It's "smart" in a way that feels more human than giant robo-brain.
+
+Wild times.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_ph8o3pc
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: ArielCoding
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:03.256962+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1x76vtw/comment/ph8o3pc/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+Nice project, find a way to check if it’s right, right now it might be showing which way people’s heads point, not what they’re looking at, so I wouldn’t trust the heat map for store decisions yet.

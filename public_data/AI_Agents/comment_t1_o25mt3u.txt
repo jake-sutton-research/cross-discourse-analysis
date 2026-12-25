@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o25mt3u
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: pgordalina
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.836253+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o25mt3u/
+WORD_COUNT: 52
+
+----- COMMENT TEXT -----
+
+Not sure what exactly he is talking about, but here is an example of a project I managed in the past:
+
+https://www.vodafone.com/news/newsroom/technology/vodafone-business-iot-improves-customer-experience-with-ai-powered-anomaly-detection-tool
+
+One of the main concepts was to use CDRs for historical data analysis and identify patterns that could be reused to detect future network issues depending on the current data.

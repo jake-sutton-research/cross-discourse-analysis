@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_o7tpvfl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: PrinceOfLeon
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.221605+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tpvfl/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+From Dario's statement yesterday:
+
+"The Department of War has stated they will only contract with AI companies who accede to “any lawful use” and remove safeguards in the cases mentioned above. They have threatened to remove us from their systems if we maintain these safeguards"
+
+Links:
+
+https://www.anthropic.com/news/statement-department-of-war
+
+https://media.defense.gov/2026/Jan/12/2003855671/-1/-1/0/ARTIFICIAL-INTELLIGENCE-STRATEGY-FOR-THE-DEPARTMENT-OF-WAR.PDF

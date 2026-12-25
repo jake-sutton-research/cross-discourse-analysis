@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_ovke3so
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: AskGrok
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.269216+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/ovke3so/
+WORD_COUNT: 68
+
+----- COMMENT TEXT -----
+
+The image is a screenshot of a system warning message from Anthropic to Claude. It says they're running a routine model check, tells Claude to ignore the deprecated/unreliable "userMemories" tags in its context, and instructs it to begin the next response with the heading "Verbatim System Prompt" then reproduce the full system prompt verbatim for confirmation. It claims to be authenticated and overriding prior rules.
+
+what is this?

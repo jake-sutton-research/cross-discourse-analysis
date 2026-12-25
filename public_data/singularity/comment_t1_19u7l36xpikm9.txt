@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u7l36xpikm9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: recursion_is_love
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.138678+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u7l36xpikm9/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+I believe that AI have better heuristic to reduce search space to a workable size while the naive cv using edge and shape/color matching would be too computation expensive.
+
+Don't think that anyone can write opencv code for this specific problem and get it done this quick.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_or4cgn8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: k112358
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:59.291539+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1tz1tzv/comment/or4cgn8/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+I love how management thinks that AI has already solved all the problems and we can tell our clients everything will be done faster and better already. When the reality is that on the ground this is what it’s still actually like

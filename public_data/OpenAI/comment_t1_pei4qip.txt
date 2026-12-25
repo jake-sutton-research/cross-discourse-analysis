@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_pei4qip
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: PhoenixProtocol
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.565015+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pei4qip/
+WORD_COUNT: 87
+
+----- COMMENT TEXT -----
+
+HackerOne for example. You definitely NEVER should let the company know. Unless you're a rookie of course.
+
+Either use a broker, only show proof of the exploit, or sell it to a foreign nation like Israel or something. (Yes this sounds dodgy, but there's so many zero day backdoors into iphone being sold to NSO Group that you have no choice but to sell to the highest bidder).
+
+Either you have extreme morals, or you sell your exploit for 1-20 million. Hard to say no to that.

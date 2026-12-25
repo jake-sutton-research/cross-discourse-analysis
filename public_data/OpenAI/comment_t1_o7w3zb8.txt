@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o7w3zb8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: [deleted]
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.131771+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7w3zb8/
+WORD_COUNT: 70
+
+----- COMMENT TEXT -----
+
+I don't know the details of the open AI deal.
+
+However Anthropic insisted on assurances that their AI won't be used for mass surveillance and autonomous kill bots. The ministry of war refused, saying it would weaken them. And now Trump ordered all United States agencies to stop using Anthropic AI as a result.
+
+So I doubt Open AI has gotten any such assurances. No matter how they word it.

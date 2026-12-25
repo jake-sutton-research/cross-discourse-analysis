@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rkz3pntntut
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: golfstreamer
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.269700+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkz3pntntut/
+WORD_COUNT: 51
+
+----- COMMENT TEXT -----
+
+I think people underestimate the paper trail they leave just browsing the Internet. That's already a lot of information about your life. 
+
+I find it really strange that people act like they need to use voice recordings and not the massive amount of information they already have from your browsing history.

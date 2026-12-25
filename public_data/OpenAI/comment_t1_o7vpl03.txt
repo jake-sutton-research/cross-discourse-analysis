@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7vpl03
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: MommyLovesPot8toes
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.101118+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7vpl03/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+I'm confused by the part of Altman's post that says "human responsibility for our autonomous weapons."
+
+Does that just mean humans do the maintenance on AI bombers? It seems like he's trying to say "humans will make the decisions" but there's a reason he didn't say that.

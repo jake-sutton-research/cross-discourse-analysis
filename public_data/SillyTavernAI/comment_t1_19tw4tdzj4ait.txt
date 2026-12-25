@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tw4tdzj4ait
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: Thunderstarer
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:14.482737+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1yf2s42/comment/19tw4tdzj4ait/
+WORD_COUNT: 49
+
+----- COMMENT TEXT -----
+
+I think your evaluation of Apple is stuck in 2018. You can get an M1 Air for $400 and a Neo for $600. Compared to the state of absolutely everything else computer those are incredible deals and they are my first recommendation to anybody who's not unusually technically literate.

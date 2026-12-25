@@ -1,0 +1,25 @@
+DOCUMENT_ID: t1_19tvsyxjnjjpf
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Mr_Deep_Research
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.801758+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tvsyxjnjjpf/
+WORD_COUNT: 147
+
+----- COMMENT TEXT -----
+
+To do that, the robot will need to be looking around your house, recording audio and video and everything else and sending it back to Tesla.
+
+It is a metal thing that weighs over 100 pounds and if it falls on your dog or on your table or your toddler, it will break them. It's a complex device in an unfamiliar location.
+
+It will be constantly failing because it isn't a simple device, it is a complex mechanical device. It's isn't like a car or an iphone.
+
+They don't even have self driving cars working properly and that's on a flat level surface they have mapped out with simple physics, a flat device with 4 wheels.
+
+Good luck.
+
+Hope you like the Tesla operators staring at your kids in the shower.
+
+In a factory, sure. But in a factory, you want to use factory robots for automation.

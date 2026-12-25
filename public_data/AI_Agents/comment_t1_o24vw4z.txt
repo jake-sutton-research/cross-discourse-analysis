@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o24vw4z
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: [deleted]
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.862005+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o24vw4z/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+Guys, i think there are 2 possibilities
+
+there will be an another software boom to clean up the mess caused by over reliance on AI
+
+The foundation models just keep getting better and better and we are so fucking cooked 😭

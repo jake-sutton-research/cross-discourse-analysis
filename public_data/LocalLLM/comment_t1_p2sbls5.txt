@@ -1,0 +1,18 @@
+DOCUMENT_ID: t1_p2sbls5
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: Casar68
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:41.419480+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1vk5pjt/comment/p2sbls5/
+WORD_COUNT: 55
+
+----- COMMENT TEXT -----
+
+Que cela me soit utile (oui) ou pas, je félicite toujours ceux qui se donnent la peine de construire des outils et les mettent à disposition des autres.
+Merci !!!
+
+Question :
+- « whatisit what parameters does whatisit accept?” fonctionne ? ;-)
+- comment as-tu généré les 125000 exemples pour le fined tune ?

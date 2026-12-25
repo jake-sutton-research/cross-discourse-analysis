@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o72p8ys
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: robinyyyyy
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.174453+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o72p8ys/
+WORD_COUNT: 70
+
+----- COMMENT TEXT -----
+
+Most of the time I’m frustrated about the chatbot, not about the matter itself. ChatGPT now doesn’t know how to speak normally. And it ignores your prompt, for example last time I asked wha will happen if xxx, and it answered me as if my question was ‘what you should do if xxx happens’. No room for your curiosity whatsoever. Always assume when you ask questions, you need immediate instructions.

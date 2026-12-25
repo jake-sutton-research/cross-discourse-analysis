@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rln5udx72zl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: foramperandi
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.254802+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rln5udx72zl/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+There are plenty of examples of other people using models to hack their TVs lately. It's way more likely this is a false positive on their safety systems, or the guy said he was going to do crazy stuff in his reverse engineering session.

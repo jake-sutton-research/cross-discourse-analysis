@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ujlndecjopx
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: lukyjay
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.874516+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19ujlndecjopx/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+This is really cool, and HF has been such a service to the community over the years. With Nvidia taking over it early next year, I hope management keep the same direction and it doesn't face enshitification.

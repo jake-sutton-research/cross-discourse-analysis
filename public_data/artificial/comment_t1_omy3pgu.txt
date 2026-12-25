@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_omy3pgu
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Independent_Flan_973
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.259456+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omy3pgu/
+WORD_COUNT: 127
+
+----- COMMENT TEXT -----
+
+Was Kurt cobain truly original? To you and me sure, but to him it was probably obvious. Why? He had his world view, his influence from his culture, peers, idols.
+
+Creativity is never a single awe inspiring stroke of genius that invents a brand new genre of music. It takes a lot of retrospection, trend following and setting, small adjustments and a convergence of different ideas coming together to land on something that appears unique to someone who doesn’t have that same world view. Rarely if ever is it down to just one person, but an unstoppable never ending movement. It’s just one more form of evolution.
+
+I’d love to say F*** AI, but I just don’t see why this evolution of creativity is limited to humans.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u2odjm520si
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: blingblingmofo
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.774031+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u2odjm520si/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+That’s true to an extent but Tesla investors haven’t really cared about how profitable Tesla is either.
+
+I think people believe that as long SpaceX has some sort of monopoly on satellite launches and space travel that’s enough to justify an absurd valuation

@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_o7wcyef
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: 3D_mac
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.029272+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7wcyef/
+WORD_COUNT: 101
+
+----- COMMENT TEXT -----
+
+I posted this elsewhere, the Anthropic contract had a ceiling of $200M over 2 years. So it was bringing in up to, but maybe less than, $100M annually. Anthropic's 2026 revenue is projected to be $18B, and grow to $55B in 2027. 
+
+Similarly, OpenAI is projected for $20B in 2026. 
+
+The DOW contract is big, but not a huge fraction of their total income. 
+
+The question is, what are the other implications. Like, do Lockheed nd other contractors have a separate contracts that will now be useless to them and therefore will be canceled?  I don't know the answer to that.

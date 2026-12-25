@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_p2uyeai
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: PicassoOnPause
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:41.422441+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1vk5pjt/comment/p2uyeai/
+WORD_COUNT: 103
+
+----- COMMENT TEXT -----
+
+go for it. i used a A100 80gb for finetunin. cost me nothing because i used my school's HPC 😉 . a 27b would need something like this if you do plain bf16. when you quantize it you would loose precision but would come out with a smaller model and could run in a 24-30 gb vran i presume.
+I actually am not a massive expert onLLMs, i just have decent swe background and a little CompVis. But 2 3 weeks of research, claude, and work got me to this haha. I dont have the best ans for your last question.
+Good luck

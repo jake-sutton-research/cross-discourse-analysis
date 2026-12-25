@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7u0rno
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Outrageous-Crazy-253
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.156809+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7u0rno/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+Yeah. They talk about having a “safety stack” but it really seems like they are have no meaningful restrictions that aren’t easily sidestepped. If it really was the same deal as Anthropic, then it wouldn’t be offered and accepted by OAI. Its palatable to Hegseth and Hegseth’s demands for unrestricted use were absolute.

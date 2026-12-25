@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19txjufzl01nn
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: ttkciar
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.215398+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txjufzl01nn/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+XFS on md-RAID6 is a familiar-to-me, well-scaling, and well-proven technology, which avoids ZFS problems like double filesystem caching on Linux.
+
+That having been said, ZFS is a fine solution, and if you're more comfortable with that, you should use it.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pepmye4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: Kahvana
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.452454+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/pepmye4/
+WORD_COUNT: 73
+
+----- COMMENT TEXT -----
+
+Voyage v4 EXP 2 is for sure. For local you can use it with Gemma 4, Mistral Small 3.2, Magistral Small, and their finetunes such as Cydonia. I personally tested Magistral Small 2507 Rebased Vision.
+
+You might want to toggle some rules off if the model has trouble following certain rules, or if those rules don't fit the model. You don't need the "avoid contractive negation" if you're using Mistral models for example.

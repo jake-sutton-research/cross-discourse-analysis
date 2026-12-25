@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19ucxzt94sdxf
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: kingslayerer
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.991217+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19ucxzt94sdxf/
+WORD_COUNT: 77
+
+----- COMMENT TEXT -----
+
+Probably the downfall of them based on how these types of stories go. Because of their size, it will be a while tho.
+
+Let me explain how it applies here. Because claude now prevent llm research. They have no data on any new innovation someone else might cook up. Because of their rule, the innovation now happens with other companies' users or open llms. So they will need to play catch up once something superior comes around.

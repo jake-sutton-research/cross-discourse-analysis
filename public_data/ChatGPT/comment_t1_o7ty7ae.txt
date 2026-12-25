@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o7ty7ae
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: zaxo666
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.049884+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7ty7ae/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+RemindMe! Tomorrow
+
+I'm going to remind you tomorrow. 🙃 You don't want to train AI to kill, I don't want to train AI to kill and it looks like lots of folks don't want to do that either.
+
+Thanks for trying tonight though. 👊

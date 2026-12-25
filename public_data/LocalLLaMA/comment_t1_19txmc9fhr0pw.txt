@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19txmc9fhr0pw
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: slfnflctd
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.235389+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txmc9fhr0pw/
+WORD_COUNT: 52
+
+----- COMMENT TEXT -----
+
+Nice to see someone post comparison numbers.
+
+Regarding tape storage, there are individual tapes that can store over 30 TB of maximally compressed data. The drives are expensive and the latency is off the charts (lol) but it's considered a solid option for keeping large amounts of data accessible for a while.

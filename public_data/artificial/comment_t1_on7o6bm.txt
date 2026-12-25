@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_on7o6bm
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: nazzo_0
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.238589+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/on7o6bm/
+WORD_COUNT: 189
+
+----- COMMENT TEXT -----
+
+It's faster to iterate ideas. I'm going on a "similar" example but in music production I can use devices that let me experiment faster with rhythm patterns and randomize the pattern and or notes to create something that might give me an idea and then add missing parts. Generative music on euro rack has been a thing for decades, it's controlled randomized chaos to you liking, I like making generative music as a novelty concept, those songs aren't gonna be a tailorcrafted story as me playing everything I want at the times I want with the emotion I want, if that makes sense. Edit: another cool thing you can make with AI are tools to make you facilitate your process with working with things like web apps for design, you don't need GenAI to make art for you, you can create sliders for different parameters and tune things to achieve a result to your liking. Artistic processes vary and some people just like to work from scratch and that's fine, GenAI will never kill true art because creativity is something a machine can't pump out like Mr GTA said

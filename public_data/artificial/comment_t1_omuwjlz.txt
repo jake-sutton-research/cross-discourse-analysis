@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_omuwjlz
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: collin-h
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.234750+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omuwjlz/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+Yeah he's saying AI can help you create assets faster, and you definitely need assets to create a hit - but creating assets faster doesn't mean you're gonna create a hit. Hits need assets, but assets aren't hits - if you will.

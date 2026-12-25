@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19s6e2cquvc05
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: Shot-Seat9347
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:35.247138+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1xogtx2/comment/19s6e2cquvc05/
+WORD_COUNT: 73
+
+----- COMMENT TEXT -----
+
+These kinds of "smart" white boards have been tested in education for decades and they don't unfortunately work that well. They are a somewhat expensive distraction that takes resources away from basics. They do look good in demos though.
+
+I guess you can argue that they were technologically not as advanced or that these are different. Perhaps they work better in higher education where the subject matter is more complex. I remain skeptical.

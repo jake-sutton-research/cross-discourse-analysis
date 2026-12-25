@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o6ghuox
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Neurotopian_
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.191742+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6ghuox/
+WORD_COUNT: 120
+
+----- COMMENT TEXT -----
+
+Claude is good for one-offs but it times out on document-heavy and context-heavy use cases. Even the $100 plan doesn’t help much. Apparently, this is because Claude reads your documents into the window rather than using RAG. That’s great if your document is 5 pages. But if you’ve got court filings in a case or databases for analysis or coding—this isn’t ideal because it just fills up your context window, then you only get like 1 question/ answer per thread. Sometimes it immediately times out.
+
+So for context-heavy projects currently I recommend people use Google models through Vertex or Google AI studio if you need a free option. If you’ve got to use OAI models, they work better through Azure.

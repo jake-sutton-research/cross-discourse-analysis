@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_ph2dmkz
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: unclesabre
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:03.256227+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1x76vtw/comment/ph2dmkz/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+This is great and clearly very interesting/valuable. Did you do any benchmarking on the system yet? For example taking a video of yourself knowing what you were looking at and then seeing what the system thought you were looking at?

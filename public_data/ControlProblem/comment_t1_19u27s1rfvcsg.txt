@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u27s1rfvcsg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: dws2384
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.898005+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u27s1rfvcsg/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+I am doubting that the Tesla robots will be more useful that Chinese ones unless the US government signs a contract to only buy Tesla ones and/or bans Chinese ones, which are both probably likely

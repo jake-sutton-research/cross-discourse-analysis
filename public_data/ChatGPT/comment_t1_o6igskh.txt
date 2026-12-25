@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o6igskh
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: stilltwerkin
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.169242+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6igskh/
+WORD_COUNT: 218
+
+----- COMMENT TEXT -----
+
+yea, i agree, it's essentially an algorithm (to find a parameterization that minimizes the loss function as much as possible. that's "all it is"). however, let's change focus to other ML models. say you have a small-ish dataset of users and their corresponding ratings of movies they've watched (à la, Netflix movie database). the goal is, having trained on some known data, and then, predict future movies that the user will enoy. a simple supervised learning algorithm can easily do well at these sorts of tasks. nobody explicitly told it to make those predictions. sure, a human wrote the training algorithm, but the model, at this point, is truly making estimates/predictions about unknown events. if the model could do this well, would you not consider this 'learning'? (btw, this is the crux of why Machine Learning is named this way, because this set-up of learning from data to recognize patterns e.g., unsupervised learning (and optionally make predictions from those patterns, i.e., supervised learning) is what's considered learning within the world of computing. i'm curious if you don't consider it learning, what would you consider it?
+
+the phrase 'intelligent' just implies it's really good at making guesses. i'd say a very good movie recommendation system is intelligent. of course it's not sentient, but that's not the topic at hand.

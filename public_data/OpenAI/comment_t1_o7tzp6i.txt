@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7tzp6i
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Brave-Turnover-522
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.138475+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tzp6i/
+WORD_COUNT: 72
+
+----- COMMENT TEXT -----
+
+And once the US government is in control of autonomous drone swarms that they can use to shoot down groups of protesters, it will be way to late for us to say "wait, maybe we should do something about this." Not even the argument of "the military won't open fire on their own people" will apply. We will be 100% completely fucked and there will be nothing we can do about it.

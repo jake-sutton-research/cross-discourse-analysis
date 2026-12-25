@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_olwmcbc
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: LadyAnarki
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:25.319516+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1tda82g/comment/olwmcbc/
+WORD_COUNT: 116
+
+----- COMMENT TEXT -----
+
+This kind of transparency is all users have been asking for. You are the only AI company I have seen provide it so thank you.
+
+You said you do not require input, but I have to say that your current train of thought with taking away freebies, restructuring giveaways, grandfathering in current users if needed in the future - those are the right moves. Not taking away paid features with no announcement like the big corps have done.
+
+I commend the integrity and common sense. Coupled with you treating users like adults without overbearing psychologically manipulative guardrails, I will keep supporting you instead of them. It's clear you respect us and I respect you in return.

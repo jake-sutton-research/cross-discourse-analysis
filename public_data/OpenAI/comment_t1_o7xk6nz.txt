@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7xk6nz
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: jhenryscott
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.065314+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7xk6nz/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+All for a $200m contract. Literal peanuts. I’d say his sold his soul but I strongly suspect it wasn’t there to begin with.
+
+Deleted my GPT subscription, and the app. Training my DeepSeek model now.

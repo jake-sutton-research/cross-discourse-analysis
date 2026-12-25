@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u7j6fkjnw85
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: whyfollowificanlead
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.124752+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u7j6fkjnw85/
+WORD_COUNT: 68
+
+----- COMMENT TEXT -----
+
+I'm sceptical of AI and I don't like the direction we're going in with LLMs, however, I'm not sure if you're doing justice to what the real capabilities are. Last time I've checked, my VSCode autocorrect couldn't set me up with 4000 LOC that solves whatever problem. Anyway, I don't want to challenge your position, fine by me if you see it that way, I just don't agree.

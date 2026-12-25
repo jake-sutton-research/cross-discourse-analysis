@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19re7ifdhryro
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: Narutofreak1412
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:02.270939+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1xae2gc/comment/19re7ifdhryro/
+WORD_COUNT: 177
+
+----- COMMENT TEXT -----
+
+yeah, it tried every option to get me in touch with actual staff like I kept telling it the coms are broken and it just wanted me to restart it or tell me how to engange autopilot so we get more time trying to get it to work. It also suggested flying over a city to get phone connection. I had to ensure the coms are not working and phone is not an option multiple times + also say fuel is about to run out until it considered giving me landing instructions directly as the last option. I'm not an aviation expert but all things considered I thought it did pretty well. I had watched some youtube videos by actual pilots trying to land in a simulator with just voice chat GPT instructions and it failed miserably (always tried to calm down and encourage the person instead of giving actual proper advise) so I wanted to see what gemini would do. Though I guess there's a big difference in output quality with voice chat vs texting anyways.

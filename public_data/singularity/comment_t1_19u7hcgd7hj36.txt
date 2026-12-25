@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u7hcgd7hj36
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: whyfollowificanlead
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.125468+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u7hcgd7hj36/
+WORD_COUNT: 95
+
+----- COMMENT TEXT -----
+
+I understood it as a cool demo from the beginning (and indeed think that it is pretty cool). Imagine some intelligence agency wanting some kind of documents about me, I'm pretty sure they'd get them, one way or another. Also shredding paper doesn't seem like the endgame of making documents either way haha
+
+Did you see the video online where someone is typing a sentence on their phone and AI is guessing what they wrote and is mostly right without seeing the screen, just the fingers going over the keyboard? Also cool but also creepy.

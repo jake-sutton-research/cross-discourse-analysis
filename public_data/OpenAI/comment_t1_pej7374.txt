@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pej7374
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: say592
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.589094+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pej7374/
+WORD_COUNT: 58
+
+----- COMMENT TEXT -----
+
+I got 5 BTC from Coinbase for reporting a bug that let you set your own price when buying bitcoin. Sounds pretty cool, right? Yeah, no. This was back when BTC was worth about $100 lol
+
+In their defense, they didn't give me any grief about the 40 or so BTC I bought for well below market rate.

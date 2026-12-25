@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7u7m4y
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: VioletGardens-left
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.045048+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7u7m4y/
+WORD_COUNT: 54
+
+----- COMMENT TEXT -----
+
+The part about paragraphs is literally the reason why I used it so much for my literary analysis on certain books and even my own works and see how it is interpreted and what critiques needed.
+
+Even without coding, it's easily one of the best ones I have ever used, far better than GPT

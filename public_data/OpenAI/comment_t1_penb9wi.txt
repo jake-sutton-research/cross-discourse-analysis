@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_penb9wi
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: unknown_pigeon
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.588272+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/penb9wi/
+WORD_COUNT: 121
+
+----- COMMENT TEXT -----
+
+Also, how long would it take for them to find out?
+
+If neither the dude who discovered it nor the black market guys are idiots, even millions in tokens would be hard to discover over the sheer flow of tokens that are being used right now.
+
+And then they would have to actually track down the issue and push a fix, since turning off the access to every user would cause an even bigger loss to them.
+
+We're talking about someone figuring out how to let any ATM spew out cash and the ATM vendor giving them a candy as a reward, it has set an horrible precedent that might turn a bounty hunter into a black hat (given the chance)

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p8dvt9v
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: Tetrylene
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:51.858806+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1w97ssh/comment/p8dvt9v/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+They knew we'd expect it in the next frame too. That little setup and pay off encapsulates the entire argument of the video itself - artistic touch and taste differentiates slop from measured application of tool.

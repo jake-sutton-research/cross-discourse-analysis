@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19ttxcggonk3m
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: no_dice
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.912098+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19ttxcggonk3m/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+Billions of them though? Nah.
+
+Edit: Elon said billons in 10/15 years. For ten years there would have to be 272k produced a day starting today, and for 15 it’s 182k. He’s currently targeting 3000 a day by the end of next year.

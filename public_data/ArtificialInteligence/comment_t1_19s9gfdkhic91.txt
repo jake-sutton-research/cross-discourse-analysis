@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19s9gfdkhic91
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: skynet345
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:28.077684+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xpt7o2/comment/19s9gfdkhic91/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+In 2019 AI was a big thing and buzzing research investment in the valley. It just wasn’t as good until gpt 3 came out in 2022 but I believe the original gpt came out in 2018

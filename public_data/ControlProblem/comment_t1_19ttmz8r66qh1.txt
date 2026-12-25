@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ttmz8r66qh1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: SpudsRacer
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.947639+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19ttmz8r66qh1/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+No one has ever seen one of these things doing anything useful. They are a joke and betting the company on another one of Musk's childhood fantasies is suicidal. Not even P. T. Barnmusk could foist this grift on the world. The grift continues.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7u7qq0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Deyrn-Meistr
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.091995+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7u7qq0/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+Very true and good point. I use ChatGPT for things like assisting in writing letters and whatnot, and it even corrects itself. And that's not including all the times it's been all, "You're absolutely right about [thing that I am absolutely wrong about]."

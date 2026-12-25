@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_penswr2
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: QuietPalimpsest
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.439385+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/penswr2/
+WORD_COUNT: 84
+
+----- COMMENT TEXT -----
+
+About Ancient Access and this: "Some community members say it can make up details beyond the character card sometimes. That can be bad if you're using like some fandom character and REALLY care about canon. I know some of you do!"
+
+It's on purpose, and you can customise the preset to take it away. There is a section in the Core Directives that explicitly gives the model permission to derive facts about the character card — if you delete it, that should be it.

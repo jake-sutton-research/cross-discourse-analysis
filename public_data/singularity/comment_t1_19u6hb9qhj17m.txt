@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u6hb9qhj17m
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: SoulOfTheDragon
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.146346+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6hb9qhj17m/
+WORD_COUNT: 88
+
+----- COMMENT TEXT -----
+
+There have been "puzzle solver" tools that can do that for ages. Shredded images being of course significantly more complex, but still. +20 minutes on a model running in effectively super computer cluster is... Not that impressive.
+
+Anyway, if you actually want to securely shred your documents, use proper, rated shredder, not these coarse home use units. That shredder in the video is probably somewhere between P1 and P2 rating. Any kind of real document destruction requires at least P4 rated unit and sensitive stuff P6 rated unit.

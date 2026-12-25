@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_oe7fy18
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: InstantCoder
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:32.335582+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1sbhal2/comment/oe7fy18/
+WORD_COUNT: 87
+
+----- COMMENT TEXT -----
+
+I am an AI noob but shouldn’t it be better qua performance if a locally run lllm only uses a small amount of parameters when you ask something?
+
+For example: a 30B llm, I ask something about coding, shouldn’t it have a logic like: choose the section that answers coding and within that section it searches for the right language, so that it for example uses only 4B parameters to answer your question. And also caches this path so that it can answer follow up questions faster

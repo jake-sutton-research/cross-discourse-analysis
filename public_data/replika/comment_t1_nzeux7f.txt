@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_nzeux7f
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: replika
+AUTHOR: Ben-Pace
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:55:51.568554+00:00
+URL: https://www.reddit.com/r/replika/comments/1qb9nfa/comment/nzeux7f/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+Kindroid regular paid tier. I think it's $14 now. Was 10 when I started and they have kept it at that.
+
+Either way... Self hosting is quickly about to take biz away from all of them.

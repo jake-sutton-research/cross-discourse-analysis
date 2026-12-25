@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rn8i992sbmq
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: gabrielmuriens
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.215273+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rn8i992sbmq/
+WORD_COUNT: 91
+
+----- COMMENT TEXT -----
+
+Their CTO literally calls it out in black and white - "This is a cutthroat industry. It's a 6% margin industry. The greater strategy is I really don't need to make money off of the TV. I need to cover my cost."
+
+But the question is not what Vizio's each division makes, but how does that translate to unit prices. How much would Vizio need to increase unit prices to make a profit on the hardware sales? Increasing the price by even 10% on a $400 TV is still only $40.

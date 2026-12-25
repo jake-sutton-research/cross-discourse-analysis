@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_oqx1gq5
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Jesse-359
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.233761+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/oqx1gq5/
+WORD_COUNT: 58
+
+----- COMMENT TEXT -----
+
+That was a highly specialized AI playing itself in an extremely long self referential loop that gave it the time to explore a very discrete problem space in depth.
+
+LLM's really don't engage in that kind of super-iterative process - and if you try to force them to you're really not going to enjoy your next token bill.

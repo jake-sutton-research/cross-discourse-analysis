@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o6hscq0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: furcryingoutloud
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.198884+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6hscq0/
+WORD_COUNT: 93
+
+----- COMMENT TEXT -----
+
+ChatGPT began to degrade after 5.0. Now I'm constantly having to fight it to stop it from talking about a programming problem and get it to actually help debugging. Its assurances of having solved the problem, without a doubt, there can only be one problem causing this, then points me to my microwave and it being at fault for a problem with a loop code.
+
+I'm devovlving into a deep hatred for it.And yes, I am a paying subscriber. Not too happy about that lately. Hell, Deepseek has faster and sometimes better help

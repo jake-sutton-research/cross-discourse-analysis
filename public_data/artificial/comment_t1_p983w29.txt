@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_p983w29
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: thedirewulf
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:30.334308+00:00
+URL: https://www.reddit.com/r/artificial/comments/1w953sx/comment/p983w29/
+WORD_COUNT: 101
+
+----- COMMENT TEXT -----
+
+Why is it a bad thing that xAI has to pay $500,000 for each instance, regardless of how it occurs?
+
+If it occurs once, that means xAI did not responsibly design their safeguards well enough and one image can be incredibly damaging to someone’s reputation. $500,000 per instance honestly sounds cheap to me.
+
+If my electric car explodes cause I drive it through a puddle you wouldn’t say “well the car company can’t control where everyone drives.” No, the proper response would be “well the car company should have designed their car better so it doesn’t explode when driving through puddles.”

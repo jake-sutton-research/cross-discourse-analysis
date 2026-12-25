@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pej8wgl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Physical_Opposite445
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.592960+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pej8wgl/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+Nice way to encourage future white hat hackers to turn to the dark side.
+
+Smarter compaines learned that large rewards for exploits are cheaper than letting them leak into the wrong hands. Others never learn

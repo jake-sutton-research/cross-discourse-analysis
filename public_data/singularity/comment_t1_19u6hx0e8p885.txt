@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19u6hx0e8p885
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: IHeartBadCode
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.149964+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6hx0e8p885/
+WORD_COUNT: 80
+
+----- COMMENT TEXT -----
+
+Yeah. US government has been able to do this for a some time now. This is why we have P5 and higher shredders. They rely of the paper being too small to know which direction the paper was inked on.
+
+Long strip vertical cuts could be done by Governments several years back. The big difference here is that the tool is in everyone's hands now.
+
+And to securely shred, mix documents, dump in different places, and/or burn the document altogether.

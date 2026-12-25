@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_og0ozzv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: DryDifference9066
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.875297+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/og0ozzv/
+WORD_COUNT: 166
+
+----- COMMENT TEXT -----
+
+This is actually a great example of the difference between rule-based filtering and learned alignment. Deepseek likely has a keyword-level or topic-level filter that triggers on specific geopolitical entities, which is why you get this bizarre inconsistency where Italy and Poland go through fine but Israel hits a wall. It’s not the model “reasoning” about sensitivity, it’s a hardcoded gate sitting on top of the model’s actual capabilities. Compare that to how Constitutional AI works (Anthropic’s approach with Claude). Instead of a blocklist, the model is trained to understand why certain outputs might be harmful, so it can reason about edge cases instead of just pattern-matching on keywords. The result is way more consistent because the refusal logic lives inside the model’s reasoning, not in a separate filter that can be gamed or exposed like this. Neither approach is perfect but this post is a really clean demonstration of what happens when you rely on post-hoc filtering instead of training the behavior into the model itself.

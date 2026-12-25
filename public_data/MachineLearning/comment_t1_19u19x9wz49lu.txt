@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u19x9wz49lu
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: asfsdgwe35r3asfdas23
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:33.739344+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yj9jnm/comment/19u19x9wz49lu/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+Tensorflow was developed in an era in which ML was a small community of PhD and post-docs writing spaghetti code in Jupyter notebooks. PyTorch was a much better framework and google themself decided to build Jax from scratch as TF was not a good foundation to build into

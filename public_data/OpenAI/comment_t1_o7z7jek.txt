@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7z7jek
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: bobi2393
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.076709+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7z7jek/
+WORD_COUNT: 81
+
+----- COMMENT TEXT -----
+
+I think "safety" for AI companies means killing the "right" people, not that it doesn't kill people at all.
+
+The hangup with Anthropic seemed to be that they felt it was unsafe to give Claude unsupervised control over DoW response to what it perceived as a nuclear attack, wanting the Pentagon to call them and talk they'd talk it over with Claude first. So presumably, OpenAI won't put human safety checks on their software when humanity's existence hangs in the balance.

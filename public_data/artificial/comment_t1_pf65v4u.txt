@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pf65v4u
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: NuancedFlow
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.738564+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf65v4u/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+Has anyone used these? I keep seeing these headlines but the one detailed report I saw on Adobe SW said it was very glitchy and not currently competitive. I expect we get there pretty quickly but would be interested to hear any first hand experiences.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7u8dkz
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: ButterscotchOk5339
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.127791+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7u8dkz/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+My immediate conclusion was that Altman is a lying piece of shit and there are no safeguards OR that there are but Altman paid a bribe to steal the contract.
+
+Either way, Altman has no morals, which is kind of discomforting considering his position.

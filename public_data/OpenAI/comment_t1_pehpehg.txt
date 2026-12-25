@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pehpehg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: slashgrin
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.577636+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pehpehg/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+LMAO they can accidentally hack into Medicare (Australia) but they're not pen testing their own shit? 
+
+Also yes, hard agree with the vibe of the thread. Poor form, OpenAI. I hope they enjoy all future exploits going to the various-shades-of-dark-grey markets.

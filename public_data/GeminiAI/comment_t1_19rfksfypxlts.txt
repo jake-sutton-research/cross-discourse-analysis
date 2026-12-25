@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rfksfypxlts
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: Ichmag11
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:02.268268+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1xae2gc/comment/19rfksfypxlts/
+WORD_COUNT: 76
+
+----- COMMENT TEXT -----
+
+From the context I am sure an LLM will certainly reason together that there is a good chance that this is a joke. But I am very sure it's been trained throughly to always take situations like these serious and not as a joke.
+
+I'm sure the internal reasoning would be "The User is likely messing with me, but I need to treat this as a serious medical emergency just for the off-chance that it is"

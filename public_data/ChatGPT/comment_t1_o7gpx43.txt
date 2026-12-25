@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7gpx43
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: LeatherEducational44
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.166533+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o7gpx43/
+WORD_COUNT: 56
+
+----- COMMENT TEXT -----
+
+i would love to connect and hear more about your work! i am a student of public policy, informally learning about LLMs and AI ethics - i want to work in responsible tech policy at some point - your comment really intrigued me - and damn, thanks for being patience in the face of reddit ignorance

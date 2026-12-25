@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rl8ei90nois
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: S_K_I
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.285334+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rl8ei90nois/
+WORD_COUNT: 66
+
+----- COMMENT TEXT -----
+
+For the first time ever I was flagged by Gemini for violating their policies and I suspect it was because I was inquiring about jailbreaking my LG OLED to simply allow high quality audio sources to be passthrough the TV. Apparently asking Gemini to build a nuclear bomb is not as much a threat as it is for corporations to control their TV sets I guess.

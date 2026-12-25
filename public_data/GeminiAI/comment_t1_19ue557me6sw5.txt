@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19ue557me6sw5
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: gK_aMb
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:08.680516+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1yos1dv/comment/19ue557me6sw5/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+It is because Gemini 4 is worse than Claude 5 and GPT 6.
+
+Yes there are people like that, especially the more average people that will trust and use Google over companies they never heard of before 4 years ago.

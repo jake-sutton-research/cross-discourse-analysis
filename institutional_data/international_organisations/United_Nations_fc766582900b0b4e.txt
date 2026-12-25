@@ -1,0 +1,59 @@
+DOCUMENT_ID: fc766582900b0b4e
+SOURCE_TYPE: institutional
+PLATFORM: web
+ORGANISATION: United Nations
+SOURCE_CATEGORY: international_organisations
+DOCUMENT_TYPE: html
+TITLE: UN chief urges talks on global AI safety framework, warns of historic shift in power
+AUTHOR: 
+PUBLISHED_DATE: 2026-11-23
+COLLECTED_AT: 2026-12-24T15:56:05.218586+00:00
+URL: https://news.un.org/en/story/2026/11/1168861
+WORD_COUNT: 1011
+
+----- DOCUMENT TEXT -----
+
+UN chief urges talks on global AI safety framework, warns of historic shift in power
+UN Secretary-General António Guterres on Monday called on Member States to begin discussions on a multilateral framework for managing the risks of artificial intelligence (AI), warning that the technology is driving “the biggest transfer of power in the history of humankind”.
+Bridgetown Call to Action summary:
+- Asks Member States to develop, within a year, a globally inclusive, principles-based Multilateral Framework for managing AI risk, with independent and credible oversight
+- Urges governments, the private sector, financial institutions and donors to invest in AI capacity-building in the Global South, including early pledges to the proposed Global Fund for AI Capacity-Building
+- Barbados and the United Nations invite countries and stakeholders worldwide to back the Call
+Speaking to reporters at the close of the Bridgetown Special Summit on AI Safety in Barbados, Mr. Guterres – who leaves office at the end of December – said protections against AI risks remain fragmented and too often, governments “are playing catch-up”.
+“That is why today we are issuing a call from Bridgetown for Member States to begin discussions on a multilateral AI Risk Management Framework,” he said.
+“Put simply, we need a common foundation for AI safety.”
+This includes:
+- shared safety measures
+- common approaches to testing
+- clear safeguards and standards
+- basic transparency requirements
+- independent evaluation and oversight of advanced AI models
+- support so that every country can put them into practice
+‘Power without responsibility’
+The summit co-hosted by the UN and Barbados, comes as some of the leading AI developers are themselves sounding the alarm about increasingly powerful systems, Mr. Guterres said.
+Recent technological outages and cyberattacks have exposed the vulnerabilities of the digital systems the world increasingly depends on, he warned, and AI is amplifying the threats, with systems behaving in ways “even their developers did not always anticipate”.
+“We have a responsibility to take those warnings seriously. Not to stop innovation or spread fear. But to ensure that our capacity to manage this technology keeps pace with the technology itself,” he said.
+Opening the summit, he stated that the promise of AI is real, from strengthening health systems to accelerating scientific discovery, but the risks of unchecked digital technology “are growing just as fast”.
+He described the dangers as: “Technology without accountability. Capability without safeguards. And power without responsibility.”
+Tech giants ascendant
+During a fireside conversation with Barbadian Prime Minister Mia Mottley, Mr. Guterres said that while power once shifted among countries, it is now moving “from States, from governing institutions to a small number of companies and persons”; a shift for which institutions created after the Second World War, including the UN, are “today not adequately equipped”.
+He called for a deep reform of global governance, while insisting that the UN – the only body where the whole world is represented – has the legitimacy to lead.
+At the first Global Dialogue on AI Governance in July, 111 of the participating countries had never taken part in any discussion on AI, he noted.
+Autonomous weapons ‘absolutely unacceptable’
+Mr. Guterres warned that the capacity to weaponise AI is concentrated in two countries and a limited number of companies. Calling it “an extremely dangerous development”, he reiterated his support for banning autonomous weapons.
+“The idea that a machine can kill people, choosing who to kill, where to kill, and the reasons to do so is absolutely unacceptable,” he said.
+‘Kill switch’ for small States
+Prime Minister Mia Mottley said small States “often do not have the opportunity to share perspective in the rules that affect them”.
+Asked whether a frontier AI lab should have to pay if one of its AI agents hacked a bank in Barbados, and whether her Government should have a “kill switch” to cut off access to its models in an emergency, she replied in the affirmative.
+“It has to be a condition of the sale that what I’m buying from you, I’m capable of saying, that’s it. No more,” she said.
+Ms. Mottley also warned that “the horse has already bolted from the stables”, and that only governments willing to regulate and legislate can rein in the concentration of power.
+In a video message, French President Emmanuel Macron said the Paris Call for AI Security had been signed by 18 Heads of State and government and 11 AI leaders, and argued that agreeing to its principles should be a condition for access to markets.
+Microsoft Vice Chair and President Brad Smith, also speaking by video, said that in some ways AI was “moving faster than the speed of safety”, but that AI diffusion, especially in the global South, needed to speed up.
+‘Shaped by humanity’
+Asked what people should take away from the summit, Mr. Guterres said firstly that evolution of AI models “cannot go faster than the capacity to control their safety,” and AI must help reduce, not increase, the inequalities growing in today’s world.
+The ability of countries to manage AI risks “remains deeply unequal”, he said in his opening remarks. “We cannot allow AI to replicate and deepen global inequalities. Solutions must be as borderless as the risks we face.”
+To narrow that gap, he has proposed a Global Fund for AI Capacity-Building, and said the summit could help strengthen every country’s capacity to test whether AI systems work safely in local contexts.
+Power to the people: Independent panel
+He pointed to a new thematic brief from the UN-backed Independent International Scientific Panel on AI, released on Sunday, which highlights the value of countries testing AI systems in their own languages to show where “they fall short or are unsafe”.
+“AI models still perform far worse and can be less safe across a wide range of tongues, from African languages to Caribbean creoles. Yet over 1,000 of them already have the foundations needed to close that gap,” said panel member Vukosi Marivate, of the University of Pretoria.
+“Let’s ensure that artificial intelligence is shaped by humanity, with humanity, and for all humanity,” Mr. Guterres said.

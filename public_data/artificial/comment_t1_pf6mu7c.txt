@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pf6mu7c
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: ooqq
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.739625+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf6mu7c/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+a very big part of this is the pcsx2 and the ps3 emulators, they were reverse engeniering the architecture by hand for decades, AI can very well turn that into a VM that run on almost everything, browser included.

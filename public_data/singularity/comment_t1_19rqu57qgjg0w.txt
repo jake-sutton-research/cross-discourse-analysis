@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19rqu57qgjg0w
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: LangyMD
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.260775+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rqu57qgjg0w/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+Except people are stupid. They mistake coincidence and remembrance bias for the result of spying all the time.
+
+Security researchers have long looked at what phones send and haven't found evidence of this and evidence would be found.
+
+Also, it would be incredibly illegal.

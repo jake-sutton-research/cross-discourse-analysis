@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oek99ip
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: OrdinaryLake8347
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.900581+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oek99ip/
+WORD_COUNT: 62
+
+----- COMMENT TEXT -----
+
+I think you should use the question mark after finishing the context after that you can get a better answer all ai's tool created on user based if you say something is bad then AI also says it was bad that's why I told AI is created on user based if you don't like anything then your ai is also accept it.

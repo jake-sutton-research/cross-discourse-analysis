@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rkiielfjnc2
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: blackize
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.207214+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkiielfjnc2/
+WORD_COUNT: 54
+
+----- COMMENT TEXT -----
+
+These devices are always listening and processing locally. It’s only when they hear a wake phrase that they send anything to the servers. If they were always recording and sending to the cloud that would chew up a ton of bandwidth and compute and would make these companies omniscient which they clearly are not

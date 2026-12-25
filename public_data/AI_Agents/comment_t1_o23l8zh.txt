@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o23l8zh
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: [deleted]
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.872666+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o23l8zh/
+WORD_COUNT: 60
+
+----- COMMENT TEXT -----
+
+That looks nice but alas I am but a product bro who makes architectural decisions but cannot himself code. It is my fate to command swords I cannot wield. (That does look awesome though, have pounded my head against so many walls trying to find approaches that are too stupid to not work and so far have been pretty successful)

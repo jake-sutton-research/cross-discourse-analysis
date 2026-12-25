@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7ujxm1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: logicbecauseyes
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.069566+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7ujxm1/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+Exactly as planned. We're watching AI gain control of the world's largest nuclear arsenal in real time. "Oh don't worry everyone, AI is generations away from any meaningful control or impact. It's just a toy for the interested" bruh.

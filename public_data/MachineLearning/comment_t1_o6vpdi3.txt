@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o6vpdi3
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: -p-e-w-
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:40.843010+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1rc3nez/comment/o6vpdi3/
+WORD_COUNT: 70
+
+----- COMMENT TEXT -----
+
+“Crowd review” is more reliable than peer review at this point. A GiHub repo with many stars, or some major framework bothering to add the proposed technique, is the clearest indicator that reading the paper in depth is worth your time.
+
+Machine learning is theoretically shallow. If it doesn’t actually work, and work in the real world for real users, then the matrix algebra from the paper doesn’t matter either.

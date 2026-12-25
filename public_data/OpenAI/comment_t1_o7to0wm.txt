@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o7to0wm
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: bartturner
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.226640+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7to0wm/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+This creates a nice contrast between the two companies.
+
+We can clearly see one is on the right side of history and the other is not.
+
+But it all comes down to the leaders of these two companies. What a drastic difference.

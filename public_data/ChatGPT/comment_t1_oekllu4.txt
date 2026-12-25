@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oekllu4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Lil_Koalaa
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.902104+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oekllu4/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+Habe schon zich mal geprüft, ob ChatGPT bezüglich Israel Bias ist und es war nie der Fall. Studien zeigen auch, das vergangene Modelle einen stärker negativen Bias gegen Juden und einen eher positiven Bias für Muslime hatte.

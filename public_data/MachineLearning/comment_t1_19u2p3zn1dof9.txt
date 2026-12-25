@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u2p3zn1dof9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: seg_lol
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:37.129191+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yjh08x/comment/19u2p3zn1dof9/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+More importantly, review and vet research and find ways to do this automatically and provably.
+
+Without fixing future science, naming and shaming is just punitive, because you aren't preventing future transgressions and low quality research.

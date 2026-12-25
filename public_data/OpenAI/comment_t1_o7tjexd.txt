@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o7tjexd
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: TheOwlHypothesis
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.177223+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tjexd/
+WORD_COUNT: 83
+
+----- COMMENT TEXT -----
+
+Am I misunderstanding something? Literally the government sounds like they agreed to the exact same stuff they designated Anthropic a supply chain risk over.
+
+And sam is saying the government should offer the same to Anthropic (not named explicitly but read between the lines man)
+
+So in what way is this not standing with Anthropic? Literally it sounds like they both have the same guardrails in the TOS and the government got pissed at Anthropic and turned around and said 'ok' to OpenAI.

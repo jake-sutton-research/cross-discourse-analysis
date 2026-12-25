@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19rkd9r9ltz39
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: PresentationBorn6564
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.213921+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkd9r9ltz39/
+WORD_COUNT: 132
+
+----- COMMENT TEXT -----
+
+Yeah, no.
+
+Surreptitious data mining is fucked up, but TVs are cheaper on account of decades of iterative advancements in fabrication techniques / technologies, economies of scale, and general advancements in photolithography (i.e. the same wafer fab technology driving decades of consistent improvements in the speed and complexity of CPUs, GPUs, RAM, storage density, etc.).
+
+Plasma is a wholly different technology from liquid crystal or OLED displays. The underlying physics necessitate fundamentally difficult manufacturing steps (precision vacuum cells, high voltage, etc.) that don't automatically benefit from advancements in general wafer fab. That's also why it's a dead technology, commercially speaking.
+
+TL;DR adjusted for inflation, a current-gen mobile processor isn't both cheaper and absurdly more powerful than a vintage Intel Pentium because the phone is selling your data (which it may well be).

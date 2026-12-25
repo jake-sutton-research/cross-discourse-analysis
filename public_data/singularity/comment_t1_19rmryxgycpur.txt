@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rmryxgycpur
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: OnixST
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.253988+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rmryxgycpur/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+Amazon Alexa has dog barking, baby crying, and a few other sounds as triggers that you can set up to do some pre-programmed action.
+
+Given that samsung tvs have native alexa integration, I'd say it's more likely than not to be benign on-device trigger detection

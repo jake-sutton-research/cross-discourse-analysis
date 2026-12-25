@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19tw2pez2ppxd
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: ejpusa
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.772156+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tw2pez2ppxd/
+WORD_COUNT: 100
+
+----- COMMENT TEXT -----
+
+You will live underground. The view will be of an Earth like world. Think Holodeck. The goal of Silicon Valley is to build the Holodeck. No difference between the real world and a simulated world. It all becomes one.
+
+——
+
+The Holodeck is a fictional device from the television franchise Star Trek which uses "holograms" (projected light and electromagnetic energy which create the illusion of solid objects) to create a realistic 3D simulation of a real or imaginary setting in which participants can freely interact with the environment as well as objects and characters, and sometimes a predefined narrative.
+
+https://en.wikipedia.org/wiki/Holodeck

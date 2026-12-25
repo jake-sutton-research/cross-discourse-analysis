@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p17hxs8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: Classic_Television33
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:27.841474+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1vbzuv7/comment/p17hxs8/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+Totally agreed they're open-weights not open-source. So what? Deepseek revolutionized the AI industry and the wave of customers flocking to use Chinese models made the big boys (OpenAI, Anthropic) have to compete by lowering their stellar prices.

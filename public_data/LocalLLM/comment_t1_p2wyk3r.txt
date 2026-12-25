@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_p2wyk3r
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: fullup72
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:41.424458+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1vk5pjt/comment/p2wyk3r/
+WORD_COUNT: 57
+
+----- COMMENT TEXT -----
+
+how about a pair of wat and dis commands? wat does the same function you have here PLUS saving the output securely somewhere that the dis command can read and execute.
+
+so you ask: wat find files created since yesterday -> get the output -> and dis runs the command without copy+pasting or having to manually type.

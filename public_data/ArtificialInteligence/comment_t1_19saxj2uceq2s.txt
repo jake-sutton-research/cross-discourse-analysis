@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19saxj2uceq2s
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: princetrunks
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:28.127830+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xpt7o2/comment/19saxj2uceq2s/
+WORD_COUNT: 108
+
+----- COMMENT TEXT -----
+
+I was working in NYC doing frontier tech for brands in 2016... and the nature of the industry was perfectly captured by Mike Judge. It wasn't really a prediction, but rather a good match for how silly some of it was/is. Investor meetings and everything here on the East Coast were even more commercial, whereas the West Coast (Silicon Valley) at least has some people in the upper levels of business who actually know something about tech. The hilarity that ensues is mostly due to what many who work in the field find out: most tech companies are run by those who don't know what they are doing.

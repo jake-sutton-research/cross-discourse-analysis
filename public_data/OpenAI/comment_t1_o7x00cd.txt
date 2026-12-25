@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_o7x00cd
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: LowOne11
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.134135+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7x00cd/
+WORD_COUNT: 132
+
+----- COMMENT TEXT -----
+
+Anthropic is partnered with Palantir, which is owned by Peter Thiel, who mentored JD Vance. Searching on Vance and Thiel’s relationship over the years reveal unsavory shared ideologies… I am self-censoring beyond sarcastic strike-throughs, as certain proper nouns gain the attention of censor algorithms…
+
+However…
+
+I question everything Trump does, even if it seems to show a smidge of ethical concern. It could be a veiled retaliation against JD Vance who was talking trash about him (Trump) in previous years or it could be theater for something else more sinister. Palantir is moving it’s HQ to Florida from Colorado, if that means anything or nothing…
+
+Something is not adding up. Though those of you who knee-jerk to using Anthropic (however you use it), should do your research. For what it is worth…

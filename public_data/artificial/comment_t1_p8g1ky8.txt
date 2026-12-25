@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p8g1ky8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: zdy132
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:30.328507+00:00
+URL: https://www.reddit.com/r/artificial/comments/1w953sx/comment/p8g1ky8/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+Financially illiterate people, of course. And Jack Ma was extremely successful on shoving that into everyone's throat, from your gradma to still in college 18 year olds just getting the first credit evaluation from his extremely popular financial app.

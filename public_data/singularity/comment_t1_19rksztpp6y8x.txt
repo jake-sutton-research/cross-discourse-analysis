@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19rksztpp6y8x
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: whoknowsifimjoking
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.235130+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rksztpp6y8x/
+WORD_COUNT: 70
+
+----- COMMENT TEXT -----
+
+No that's not correct, most wifi devices can't do that.
+
+In theory most devices could theoretically do it, but only if paired with special receivers and a software hooked up to them.
+
+You can only really do it with next generation WiFi routers that have inbuilt receivers and chipsets to analyze the way the wifi bounces off objects. Those only came out in late 2025, most routers can't do it.

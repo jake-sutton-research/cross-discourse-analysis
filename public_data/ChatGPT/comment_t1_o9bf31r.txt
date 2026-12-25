@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o9bf31r
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: AggressivePen4991
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.070630+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o9bf31r/
+WORD_COUNT: 49
+
+----- COMMENT TEXT -----
+
+The whole Anthropic is smoke and mirrors. The truth is the government can just create their own LLM with no guard rails or safeguards. there’s no one stopping them from using it to develop weapons and it’s not just the US it’s any country. AI weapons development races real

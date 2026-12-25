@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19ts1m5zmu342
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: persocum
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:14.508752+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1yf2s42/comment/19ts1m5zmu342/
+WORD_COUNT: 93
+
+----- COMMENT TEXT -----
+
+this is interesting! funny enough I think putting these models in an absurd/unserious situation actually does a lot to combat rigid prose
+
+glm 5.x is by instinct smarmy, so when the challenge IS to act unserious and absurd, the smarmy trance breaks a little, the responses become more variable and interesting.
+
+ie, the most fun I have with glm is when I force it to be stupid.
+
+75% of my gripes with glm 5.x prose is with the narration alone so I imagine telling it to only focus on dialogue helps too hahaha

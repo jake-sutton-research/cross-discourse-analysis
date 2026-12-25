@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u6kun5otgps
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Vermillionbird
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.092288+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6kun5otgps/
+WORD_COUNT: 60
+
+----- COMMENT TEXT -----
+
+I work in architectural forensics and taking a picture of fragments, constructing surfaces from those fragments and then reconstructing the original using edge detection (which is the process OP used) has been our process for years. Fully automated since at least 2010.
+
+OP basically used a bulldozer to clear their sidewalk and is pretending that we invented shovels or something.

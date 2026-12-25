@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o8itzll
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: LoveChildHateMail
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.034432+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o8itzll/
+WORD_COUNT: 92
+
+----- COMMENT TEXT -----
+
+You know it's funny. I never really truly understand this until now. I grew up watching Terminator in the theater as a kid. It's very easy, as a kid back then to attribute the robot to a monster. And monster that is physical and going around killing. But in its purest basic form, with what we know about what AI is. It's not a scary voodoo robot monster. It's just a statistical mathematical return. We just happen to be on the wrong side of the formula.
+
+Makes it feel so much creepier.

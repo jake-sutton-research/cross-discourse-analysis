@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o6hf4uu
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Ok-Attention2882
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.196991+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6hf4uu/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+On serious note, does anyone know how to get ChatGPT to generate realistic human dialogue? Everything it produces sounds like an incel screen writer who's never had a conversation. I understand that's the dogshit it's been trained on the most so is it hopeless?

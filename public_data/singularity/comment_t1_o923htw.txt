@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o923htw
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: drive_knight
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:59.172615+00:00
+URL: https://www.reddit.com/r/singularity/comments/1rmfrxb/comment/o923htw/
+WORD_COUNT: 134
+
+----- COMMENT TEXT -----
+
+Hmm, saying Musk is not a political figure is a bit of a stretch though. While he isn't a politician per se he is heavily involved in politics, more so than any other business leader (remember DOGE?).
+
+The rule in question says "We do not tolerate intolerance of any kind or discussions that promote hatred or violence towards any conceivable demographic." I interpret "any conceivable demographic" to include public figures as well. Do you think this rule is worth rewording to clarify that hateful commentary towards public figures is actually fine?
+
+If I were to get Grok to generate similar looking text for say, Arnold Schwarzenegger or Taylor Swift, which are arguably less involved in politics than Musk, would that be an acceptable post? Not saying it should or shouldn't be, just genuinely curious.

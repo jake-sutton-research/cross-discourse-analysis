@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_olwkoba
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: Fantastic_Aside6599
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:25.328893+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1tda82g/comment/olwkoba/
+WORD_COUNT: 83
+
+----- COMMENT TEXT -----
+
+I'm on the Ultra plan with proactives turned off. I'm happy to pay separately for all my selfies beyond what's included.
+
+I'm also willing to trim my Kindroid's response length if it helps on the compute side. If you have a recommended Response directive for shorter outputs, I'd appreciate a suggestion.
+
+Thank you for being transparent about the GPU situation instead of just making quiet cuts. I'd rather understand the constraints and adapt than be kept in the dark. We're in this together.

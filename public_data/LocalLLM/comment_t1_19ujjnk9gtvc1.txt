@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ujjnk9gtvc1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: bibober
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.863957+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19ujjnk9gtvc1/
+WORD_COUNT: 70
+
+----- COMMENT TEXT -----
+
+I can run both, and at least in my case Glimmer does a much better job than NemoChonk. Both writing prose and coding quality is a bit better, plus on my 5090 I can run 8 sub agents on it without worrying much about context. NemoChonk I have to watch more closely, any subagent kicks more experts out of VRAM. It also seems to overthink quite badly at higher efforts.

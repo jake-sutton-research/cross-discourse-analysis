@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rkmx9lchgwz
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: foxtrot_overdrive
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.281415+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkmx9lchgwz/
+WORD_COUNT: 54
+
+----- COMMENT TEXT -----
+
+Forgive my ignorance but what is preventing somebody from engineering drop in replacement soc's for all of these high end TVs. I know it's beyond my scope/skill but I'm sure there are some clever folks out there that could whip something up fairly quick and then use something like PCB way too manufacture them

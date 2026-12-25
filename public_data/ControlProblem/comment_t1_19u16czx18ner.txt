@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u16czx18ner
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: trahsemaj
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.899570+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u16czx18ner/
+WORD_COUNT: 70
+
+----- COMMENT TEXT -----
+
+My dude people have been promising self driving cars within a year or so since 2012. Not every piece of tech accelerates like LLMs. I can barely rent a self driving car and even then it doesn't go on highways There ain't even a prototype of a high functioning robot that people actually would want and folks assume that we will somehow mass produce billions in the next few years.

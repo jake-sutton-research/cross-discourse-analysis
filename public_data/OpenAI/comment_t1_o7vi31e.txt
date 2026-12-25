@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7vi31e
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: HalcyoNighT
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.110137+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7vi31e/
+WORD_COUNT: 87
+
+----- COMMENT TEXT -----
+
+Urgh I want to switch too but Claude's usage limit thresholds sound rather obnoxious. There's message limits that vary based on: Message length, Length of attached files, Conversation length, Model or feature used (huh?). Also there's weekly usage limit that only resets 7 days later. AND: "Claude may also impose additional limits (weekly, monthly, model-specific, or feature-specific) to manage capacity and ensure fair access."
+
+The above are limitations of the PRO plan by the way. Would like some reviews from current Claude users whether it's worth it.

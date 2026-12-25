@@ -1,0 +1,14 @@
+DOCUMENT_ID: t1_peigz8s
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: iTALKtoMYmyself
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.554725+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/peigz8s/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+sounds like a personal literacy issue, i read it just fine lol
+lay off the chatgpt for a little bit and you may develop the reading comprehension to understand that he was referring to half a months rent back in the year 2005

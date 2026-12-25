@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19ugna0nxg2it
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: DonCoone
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:08.673062+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1yos1dv/comment/19ugna0nxg2it/
+WORD_COUNT: 56
+
+----- COMMENT TEXT -----
+
+there is order to the madness. flash models use the light elements in order- first hydrogen, then helium; the regular models use noble gasses - Argon, Neon; and the complex models use heavy elements, carbon (and rumored cobalt next)
+
+Not perfectly in order but kind of logical. Next flash is prob lithium and next regular Krypton

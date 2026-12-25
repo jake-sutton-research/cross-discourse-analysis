@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_o6ibw2w
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: diggthis
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.178822+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6ibw2w/
+WORD_COUNT: 75
+
+----- COMMENT TEXT -----
+
+This guy knows what's up!
+
+Sometimes Gemini is the absolute worst. If I hear "the secret sauce" one more time my head will explode. I once asked it about the Buffalo Bills, and now it will often close off responses saying "since you're a Bills fan..."
+
+After asking about a restaurant last week it said "since you're bills fan, that sushi should help you power through until the next game!"
+
+I hate it so much.

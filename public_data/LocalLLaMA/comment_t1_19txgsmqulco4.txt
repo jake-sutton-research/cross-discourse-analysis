@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19txgsmqulco4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: mrjackspade
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.290258+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txgsmqulco4/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+The US government can't even stop me from downloading a fucking MP3. Its not even worth the storage when I can just go to a Chinese model site and download them if the US hosting gets taken down. Or literally any other non-us country.

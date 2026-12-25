@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19ucy7fn7r0cg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: GrumpyPidgeon
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.961068+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19ucy7fn7r0cg/
+WORD_COUNT: 72
+
+----- COMMENT TEXT -----
+
+I appreciate you sharing and I did research on how PBCs act in practice. Generally it has a mixed record. But the most telling thing is that PBC is something that is for the director’s benefit, not ours. It is something they can use as a permissive shield, not a rigid cage.
+
+So if they see an opportunity to make more money, they are under no obligation to pass up on it.

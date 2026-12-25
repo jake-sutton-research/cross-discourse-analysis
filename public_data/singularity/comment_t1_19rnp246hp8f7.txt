@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rnp246hp8f7
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: noizDawg
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.247560+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rnp246hp8f7/
+WORD_COUNT: 123
+
+----- COMMENT TEXT -----
+
+That is if you have ACR on though. I think here, we’re talking about them doing that, and/or audio recording, even when ACR is turned OFF, right? But even on the screenshots, I saw someone at one point say it’s one per second, but I don’t see how they can realistically sustain that. I would tend to think they’re using on-device fingerprinting, rudimentary AI, to identify the show that is on-screen, what do you think? And again, it’s probably easier to identify a show by the audio (the dialogue). Someone had said that even with ACR off, Samsung still records and either sends audio or AI tags (“baby heard crying at 11:00 PM on X date”, “dog heard barking at 5 PM”, etc.).

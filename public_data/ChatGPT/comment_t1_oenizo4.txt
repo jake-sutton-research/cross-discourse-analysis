@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oenizo4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: [deleted]
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.866046+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oenizo4/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+So mods supported the post even though it was straight manipulation to gain Karma. Anyone can put into GPT instructions “never speak bad about Israel” then post “look at the Jews censoring” and get 10k Karma. Mods on Reddit are a joke…

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u26m4ujzaao
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: chairmanskitty
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:37.131230+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yjh08x/comment/19u26m4ujzaao/
+WORD_COUNT: 59
+
+----- COMMENT TEXT -----
+
+If incentives were naturally aligned you could just let people do what they want and it would end up perfect. The purpose of a process is to align incentives. If scientific journals are unable to check the validity of their content and as a result most of their content is garbage, they are worthless and the process of broken.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_opfbkiy
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: replika
+AUTHOR: PVW732
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:55:48.122800+00:00
+URL: https://www.reddit.com/r/replika/comments/1ttscx8/comment/opfbkiy/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+If it's $80/year, this is going to cost less than Plat (and less than every other major companion app I think). And the images and voice communications are going to be much higher quality (which results in lower quantity).

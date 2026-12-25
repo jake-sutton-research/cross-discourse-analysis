@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_peps5ve
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: Head-Mousse6943
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.454729+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/peps5ve/
+WORD_COUNT: 156
+
+----- COMMENT TEXT -----
+
+Hey! Just wanted to mention really appreciate putting Vivarium and Magpie on the list!
+
+So just on the models.
+
+I try to make everything as universal as I can typically. For lighter presets (like magpie and Vivarium) I focus on more open source options that can be easily accessed either with a sub in the case of Glm, or are very accessible like deepseek.
+
+So in other words they should work with most things, but those two in particular where targeted towards GLM (5.1 is what I using at the time) and Deepseek v4. I also experimented with some older models like Deepseek r1, and the older GLM models like 4.6-4.7.
+
+I do still rp a fair amount with Gemini and Claude but I kept these too more focused on what I really wanted which was state tracking and character authenticity. Which is why they don’t really have anything too strong for a jailbreak built in.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ty3g61pk70j
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: guard19
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.835534+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19ty3g61pk70j/
+WORD_COUNT: 52
+
+----- COMMENT TEXT -----
+
+That's how they initially sold washing machines, dryers, dish washers. Was going to give house wife's so much free time. But look at us now, housewifes don't even exist anymore. At first it was by choice but now it's largely a necessity to have a two person income to support a household.

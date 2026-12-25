@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19uit36jqspuo
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: llmbench
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.865450+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19uit36jqspuo/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+They just used similar chart interface, not the benchmark. They can't use AA intelligence even if they wanted to because it is private.
+
+It is DeepSWE and terminal bench 2.1 1 for 1 attempt to make an intelligence score

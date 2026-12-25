@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_okzqc1t
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: CharacterAI
+AUTHOR: Cool_Watch_220
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:55:09.436170+00:00
+URL: https://www.reddit.com/r/CharacterAI/comments/1t94h6b/comment/okzqc1t/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+I stopped using it about 3 days ago now when they removed soft launch. And i was literally using it for hours every day, like 4 or 5 hours every day. But after this update, i stopped using it completely.

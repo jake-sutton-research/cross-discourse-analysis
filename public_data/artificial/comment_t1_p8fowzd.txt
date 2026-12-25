@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_p8fowzd
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: RoboErectus
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:30.332948+00:00
+URL: https://www.reddit.com/r/artificial/comments/1w953sx/comment/p8fowzd/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+It's not the same as your analogy at all. The system is following the instructions of the user.
+
+If I can hack your system, I make you liable for $500k?
+
+Tell me how that's reasonable.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tzg3lr1a0ea
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: BigMax
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.915938+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tzg3lr1a0ea/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+The issue is... whatever he can do... other companies can do just as well or better at this point, right? The demos other companies are showing are already pretty far ahead of what Tesla has, so how are they going to compete to build "billions" of them?

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rxk2tg9cg9w
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: Skystunt
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:41.642472+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1xka3rd/comment/19rxk2tg9cg9w/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+sometimes, yeah those old models had a certain unexpected creativity to them, but i don't think local models were ever able to replicate this kind of "good look but bad physics" - i think just sora 1 had results like the ones showed

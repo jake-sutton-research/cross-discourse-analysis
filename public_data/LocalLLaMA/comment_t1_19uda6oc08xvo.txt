@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19uda6oc08xvo
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: TopChard1274
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.985341+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19uda6oc08xvo/
+WORD_COUNT: 60
+
+----- COMMENT TEXT -----
+
+Do you say this to the millions of kids out of college whose best chance were entry jobs that now are being taken by AI? 
+
+And a follow up question, how do you think these kids will gather experience with no entry jobs at all?
+
+Unless of course you think the future of humanity stands on AI generated vibecoding slop...

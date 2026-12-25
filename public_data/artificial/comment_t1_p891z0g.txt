@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_p891z0g
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: [deleted]
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:30.342868+00:00
+URL: 
+WORD_COUNT: 167
+
+----- COMMENT TEXT -----
+
+If you ask ChatGPT, Gemini, Grok, etc for an image, that goes through the LLM first to construct the input to the diffusion model.
+
+Which is precisely restating what I corrected you on.
+
+Pedantry aside, my point still stands in exactly the same way.
+
+Pointing out your gap in knowledge isn't pedantry because It's pretty important to understand a minimum level of the technical details if you're proposing tech regulations. You need to understand what the downstream results and 2nd order effects could end up being of those regulations alongside how much this law would prevent users from generating these images on their local computers (hint: it can't). In this scenario, we'd essentially be opening the door for regulations on other forms of content whilst not changing the situation for people reputationally impacted by deepfakes of them. This is like those geriatric congressmen proposing SOPA back in the day or them now trying to regulate social media with age verification laws to satiate the current moral panic.

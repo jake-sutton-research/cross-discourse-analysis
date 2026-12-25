@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19sfc58ccxupv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: johnfkngzoidberg
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:32:26.325434+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xscxhx/comment/19sfc58ccxupv/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+This is all fake. There’s nowhere in the US where $4.00/hr is legal. Even at manager salaries, this service would be more expensive to use by far. They’re not hourly, so they just add to their duties (job interviews) and don’t pay them more.

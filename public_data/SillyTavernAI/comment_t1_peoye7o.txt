@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_peoye7o
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: HubbleWho
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.456360+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/peoye7o/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+I have a question separate from my comment: What was your testing method like? Did you have a script that you followed with each? Like an identical opening prompt and then a series of prescribed responses pre-planned to see how the presets react?

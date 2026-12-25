@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u6eo64xstlw
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: cacao0002
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.121829+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6eo64xstlw/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+No, what I mean is your own custom layout for password typing. So the layout is your key and only you know. If you are good, you can cycle the layout every month or something.

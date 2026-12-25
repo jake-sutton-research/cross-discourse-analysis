@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o6ggadp
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Neurotopian_
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.186822+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6ggadp/
+WORD_COUNT: 122
+
+----- COMMENT TEXT -----
+
+In Azure enterprise we can put in a compliance layer that prevents the bot from talking to the employees who use the software. This removes the preamble and closing sections, so that it just outputs the work product (whatever that is, eg, a report, code snippet, etc.).
+
+But in the consumer mobile app, I haven’t been able to make it permanently stop chatting. It drifts back to its natural state. It does work for the first question in a thread, but as it goes on, it starts giving more preambles and such.
+
+It’s interesting that OAI has chosen to make a “chatbot” that’s so irritating to talk to, users want to disable its ability to do anything except answer questions/ produce deliverables.

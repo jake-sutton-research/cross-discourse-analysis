@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_p8900gw
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: WorriedBlock2505
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:30.342430+00:00
+URL: https://www.reddit.com/r/artificial/comments/1w953sx/comment/p8900gw/
+WORD_COUNT: 130
+
+----- COMMENT TEXT -----
+
+🤦 LLMs do not generate images, that's done by diffusion or auto regressive models.... the most an LLM does is create a prompt based on what you ask, which then gets transformed by the underlying image model into an image.
+
+It's a stupid law because it gives firmer ground for tamping down on training models with other types of images as well so as to make models incapable of making images that merely resemble IRL people (forget whether it's an exact replica, which is also a stupid thing to try and regulate). Then also factor in all the copyright fuckos will want a slice of that pie as well if anything even remotely resembles their IP. We already have laws to prosecute CSAM of real people in the first place.

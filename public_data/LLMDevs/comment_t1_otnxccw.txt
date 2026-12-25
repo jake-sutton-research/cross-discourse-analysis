@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_otnxccw
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: AlignmentProblem
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.246963+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/otnxccw/
+WORD_COUNT: 71
+
+----- COMMENT TEXT -----
+
+There's a small benefit in some cases; although, being too polite degrades performance based on recent studies. It's mostly because we tend to feel like being terse is rude, but it's better for the attention mechanism to be concise without too much distracting fluff.
+
+Eg: "Please do <task>" performs slightly better on average than "Would you kindly please do the following for me, thank you in advance. The task is <task>".

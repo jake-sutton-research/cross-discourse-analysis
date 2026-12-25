@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o7vygkm
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: jaam01
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.076156+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7vygkm/
+WORD_COUNT: 62
+
+----- COMMENT TEXT -----
+
+I like the change in name, it's actually more honest and leaves zero ambiguity about the intentions.
+
+“...any good student of Orwell should have realized that a change in the name of the U.S. War Department to ‘Defense Department’ in 1947 signalled that henceforth the state would be shifting from defense to aggressive war.”.
+
+Noam Chomsky — After the Cataclysm (excerpt), 1979

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o6k6o3j
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: stilltwerkin
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.163551+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6k6o3j/
+WORD_COUNT: 130
+
+----- COMMENT TEXT -----
+
+haha, i'm not an LLM. but, i do agree w/ you that the internet as we know is it going to be (is already becoming) flooded w/ bot-shit. last week, i had to contact a business (home security system company), and it took me ~3 texts from their customer support before i rightfully suspected it was actually an LLM. they truly posed as a human named 'Leah'. it was only clear once they made a dumb mistake by basically re-asking a question concerning a past topic for which they were previously apologetic about. it was as if it had no history of what was just said 2 texts prior, and was starting to talk in a loop. i asked it if it's an LLM and it fully disclosed it was.

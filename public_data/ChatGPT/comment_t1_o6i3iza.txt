@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o6i3iza
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: who_says_poTAHto
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.184385+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6i3iza/
+WORD_COUNT: 81
+
+----- COMMENT TEXT -----
+
+My ChatGPT has always been pretty neutral and direct, as that's how I use it and how I have always spoken to it and made my requests, but something recently has really just amped up the annoying. It used to just be direct, but now it has started prefacing answers with "Since I know you like direct answers, I'll give it to you straight" or BS like that. Oh? You know I don't like superfluous text? Then WHAT ARE YOU DOING

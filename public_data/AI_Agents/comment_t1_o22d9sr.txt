@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o22d9sr
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: faileon
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.851990+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o22d9sr/
+WORD_COUNT: 57
+
+----- COMMENT TEXT -----
+
+Yes, encoders based on BERT and the derivatives are SOTA on NER. The problem is that LLM has become a synonym for autoregressive decoder only architecture. It's quite tiring trying to explain to the execs that we really don't need gpt-5.2 for sentiment analysis. I share OPs pain, and I don't even have a deep ML background.

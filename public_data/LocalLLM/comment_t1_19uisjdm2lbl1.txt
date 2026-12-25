@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19uisjdm2lbl1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: Watchguyraffle1
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.856529+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19uisjdm2lbl1/
+WORD_COUNT: 82
+
+----- COMMENT TEXT -----
+
+Had the same thought, but a different angle. It’s telling that IBM (and Msft via phi ) have ditched their own (US made) local models. One would think there would be a business model that would satiate businesses who don’t want frontier models and don’t or can’t have “foreign” models. Granite was damn good for lots of things, but IBM investing into OpenAI just shows (or at least is just one more indication) that the fix is in with these new bills.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o90bk64
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Significant-Ship-665
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:59.182132+00:00
+URL: https://www.reddit.com/r/singularity/comments/1rmfrxb/comment/o90bk64/
+WORD_COUNT: 88
+
+----- COMMENT TEXT -----
+
+Gemini came up with this Elon Musk is the only man who can lose $44 billion just to prove he’s the least funny person on his own app. He spends his days building "unbreakable" trucks that look like low-poly trash cans and promising Mars by 2026, only to pivot to the Moon the second the math starts mathing. It’s impressive to be a "free speech absolutist" whose only consistent policy is banning anyone who points out that his Grok AI roasts him better than he roasts his "rivals."

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rl6v4cyh3vl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: CastorVT
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.261159+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rl6v4cyh3vl/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+"The thing is people have been trying to catch their phones doing this for years. So far, no one has been able to prove anything."
+
+... they've caught them doing it several times, what are you on about?

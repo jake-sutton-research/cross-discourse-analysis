@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p2s4fn7
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: alediaferia
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:41.406705+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1vk5pjt/comment/p2s4fn7/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+I had this idea some time ago and never got around to doing it. Absolutely great job! This is one of those AI use cases that are actually thought through and deliver a significant, tangible improvement. Kudos!

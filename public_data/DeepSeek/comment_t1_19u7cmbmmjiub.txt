@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u7cmbmmjiub
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: Vrejik
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:31.530144+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1ym53ur/comment/19u7cmbmmjiub/
+WORD_COUNT: 64
+
+----- COMMENT TEXT -----
+
+The whale swims circles around them, but the circle is so global in scale that those don't even notice. The whale eats its skrill patiently, waiting for everyone else to tear each other to shreds as it bides its time. Then the whale crashes their party with its blowhole and starts speaking in a sonar whale dialect beyond their comprehension, then repeats the cycle.

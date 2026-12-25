@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u4aywhv4j9e
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Enderkr
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.800857+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u4aywhv4j9e/
+WORD_COUNT: 124
+
+----- COMMENT TEXT -----
+
+I want my home assistant to respond like a droid from star wars (take your pick, I like R2-D2). That's it. I don't need it to explain the weather or hold a conversation with me, I want it to beep-boop when I tell it to turn off the kitchen lights or pre-warm my car in the garage. In all other situations I need it to shut the fuck up.
+
+I could theoretically be intrigued in a droid that could put dishes in the dishwasher, and wash/fold laundry, and pick up when I'm not around. The shit Elon is pushing is not that, and will not BE that for at least a decade - like everything else he dreams up, its a fucking pipe dream.

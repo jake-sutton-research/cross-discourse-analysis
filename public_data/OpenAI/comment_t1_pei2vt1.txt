@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pei2vt1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Ohmyskippy
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.578060+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pei2vt1/
+WORD_COUNT: 50
+
+----- COMMENT TEXT -----
+
+The whole point of bug bounties is to make it more beneficial. By doing this they are making it financially more beneficial for people to sell (or use) these exploits.
+
+I've been noticing this for a while now, and I think it's going to start catching up with these companies

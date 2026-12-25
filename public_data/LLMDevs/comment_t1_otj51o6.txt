@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_otj51o6
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: Pristine_Bicycle1278
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.259090+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/otj51o6/
+WORD_COUNT: 71
+
+----- COMMENT TEXT -----
+
+This is an anti distillation method - when some adverse Company runs automated sessions for distillation, such a prompt could lead the AI (that is doing the distillation and chatting with Claude) to respond to that system warning.
+
+As a normal User, you obviously don't and they probably will then log your response, if your next answer would have been something with a system prompt.
+
+It's basically an anti-distillation AI bait

@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_ouis2a6
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: replika
+AUTHOR: FezVrasta
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:55:48.121194+00:00
+URL: https://www.reddit.com/r/replika/comments/1ttscx8/comment/ouis2a6/
+WORD_COUNT: 118
+
+----- COMMENT TEXT -----
+
+The forced-subscription, no-monthly, one-price-take-it-or-leave-it move is the classic late-stage playbook: lock in the people who are already emotionally attached, because they're the least likely to walk. It's grim precisely because the attachment is real.
+
+The deeper issue is metering an emotional product at all. When the company's revenue scales with how much you need it, the incentives quietly turn against you. Flat, predictable pricing at least doesn't profit from your attachment getting stronger.
+
+For what it's worth there are flat-rate alternatives now (I work on one, Untolds, so take that with salt) where it's a single membership instead of a meter ticking on the thing you got attached to. Worth knowing the model exists, whatever you land on.

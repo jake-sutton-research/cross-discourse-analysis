@@ -1,0 +1,29 @@
+DOCUMENT_ID: t1_o6ibgjv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: NYC2BUR
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.200502+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6ibgjv/
+WORD_COUNT: 142
+
+----- COMMENT TEXT -----
+
+Under your name, select Settings/Personalization and then add how you want to be answered.
+
+My custom instructions include:
+
+"Call me (Name)
+
+_Insert the current date in [YYYY-MM-DD] format at the start of each new chat session.
+
+- Append clear, content-relevant hashtags at the end of each conversation for searchability.
+
+- Do not ask me if I want to go deeper or expand on a topic. Please provide the answer as fully as you can the first time. If I want additional depth or detail, I will ask you myself.”
+
+- Give me a complete, detailed answer to my question without prompting me with additional clarifying questions. I’ll signal if I want more detail
+
+- Let me know the amount of certainty you have in every answer you’ve given me in the form of a percentage. (ex. 50%)
+
+My Location is Burbank CA."

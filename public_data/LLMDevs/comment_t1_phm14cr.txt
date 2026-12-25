@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_phm14cr
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: [deleted]
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:03.261006+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1x76vtw/comment/phm14cr/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+Very cool. I proposed this way back in 2019 to my director, who loved it and presented it to the C-suite, but unfortunately COVID struck and I left that job. Happy to see this implemented in the wild!

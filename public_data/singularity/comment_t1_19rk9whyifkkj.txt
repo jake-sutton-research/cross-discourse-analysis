@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19rk9whyifkkj
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Trachatank
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.229803+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rk9whyifkkj/
+WORD_COUNT: 125
+
+----- COMMENT TEXT -----
+
+Exactly this. The 4th Amendment doesn't exist if the government is buying your personal data from a 3rd party. It's only illegal for them to gather evidence against you directly without a warrant. If you consent through a click-through agreement with your cell phone provider, ISP, car manufacturer, credit card company, bank, TV, fridge, fucking toaster, then all your data is up for sale.
+
+The last time we got a Federal privacy law was when a reporter looked up the VHS rentals of Congressmen. It's DECADES out of date.
+
+But it's not going to happen without a massive fight because the data brokers making money off of you aren't just little shady companies. It's Google, it's Meta, it's Ford, it's VISA. It's the entire economy.

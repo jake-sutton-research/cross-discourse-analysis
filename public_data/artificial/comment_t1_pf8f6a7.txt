@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pf8f6a7
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: pulllab
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.740901+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf8f6a7/
+WORD_COUNT: 68
+
+----- COMMENT TEXT -----
+
+The preservation angle is what excites me most. There are thousands of PS2-era games whose source code is lost and which will never get official re-releases because the rights are scattered across long-dead companies. Even if these ports are more "adapter" than true decompilation, as some folks here are pointing out, getting playable versions running in a browser before the discs rot is genuinely valuable for game history.

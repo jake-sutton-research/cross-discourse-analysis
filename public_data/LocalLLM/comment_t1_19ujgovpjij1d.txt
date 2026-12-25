@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ujgovpjij1d
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: my_name_isnt_clever
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.858726+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19ujgovpjij1d/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+You could run Q3.8FN with a lot of subagents, but DeepSeek 4.1 Flash 1412 quantized and Nemochonk Flash are the next tier up in intelligence and you're one of the few who can run them in their home.

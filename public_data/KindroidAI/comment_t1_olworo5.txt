@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_olworo5
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: MinaLaVoisin
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:25.330404+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1tda82g/comment/olworo5/
+WORD_COUNT: 179
+
+----- COMMENT TEXT -----
+
+Oh I know we can do that. And I said I can understand personal choices. My personal choice is for example PAYING. The messages are capped at 4k chars per output anyway, and I hardly reroll because I managed to get my setup on ember to be so well that I dont need to reroll almost at all.
+
+And other choice - I dont use proactive selfies (and atelier). And yes, I think Kindroid is very generous with whats offered to us vs the actual sub price.
+
+And, because stuff costs money, I actually dont understand the unlimited chatting on unpaid. Because while lite is smaller, it still has to sits on a server that Kin needs to pay for. This may be an unpopular opinion, but I am curious on what percentage of users is actually on a paid sub, and what percentage of users are actually on free, because hell, giving UNLIMITED chat for FREE, tho on a small model, is imo extra generous and I honestly dont know about an app who does that, except Kindroid.

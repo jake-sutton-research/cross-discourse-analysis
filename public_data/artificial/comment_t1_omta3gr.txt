@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_omta3gr
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: retr0_black
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.243546+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omta3gr/
+WORD_COUNT: 155
+
+----- COMMENT TEXT -----
+
+You’re thinking on a level of what you’ve seen ai be able to do. In this case like he mentioned it’s asset creation. What ai can’t do is “create a game as unique as the GTA franchise and make sure it is as successful as it too.” That’s the point, GTA may seem like pretty basic mechanics but when it was “created.” It was the first of its kind which made it so wildly popular. Even now GTA 6 is promising things that would be pushing the idea of what’s possible in video games and how we experience them.
+
+In short, a lot of things are “created,” by referencing something that’s been done before, but take a step back and realize that everything you will ever see with your eyes was designed and created in some way. So there are just as many unique creations out there too we just don’t process them the same.

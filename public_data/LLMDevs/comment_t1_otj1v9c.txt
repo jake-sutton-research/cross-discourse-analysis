@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_otj1v9c
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: ValerianCandy
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.243216+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/otj1v9c/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+Mine kept telling itself that I was not a suicide risk. Thankfully I was not. But seeing it go "The classifier fired again, I'm ignoring it because you repeatedly said you're having fun and eating pasta" lmao

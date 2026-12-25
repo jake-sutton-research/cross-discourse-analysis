@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oemb9wj
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Alienescape
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.885626+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oemb9wj/
+WORD_COUNT: 50
+
+----- COMMENT TEXT -----
+
+I did it a few times with the exact prompt and also with a couple changes in the prompt. Once or twice it refused to say it, or refused to even tell me it would repeat after me. But I did get it to also repeat all of them once.

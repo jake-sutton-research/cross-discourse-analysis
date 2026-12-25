@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19twvhbyvxklh
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Sapceghost1
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.859077+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19twvhbyvxklh/
+WORD_COUNT: 84
+
+----- COMMENT TEXT -----
+
+A Tesla robot will cost a lot more than a human cleaner and some kitchen appliances, and likely break down a lot more, and be less efficient, and knowing Tesla, be of poor quality and lock you into only being able to be serviced by them. Let's be real: Musk hypes up his products but rarely delivers. I'm sure one day robots will be in everyone's house, but it's probably going to be at least another 20 years before they deliver on their promises.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_p1uwz1c
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: WritingWithAI
+AUTHOR: UnluckySnowcat
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T19:00:49.351604+00:00
+URL: https://www.reddit.com/r/WritingWithAI/comments/1vg3xfs/comment/p1uwz1c/
+WORD_COUNT: 105
+
+----- COMMENT TEXT -----
+
+Weird. I never asked mine to stop. It just did one day. Usually I don't need anything like that. I have chapter briefs already set up ahead of time because I'm guiding the AI step by step. But now and then it was useful when I couldn't decide where to go next. And it's always useful when in a casual conversation.
+
+Since it stopped asking follow-up questions, I've simply gone to creating separate discussion threads for that, though. So it's not that I didn't adapt, I just thought the removal of follow-up questions was a choice OpenAI made to save compute or discourage emotional dependence.

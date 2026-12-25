@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pehj3x1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: red286
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.575583+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pehj3x1/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+Kinda funny, since their bug bounty program says the payouts range from $200 for a minor low-severity bug to $20,000 for exceptional high-severity exploits.
+
+So a bug that allows unauthenticated access to their API is apparently only slightly more important than finding a typo on their FAQ page.

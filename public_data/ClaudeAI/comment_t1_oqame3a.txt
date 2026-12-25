@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oqame3a
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: Brittany_Delirium
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:59.301722+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1tz1tzv/comment/oqame3a/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+That’s fair. I should have been more precise. When I said “Yes, I was,” I was referring to my intention to attend the meeting, not my actual attendance. I can see how that created confusion.

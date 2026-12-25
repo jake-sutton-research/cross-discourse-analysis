@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p0hyc8t
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: CharacterAI
+AUTHOR: Sage_The_Crow
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:55:20.868136+00:00
+URL: https://www.reddit.com/r/CharacterAI/comments/1v9xtnl/comment/p0hyc8t/
+WORD_COUNT: 50
+
+----- COMMENT TEXT -----
+
+This looks like something you would see a character do in a show or movie. In fact, I think I have seen something similar. C.ai lost this spark in exchange for paragraphs. Why cant we just have the old way the bots spoke (actually in character) AND the long paragraphs??

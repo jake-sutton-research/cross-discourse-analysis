@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o2kpuhd
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: dickdimers
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.888672+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o2kpuhd/
+WORD_COUNT: 82
+
+----- COMMENT TEXT -----
+
+Hahaha this reminds me of when I literally first asked my AI engineer friend (I'm a doctor) "can we use an LLM to filter out all the PII from the prompts?" And he looked at me like I was stupid and said "listen don't get involved in the technical side, leave that to me" 😂
+
+That was 2 years ago, I have since gone and educated myself
+
+Edit: I apologise on behalf of myself and people that thought the way I did

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ud0ky06xxfn
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: aeroumbria
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.999253+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19ud0ky06xxfn/
+WORD_COUNT: 63
+
+----- COMMENT TEXT -----
+
+Nah nah nah, it's more like you are standing on the defensive wall, the enemy has already breached the walls, trebuchets are knocking the walls down, battering rams are smashing the doors open, soldiers are pouring out of tunnels, but you are fascinated by one ladder. "If I just knock this one down, surely, surely they will never be able to reach me!"

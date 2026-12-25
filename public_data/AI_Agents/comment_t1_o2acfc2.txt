@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o2acfc2
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Interesting_Ride2443
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.869570+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o2acfc2/
+WORD_COUNT: 86
+
+----- COMMENT TEXT -----
+
+Man, I feel your pain. It’s wild how everyone is chasing "prompt magic" while ignoring basic engineering principles like state management and reliability.
+
+That "human in the loop" comment you mentioned is the perfect example - it’s just a buzzword unless the infrastructure actually lets you pause, inspect the trace, and fix the logic mid-stream without a full restart. We’ve basically gone from robust backend systems back to fragile scripts, and it’s exhausting trying to build production-grade agents on a runtime that wasn't built for durability.

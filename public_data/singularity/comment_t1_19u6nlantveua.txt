@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u6nlantveua
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: PaleontologistOk7359
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.123422+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6nlantveua/
+WORD_COUNT: 46
+
+----- COMMENT TEXT -----
+
+Purpose-built tools are still better than AI at lots of things, and probably will be until an AI can come up with such tools on the fly.
+
+AI is a generalist tool though, and this is an impressive indication of where we're at with this tech.

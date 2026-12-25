@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19t2ln4ng4kw1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: Techhead7890
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:42:23.049665+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1y3epq2/comment/19t2ln4ng4kw1/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+That's the oldest free model that can still be selected now right? I'm gonna be sad when they retire the Sonnet 4 series. It's just so much better of a conversationalist by default than Sonnet 5/5.5 -- I guess Opus 3 is still a thing but that's paid.

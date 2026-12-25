@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_ph1xtby
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: Kimononono
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:03.253664+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1x76vtw/comment/ph1xtby/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+I think its just done based off the angle of the head projected outwards
+
+honestly pretty cool and probably gives somewhat reliable data if it functions like the demo irl
+
+i imagine some camera angles might be more forgiving
+
+edit: nvm

@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19rk41vbxftgi
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: OffRampApproaching
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.270753+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rk41vbxftgi/
+WORD_COUNT: 52
+
+----- COMMENT TEXT -----
+
+The fact that Facebook can show you ads for things you've talked about or even been in the vicinity of is enough for me to believe they are data-logging our lives.
+
+Personally, if a corp is making money off my life I should at least get a percentage.
+
+Fuck the surveillance state.

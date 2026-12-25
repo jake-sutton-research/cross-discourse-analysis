@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_otjdh6l
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: Crounty
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.243817+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/otjdh6l/
+WORD_COUNT: 113
+
+----- COMMENT TEXT -----
+
+Oh my god so I am not the only one? This is sooo weird like I would send a normal request and it would argue with itself first with „this request seems fine, they are just asking x“ and then go on answering my question. Once I would ask them what they meant with that, they would basically be like „oh you caught me! You were not supposed to read this! I will make sure you are not going to read this anymore“ 
+
+But to be fair i actually got flagged for going against their guidelines cause I asked questions towards sensitive topics despite getting approved for so that probably counts towards it

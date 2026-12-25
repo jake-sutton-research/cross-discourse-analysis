@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19txfwqmvgps1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: BJYeti
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.806789+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19txfwqmvgps1/
+WORD_COUNT: 63
+
+----- COMMENT TEXT -----
+
+Yeah it will be cool when the technology gets there and they are reasonably cheap but a company has already done these types of robots, they are extremely limited in their function because the robots don’t have fine motor function, and the AI didn’t work so essentially you spent 20k on the robot just for someone in a random office somewhere controlled it

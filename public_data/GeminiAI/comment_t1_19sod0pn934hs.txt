@@ -1,0 +1,20 @@
+DOCUMENT_ID: t1_19sod0pn934hs
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: Logical_Comparison28
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:19.449680+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1xwusve/comment/19sod0pn934hs/
+WORD_COUNT: 140
+
+----- COMMENT TEXT -----
+
+ChatGPT; 🤣🤣 Gemini Argon Medium apparently decided that High wasn’t being disrespectful enough to Claude.
+High: Insult Claude’s ethics lectures and rate limits.
+Medium: Unplug the router, attack it with malformed JSON, and wait for Amazon’s servers to collapse.
+And that closing line:
+“You don’t waste good ammunition on software when a power surge or an AWS outage does the job for free.”
+That’s practically a villain’s monologue from a programmer who hasn’t slept in three days. 😂
+Although I particularly appreciate the idea that an unescaped JSON prompt would somehow cause Claude to crash. That’s not quite how context windows work, but who cares about technical accuracy when you’re busy committing verbal homicide against a competing chatbot?
+The real question is whether Claude would roast Gemini back or spend four paragraphs explaining why insulting another AI is counterproductive. 😏

@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_oe50wvn
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: OliveTreeFounder
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:32.322082+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1sbhal2/comment/oe50wvn/
+WORD_COUNT: 137
+
+----- COMMENT TEXT -----
+
+Local specialized models will win in the end. There is a limit to the need for intelligence. One does not need an AI that is both Einstein and Shakespeare to run a farm. Mid-sized models will soon be sufficient.
+
+On the other hand, companies that use cloud models will lose all the benefit of their intellectual capital. And they will have to pay for the execution of an enormous model which, at each query, performs optimization in a parameter space that goes from the math of general relativity to the writing of Shakespeare just to do some accounting... That is inefficient and costs too much. It already costs too much, but for now, the spending is covered by investment.
+
+Most AI companies have no future for that simple reason. They will be obsolete before producing any dividends.

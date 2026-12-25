@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rkjrli0rlyd
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: FrenchFryCattaneo
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.272205+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkjrli0rlyd/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+The safeguards in chatgpt are vastly less sophisticated than you are imagining. They aren't weighing the ethical issues carefully, it's just a simple filter where if you ask about hacking too much it cuts you off.

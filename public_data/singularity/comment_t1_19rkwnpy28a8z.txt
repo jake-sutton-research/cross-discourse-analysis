@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rkwnpy28a8z
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Jokse
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.240874+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkwnpy28a8z/
+WORD_COUNT: 72
+
+----- COMMENT TEXT -----
+
+It doesn't try. It does. And there's almost no way to stop it. The only way that worked for me was deleting everything form all Dell and Alienware folders and locking them to only be editable with the highest access level on my PC. Last I checked it doesn't try to install anywhere else, but if you keep those mentioned folders public than it will keep reinstalling no matter what you do

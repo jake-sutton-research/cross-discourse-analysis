@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19s9bw29669hh
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: hibikir_40k
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:28.097370+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xpt7o2/comment/19s9bw29669hh/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+Working in Silicon Valley while it aired, we considered a documentary back then. The majority of the crazy things going on are based on actual things that happened to actual people, only mildly exaggerated. The technical advisors did a lot of work to try to get plausibility.

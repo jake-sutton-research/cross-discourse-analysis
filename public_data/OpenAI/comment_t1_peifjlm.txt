@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_peifjlm
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: bg-j38
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.553969+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/peifjlm/
+WORD_COUNT: 103
+
+----- COMMENT TEXT -----
+
+In 2005 I rented a three bedroom home in Cupertino a few blocks from the Apple campus for $2700. Split it with a friend of mine. Seemed expensive at the time but it was a nice place. Now it's estimated to be worth around $3.25 million on Zillow. It doesn't even calculate rent estimates, probably because there's very like that for rent to compare it to. Likely for a place like that you'd be hitting 5 figures per month though. Two bedroom apartments that are less than half the square footage and don't have a backyard are in the low $4000s per month.

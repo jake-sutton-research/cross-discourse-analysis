@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u6fiq3rmqcl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: sudosando
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.143249+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6fiq3rmqcl/
+WORD_COUNT: 49
+
+----- COMMENT TEXT -----
+
+Every time I see these posts I think: “why are people surprised?”
+
+In the real world who shreds documents one at a time and puts the document shreds in individual bags? It all goes into a giant bin. If it’s mixed the problem becomes orders of magnitude more difficult.

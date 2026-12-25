@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_omw3f57
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: kultcher
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.228336+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omw3f57/
+WORD_COUNT: 65
+
+----- COMMENT TEXT -----
+
+I don't actually disagree and I don't really foresee a world where the "suits" try to prompt their way to full games/movies/etc.
+
+I think I was maybe more responding to the general vibe on Reddit and elsewhere that "AI has absolutely no place in the creative process." I think it can be a useful tool in the creative process for rapid prototyping, consistency-checking, brainstorming, etc.

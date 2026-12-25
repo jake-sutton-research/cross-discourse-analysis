@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_otvv5w7
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: SpacePusseh
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.264668+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/otvv5w7/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+I'm not sure if I understand the question correctly 😅 That came from Claude, so that was the only "response" given. Shortly after I read it coming from Claude's side of the conversation, I regenerated the response and it provided the proper context-aware reply instead.

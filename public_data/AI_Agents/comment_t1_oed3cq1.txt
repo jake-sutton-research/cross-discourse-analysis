@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oed3cq1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: EvolvinAI29
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:32.315215+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1sbhal2/comment/oed3cq1/
+WORD_COUNT: 52
+
+----- COMMENT TEXT -----
+
+I've been seeing the exact same thing on my end. I swapped out a few of my local workflows from dense 70B models to the Qwen MoE, and the performance jump was immediately noticeable, especially in reasoning tasks. It’s wild how much more efficient the MoE architecture is for daily use cases.

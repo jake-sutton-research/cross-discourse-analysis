@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_o24tzdz
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: [deleted]
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.865533+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o24tzdz/
+WORD_COUNT: 113
+
+----- COMMENT TEXT -----
+
+Yeah there’s going to be a lot of stupid old style managers that mess up a huge amount of otherwise promising AI projects at a lot of companies.
+
+You simply cannot place a “meeting setter” type manager who moves at the speed of a corporate automaton, but basically has otherwise very few skills, in charge of anything to do with AI.
+
+There’s a whole new org structure that needs to be built with the speed and flexibility and creativity of AI at its core.
+
+We’ll need a whole new rethinking of what being “a manager” even is, in the age of AI.
+
+Just let AI Engineers cook, man!! Get out of the way!!

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_oe8kfoh
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Klutzy-Smile-9839
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:32.324912+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1sbhal2/comment/oe8kfoh/
+WORD_COUNT: 121
+
+----- COMMENT TEXT -----
+
+So, considering all the economy dynamics and the risk related to the AI development (a single leaks of sufficiently good and open model may destroy the advantages of any private closed models), it may be hardware sellers (nvidia, amd, etc.) themselves who will develop and provide free and open mid-level AI models, so as to sell their hardware to the customers.
+
+However, training and pruning a new model with new data is costly for a single company. Why would nvidia(for example) throw money at a new model, considering that a competitor (eg, AMD) could sell hardware for running it and make profit ? That would not make sense and would not be economically sustainable. Dont you see a bottlenecks here ?

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19thkhak5izdv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: Embarrassed-Bus7956
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:34.772179+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yagojy/comment/19thkhak5izdv/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+This is actually awesome, continuing the work of terry, but he might have said God's language would sound incomprehensible to a- uhm well I can say but he might say this Flys in the face of GodWord

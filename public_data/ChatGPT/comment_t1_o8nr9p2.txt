@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o8nr9p2
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: martziano
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.068340+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o8nr9p2/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+You can TRANSFER chats from ChatGPT to Claude following this guide: https://www.context-pack.com/docs/transfer-chatgpt-to-claude and in doing so you are also making your chats content work better by contextualiazing them with Context Pack. ITs and upgrade over an upgrade.

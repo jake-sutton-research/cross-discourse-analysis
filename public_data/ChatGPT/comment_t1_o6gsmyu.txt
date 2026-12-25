@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o6gsmyu
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: FinTechVomit
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.175931+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6gsmyu/
+WORD_COUNT: 85
+
+----- COMMENT TEXT -----
+
+The thing is both are true, but the complete refusal to follow answer formating is not correlated with its memory capacity.
+
+5.2 is more performant than 3.5, 4, 5.1 in term of understand of a subject, but is output also give you way less option to format it.
+
+Like. You could just ask it to ''not use specific set of sentence'' and it will do it, but then after 3 to 5 querry, it will randomly revert to saying 3 lines of meaningless word salad.

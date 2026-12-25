@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o23utdq
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Soger91
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.875787+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o23utdq/
+WORD_COUNT: 66
+
+----- COMMENT TEXT -----
+
+Do your execs not use LLMs to discuss ideas first? Surely if they refuse to listen to you because they're arrogant, they'd listen to the LLM telling them to use a NLI instead of a LLM?!
+
+The 91% and human-in-the-loop scenario hits home...I'm building for healthcare and struggle to get people to understand how fragile LLMs are and how we shouldn't focus a product on it.

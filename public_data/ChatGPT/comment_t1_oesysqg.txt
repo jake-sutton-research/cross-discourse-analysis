@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_oesysqg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: foff32
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.899295+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oesysqg/
+WORD_COUNT: 157
+
+----- COMMENT TEXT -----
+
+Key Connections Between DeepSeek and the CCP:
+
+Ideological Alignment & Censorship: Like all Chinese AI companies, DeepSeek is required to comply with strict government AI regulations, which include adhering to "socialist core values" and avoiding content that contradicts the CCP's narratives, such as on topics like Taiwan or the 1989 Tiananmen Square protests.
+
+State Support & Surveillance Ties: The House Select Committee reported that DeepSeek receives millions in support from CCP entities, including state-linked hardware distributors and connections to military-related organizations, such as the Zhejiang Lab.
+
+Data Security Concerns: Investigations suggest that DeepSeek sends American user data back to China through backend infrastructure connected to state-owned companies like China Mobile, which is banned by the FCC in the U.S..
+
+State Approval: The company has been lauded by Chinese state media as a "national asset," and its CEO has been recognized by top Chinese officials, indicating high-level government encouragement, according to BBC News.  Congressman Darin LaHood (.gov) +6

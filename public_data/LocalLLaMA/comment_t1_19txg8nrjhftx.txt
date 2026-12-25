@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19txg8nrjhftx
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: teakhop
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.263237+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txg8nrjhftx/
+WORD_COUNT: 67
+
+----- COMMENT TEXT -----
+
+Serious question: how "backwards compatible" / stable is the .gguf format?
+
+The reason I ask, is that I found two older .ggufs from Jan/Feb 2024 (CodeLlama, from TheBloke) on my machine a few days ago when freeing up space, and I was curious to try them just to compare, and they no longer seem to open in the latest llama.cpp.
+
+Did the format change at some point?

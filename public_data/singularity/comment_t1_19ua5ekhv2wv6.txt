@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19ua5ekhv2wv6
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: ElectronFactory
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.093177+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19ua5ekhv2wv6/
+WORD_COUNT: 189
+
+----- COMMENT TEXT -----
+
+I think you are overestimating the value in this. On a real world environment, paper is shredded en masse, typically filling a bin with a mixture of different documents. Let’s say you get ahold of it at this stage. You have to carefully separate each piece, make sure each piece is facing the correct direction (facing the camera), and each piece is part of a single document, and it must not be similar to any other document. Then, and ONLY THEN, can you use AI to attempt reconstruction. If you are missing any pieces, forget it, if there are patterns in the pieces, forget it. If there are several different documents in the same pile, forget it. That’s just best case real world setting. The actual real world scenario is going to be dumpster diving trash bags full of shredded paperwork and it’s going to be all bent and curled, large areas will be missing (falls out during dumping) and who knows how many different unique pages there are.
+
+This is just a cool trick to show off how good the vision system is, nothing to be scared of.

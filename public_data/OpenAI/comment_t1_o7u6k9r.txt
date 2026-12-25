@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7u6k9r
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: vastearth394
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.164445+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7u6k9r/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+Sorry to ask, but how is Claude in regards to gathering a profile on you, understanding your workflow, etc. That’s what’s been keeping me with ChatGPT. I’m jumping elsewhere regardless but would like to know about things like that. Might even consider Gemini.

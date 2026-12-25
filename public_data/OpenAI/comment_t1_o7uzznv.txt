@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7uzznv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: barcodez
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.122953+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7uzznv/
+WORD_COUNT: 51
+
+----- COMMENT TEXT -----
+
+If I hadn't done this a while back because Claude is just miles better, I would be doing it now. Won't even bother to continue to eval OpenAI as it's no longer an option for me. Supporting rogue governments is not a good look and it's a hard pass from me.

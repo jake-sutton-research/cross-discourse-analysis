@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rkcx80sfaox
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: balls2hairy
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.227256+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkcx80sfaox/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+You can just not connect spying devices to the internet. Don't use smart TVs from any brand. Primarily because they're dogshit to begin with. Nvidia Shield, AppleTV, or even an Onn streamer are miles better.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p0lw1zp
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: CharacterAI
+AUTHOR: Silencerx98
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:55:20.865614+00:00
+URL: https://www.reddit.com/r/CharacterAI/comments/1v9xtnl/comment/p0lw1zp/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+Same, I've been getting "Can I ask you a question?" and "a pang of" on a fairly frequent basis. No idea why others have been saying the new models are drastically different when they have been about the same for me personally

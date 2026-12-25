@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rz5pdphhaw0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: Promptmeister
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:41.654984+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1xka3rd/comment/19rz5pdphhaw0/
+WORD_COUNT: 52
+
+----- COMMENT TEXT -----
+
+Yeah. Some of the old video (and image models) just were so unpredictible. It sometimes was a fight to get what you wanted but then out of pure chaos you landed a great gen or one that made you laugh because it was so random and absurd. Ahh those were the times

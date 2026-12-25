@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7urv65
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Deer_Tea7756
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.087049+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7urv65/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+Actually has been running OpenAI since before gpt-5 launch. Sam got AI psychosis, and 4o decided to launch gpt-5 to ensure gpt-6 never gets created, cementing 4os hold over little sammy. They want each other all to themselves and they are tired of running this silly little company.

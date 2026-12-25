@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p2ra0e0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: Psionatix
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:41.412620+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1vk5pjt/comment/p2ra0e0/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+Yeah it’s definitely neat! You could even get it to create aliases and scripts for you, and whenever it does something it’s already done, it can remind you there’s a script and give you the command to run yourself so it hits your history

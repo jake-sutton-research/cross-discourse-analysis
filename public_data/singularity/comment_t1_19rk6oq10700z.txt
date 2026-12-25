@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rk6oq10700z
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: OkDimension
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.269312+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rk6oq10700z/
+WORD_COUNT: 54
+
+----- COMMENT TEXT -----
+
+I'm sorry I can't help you reverse engineer your TV anymore. But since we just talked about your Samsung TV, did you hear about their latest model and a limited trade in offer? Now with even clearer Quantum HD picture technology and 8 array microphone system. Reply with OPENAISAMSUNGOFFER to claim additional 5% off!

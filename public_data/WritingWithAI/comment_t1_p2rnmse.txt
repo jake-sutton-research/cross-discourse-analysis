@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_p2rnmse
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: WritingWithAI
+AUTHOR: SamCD999
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T19:00:49.350829+00:00
+URL: https://www.reddit.com/r/WritingWithAI/comments/1vg3xfs/comment/p2rnmse/
+WORD_COUNT: 150
+
+----- COMMENT TEXT -----
+
+This is such a specific and real tell. The biggest giveaway in AI output isn't "delve" — it's the meta layer: "I hope this helps!", "Here's a summary of what I did", "The draft above covers X, Y, Z." No human signs off by recapping what they just wrote. Deleting those is the easiest 10-second edit.
+
+But once you're in there, go one level deeper: AI also over-explains. It restates its own points, supports every claim symmetrically, and closes every loop. Real writing leaves a loose thread or trusts the reader once in a while.
+
+I've been editing AI-assisted writing for 30 days, and my rule is: strip the meta, then break the rhythm. Delete the self-references first — they're the dead giveaway — then scan for paragraphs that all resolve too neatly.
+
+TL;DR: using AI isn't a crime. Shipping the draft with the AI's "please enjoy" still attached is.

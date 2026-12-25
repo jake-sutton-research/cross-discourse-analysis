@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u2s51rypckj
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: LelouchZer12
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:37.134428+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yjh08x/comment/19u2s51rypckj/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+"good faith" doesnt protect against errors in code though... the issue is that papers dont always publish their code !
+
+IMO i trust github stars more than anything else rn to judge the usefulness of a paper.

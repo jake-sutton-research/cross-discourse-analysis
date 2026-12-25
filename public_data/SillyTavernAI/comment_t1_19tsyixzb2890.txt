@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19tsyixzb2890
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: Officer_Balls
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:14.483517+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1yf2s42/comment/19tsyixzb2890/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+Back when I was using, 4.6 & 4.7, it was good because it could understand the cards and make the characters act how they did without explicitly telling you "because I'm so and so".
+
+Prose was never the draw, it was just considerably more clever and subtle.

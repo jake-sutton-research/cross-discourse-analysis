@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u6vtgzhuoro
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: insurance_asker123
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.115706+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6vtgzhuoro/
+WORD_COUNT: 127
+
+----- COMMENT TEXT -----
+
+Exactly. I’d never claim to be a software engineer, but having done a Django based full stack search engine for a project a while back (and being in web analytics now) I more or less know how this stuff works. I can design APIs, architect systems, learn new languages, etc. but good lord it takes a long time!
+
+I think one of my favorite things has been using AI for some system admin stuff for my server and desktop. I’ve always used Linux for one reason or another but now it’s my daily driver because I was able to fix a driver to get my wifi card working more consistently. That would have been hours of forums and tinkering, then me saying “fuck it back to windows”

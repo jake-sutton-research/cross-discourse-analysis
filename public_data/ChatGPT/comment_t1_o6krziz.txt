@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o6krziz
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Xqvvzts
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.160513+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6krziz/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+Guessing calculators is what LLMs are. They're a hyper-advanced version of your phone guessing the next word for you when you're writing a text message. Them hallucinating isn't them being wrong, it's the highest probability output not fitting the user expectations.

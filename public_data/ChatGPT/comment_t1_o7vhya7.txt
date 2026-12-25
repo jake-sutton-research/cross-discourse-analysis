@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7vhya7
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: UncleCharmander
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.054571+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7vhya7/
+WORD_COUNT: 100
+
+----- COMMENT TEXT -----
+
+Next month or the month after would have been 1 year on that ChatGPT plus plan. Cancelled last night and subscribed to Claude’s pro plan. Used it a bit for some coding. It’s refreshing to not to being bombarded by telling me how unique and special my ideas are and instead just answered my questions.
+
+My job uses Claude, so I’ve been wanting to switch for a bit, and this news last night just instantly inspired me to get on it. Did it all on a whim and took like 6 or 7 minutes from my phone. Do it folks.

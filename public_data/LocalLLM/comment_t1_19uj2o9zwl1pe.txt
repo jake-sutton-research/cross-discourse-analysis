@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19uj2o9zwl1pe
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: Konstantin-P
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.841203+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19uj2o9zwl1pe/
+WORD_COUNT: 73
+
+----- COMMENT TEXT -----
+
+good enough, but... Qwen4 MoE can be run with heavy offloading to RAM and SSD so it fits 8 GB VRAM in 4-bit quants while Muse Glimmer is dense and can't be tiered that good, but the Intelligence vs. memory graph doesn't take that into account when stating required VRAM. The graph would be quite different (if it was possible at all, since there is infinite number of ways to split the model).

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pd492ge
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: LowerReporter1229
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:04.171763+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1wu7dqd/comment/pd492ge/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+Literally just use Freaky Frankenstein and Kimi K3, it's nothing more and nothing else
+
+It takes some tries, just check on the reasoning box that it doesn't start with "Maybe i should reconsider this task" and instead starts with "Task 0: Task 1:" and etc

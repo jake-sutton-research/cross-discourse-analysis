@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19t2w6ahtqev9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: BteamBomber21
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:42:23.055392+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1y3epq2/comment/19t2w6ahtqev9/
+WORD_COUNT: 94
+
+----- COMMENT TEXT -----
+
+"And 5 weeks later, after ClaudeAI induced hyperinflation caused by irresponsible Redditors, a trillion dollars is now not enough to buy a single fun sized candy bar. In other news, despite hyperinflation making dollars completely worthless, congress once more refused to pass a federal minimum wage increase, but will instead pass more tax cuts for the richest 1%, including Quintillionaire Elon Musk; who recently promised to fly us to the center of the sun by this time next year to solve our energy crisis" - source: some news channel right before new years, 2026.

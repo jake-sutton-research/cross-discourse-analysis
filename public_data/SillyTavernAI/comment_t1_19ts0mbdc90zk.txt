@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19ts0mbdc90zk
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: persocum
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:14.514463+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1yf2s42/comment/19ts0mbdc90zk/
+WORD_COUNT: 51
+
+----- COMMENT TEXT -----
+
+genuinely wondering if the world's most aggressive regex set could be created to combat this bc these phrases are so fucking predictable.
+
+kind of insane bc I'm actually otherwise a glm 5.x lover but the godawful prose kills my braincells—and it feels like with every version, it only gets worse 😭

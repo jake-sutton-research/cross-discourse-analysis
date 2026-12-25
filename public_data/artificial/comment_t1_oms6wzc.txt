@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_oms6wzc
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: nevirin
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.240739+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/oms6wzc/
+WORD_COUNT: 56
+
+----- COMMENT TEXT -----
+
+I dunno. I want to agree, but a lot of what creativity is ...is "just" iteration on existing things. 
+
+You take existing ideas, and mash them together in creative (and sometimes random) ways, and eventually out pops something unique.
+
+If that's the case, then - perhaps - it is also something that AI can do, too.

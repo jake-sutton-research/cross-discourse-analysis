@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19tsqsrerf8si
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: [deleted]
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:14.504327+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1yf2s42/comment/19tsqsrerf8si/
+WORD_COUNT: 145
+
+----- COMMENT TEXT -----
+
+This was local, I think the base QAT version with llmfan46's Heretic tune.
+
+Looking back I wondered whether it's a style finetune because apparently Gemma has a known quirk of its finetunes over-compensating for sycophancy by making characters more aggressive (I tested one where my character getting invited to a flirty night out in any other model turned into a borderline kidnapping on that tune because I showed reluctance), but I'm 90% sure this was just the base model.
+
+If I had to guess why, I'd say there's some context poisoning because the early scenes in the story also had a pattern of this kind of "teasing" and my character pushing back against it and it ended up reflected in the summary and probably caused it to happen more. But it still started the pattern in the first place so... it's not completely innocent there.

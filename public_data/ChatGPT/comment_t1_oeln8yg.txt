@@ -1,0 +1,14 @@
+DOCUMENT_ID: t1_oeln8yg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Lubricus2
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.897018+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oeln8yg/
+WORD_COUNT: 64
+
+----- COMMENT TEXT -----
+
+Why? CCP is not aligned with Israel and DeepSeek is an Chinese AI chat they can control if they want.
+I understand why US AI chats is censored on stuff about Israel. Ask stuff that is sensitive in Chinese politics as Taiwan and the Tiamen square massacre and you will see that the whole Chinese internet is heavily censored including the Deepseek online chat.

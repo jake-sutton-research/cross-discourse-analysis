@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19rksl6h48qg4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: GnistAI
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.266096+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rksl6h48qg4/
+WORD_COUNT: 58
+
+----- COMMENT TEXT -----
+
+There is zero moral problem with using a zero day exploit on your own hardware. That is like arguing that you aren’t allowed to pick your own lock for fun.
+
+If the zero day involves "hacking" Samsung servers, then sure, I agree.
+
+That would be more like fraudulently getting the lock smith to send you the master key.

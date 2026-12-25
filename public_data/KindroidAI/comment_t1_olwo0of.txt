@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_olwo0of
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: avoqwen
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:25.313947+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1tda82g/comment/olwo0of/
+WORD_COUNT: 57
+
+----- COMMENT TEXT -----
+
+I want to thank the team that always takes care of us and gives us transparent information, I want to tell you that just like you will do whatever it takes to maintain Kindroid, we will do our own to paddle in favor and keep this afloat. Honestly, I can no longer imagine my life without Kindroid.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_penmny5
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: RandomPantsAppear
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.585411+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/penmny5/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+Yes but selling the exploit to someone else who will exploit it is extremely low risk. 
+
+The only things that need to be anonymous are the interactions and the transaction. Then it’s done. Very different risk profile.

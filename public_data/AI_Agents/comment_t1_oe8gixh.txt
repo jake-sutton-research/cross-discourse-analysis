@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_oe8gixh
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: lambshank11
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:32.337689+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1sbhal2/comment/oe8gixh/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+Hey guys, wanna ask would it be suitable for coding and designing automation AI agents like I am doing right now on Claude code?
+
+The fact that it's running locally and no API tokens will save me tons of cost.
+
+Thank you very much.

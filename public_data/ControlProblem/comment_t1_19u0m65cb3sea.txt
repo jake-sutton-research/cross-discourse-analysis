@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19u0m65cb3sea
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Objective-Light-7123
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.781045+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u0m65cb3sea/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+True but if you mass produce (vs custom made either huge R&D + delay)…
+
+You may be better off with humanoid robots between functions.
+
+Not saying in every case but in a lot of cases.
+
+Also: healthcare, home care, cleaning, etc…

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_p1b1fsf
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: TopTippityTop
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:27.837405+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1vbzuv7/comment/p1b1fsf/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+It's just another benchmaxxed model for us all to be disappointed by soon...
+
+Cost per actual task prob won't be that great, it won't really excel beyond closed source, nor will it be the cheapest per task. Let's wait and see actual results, how it actually performs in the hands of people... 🤷‍♂️

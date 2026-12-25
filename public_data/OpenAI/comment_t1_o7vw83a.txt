@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o7vw83a
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: StThragon
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.092647+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7vw83a/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+I use ChatGPT for things like assisting in writing letters and whatnot
+
+At this point, who cares? I don't believe you in any way. I'm sure you were also lying about your workload.
+
+Ha ha! Bu-bye!

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7ukf8i
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: sevenlabors
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.067307+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7ukf8i/
+WORD_COUNT: 54
+
+----- COMMENT TEXT -----
+
+I think anybody paying attention with two brain cells has to have viewed the initial nonprofit as little more than posturing and chicanery to buy Altman and OpenAI time to build a runway for the business.
+
+I mean, they continue to lose an unfathomable amount of money every single day, but here we are...

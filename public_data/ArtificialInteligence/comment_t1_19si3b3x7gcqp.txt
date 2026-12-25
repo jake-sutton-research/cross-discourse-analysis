@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19si3b3x7gcqp
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: Independent_Vast9279
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:28.067292+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xpt7o2/comment/19si3b3x7gcqp/
+WORD_COUNT: 59
+
+----- COMMENT TEXT -----
+
+By the same token, the RAM in my machine isn’t real unless it’s being used to store something. It’s just potential RAM. So Sam shouldn’t care.
+
+If the potential exists and isn’t being used, it’s being wasted. So yes, no practical difference in stock value or savings versus the economic activity it could create. Your argument is just semantic.

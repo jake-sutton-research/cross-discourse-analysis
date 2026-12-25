@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rk5t2tx0rfn
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: matthewpepperl
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.222471+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rk5t2tx0rfn/
+WORD_COUNT: 50
+
+----- COMMENT TEXT -----
+
+Maybe so but short of throwing out all tech its really the only way to be sure. I would say infinity preferable to living without modern tech but thats me. nobody ever said opting out of the bullshit would be easy although its not as hard as it seems either.

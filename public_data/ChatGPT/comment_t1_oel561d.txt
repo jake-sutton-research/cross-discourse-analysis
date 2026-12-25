@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oel561d
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Xavier598
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.870412+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oel561d/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+With Open ai in particular, since the company and their CEOs are pretty open about their support of the US military and Israel, I think it's reasonable to be suspicious at least. But I understand your point, it's just that personally I already lost faith a while ago.

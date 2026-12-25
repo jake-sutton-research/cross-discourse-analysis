@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o80pcx6
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Lord412
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.061376+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o80pcx6/
+WORD_COUNT: 54
+
+----- COMMENT TEXT -----
+
+I think a lot of tech CEOs are chasing fame. The shit I read about people in certain tech cities like NYC and San Fran is wild. Like creating meet ups so you can go and wear high fashion and become known in the industry but yet no one really knows what you built.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pffx6nm
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: derboff_2
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.731709+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pffx6nm/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+If the operators of claude are not charged with piracy as a result of this it means..
+
+A) AI is outside of the law B) piracy is only piracy is you don't have lots of money

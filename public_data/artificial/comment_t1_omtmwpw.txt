@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_omtmwpw
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Ceci0
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.237621+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omtmwpw/
+WORD_COUNT: 63
+
+----- COMMENT TEXT -----
+
+No, they dont innovate. The AI isnt smart nor it can think. It aggregates data from all known sources. So if you say I want some ideas about X, it will look up everything it knows, aggregate it and put out some ideas for you. Those ideas can be an amalgamation of multiple similar things and it seems like a brand new idea.

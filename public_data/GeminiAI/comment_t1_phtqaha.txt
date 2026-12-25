@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_phtqaha
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: chizton
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:02.275552+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1xae2gc/comment/phtqaha/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+I asked Gemini how to deal with stubborn wart - but misspelled to “war”. It gave me a deep dive about how it’s normal to be depressed during war and walked me thru seeking help

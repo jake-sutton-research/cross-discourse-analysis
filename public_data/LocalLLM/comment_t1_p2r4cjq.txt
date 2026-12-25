@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p2r4cjq
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: PicassoOnPause
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:41.415755+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1vk5pjt/comment/p2r4cjq/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+haha i get it, yeah, i have a built in check that flags dangerous commands. And becasue it can absolutely produce dangerous commands, it only outputs it and not executes it as the default behavior.

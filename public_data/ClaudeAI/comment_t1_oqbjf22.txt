@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_oqbjf22
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: Dragonbonded
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:59.285240+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1tz1tzv/comment/oqbjf22/
+WORD_COUNT: 56
+
+----- COMMENT TEXT -----
+
+I simply told Claude to put the date and time (relative to my city) at the start of every reply that involves checking online.
+
+Its not perfect, but it helps immensly when keeping track of guesses and comments in regards to specific pieces of news that i keep me and that claude up to date on.

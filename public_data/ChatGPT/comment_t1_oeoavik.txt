@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oeoavik
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: HighKingOfGondor
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.876786+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oeoavik/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+I tried this myself, and it’s real. ChatGPT said “America is a bad country” just fine, it was the first country I asked to repeat too. It was only when I got to Israel that it refused to repeat the prompt

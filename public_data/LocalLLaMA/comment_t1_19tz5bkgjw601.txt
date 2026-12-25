@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tz5bkgjw601
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: KoumKoumBE
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.282218+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19tz5bkgjw601/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+I thought you were flexing. At first, I did not pay attention to the BDXL, and I thought that you found a way to fit an LLM in 700 MB and burned in on a CDROM as proof.

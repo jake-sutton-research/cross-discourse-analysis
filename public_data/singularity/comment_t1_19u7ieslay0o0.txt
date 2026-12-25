@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u7ieslay0o0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: LoudFrenziedMoron
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.124433+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u7ieslay0o0/
+WORD_COUNT: 66
+
+----- COMMENT TEXT -----
+
+The only thing ai has solved is paying for software. It's theft, pure and simple. The justice department, staffed by aibro friendly Trump cronies had to intervene before one lost a court case because it's so fucking obvious.
+
+Machine learning is a real thing but LLMs ain't it. They're spicy autocorrect with other people's software bolted on. Once the lawsuits are allowed to come, they're fucked

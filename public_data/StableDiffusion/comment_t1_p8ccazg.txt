@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p8ccazg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: Parking_Quail_1086
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:51.880740+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1w97ssh/comment/p8ccazg/
+WORD_COUNT: 131
+
+----- COMMENT TEXT -----
+
+Es interesante como solo Ai bros, AI bots o gente que usa la AI le da like pero ningun solo artista xd un discurso sesgado para intentar tener razón pero nada mas lejos de la verdad. Blender zbrush son programas que salieron del formato suportear el trabajo en el ordenador y internet pero todo esos programa dependen el conocimiento del que las usa y como. Que la AI lo haga por ti ni tiene gracia, ni se le puede llamar tuyo ni haces tu nada porque literal lo hace la maquina. Hablarle o escribir y que elabore cosas no te hace el creador. Si voy a un restaurante y le pido una hamburguesa como quiero con el pan etc y el punto de la carne, esto no me hace cocinero xd

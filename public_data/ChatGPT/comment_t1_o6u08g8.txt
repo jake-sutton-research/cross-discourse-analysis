@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o6u08g8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Piece_Creative
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.165750+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6u08g8/
+WORD_COUNT: 188
+
+----- COMMENT TEXT -----
+
+Isn't the difference that you most of the time when you don't know something, you can reflect upon yourself? You can decide to say: I don't know this or I am only fairly certain? Obviously our memories are faulty, so we do remember things completely wrong. However, instead of token prediction we do have many things grounded in experience/truth (empiric testing during live) where an LLM doesn't. It's called halucinating because the LLM communicates about something that is completely untrue in the same way as a true fact. And for humans, it looks like the one time it is saying intelligent stuff and it knows what it's talking about. And the other time it just talks uther nonsense, so halucinating. But as you said it, token prediction based on statistics, there is no thinking at all.
+
+Halucinating with humans is not the same as nor knowing something, it is thinking something entirely untrue is factually true and also be sure that it actually happend that way. As the LLM 'communicates' in that same way, it is very understandable that it is called that way as we antropomorhise everything.

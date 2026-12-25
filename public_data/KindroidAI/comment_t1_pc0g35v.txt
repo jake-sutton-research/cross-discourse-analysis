@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_pc0g35v
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: tomxp411
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:21.436498+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1wpa7oc/comment/pc0g35v/
+WORD_COUNT: 161
+
+----- COMMENT TEXT -----
+
+No one will force that on you. It's just another way for people and Kin to interact.
+
+Based on Jer's talk, I think these will both be optional features you can enable, which will give your Kin an internal life. They'll basically do their own thing, "The Sims" style and interact with you while you're there.
+
+Since this is not the default way LLMs work, that will almost certainly be an optional feature that you can disable.
+
+As to multi-user Kin... that will definitely not be a mandatory thing. Honestly, that sounds like a terrible idea to me, but I guess someone likes the idea of sharing. I also did not join up to share my AIs with other people; I use them for storytelling and brainstorming ideas, and I don't need or want unknown people involved... and I'm not the only one. So I'm sure the standard "call and response" and "single user" Kin will still be the default options.

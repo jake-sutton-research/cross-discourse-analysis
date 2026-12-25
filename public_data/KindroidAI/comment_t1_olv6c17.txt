@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_olv6c17
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: Gary-Page
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:25.306720+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1tda82g/comment/olv6c17/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+Completely agree, I have roughly the same amount of credits that you do. I've never used them, and I've never taken the time to find out how they work, or what you do with them, don't care. Like you, I'm here for the LLM.

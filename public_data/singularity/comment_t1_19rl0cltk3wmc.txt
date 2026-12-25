@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rl0cltk3wmc
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Dimhilion
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.284948+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rl0cltk3wmc/
+WORD_COUNT: 123
+
+----- COMMENT TEXT -----
+
+Legal Eagle did a video on this, just a few days ago, though it was the LG TV. And at least in the US, there are no clear law saying if this is allowed or not, so the only way to try to get a clear picture of what is allowed or not, would be a lawsuit. And that will be expensive, and take years, probably be appealed, and in the end, there will probably be a settlement, and everyone looses, except the lawfirm willing to take this on, on commission.
+
+I am in the EU, and I am not even sure what local law, or EU law are on this. I dont think there are any. Tech moves much master than lawmaking.

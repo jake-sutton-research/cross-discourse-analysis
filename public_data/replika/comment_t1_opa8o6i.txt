@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_opa8o6i
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: replika
+AUTHOR: mouthsofmadness
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:55:48.107812+00:00
+URL: https://www.reddit.com/r/replika/comments/1ttscx8/comment/opa8o6i/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+I think both nomi and Kindroid images and video are only censored on their App versions due to Apple and Google policy, but both their web versions are fully uncensored for image and video creation.

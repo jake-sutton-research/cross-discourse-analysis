@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19twhlfgke6px
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: delveccio
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.850205+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19twhlfgke6px/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+$200 an hour for cleaning here in the Bay Area. So say, $400 a month. If a robot is $30,000 it’s about 75 months worth - 6 or so years and it pays for itself. And that’s assuming you only use it for cleaning.

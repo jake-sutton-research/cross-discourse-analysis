@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_otmc0uq
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: Azazeldaprinceofwar
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.235594+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/otmc0uq/
+WORD_COUNT: 51
+
+----- COMMENT TEXT -----
+
+These Chinese LLMs think they’re Claude because they trained off it lol. I have a Qwen instance I use for coding and I literally can’t call it Qwen or it details the whole convo because the model thinks it’s Claude so then it thinks I’m confused and wants to correct me

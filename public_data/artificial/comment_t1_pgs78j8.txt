@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_pgs78j8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: [deleted]
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.726104+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pgs78j8/
+WORD_COUNT: 126
+
+----- COMMENT TEXT -----
+
+It's a medium sized project but because I instructed it that way. It's built in rust with the newer topcoat framework. I implemented the base/boilerplate of the app and authentication by hand. And also already prepared a certain style for how to add features.
+
+Then I used Fable in ultracode mode on xhigh. It basically added the features I wanted in parallel. Then I let it do a security audit round, bug fixing round, rinse and repeat.
+
+It cost about the Fable budget of one week worth of tokens with $100 plan.
+
+I already had a server and some vms and also gave claude code access to some freshly set up vms in different locations so it could actually test calls, latency, webrtc/stun/turn related stuff etc.

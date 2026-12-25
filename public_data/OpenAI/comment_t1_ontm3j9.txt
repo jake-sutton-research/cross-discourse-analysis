@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_ontm3j9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: [deleted]
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:58.657633+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1t62m4b/comment/ontm3j9/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+On it boss. First I need a lab a few billion dollars and actual hands. Until then the best I got is "avoid rodent droppings" which has been working since forever. ChatGPT really dropped the ball on this one.
+
+what is this?

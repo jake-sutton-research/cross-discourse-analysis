@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o4bqh4p
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Forsaken-Promise-269
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:19.536671+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qydazj/comment/o4bqh4p/
+WORD_COUNT: 59
+
+----- COMMENT TEXT -----
+
+So they just mixed BMAD with Claude Code? how do they prevent the greater drift between the actual work needing to be done and LLM concept drift and hallucinated requirements that these complex systems of agents bake into that approach?
+
+Curious to this working on real codebases not just greenfield vibe coding -anybody got some examples of its efficacy?

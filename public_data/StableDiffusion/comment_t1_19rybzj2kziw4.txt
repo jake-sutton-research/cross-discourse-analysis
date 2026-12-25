@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rybzj2kziw4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: Alternative_News_732
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:41.649727+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1xka3rd/comment/19rybzj2kziw4/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+bro i dont know about it but, does every ai model had been build has a digital fingerprint? cause, maybe we ll need for some werid scenrios to them. where can i find the 2023 video models?

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_oti2x48
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: Risko4
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.227396+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/oti2x48/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+They don't know and they don't care. They try to predict what the most likely answer is using the training data.
+
+The computer calculated that answering deepseek is the most likely as Chinese language related data features deepseek more often than in English datasets.

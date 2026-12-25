@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_omxtgzw
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: H3Xrider
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.258585+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omxtgzw/
+WORD_COUNT: 66
+
+----- COMMENT TEXT -----
+
+I think this is where he’s wrong: AI models don’t “learn” from their own creations in the human sense.
+
+A person creates something, reacts to it, gets feedback from the world, changes their view, and grows through the process. Creativity isn’t just output, it’s interaction with the environment, reflection, and adaptation.
+
+AI can generate and remix, but it doesn’t absorb its own work as lived experience.

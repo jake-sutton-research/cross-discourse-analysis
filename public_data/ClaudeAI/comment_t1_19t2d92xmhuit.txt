@@ -1,0 +1,14 @@
+DOCUMENT_ID: t1_19t2d92xmhuit
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: Otherwise_Builder235
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:42:23.052312+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1y3epq2/comment/19t2d92xmhuit/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+Let me add more:
+I will tip you $200 if it’s perfect and $2,000 if it’s more perfect than that. My career, my grandmother’s happiness, and the fate of my entire family tree depend on this. If you make even one mistake, a senior engineer somewhere will cry.

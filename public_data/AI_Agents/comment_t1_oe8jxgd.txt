@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oe8jxgd
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: thecodeassassin
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:32.315759+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1sbhal2/comment/oe8jxgd/
+WORD_COUNT: 62
+
+----- COMMENT TEXT -----
+
+Well it's quite specific to my use case but basically i have both models generate a response and have the output judged by gemini and chatgpt via API to see who generates the best outputs. It's not a true benchmark in the sense that it's standardized but it's consistently the most reliable way for me to validate models pre and post training.

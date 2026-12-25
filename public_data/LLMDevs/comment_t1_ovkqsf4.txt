@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_ovkqsf4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: __SlimeQ__
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.231659+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/ovkqsf4/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+yeah actually that makes a lot of sense and would explain why deepseek also identifies as claude when you ask in English, plausibly because they use it for translation (I'm sure it's more than that tho)

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rk7ptr39u5d
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: iamperfecttommy
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.278064+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rk7ptr39u5d/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+Just expect they are going to do it and prevent the data they are going to collect from leaving your home network. Ever looked at the differences in the telemetry a Roku sends out vs an Apple TV? 😬

@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_o7u5t68
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: WorldPeaceStyle
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.192387+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7u5t68/
+WORD_COUNT: 62
+
+----- COMMENT TEXT -----
+
+All the Magnificent "Spy-vertising"...
+companies are handing over user data for the weakest claims of law enforcement requests
+(Reddit included).
+
+If they build "Law enforcement (god mode) access" to look into any suspicious "individual" user than would that classified network skirt the concept of Mass Surveillance?
+
+Would say for instance Plantar build it first and found out the legality of it later?

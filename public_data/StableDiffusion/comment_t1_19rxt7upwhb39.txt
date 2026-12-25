@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rxt7upwhb39
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: AggressiveParty3355
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:41.643601+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1xka3rd/comment/19rxt7upwhb39/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+yeah i'm trying so hard to make a horror movie with a two headed monster. But the model keeps splitting the heads into completely separate people. I don't want realism, i want a two headed monster!

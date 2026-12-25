@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pgej0si
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: bubblegum-rose
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.728233+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pgej0si/
+WORD_COUNT: 50
+
+----- COMMENT TEXT -----
+
+This is what everyone is failing to consider.
+
+Johnny’s Vibecoded Adobe Ripoff Emporium is not going to kill Adobe. They have Claude too, except the engineers who work on it are actually capable of original thinking, and their lawyers can sue the hell out of Johnny for aping their product

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rm43hibqo69
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Flaky_Comedian2012
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.225394+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rm43hibqo69/
+WORD_COUNT: 62
+
+----- COMMENT TEXT -----
+
+I suggest you watch gamers nexus coverage on this. A firewall or not connecting it to internet is not enough. Like those airtag trackers or amazon devices it will try to find a way around it anyways to upload that data. You literally have to put that thing in a faraday cage to be 100% sure it wont be sending any data.

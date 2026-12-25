@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u2r7h613yar
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: lincruste
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.283698+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19u2r7h613yar/
+WORD_COUNT: 49
+
+----- COMMENT TEXT -----
+
+I love your art, but I doscovered this sub today and I'm baffled to see it's all about making backups of local LLMs: what is making everyone fear they disappear ? Are there any signs of ban ? Or is it because LLM quality are expected to decrease ?

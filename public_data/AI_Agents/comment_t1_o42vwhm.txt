@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o42vwhm
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: [deleted]
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:19.530048+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qydazj/comment/o42vwhm/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+My week resets Monday morning so I’ll give it a go. Is it pretty easy to determine whether or not the agents will spin up? I’m also nervous about activating them and then having them decide to run when it isn’t necessary and burning tokens

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tzyhk9a7sdd
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: tekzer0
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.247583+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19tzyhk9a7sdd/
+WORD_COUNT: 75
+
+----- COMMENT TEXT -----
+
+Hell yes. Have every file I've ever downloaded and wanted to keep for whatever reason just about, since 1995. I hope drive cost comes down soon so I can continue this trend before they begin to die.. would be hell trying to restore it from random smaller hard drives that I've just thrown in a pile throughout the years or from questionable CDs that I have stacks of books of if they even still work...

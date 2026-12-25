@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rl9wxtlk89x
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: jkurratt
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.235793+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rl9wxtlk89x/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+The tech to read sounds reverberating on glass with a laser is like 80(?) years old.
+If they know where you live and you have windows - they can just aim invisible laser at it and listen to you.
+Same can be done with soft over wifi, reading vibration on your monitor etc.

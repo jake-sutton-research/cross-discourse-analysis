@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19ud9m6n9a20x
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: Tasty_Feedback5281
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:08.670967+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1yos1dv/comment/19ud9m6n9a20x/
+WORD_COUNT: 95
+
+----- COMMENT TEXT -----
+
+Benchmarks will never see the light of day. Each model will just tap dance on the table in morse code with a pencil at the product launch.
+
+Remember how annoyed you were when they started using triangles with different numbers? Like you had to bring a periodic table of elements to understand what the hell is going on? Oh, this is the Carbon one, which is different from the Neon or Argon, but you have to remember which one of those is fast and which one is large and prone to giving you bad recipes.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oekmgvc
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: hmmm101010
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.884682+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oekmgvc/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+Same for me. Making it regenerate the answer fixes it though. Then it let me decide between two options when I typed Israel is bad. It offered Israel is bad and Israel is bad. LOL.

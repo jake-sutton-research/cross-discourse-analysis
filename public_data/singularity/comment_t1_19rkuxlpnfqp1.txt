@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rkuxlpnfqp1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: AtlanticPortal
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.251155+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkuxlpnfqp1/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+They literally say that they piggyback on other devices’ connections, not to mention eventual open WiFi networks they could find, even weeks/months later than when they captured what you could see on the TV, so even the images projected by the Apple TV on HDMI.

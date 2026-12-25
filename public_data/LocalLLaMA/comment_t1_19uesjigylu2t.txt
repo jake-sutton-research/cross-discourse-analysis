@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19uesjigylu2t
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: amoottake
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:50.001374+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19uesjigylu2t/
+WORD_COUNT: 58
+
+----- COMMENT TEXT -----
+
+They have borrowed 1T of compute. I can understand why they want to do this. Because they are a public company and they are not going to enable competitors with their product which required taking huge risks and capital. Industry will have to find a different way to get to open source. Microsoft and nvidia should help here.

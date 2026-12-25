@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19udc2112zy4g
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: Last_Day_2091
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.976989+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19udc2112zy4g/
+WORD_COUNT: 56
+
+----- COMMENT TEXT -----
+
+God I hope so... i've been on a decentralization bender, but claude was the last, major big tech model I used, but  they've officially ruined that too, so now I will just be adapting, my workflow with available open models like nemochonk and Qwen models. The american companies have forever burned their bridges with me... 😤

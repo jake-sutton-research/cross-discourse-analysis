@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19thk1gh59x2d
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: Status-Secret-4292
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:34.770042+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yagojy/comment/19thk1gh59x2d/
+WORD_COUNT: 59
+
+----- COMMENT TEXT -----
+
+I was wondering when someone would try and apply a transformer to TempleOS
+
+Good work, amazing and ludicrous
+
+Anything interesting or unexpected while building this or after running it? I figured if someone did this it would probably have some... unique behavior
+
+Though I wasn't for sure if it would and if it did, what it would even be

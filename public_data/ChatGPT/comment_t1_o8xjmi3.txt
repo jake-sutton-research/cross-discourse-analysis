@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o8xjmi3
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: sans_so_cool_so_cool
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.069120+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o8xjmi3/
+WORD_COUNT: 70
+
+----- COMMENT TEXT -----
+
+tbh i only cancelled mine due to 5.1 model is leaving gpt 5.2, 5.3 and 5.4 all suck
+
+in fact i just had a convo with gpt 5.4 on a math question and it was doubling down for its wrong asnwer, tried to lie to me about it saying we using the same method to solve it. i give gpt 5.1 a few minutes on it it gets it correct.

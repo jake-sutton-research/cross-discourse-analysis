@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_o7upyox
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Head-Contribution679
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.058001+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7upyox/
+WORD_COUNT: 111
+
+----- COMMENT TEXT -----
+
+It says in that article:
+
+Altman told employees in a Thursday memo that OpenAI shared the same "red lines" as Anthropic. He said in his post Friday that the DoD agreed to its restrictions.
+
+"Two of our most important safety principles are prohibitions on domestic mass surveillance and human responsibility for the use of force, including for autonomous weapon systems," Altman wrote. The DoW agrees with these principles, reflects them in law and policy, and we put them into our agreement.
+
+It's not immediately clear why the DoD agreed to accommodate OpenAI and not Anthropic, though government officials have for months criticized Anthropic for allegedly being overly concerned with AI safety.

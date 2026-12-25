@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19sg01xzipbr8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: HarwellDekatron
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:32:26.332926+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xscxhx/comment/19sg01xzipbr8/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+No, they still have to process the conversation through a model. And the model has to generate the emoting cues for the animation, animate the face, etc. then it has to generate a report, make some poor sap review it, etc. 
+
+This is definitely costing them money.

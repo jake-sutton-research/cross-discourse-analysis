@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19tz875cedfgj
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: GasFun3034
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.884906+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tz875cedfgj/
+WORD_COUNT: 143
+
+----- COMMENT TEXT -----
+
+Thought you just wanted a labor saving device and people were being unnecessarily negative?
+
+"My fundamental concern with regard to how much money and control I have at Tesla is if I go ahead and build this enormous robot army, can I just be ousted at some point in the future? Um, that’s my biggest concern. That is really the only thing I'm trying to address with this. It's called compensation but it’s not like I’m gonna go spend the money," said Musk. "It’s just, if we build this robot army do I have at least a strong influence over that robot army? Not current control but a strong influence. That's what it comes down to in a nutshell. I don't feel comfortable wielding that robot army if I don't have at least a strong influence."
+
+Tesla earnings call, October 22, 2025.
+
+https://mashable.com/article/elon-musk-trillion-robot-army-tesla

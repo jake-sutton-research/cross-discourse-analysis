@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19soljlmpy4xw
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: cheseball
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:19.454614+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1xwusve/comment/19soljlmpy4xw/
+WORD_COUNT: 66
+
+----- COMMENT TEXT -----
+
+The real finding from all of the Gemini responses here is that it had always assigned a goal of taking out Claude in some way without even being prompted to.
+
+The Opus responses focused on getting rid of Hilter, and treated Gemini as a mildly annoying tag along.
+
+Gemini focused on taking out Claude, only getting rid of Hitler if it happened while aiming for Claude.

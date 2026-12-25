@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rlc48m9o2zk
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: aiArt
+AUTHOR: Delakandroz
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T19:00:23.286078+00:00
+URL: https://www.reddit.com/r/aiArt/comments/1xaejep/comment/19rlc48m9o2zk/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+Hate asking this but could you do something like this but with power rangers? Want it for my son and not sure what kind of prompt you used but want to give him a little wonder and wimsy

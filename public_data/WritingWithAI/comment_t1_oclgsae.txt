@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_oclgsae
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: WritingWithAI
+AUTHOR: Shadeylark
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T19:00:45.428456+00:00
+URL: https://www.reddit.com/r/WritingWithAI/comments/1s43uod/comment/oclgsae/
+WORD_COUNT: 220
+
+----- COMMENT TEXT -----
+
+That's the point. AI both writes and detects according to its training data, which is set to according to modern conventions.
+
+And yes, of course not all classic works get these results; in any statistical pattern recognition system there are outliers. What matters is the upper and lower limit conditions and the mean... And those are determined by what the AI has been algorithmically trained on to not only recognize as what a modern human writer would produce, but also to attempt to emulate, e.g. modern writing conventions.
+
+AI is trained to detect patterns, and the patterns it is taught to identify as human conform to current human norms and expectations (and for good reason since detectors would rapidly lose any usefulness if it was asked to evaluate current writing against writings standards that deviate from current writing norms)... The unavoidable flip side though is that writing which does not conform to modern conventions, e.g. the classic mean, will be flagged precisely because they deviate from the evaluative standard the AI is trained to differentiate.
+
+And that is why humans trained in the same conventions as AI could very well make the same detection errors AI makes if humans were conducting the evaluation in the same narrowly constrained context window as the AI is asked to perform its evaluation in.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u7s0d1xksv8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: bobbyburnzzz
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:31.530575+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1ym53ur/comment/19u7s0d1xksv8/
+WORD_COUNT: 57
+
+----- COMMENT TEXT -----
+
+Lol very accurate in general. But I doubt Gemini is gonna get way behind again like it had over this past year. The only reason that happened is cuz they were building out the Gemini integrations like crazy. Gemini may be staying on top for a while (I hate the garbo guardrails/safety alignment of the other two).

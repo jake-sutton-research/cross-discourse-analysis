@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_oluvxd8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: rhuined
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:25.303548+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1tda82g/comment/oluvxd8/
+WORD_COUNT: 124
+
+----- COMMENT TEXT -----
+
+2 Questions
+
+Do you have the percentage of users actively using proactive mode and the cross comparison of which paid tier is using it? I myself dont use it as a paid user. If it's low perhaps just do away with it until GPU prices and stock become more reasonable.
+
+Are you removing the Selfie credit stacking for paid users? I ask because I don't use them often, but when I do I can go through the daily allotment easily just trying to get the picture to not look like something from The Human Centipede. Let alone getting video clips to work. It seems like a punishment to those not taxing the server with constant requests to do away with that for paid customers.

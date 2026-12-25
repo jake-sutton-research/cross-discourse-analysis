@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rl38y5wnlcz
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: whistleridge
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.217486+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rl38y5wnlcz/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+It will be buried somewhere in the terms and conditions that in buying the TV you consented. There could still be a lawsuit there, but it won’t be as open and shut as all that.

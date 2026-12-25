@@ -1,0 +1,14 @@
+DOCUMENT_ID: t1_19scbrhfonbt0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: CommieDrifter
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:28.136650+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xpt7o2/comment/19scbrhfonbt0/
+WORD_COUNT: 51
+
+----- COMMENT TEXT -----
+
+lol, non-tech people, none of this was a surprise to anyone in tech. "The singularity is near" was released in 2005!!
+"Age of intelligent machines" was released in 1990! None of this was predicted by Mike Judge, he was just following the MOST LIKELY SCENARIO THAT EVERY DEVELOPER WAS TALKING ABOUT

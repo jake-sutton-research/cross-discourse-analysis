@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7tptwz
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Middle-Nerve1732
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.199409+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tptwz/
+WORD_COUNT: 52
+
+----- COMMENT TEXT -----
+
+They all should say no. It’s clear that AI should not be used for surveillance and causing harm. I was hoping all the companies would band together and force the pentagon to reconsider their stance on AI safety. Apparently that’s not going to happen. Jesus we live in the worst possible timeline

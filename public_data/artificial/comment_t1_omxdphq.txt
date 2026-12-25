@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_omxdphq
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: WittleSus
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.258264+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omxdphq/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+Agree, with one caveat: purely data-driven elements can be expressed in entirely new, unexpected ways it just requires a human creative mind to orchestrate the synthesis. Which, ironically, actually aligns perfectly with his overall philosophy here

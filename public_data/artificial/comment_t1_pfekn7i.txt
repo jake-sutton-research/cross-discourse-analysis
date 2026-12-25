@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_pfekn7i
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: onlivethedead
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.719015+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pfekn7i/
+WORD_COUNT: 214
+
+----- COMMENT TEXT -----
+
+It isn't possible because the technology to keep latency at a minimum worldwide is currently pretty much impossible currently, software that is streamed directly to the customer might work in situations with little importance like gaming but in a working enviroment where if one person on a team is having lag issues operating their cloud streamed version of an office product, it could hold up an entire teams workflow and cost a company cash from missed deadlines etc. 
+
+That means multiple companies that aren't close enough to datacentres would have latency issues, if each of these offices pay microsoft 10K annually for a ton of business use licenses and they start dropping off because the software isn't streamable at a consistent latency in their location, that's gonna be alot of 10k's adding up across the world and cause microsoft big red numbers. 
+
+Currently games aren't perfect while being streamed, business offerings are what make microsoft their bread and butter, if games aren't at a perfect state yet then they wont even bother to make enterprise software cloud streamed, because it'll be alot more cost effective for companies to change to another suite of tools that are more reliable, so you wont see cloud software take off for a while in gaming or normal software

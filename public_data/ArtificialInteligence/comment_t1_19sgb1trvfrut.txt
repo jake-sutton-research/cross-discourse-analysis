@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19sgb1trvfrut
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: EGO_Prime
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:32:26.324598+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xscxhx/comment/19sgb1trvfrut/
+WORD_COUNT: 147
+
+----- COMMENT TEXT -----
+
+Running stuff like this is pretty cheap. Bigger models will be better, but you can do this with light weight models, you don't even need an H200. It's not that expensive even if you rent hardware. Most of these services are managed anyway, and bundled. You're paying anywhere from a couple dollars to maybe $100 for the whole hiring process from start to finish. Depending how far each applicant gets. This video probably cost the company a few dollars at most.
+
+We've been pitch on using something similar by our own HR. It's meant to take the place of paper questions and apps. It has advantage and disadvantage on both sides of the table. It's not meant as a complete interview process, but part of a multistage process. This would be stage 2 after a basic application is put in to weed out, well, things like this.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19ujj66pyqfok
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: deepakpadamata
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.869873+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19ujj66pyqfok/
+WORD_COUNT: 49
+
+----- COMMENT TEXT -----
+
+Does DeepSWE make sense to have as the benchmark to run against for coding? It's not been updated in 7 months and might (also) be why newer models are doing so much better.
+
+Looking forward to v0.2 with more benchmarks in the mix! Thank you for the effort :)

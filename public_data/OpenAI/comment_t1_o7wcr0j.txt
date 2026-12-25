@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o7wcr0j
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: [deleted]
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.133376+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7wcr0j/
+WORD_COUNT: 78
+
+----- COMMENT TEXT -----
+
+He says that he believes they believe in the same thing. Well that is nothing.
+
+Second they say existing laws ensure it won't be done. Enthropic says the law is insufficient to protect against it and thus they wanted additional assurances. The result is being black listed by all federal agencies, pretty much the death of the company.
+
+So it seems pretty clear that open AI received no such assurances and the law doesn't prevent it from happening.

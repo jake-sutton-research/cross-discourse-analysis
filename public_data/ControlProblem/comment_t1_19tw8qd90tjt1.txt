@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tw8qd90tjt1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: ZMAUinHell
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.831587+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tw8qd90tjt1/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+Meh. Maybe ‘bro’ doesn’t have legs. Or maybe he tells the bot to get the package, and continues to play with the dog. -I’ll give you this: Fetching amazon boxes wouldn’t have made my top-10 useful features list.

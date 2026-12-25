@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7wimg0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: buddha2490
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.046620+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7wimg0/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+I cancelled my subscription this morning. I support Anthropic’s stance.
+
+Note: I build AI systems for a living, I am neck deep in LLMs and their capabilities. Absolutely no way should they be used for weapons or surveillance. That is reckless and dangerous.

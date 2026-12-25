@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19twrc3wl1pqd
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: charnwoodian
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.858288+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19twrc3wl1pqd/
+WORD_COUNT: 76
+
+----- COMMENT TEXT -----
+
+I want a robot that can do all those things.
+
+What’s unclear is whether the tech is actually there yet.
+
+This could be a huge swing from Tesla - a bet that rapid AI advancements will very soon provide a software solution to general purpose robotics, and Tesla wants to be ready with the hardware. But nothing I have seen shows the software is actually there yet (and the hardware seems to have some flaws too).

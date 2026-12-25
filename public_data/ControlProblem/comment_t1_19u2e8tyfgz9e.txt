@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19u2e8tyfgz9e
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Ancient-Hunter-820
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.857373+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u2e8tyfgz9e/
+WORD_COUNT: 63
+
+----- COMMENT TEXT -----
+
+What bcostco said.
+
+Additionally, Elon basically "robots are coming in the future " and then you said "nah uh, then how come robots aren't here right now?". It's like when people criticized chatgpt a year ago for not performing basic math. And now it is solving all human math.
+
+You are trying to shoot at a moving target without looking where it's going.

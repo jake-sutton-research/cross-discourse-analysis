@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rlmyhycwt7m
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: deten
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.228196+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rlmyhycwt7m/
+WORD_COUNT: 67
+
+----- COMMENT TEXT -----
+
+Not completely, AI is opening up the doors to fix stuff like this. I currently have my LG TV rooted, I am running custom versions of apps after pulling them from the tv, modifying them with claude, and reinstalling them.
+
+Its an amazing time to be alive. Its also bullshit I have to do all this, but America has never been at the forefront of consumer protections.

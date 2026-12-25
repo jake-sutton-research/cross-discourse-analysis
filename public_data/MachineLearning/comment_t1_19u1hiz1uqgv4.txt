@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19u1hiz1uqgv4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: Bored2001
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:37.139698+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yjh08x/comment/19u1hiz1uqgv4/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+shrugs People don't like what it says is the most likely answer.
+
+I did write the institutional affiliation finder code using Claude, so it is a vibe-coded analysis.
+
+People are welcome to refute it, but I'm confident it's correct.

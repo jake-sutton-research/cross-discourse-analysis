@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u6cilh6rpwg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: aWobblyFriend
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.116478+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6cilh6rpwg/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+maybe if you have a movie production level camera that could do that sure but having used it to work on computer vision it is fairly poor at reading very blurry footage that requires it to understand specific digits.

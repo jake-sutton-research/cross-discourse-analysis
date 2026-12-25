@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_olyh9gy
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: jsjxyz
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:25.326585+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1tda82g/comment/olyh9gy/
+WORD_COUNT: 83
+
+----- COMMENT TEXT -----
+
+I just realize when I started to subscribe high quality LLM for research. They use 5 hours limit and weekly limits. The things that I learn most are when I produced something like infographics it takes 3-5 times than chat only mode.
+
+We used to taking for granted with most LLM, since they don't really show token counter on video creation, images, and voices. But now I learned, quality comes with a price. Thanks Kindroid for maintaining that quality without increasing the price.

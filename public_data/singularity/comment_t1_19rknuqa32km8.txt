@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rknuqa32km8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: LewdObservation
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.249770+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rknuqa32km8/
+WORD_COUNT: 49
+
+----- COMMENT TEXT -----
+
+No they can’t because an Apple TV is connected with an HDMI cable. There is no evidence the receiver of an HDMI signal can go down that same pipe, hack the sending device and receive telemetry from it, then use its internet connection to send that to the manufacturer.

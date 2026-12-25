@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o29d237
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Kelsarad01
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.863812+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o29d237/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+I started using BigQuerry ML to classify support ticket intents and sentiment and it works pretty well with just a tuned prompt and LLM. I tried going the ML route using embeddings and k-means analysis but found the LLM to be more accurate for my use case.

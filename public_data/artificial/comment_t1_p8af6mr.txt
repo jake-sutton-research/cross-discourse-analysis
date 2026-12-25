@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_p8af6mr
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Gab1159
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:30.332275+00:00
+URL: https://www.reddit.com/r/artificial/comments/1w953sx/comment/p8af6mr/
+WORD_COUNT: 164
+
+----- COMMENT TEXT -----
+
+Anyone bypassing any safeguard via jailbreak or whatnot makes xAI and any LLM provider liable for up to $500,000 in fines per generation. Pretty absurd. xAI is arguing for the same type of protection afforded to social media platforms in general when it comes to illegal content being posted. They're not publishers and not held liable for what people do with their platform. xAI wants the same for LLM providers to avoid very obvious slippery slopes and not make those companies exposed to decel attacks.
+
+Besides, it's not about child porn but about any type of nudity, deepfake, revenge porn, etc. We all agree, xAI included, that those are bad and undesirable. But whatever the amount of safeguards you're going to put, someone's gonna jailbreak it at some point and you're whole business is exposed.
+
+Making a whole headline about "Elon defending child porn" is clickbait and disinformation. So you did, in fact, not understand this correctly. And it's not even complicated to understand...

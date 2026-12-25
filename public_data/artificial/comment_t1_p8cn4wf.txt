@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_p8cn4wf
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: junktrunk909
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:30.332622+00:00
+URL: https://www.reddit.com/r/artificial/comments/1w953sx/comment/p8cn4wf/
+WORD_COUNT: 184
+
+----- COMMENT TEXT -----
+
+But whatever the amount of safeguards you're going to put, someone's gonna jailbreak it at some point and you're whole business is exposed.
+
+And you seem to think that people here would have a problem with that, but they don't. They are fine with AI companies being sued into oblivion if they can't make their platforms incapable of creating those kinds of images.
+
+The shield of Section 230 made sense when it's about what a user posts on a platform, since that was about differentiation of the speech of the individual (who remains liable) vs that of the platform. But this isn't that similar at all. The platform is generating content ie speech. I don't see how 230 applies to this situation for AI platforms. And even if were applicable, there were already carve outs on limitation of liability in 230 for when a platform was being used for certain illegal activities, like those discussed here, so I don't see how AI companies can claim that law is an appropriate shield for any of the illegal content we're discussing they are capable of creating.

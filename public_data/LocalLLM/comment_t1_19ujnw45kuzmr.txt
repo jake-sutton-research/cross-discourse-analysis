@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19ujnw45kuzmr
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: Large-Main3282
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.875577+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19ujnw45kuzmr/
+WORD_COUNT: 62
+
+----- COMMENT TEXT -----
+
+Great resource. It would be interesting to see a CPU-only or low-memory track too, since a lot of people run local models on laptops without a usable GPU.
+
+Disclosure: I built Terminus 1, a 1.57B model for English + 7 Indian languages. The Q4_K_M GGUF is 1.30 GB and does about 22 tok/s on 4 CPU threads (llama-bench 22.3 ± 0.70).
+
+https://huggingface.co/compactintelligence-ai/Terminus-1-GGUF

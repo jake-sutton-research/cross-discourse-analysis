@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o7viirh
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: GWeb1920
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.126185+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7viirh/
+WORD_COUNT: 63
+
+----- COMMENT TEXT -----
+
+That doesn’t say they won’t use AI for mass surveillance as it’s currently legal.
+
+Anthropics concern was AI can track everyone on the data they leave out in the open. This is currently legal and permitted under Hegseth/Altmens statement. Same with autonomous weapons. The legal frame work is not currently adequate.
+
+So saying I’ll follow the law is rather meaningless in this space.

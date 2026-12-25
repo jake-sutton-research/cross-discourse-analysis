@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19tzx1f73kg3o
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Ok-Brick-1800
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.824864+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tzx1f73kg3o/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+Nah base model will be $5,000/month. Add ons will cost extra every month with subscriptions.
+
+Not to mention trying to trust a machine in your home that is for a certainty controlled by this guy who thinks he's Lex Luthor.

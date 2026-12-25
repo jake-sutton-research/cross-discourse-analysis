@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o2avyfg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: LastDayz123
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.877596+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o2avyfg/
+WORD_COUNT: 68
+
+----- COMMENT TEXT -----
+
+Interesting observation, and yes they want to decide all AI decisions what models to use, services, rag`s and stuff on the contrary they could care less for the rest of the backend architecture. I think its because they want to say how they led the initiative to implement very valuablue and important AIslop thing, which added company value... but I might be wrong it could be something else...

@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_19u6qait9bq3n
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Bored_Amalgamation
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.100526+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6qait9bq3n/
+WORD_COUNT: 188
+
+----- COMMENT TEXT -----
+
+it's a terrible shredder, but it's probably the exact same as the #1 seller on Amazon. I work in a place that needs to shred documents, and my department has several of these.
+
+a human could have done this given a few hours
+
+With that little amount, sure. But you can't scale a human like you can with this, at the same cost point that's available. I've seen at least two videos of kids in some country, trying to sort shredded documents on a dirt floor for this purpose. This isn't that. This is someone with a phone and a subscription.
+
+Rebuild it from that and I'll start burning my docs instead. This isn't a threat.
+
+Maybe not right now. A part of my job is adhering to GDP guidelines and getting training one a year, which includes proper guidelines for destroying documents. So it's the FDA, other regulatory bodies, and the corps that facilitate document destruction that will determine if it's a "threat" or not. For a singular person, I'd imagine there's far more online info that's easier and safer to get than digging through someone's recycling.

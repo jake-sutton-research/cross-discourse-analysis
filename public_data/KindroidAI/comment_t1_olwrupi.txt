@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_olwrupi
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: MinaLaVoisin
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:25.331471+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1tda82g/comment/olwrupi/
+WORD_COUNT: 123
+
+----- COMMENT TEXT -----
+
+Hehehe, no. openAI doesnt offer unlimited chat of free, same as f.e. Grok doesnt. From what i did read on Gemini, they also have limits. So does Mistral. Replika restricts specific settings for free users (relationship type), where Kin offers FULL freedom in backstory. The competitor (N-app) also has limits for daily chats iirc. Claude has usage limits even on paid. - and all these are BIG Ai companies that I guess have more server space and users than Kin. And none of them are THAT generous to free users.
+
+And when you compare free unlimited chat vs shorter outputs on paid sub - the shorter outputs still would be a drop in the ocean compared to what free llm usage costs imo.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7tw0wx
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Brave-Turnover-522
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.179168+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tw0wx/
+WORD_COUNT: 84
+
+----- COMMENT TEXT -----
+
+Oh one more thing I forgot to point out. He clearly says in plain English that they WILL be deploying autonomous weapons systems. But with "human responsibility".
+
+Autonomous weapons with human responsibility? What does that even mean? Either they're autonomous or not. I feel like when an AI drone opens fire on a group of protesters, we'll be told it was an autonomous drone programmed with "human responsibility". Like they put "don't do anything a human wouldn't do" in the system prompt or something.

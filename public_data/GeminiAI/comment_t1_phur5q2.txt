@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_phur5q2
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: Leolol_
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:02.265528+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1xae2gc/comment/phur5q2/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+I mean, even if it was a human on the other side responses should be similar, 99% chance it's satire, but in the off-chance it's a really dumb guy the consequence of acting like it's a joke could be tragic

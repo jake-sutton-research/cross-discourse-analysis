@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19sfkf1gu4fk1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: War_Hymn
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:32:26.327830+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xscxhx/comment/19sfkf1gu4fk1/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+Technically, in the US they can be below minimum wage if the worker has disabilities via Section 14C of FLSA. Than you have prison labour where inmates often get paid less than an $1 an hour.

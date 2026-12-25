@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o242sae
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: LastDayz123
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.850369+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o242sae/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+Probably thats what u/Harotsa is talking about I did not know about logit_bias but I`m reading that alongside logit bias the constraint should look like max_tokens=1 which I highly doubt will work correctly each time.

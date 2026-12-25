@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u6cf8jhqtpd
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: p1-o2
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.112448+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6cf8jhqtpd/
+WORD_COUNT: 57
+
+----- COMMENT TEXT -----
+
+I'm sure one day it'll be good enough that you can just toss all the scraps in the air like confetti while you record it a few times and say "make no mistakes YOLO", and the model will just 3D Gaussian Splat the video frames and rebuild the entire document.
+
+Consider where we were 1 year ago.

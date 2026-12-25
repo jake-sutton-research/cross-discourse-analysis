@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p185ukn
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: whyeverynameistaken3
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:27.836311+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1vbzuv7/comment/p185ukn/
+WORD_COUNT: 49
+
+----- COMMENT TEXT -----
+
+to be fair openAI spent $190 billion training it's models, and deepseek just piggybacked openAI data to train its model, openAI never gonna get it its money back and AI bubble might explode causing another economic catastrophe, I can see why USA and openAI lobbyists might not want that

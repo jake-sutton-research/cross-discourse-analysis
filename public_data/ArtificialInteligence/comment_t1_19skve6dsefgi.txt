@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19skve6dsefgi
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: stankind
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:32:26.330616+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xscxhx/comment/19skve6dsefgi/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+The AI could tell the applicant had a shoe on his head. I wonder what else it sees that influences its candidate ranking. Maybe things that lead to biased results, due to imperfect training data?
+
+Like skin color?
+
+EDIT to add: Of course, real humans can be biased, too. But that's wrong too.

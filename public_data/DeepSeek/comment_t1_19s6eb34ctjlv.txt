@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19s6eb34ctjlv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: neuroticnetworks1250
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:35.247687+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1xogtx2/comment/19s6eb34ctjlv/
+WORD_COUNT: 57
+
+----- COMMENT TEXT -----
+
+Exactly. It’s already somewhat confusing to use these with just basic modes like full colour, erase, move, thicken etc. Now you’re adding another dimension of “equation to graph” or “equation to solution” etc. The learning curve would be huge and by then, they’d find it easy to just generate the same thing over their AI chat window.

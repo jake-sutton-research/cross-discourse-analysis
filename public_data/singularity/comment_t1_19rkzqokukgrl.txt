@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19rkzqokukgrl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: muggylittlec
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.248269+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkzqokukgrl/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+I just googled it and it's right there. 
+
+"In 2025, Samsung introduced an AI-driven "Baby Cry Detection" feature on its premium Smart TVs. It used the TV's built-in far-field microphone to listen for infant cries and automatically pause media, dim smart lights, or send alerts to parents' mobile devices." 
+
+Creepy, yeah.  Secret, no.

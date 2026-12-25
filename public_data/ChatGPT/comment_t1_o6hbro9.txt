@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o6hbro9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: VelvetSinclair
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.189177+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6hbro9/
+WORD_COUNT: 52
+
+----- COMMENT TEXT -----
+
+Respond conversationally. No preambles, no disclaimers, no motivational intros. Start with the substance and talk like a normal human.”
+
+You SHOULDN'T HAVE to type out something like this every single time
+
+What is the point of custom instructions if we still need to copy/paste them from a word document for every prompt?

@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_o6wahch
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: AffectionateLife5693
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:40.844162+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1rc3nez/comment/o6wahch/
+WORD_COUNT: 81
+
+----- COMMENT TEXT -----
+
+Nah. Sorry, Nah...
+
+For three decades, neural networks couldn't pass "crowd review" and "doesn't actually work" outside digit classification... until 2012
+
+But history never existed before 2012, right? (or before 2021 to LLM bros).
+
+Science (if we are still valuing it in the ML community, not random "AI for science" BS) is never and will never be a crowd thing. Riemannian geometry never passed "crowd review" until 60 years later picked up by one specific user whose family name is Einstein.

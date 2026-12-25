@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u92u3doqtwj
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: whyfollowificanlead
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.126340+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u92u3doqtwj/
+WORD_COUNT: 77
+
+----- COMMENT TEXT -----
+
+I agree and one issue that will arise alongside losing domain experts is not being able to pay $20USD to "buy into" a "domain expert" anymore because prices will most probably rise. I just hope that we will, at least, have good enough open source models and enough hardware available to make widespread use of them. It's not the way I prefer things to play out but currently it seems like the most probably next 10 years.

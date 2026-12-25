@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19rkjy7f1cqub
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: twothreetoo
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.280671+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkjy7f1cqub/
+WORD_COUNT: 105
+
+----- COMMENT TEXT -----
+
+Samsung Smart Home advertises baby cries and dog barks as two potential triggers that you can use to trigger automation tasks.
+
+The good news is that the "AI" on these devices isn't really AI. It's an analog ASIC that only detects something very specific. An example is "Hey Siri". It is always listening but doesn't have the ability to recognize words other than the specific trigger that it was trained for.
+
+An analogy would be a motion sensor on a nightlight. Saying that it is recoding video all the time isn't very truthful because it isn't actually designed to capture the information in that way.

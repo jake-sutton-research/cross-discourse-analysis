@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pf6qn36
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Magacommunist3873
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.716218+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf6qn36/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+"Decent copy" is one hell of a stretch. This is all done through reverse engineering the actual machine code of these software. Completely different things.
+
+It's like comparing painting the mona lisa with unfolding a folded copy of the mona lisa.

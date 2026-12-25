@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rlg8pvca86d
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: GnistAI
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.266766+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rlg8pvca86d/
+WORD_COUNT: 62
+
+----- COMMENT TEXT -----
+
+Yes! Exactly. You got it. The software on your device should do exactly what you tell it to. It is pixels on your screen and you have every right to demand they arrange themselves as you see fit. I’m dismayed by how many people in this thread have been domesticated into thinking they are the subjects of technology and not its wielders.

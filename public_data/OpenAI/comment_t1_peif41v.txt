@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_peif41v
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: joshuag
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.557668+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/peif41v/
+WORD_COUNT: 187
+
+----- COMMENT TEXT -----
+
+It used to be that when you hit X employees you had to list publically. This forced a lot of tech companies like Amazon, Meta, etc to go public before they wanted to. That also was why early investors made so much money. Of course tech lobbied to change those regulations.
+
+I think the rule you're thinking of is the Exchange act that required companies to file quarterly reports with the SEC when they had more than 500 investors and more than $10M in assets.
+
+You're probably remembering that facebook was affected back in 2011 because of employees and former employees holding stock. That motivated congress to change the law with the 2012 JOBS act so that the threshold is now 2,000 holders of record or 500 non-accredited holders. The biggest change is that securities given under employee compensation plans aren't counted, so that companies don't need to report for longer.
+
+But none of that required that a company list itself for public sale via IPO or any other means. And private investors on the secondary market could always buy early employee shares, JOBS act or otherwise.

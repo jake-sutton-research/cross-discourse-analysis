@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u19rifgi00w
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: asfsdgwe35r3asfdas23
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:33.750647+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yj9jnm/comment/19u19rifgi00w/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+Tensorflow was dead like in 2017. It has not been updated for ages and Google launched Jax that is the tensorflow successor a long time ago. Every ML library dropped support of tensorflow many years ago.
+
+It was already a dead platform with no support of development

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_otfiyuo
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: SpacePusseh
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.253346+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/otfiyuo/
+WORD_COUNT: 87
+
+----- COMMENT TEXT -----
+
+Yeah, I got similar responses when I asked other LLMs, but I don't think that's the case (although, I'll be honest, I don't know that much about it).
+
+Externally, in this project Claude only works with my Notion database. But that database is private and manually maintained, it only has info I personally put in it (and a few Claude generated logs). Also, the Notion space is small enough for me to be able to find anything fishy if I looked, and I didn't really find anything.

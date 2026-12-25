@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7w7ovn
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: [deleted]
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.024639+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7w7ovn/
+WORD_COUNT: 63
+
+----- COMMENT TEXT -----
+
+Is it true that Kushner has most of his wealth in Open AI? I'd love to see a source. I was able to find sources for his relation to thrive capital but the public sourcing says he digested before the transition. It would also seem like a really bad financial move to have most of your vast investment capital bet on open ai.

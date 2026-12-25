@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19rxk78yveu00
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: AquaD74
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:41.651281+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1xka3rd/comment/19rxk78yveu00/
+WORD_COUNT: 61
+
+----- COMMENT TEXT -----
+
+Absolutely, it felt distinct in a original way. Obviously it wasn't "creative" in a human way but it was unique.
+
+Now AI vid gen is just incredibly efficient VFX. Something that could be indistinguishable from what a studio could put out a few years ago.
+
+Obviously it's more useful this way but it lacks the distinctive chaos and unpredictability it had.

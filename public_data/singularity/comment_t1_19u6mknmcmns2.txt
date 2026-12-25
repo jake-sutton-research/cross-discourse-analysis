@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u6mknmcmns2
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Nathaniel820
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.129418+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6mknmcmns2/
+WORD_COUNT: 151
+
+----- COMMENT TEXT -----
+
+It has, the AI hasn't "enabled" anything here. You don't even need an algorithm for shreds this large you can literally do it by hand, it's extremely tedious but for just the small SSN card you could pretty easily do it by hand in 20 minutes if you really wanted to.
+
+Don't get me wrong using an AI-based image recognition is much more powerful than traditional ones and certainly makes it much faster, but it's nothing new. I would say it could maybe make it so much faster that it could theoretically work for tiny cuts that aren't reasonably viable otherwise (kinda like how decomping apps/games has always been theoretically doable but AI's speed makes it actually viable), but once the cuts get that small the tears and frays on the edges would start fucking with the content and make matching it kind of a lost cause regardless at that point.

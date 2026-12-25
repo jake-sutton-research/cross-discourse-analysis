@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19salyck76jk1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: greg_barton
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:28.017057+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xpt7o2/comment/19salyck76jk1/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+While watching the show I was having flashbacks to when I used to work for a tech startup.
+
+Then I learned that one of our former employees was a script consultant on the show. :)

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7wmgns
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Singularity-42
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.083998+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7wmgns/
+WORD_COUNT: 51
+
+----- COMMENT TEXT -----
+
+GPT-4o sounded like this.
+
+But all the chatbots, even the smart ones like Opus 4.6 have their peculiarities that can be annoying. E.g. with Claude (especially in Claude Code) it's "You are absolutely right!" is a meme. It likes to say that when your correct it after it royally fucked up.

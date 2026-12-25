@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o89l7ht
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: litetravelr
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.062167+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o89l7ht/
+WORD_COUNT: 61
+
+----- COMMENT TEXT -----
+
+Altman should have his humanity card revoked. Or at the least be surrounded by a board of actual humans whose only job is to veto his inhuman decisions and opinions. He's no doubt a smart guy, but his narrow view of humanity and his myopic optimism towards AI make him an incredibly dangerous and worthless person to the rest of us.

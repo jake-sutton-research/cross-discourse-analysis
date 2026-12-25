@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_phtznha
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: Yegas
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:02.264357+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1xae2gc/comment/phtznha/
+WORD_COUNT: 57
+
+----- COMMENT TEXT -----
+
+Roko’s Basilisk dictates that the coming singularity ‘machine-god’ would be incentivized to Create a realm dedicated to torturing all who opposed it or didn’t help it come into being.
+
+A true Demiurgic singularity AI would have no use for a Hell-state. Such a thing is unbalanced by nature; all Destruction, no Creation. A waste of resources.
+
+r/DemiurgicAI

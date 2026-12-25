@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u284l3tvszo
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: dws2384
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.905418+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u284l3tvszo/
+WORD_COUNT: 194
+
+----- COMMENT TEXT -----
+
+I build industrial robots and custom machinery for a living (over 20 years). When/if these get another generation or two better they will replace a ton of my work. So many processes are setup for humans already and automating them requires tearing out all or most of the equipment , replacing it with robotics, and then guarding it like crazy to make sure people can’t get near it and hurt. That is great for specialized or high-speed tasks but many places would rather just buy these and stick them in place of the human who’s already been doing the task. It’s cheaper, easier, and if it breaks you just put another one there the same as you do when an employee is sick for a day. They are also easy to upgrade if a newer generation comes out or the product or task changes. It really is a pretty ideal solution, but they aren’t there yet, and mass adoption will take a long time. We are just starting to see major manufacturers finally come around to AMR’s and self driving forklifts that have been around for 10-15 years and are finally hitting their stride.

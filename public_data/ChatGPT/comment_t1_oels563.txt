@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_oels563
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: latigidigital
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.883172+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oels563/
+WORD_COUNT: 83
+
+----- COMMENT TEXT -----
+
+God I can’t wait for someone to open source a model on par with current ones with zero guardrails. It’s insane that billions of dollars are being poured into injecting all this creepy morality into systems.
+
+Imagine we were stuck using “guidelines” from people in 1939 or 1787 or the Victorian era — it’d be ridiculous. You’d be arguing over things like whether black people are 3/5ths of a person or whether a woman showing her calves in public is acceptable and moral.

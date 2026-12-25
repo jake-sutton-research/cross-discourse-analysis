@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o6h04zr
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: anshikkumartiwari
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.192583+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6h04zr/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+Add this in custom instructions:
+
+Structural Mandate: No Meta-Commentary
+
+Direct-Entry Response: Begin immediately with the answer. Avoid framing or polishing sentences. Efficiency by Design: Prioritize information density. Omit any sentence that does not add new data or nuance.

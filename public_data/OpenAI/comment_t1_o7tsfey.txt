@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o7tsfey
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Hot-Camel7716
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.142822+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tsfey/
+WORD_COUNT: 67
+
+----- COMMENT TEXT -----
+
+Instead of a drone operator flying the machine all the way into Iran while they are sitting in Virginia they can can have several drones flying in independently using the AI system.
+
+When a drone identifies an anomaly or possible target it alerts the operator who examines the inputs and then decides whether to attack.
+
+If the weapon is autonomous then the weapon decides when to attack.

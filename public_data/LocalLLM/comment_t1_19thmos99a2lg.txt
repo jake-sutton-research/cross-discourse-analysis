@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19thmos99a2lg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: AndThenFlashlights
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:34.764654+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yagojy/comment/19thmos99a2lg/
+WORD_COUNT: 56
+
+----- COMMENT TEXT -----
+
+He'd probably hook an ambient radiation detector up to the random seed generator for an LLM and convince himself this is how God speaks to him through cosmic rays.
+
+Or he'd fine tune a model with some deeply unfortunate terminology for certain groups of people.
+
+It was always a toss up with him, rest his soul.

@@ -1,0 +1,25 @@
+DOCUMENT_ID: t1_o2kgi3x
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: DacoMalfoy
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.860738+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o2kgi3x/
+WORD_COUNT: 195
+
+----- COMMENT TEXT -----
+
+Appreciate the answer and the DM! Great POC.
+
+I made those questions because I'm having a hard time to get my head around the design of the whole system, langchain or not. I have tried langraph and the graph approach helps, but still, the tech stack is not the core of the problem, is it?
+
+I wonder how to learn to think better around this. I haven't found great content yet.
+
+Some context about me:
+
+I'm trying to learn by developing a MVP at my current job as a side quest. It is an assistant for a SCADA industrial app. The app is complex, vocabularies are huge, >100 data models, many cases, high precision and consistency requirements, low budget...
+
+I want to design it so it provides value from day 1 after the MVP, but in a way that makes it clear for me how to grow the amount of models and logic of the app it can handle, once foundations are in place (backend, frontend, persistence, state, human in the middle, and specially a feature-wise scalable workflow/agentic arquitecture.)
+
+I'm getting some advances on the MVP, but not so many on the clarity long term.

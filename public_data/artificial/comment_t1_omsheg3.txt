@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_omsheg3
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Unable_Dinner_6937
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.235333+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omsheg3/
+WORD_COUNT: 73
+
+----- COMMENT TEXT -----
+
+Just as a side note on that topic, has anyone been watching a video where sound effects - like gunfire or a jet taking off - are translated into words by the subtitling AI?
+
+I was watching a video of a guy dropping a bunch of pans and all you heard was clanging and banging sounds, and the subtitles popped up with "I don't I don't know Don't go Wow That's not me."

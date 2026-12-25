@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7wiasq
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: buddha2490
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.217513+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7wiasq/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+I cancelled my subscription to ChatGPT this morning. I already have a max plan through anthropic for Claude Code and various AI projects. I may expand it to the $200 a month plan.
+
+I absolutely support Anthropic’s decision here.

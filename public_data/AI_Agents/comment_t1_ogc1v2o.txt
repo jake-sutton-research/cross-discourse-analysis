@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_ogc1v2o
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Affectionate-Row-508
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:32.338823+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1sbhal2/comment/ogc1v2o/
+WORD_COUNT: 57
+
+----- COMMENT TEXT -----
+
+this is actually a big shift, local models getting this capable changes a lot, feels like privacy and control will push more people toward local, especially for sensitive work, but cloud still wins on scale, speed, and convenience for most use cases, probably ends up being a hybrid where people use both depending on what they need.

@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_on1g8xs
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: thinspirit
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.260470+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/on1g8xs/
+WORD_COUNT: 75
+
+----- COMMENT TEXT -----
+
+Based take on AI.
+
+Most important thing he said is: "you could already make any game you wanted, the technology is already commoditized"
+
+For everything to do with AI.
+
+We could already do the stuff. Now it's just faster? No one stops to ask why they're doing something enough. This is why there's so much slop now. People are doing things "just because" they want to use the new tech, not because they should have.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rlh8536wna9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: GnistAI
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.268205+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rlh8536wna9/
+WORD_COUNT: 81
+
+----- COMMENT TEXT -----
+
+If OpenAI hinders the use of their tools for legitimate purposes, such as exercising your property rights and your right to repair, I for sure will hold that against them. And I have every right to air that grievance. Just because a corporation has a legal right doesn’t mean we should shut up about them using it immorally. "Oh, Nestle has every legal right to pump that town's groundwater dry during a drought, how childish of you to point it out."

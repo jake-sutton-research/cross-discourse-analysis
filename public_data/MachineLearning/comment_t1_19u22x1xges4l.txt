@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u22x1xges4l
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: yoshiK
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:37.135360+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yjh08x/comment/19u22x1xges4l/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+We scanned the source data of over a million papers for sequences that common generators produce from common seeds. In each of the 500 presented here,
+
+That is a fraud rate of 5x10-4 Now I don't think that the scientific process actually produces three nines, but that's a far cry from utterly broken.

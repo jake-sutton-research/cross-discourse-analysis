@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u6lmjm7nx0j
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Crying_Reaper
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.096097+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6lmjm7nx0j/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+Issue is the good it can do absolutely does not economically justify the obscene amount of money used to get it to this point. The only way to justify burning this much money is to get it into as much stuff as possible. Even if it helps nothing but actively makes things worse.

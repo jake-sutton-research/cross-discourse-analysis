@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p88nerq
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: brian1183
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:51.886692+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1w97ssh/comment/p88nerq/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+Wow. It seems to do so much better at making Denzel seem "real" than if you just had it create some ordinary guy and make a voice for him. Those always look and sound so robotic. This feels very realistic.

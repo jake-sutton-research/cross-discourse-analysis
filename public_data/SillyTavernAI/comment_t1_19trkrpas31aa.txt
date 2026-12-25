@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19trkrpas31aa
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: TriDificilPalmas
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:14.510618+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1yf2s42/comment/19trkrpas31aa/
+WORD_COUNT: 50
+
+----- COMMENT TEXT -----
+
+I don't even use 5.3 anymore because these lines are absolutely the worst. What a downfall, and to think I used to have some memorable RPs with GLM 4.7-5.1...
+
+The only hope for next GLM releases is to leech on Gemini Models so that the writing becomes bearable again 😅

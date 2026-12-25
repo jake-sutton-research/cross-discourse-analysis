@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7tnah5
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: ChronoHax
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.184878+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tnah5/
+WORD_COUNT: 95
+
+----- COMMENT TEXT -----
+
+You know one good thing is that we all know AI ain’t jack shit without great devs behind it, and there’s so much attack vector due to use of AI, so ironically maybe it’ll be for the best that OpenAI is in this because I can’t wait to see some serious critical data leaks or something due to this and maybe one day US will change for the better, no country or government is perfect by any means but let’s be real, China don’t need any propaganda machine anymore now that US is this horrible

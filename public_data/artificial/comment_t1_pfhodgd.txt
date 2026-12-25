@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pfhodgd
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Castle_Five
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.736254+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pfhodgd/
+WORD_COUNT: 64
+
+----- COMMENT TEXT -----
+
+Intellectual property does more harm than good when it comes to innovation and creativity. Profit motive gives us generic and uninspired sequels, cease and desist letters to derivative fan projects, etc. I'd rather live in a world without IP where everyone who is making stuff is doing it for free just because they love it. Good riddance to those doing it for money imo.

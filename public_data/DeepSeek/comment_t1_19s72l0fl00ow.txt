@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19s72l0fl00ow
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: No_Stock_8271
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:35.245027+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1xogtx2/comment/19s72l0fl00ow/
+WORD_COUNT: 80
+
+----- COMMENT TEXT -----
+
+You are sort of right. It has been possible (and I am almost certain I have seen it done years ago) to do this. The main point is, this would have been one complex feature. Your software would have had maybe 3 of them and no one would ever use them, because people forget that for this very specific reason, There is a smart feature.
+
+Now AI can do this for tons of stuff, so people will start using it.

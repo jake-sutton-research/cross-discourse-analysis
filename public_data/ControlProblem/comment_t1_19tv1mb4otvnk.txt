@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tv1mb4otvnk
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Dubious-Decisions
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.782508+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tv1mb4otvnk/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+There's really no good case to be made for humanoid-style combat robots. There are much more efficient, reliable, survivable form factors than one shaped like a person. Meaningful pieces of combat gear either fly, have wheels, or tracks. Human shapes are just drone targets now.

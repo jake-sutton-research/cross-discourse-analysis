@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u7gzgq4bn51
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: whyfollowificanlead
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.125784+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u7gzgq4bn51/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+I think that's the problematic part of it all. As a domain expert, you can check results for plausibility even but as a layman you just take for granted that the AI, indeed, made no mistake. I think that can lead to problematic situations.

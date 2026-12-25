@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7u7jzd
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: lushico
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.166434+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7u7jzd/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+Gemini can be so fucking dumb sometimes. I use the CLI for support with my code base and its understanding is so shallow compared to Claude. Gemini has misled me so many times and hardly ever gets it right the first time

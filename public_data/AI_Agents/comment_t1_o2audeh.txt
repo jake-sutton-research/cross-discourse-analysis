@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o2audeh
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: LastDayz123
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.880747+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o2audeh/
+WORD_COUNT: 70
+
+----- COMMENT TEXT -----
+
+I had some basic knowledge of data science, I worked on antifraud systems before, when Midjourney was released it had a wow effect on me, so i started learning torch, first torchvision (its easier to understand) then progressed to NLP level then did some POC`s with LLM`s and langchain then started with another company... I would say the core to this whole ai engineering thing is understandin ML and torch...

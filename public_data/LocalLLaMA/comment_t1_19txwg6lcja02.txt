@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19txwg6lcja02
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: ResponsiblePoetry601
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.259445+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txwg6lcja02/
+WORD_COUNT: 140
+
+----- COMMENT TEXT -----
+
+I've been experimenting with something similar, but taking it a bit further but never thought of going blu-ray and that will be a nice add if i manage to get my hands on one external drive like that... I've managed to fit Qwen3.5 4B, LFM3-1.7B, offline Wikipedia, a local knowledge library and the inference engine on a single 128GB USB stick. Nothing crazy but it works. The idea is to plug it into an "old" /any computer and have both AI and best possible human knowledge available without an internet connection or cloud dependencies. EMP's are a different story...
+
+It's already running on macOS and Linux. I call it TTL.Pocket. I've written about the experiment https://www.tinylittlelab.com/newsletter/features/noahs-ark-128gb/
+
+Planning to make the project public on GitHub soon :) but i'll have to strip away some content first so i can share it.

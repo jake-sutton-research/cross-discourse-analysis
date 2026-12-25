@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19s7oi9f911tt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: ayashiemon
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:35.249922+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1xogtx2/comment/19s7oi9f911tt/
+WORD_COUNT: 148
+
+----- COMMENT TEXT -----
+
+In education, students must feel that they fully understand what is going on. This demo, however, shows different things unexpectedly and in rapid succession, like a magic show. Students might be impressed by the technology used in the lecture, but they will surely forget what was discussed.
+
+The rules governing what can happen in the classroom should be predictable. From this perspective, the traditional rule that "the blackboard shows only what someone has written" is actually productive rather than restrictive because it enforces a relationship between human action and the information presented. It is obvious to students that the content on the blackboard comes from the teacher, and they naturally pay attention to what the teacher thinks and how the teacher thinks.
+
+Well-prepared, individually paced, hands-on activities are the most effective method of teaching. Teachers could simply use AI to develop materials before class, rather than during class.

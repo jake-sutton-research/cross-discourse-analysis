@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19stytdrcd1c3
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Bread4Dayz
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:59.980408+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1xwzqeg/comment/19stytdrcd1c3/
+WORD_COUNT: 52
+
+----- COMMENT TEXT -----
+
+It’s true. AI models are tools that are driven by human prompts. The main risk is from malicious prompts being given to AI models. AI agents could still go “rogue”, but this would likely be in the form of the agent misinterpreting the prompt and doing damage when no harm was intended

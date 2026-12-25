@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u6pgr67shd1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: kaityl3
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.092672+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6pgr67shd1/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+I think you are missing the part that you don't have to work in architectural forensics to have access to this anymore, you just need an app on your phone and to pay $20/month
+
+That's kind of what makes it a big deal

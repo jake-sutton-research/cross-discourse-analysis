@@ -1,0 +1,95 @@
+DOCUMENT_ID: ebf51da3192b1e50
+SOURCE_TYPE: institutional
+PLATFORM: web
+ORGANISATION: Meta AI
+SOURCE_CATEGORY: ai_companies
+DOCUMENT_TYPE: html
+TITLE: Request for Proposals
+AUTHOR: 
+PUBLISHED_DATE: 2026-01-01
+COLLECTED_AT: 2026-12-24T16:03:56.590120+00:00
+URL: https://ai.meta.com/research/request-for-proposals
+WORD_COUNT: 268
+
+----- DOCUMENT TEXT -----
+
+Products
+AI Research
+Resources
+About
+AI Developers
+Try Muse
+Request for Proposals
+Research proposal requests to deepen collaboration with academia and foster further innovation in AI.
+Open Proposals
+Diplomacy
+Meta AI is pleased to invite the community to respond to this call for proposals on research in the area of human-AI cooperation through natural language using Diplomacy as the foundational environment.
+Learn More
+Closed Proposals
+No Language Left Behind
+Meta AI’s No Language Left Behind (NLLB) project leverages cutting edge machine translation technology to translate written text in 200 languages.
+Learn More
+Machine Learning
+Machine Learning on Graph Data personalizes recommendations for better capturing users’ interests and providing highly relevant content.
+Learn More
+Dynabench
+Dynabench is a research platform for data collection and benchmarking that collects data dynamically, with humans and models in the loop.
+Learn More
+Mephisto
+Mephisto is a suite of tools for launching, monitoring, open-sourcing, and reviewing crowdsourcing tasks.
+Learn More
+Help Us Pioneer the Future of AI
+We share our open source frameworks, tools, libraries, and models for everything from research exploration to large-scale production deployment.
+Join Our Team
+Meta AI
+Assistant
+Media Generation
+Muse
+Agent
+AI agents explained
+What is agentic AI
+Agentic AI examples
+AI Research
+Overview
+Projects
+Resources & tools
+Publications
+GitHub
+Resources
+Blog
+Learning Hub
+Demos
+About
+Overview
+Open Source
+Careers
+Meta AI
+Meta AI
+Assistant
+Media Generation
+Muse
+Muse
+Agent
+AI agents explained
+What is agentic AI
+Agentic AI examples
+AI Research
+AI Research
+Overview
+Projects
+Resources & tools
+Publications
+GitHub
+Resources
+Blog
+Learning Hub
+Demos
+About
+About
+Overview
+Open Source
+Careers
+Privacy Policy
+Terms
+Cookies
+Meta © 2026

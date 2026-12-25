@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_o6gl524
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Geoclasm
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.203872+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6gl524/
+WORD_COUNT: 50
+
+----- COMMENT TEXT -----
+
+I asked ChatGPT for a simple one-word 'yes or no' answer to a fairly technical question.
+
+It shat out 'Yes'.
+
+One letter at a time.
+
+Over five seconds.
+
+Like it was constipated or I'd asked it to choose its favorite child and I was going to shoot the other one.

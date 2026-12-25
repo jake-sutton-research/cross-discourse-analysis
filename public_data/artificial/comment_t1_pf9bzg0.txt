@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pf9bzg0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: pet3121
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.731423+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf9bzg0/
+WORD_COUNT: 50
+
+----- COMMENT TEXT -----
+
+How is this piracy if the AI decompile the game and rewrite it no?  Is like that Mario 64 port for PC that is fully legal because it doesn't use any code from Nintendo. My understanding was that they can copyright the code but not the result of a code.

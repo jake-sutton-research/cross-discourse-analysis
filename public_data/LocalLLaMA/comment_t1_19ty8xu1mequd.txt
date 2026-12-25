@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ty8xu1mequd
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: No-Refrigerator-1672
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.222669+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19ty8xu1mequd/
+WORD_COUNT: 55
+
+----- COMMENT TEXT -----
+
+ZFS does the same thing as RAID (makes reduntant copies on multiple drives and validates data upon read), except it's way more flexible, configurable, and isn't tied to the motherboard/pcie card, migrating the array to another PC takes like 1 console comand on each, and little more time than hauling the disks. RAID is obsolete.

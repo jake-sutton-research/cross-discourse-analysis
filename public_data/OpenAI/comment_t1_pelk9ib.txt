@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pelk9ib
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: odenheroden
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.591946+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pelk9ib/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+Mostly it's some security guy who doesn't want to hurt their ego by admitting it's a big deal. They'll ignore you or treat you like you're against them everytime you try to report bugs or vulnerabilities.

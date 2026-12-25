@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pf72bx0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: slavmaf
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.737724+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf72bx0/
+WORD_COUNT: 58
+
+----- COMMENT TEXT -----
+
+You tell Haiku to roughly plan it out and tell it you intend to use Opus for the real work. Claude Opus will happily follow Haiku's plan, and even expand it if needed, without complaining.
+
+Alternatively, use DeepSeek for everything, as it's about 90% as good as Opus anyway (in programming) and is up to 40 times cheaper.

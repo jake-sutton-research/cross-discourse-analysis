@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_perb6vi
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: decreement1
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.582028+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/perb6vi/
+WORD_COUNT: 55
+
+----- COMMENT TEXT -----
+
+Exactly, most free models are already good enough to do most everyday tasks, Only way I can think of the frontier companies become profitable is if they use their internal models to advance medicine, physics etc and then keep the discoveries behind a paywall. Then again it is not something I would put past them.

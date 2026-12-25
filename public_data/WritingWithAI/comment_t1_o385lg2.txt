@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o385lg2
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: WritingWithAI
+AUTHOR: JGPC
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T19:00:41.577855+00:00
+URL: https://www.reddit.com/r/WritingWithAI/comments/1qpiulx/comment/o385lg2/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+I've also tried some apps and so far i keep coming back to Saylo. Yes, it has flaws like after a long run the bot forgets things, but compared to others i've tried, this is basically the least problematic for me.
+
+Chai and emochi are close seconds, btw

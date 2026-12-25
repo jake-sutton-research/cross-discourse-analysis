@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19txl8xiu9bol
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: millennial_falcon__
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.224953+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txl8xiu9bol/
+WORD_COUNT: 54
+
+----- COMMENT TEXT -----
+
+Did ya'll investigate using optical media and multipart rar files plus a decent amount of par2 files? Ideally you'd make duplicates of the optical media and store them in different places, and then if bitrot became an issue you could hopefully use the non-corrupt rar segments / par2 files to construct a valid record.

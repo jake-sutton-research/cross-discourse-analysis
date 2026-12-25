@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o6kxqjz
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: jaflm24
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.182825+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6kxqjz/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+Seriously. I can't stand it, it just starts rolling over itself over and over. I have been using Gemini for studying because it also has a very cool feature to make interactive exam-tests and even give you percentages and analyze your results.

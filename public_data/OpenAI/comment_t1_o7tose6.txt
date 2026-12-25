@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7tose6
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Crazy-Problem-2041
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.181686+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tose6/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+Nah I think DoW just didn’t like Anthropic unilaterally enforcing terms long after agreements had been made. Don’t think DoW actually had issues with the specifics, especially as there are already laws enforcing this (which they may end up breaking anyways..)

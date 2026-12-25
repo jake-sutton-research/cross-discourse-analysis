@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rk9ad803y74
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: bulking_on_broccoli
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.263210+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rk9ad803y74/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+I once was baking bread, and was talking about it with my wife. I asked Alexa to set a timer, and I got an affirmative with an additional “I bet your bread will turn out well!”
+
+Since then, I’ve unplugged her.

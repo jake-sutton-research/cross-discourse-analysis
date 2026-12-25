@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u6hxry04wkl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: jhhertel
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.099086+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6hxry04wkl/
+WORD_COUNT: 76
+
+----- COMMENT TEXT -----
+
+well it took the human probably an hour to pick all the bits out and arrange them flat without touching, thats a serious expense right there. I think that step will be the bottleneck for quite a while. They would need to automate that step quite a bit. But you can imagine them doing that with a machine maybe that agitates them and takes pictures, with enough time you should get clean pictures of every bit.

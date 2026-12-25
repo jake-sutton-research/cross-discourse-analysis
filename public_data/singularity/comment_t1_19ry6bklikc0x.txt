@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ry6bklikc0x
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Away-Cost8318
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.288157+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19ry6bklikc0x/
+WORD_COUNT: 56
+
+----- COMMENT TEXT -----
+
+I mean if you know what ACR is this was plainly obvious, glad someone finally figured out how to get in and disable the stuff, I have just been blocking the dns'sbut I would like my tv to stop lagging and I know this is the cause of it. Also I dont like to be tracked.

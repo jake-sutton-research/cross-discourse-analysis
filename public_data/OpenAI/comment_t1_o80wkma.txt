@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o80wkma
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: 0xP0et
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.066008+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o80wkma/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+Dude, I will dance on the spot when I receive the news that they have failed.
+
+I have begun to seriously hate big corpo that pushes AI.
+
+I think AI can be useful as a tool, but it will never be the entire toolbox.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7trzk9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: KamikazeArchon
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.124602+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7trzk9/
+WORD_COUNT: 71
+
+----- COMMENT TEXT -----
+
+Anthropic said, paraphrased: "they promised us no mass surveillance or autonomous weapons, but put in clauses that let them change their mind at will (which makes the promise useless). They refused to take out those clauses."
+
+Altman is just saying the first part about the promise, and is ignoring the rest. If they had removed the "change at will clauses", Altman would have said that, as it's key to the situation.

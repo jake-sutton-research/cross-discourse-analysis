@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7w0wd2
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: exadeuce
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.139082+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7w0wd2/
+WORD_COUNT: 65
+
+----- COMMENT TEXT -----
+
+It's the DOD. There is no DOW. Congress created the Department of Defense in the 1947 National Security Act and they have passed no bill changing the name. Orange baby and drunk frat bro soldier cosplay can call it what they want, but that's not its name.
+
+DOD wants "we will do nothing illegal" because they can just say "autonomous killbots are legal, fuck off."

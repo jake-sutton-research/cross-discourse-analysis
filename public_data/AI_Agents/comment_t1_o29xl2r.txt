@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_o29xl2r
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: DacoMalfoy
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.859445+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o29xl2r/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+Hi! Encouraging words!
+
+I wonder:
+
+Coming from SW + langchain + fastapi, can you actually perform for what you were hired? (To me it seems way more complex than learning the stack, but I very easily be wrong)
+
+Can you drop some POC examples?
+
+Thanks

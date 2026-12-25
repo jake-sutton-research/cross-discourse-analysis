@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oemknas
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: sudo999
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.874707+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oemknas/
+WORD_COUNT: 49
+
+----- COMMENT TEXT -----
+
+The problem is the "bias" is a feature and not a bug. These models are built to reflect human norms - and I mean "norms" both in terms of social and political norms and in terms of statistical norms, because this is the territory where they become synonymous. GIGO.

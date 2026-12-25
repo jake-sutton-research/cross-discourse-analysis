@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o24syfu
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Soger91
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.877052+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o24syfu/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+I wish you the best and hope you find another company soon. Your workplace sounds awful, reminds me of the description of Theranos management in "Bad Blood", people with no understanding of tech making decisions they should leave to more qualified people.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19typ8sc3jddt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: ShelZuuz
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.861657+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19typ8sc3jddt/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+They're being designed to be factory workers first where they will work in roped off controlled environments at first, not directly along humans.
+
+It will take many years of iteration before they're safe to use at home.

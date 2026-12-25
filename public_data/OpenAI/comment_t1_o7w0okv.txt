@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7w0okv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: bobbymcpresscot
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.111835+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7w0okv/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+Every post I’ve seen about Anthropic for the last few days has been going into detail about them needing to bend the the DoDs demands did their shareholders grow a spine in the last 24 hours?

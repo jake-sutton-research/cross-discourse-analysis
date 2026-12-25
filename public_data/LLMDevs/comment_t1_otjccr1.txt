@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_otjccr1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: Risko4
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.227942+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/otjccr1/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+No I don't need to expand my definition of a word that's alreadt defined to fit a new niche. They function through advanced pattern recognition rather than conscious understanding. They do however contain instrumental knowledge.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u0y3cxvb7gi
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: s0cks_nz
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.822345+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u0y3cxvb7gi/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+A robot clever enough to do chores in any house, let alone cook meals, means there'll be plenty more robots doing the jobs humans used to do. You won't have a robot because you'll be out of work and unable to afford one.

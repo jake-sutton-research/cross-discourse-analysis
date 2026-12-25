@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pffpi4a
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: terAREya
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.742012+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pffpi4a/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+What happens when ai is “good enough” to create a game from an idea and you can share with friends and no longer need game developers? I assume the future game dev company is actually a gaming frontier model you pay to use ?

@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_peh2mao
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Bastion80
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.564519+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/peh2mao/
+WORD_COUNT: 64
+
+----- COMMENT TEXT -----
+
+Never reveal exploits or similar vulnerabilities to these big companies.
+
+Four years ago, I found a Windows 11 exploit involving WinRAR that allowed malware to be installed without Microsoft Defender even blinking. I reported it through Microsoft's bug bounty program.
+
+They refused to pay anything, claiming the issue was with WinRAR, not Windows. But in the end, Microsoft patched the exploit anyway.
+
+Never again.

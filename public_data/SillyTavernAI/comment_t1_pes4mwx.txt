@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pes4mwx
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: aiiiiiaiaiaiaiwater
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.448600+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/pes4mwx/
+WORD_COUNT: 51
+
+----- COMMENT TEXT -----
+
+The distinction between “small by design” and “starts small because modules are disabled” is helpful. For the presets you tried yourself, did you compare them using the same character card and opening scene? A few matched examples would make it easier to separate the preset’s effect from the model’s writing style.

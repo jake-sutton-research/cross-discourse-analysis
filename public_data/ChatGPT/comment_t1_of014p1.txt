@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_of014p1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Andrew-150
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.896344+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/of014p1/
+WORD_COUNT: 46
+
+----- COMMENT TEXT -----
+
+Oh no, someone isn't a chronically online troglodyte in a subreddit! They must be a fake person! Literally try it yourself and don't tell it it's a test. It does the same thing with Palestine. If you can't understand geopolitical influence over data models you're NGMI.

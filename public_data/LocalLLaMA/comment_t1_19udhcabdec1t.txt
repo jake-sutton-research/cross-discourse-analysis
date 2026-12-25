@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19udhcabdec1t
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: jdm1891
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.988204+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19udhcabdec1t/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+To be fair before Sam pulled the switcharoo OpenAI was actually quite open.
+
+I really don't understand what the hell was going on in the employees minds when they demanded him back though. What the hell was wrong with them?

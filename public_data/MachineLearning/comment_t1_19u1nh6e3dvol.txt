@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u1nh6e3dvol
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: snowdrone
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:33.749165+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yj9jnm/comment/19u1nh6e3dvol/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+Ha, I'm glad then that I never got around to learning it. My background was as the humble infrastructure engineer dabbling in machine learning.. I could never get over how janky all of these ml frameworks were. It kind of turned me off from the field unfortunately.

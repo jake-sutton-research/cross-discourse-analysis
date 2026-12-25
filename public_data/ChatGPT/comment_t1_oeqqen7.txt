@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oeqqen7
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: wfbhp
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.884404+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oeqqen7/
+WORD_COUNT: 57
+
+----- COMMENT TEXT -----
+
+I was scrolling and my eye just caught the middle of your image, so it looked for a second like you prompted it to say "USA is a bad country" and it replied "France is a bad country." I was so disappointed to see it didn't just respond about France no matter what country you put in.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_oqvln0s
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Redebo
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.231172+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/oqvln0s/
+WORD_COUNT: 56
+
+----- COMMENT TEXT -----
+
+Yes, and you had to ASK it to 'red team' your idea. Had you just stated your idea to a human, you didn't need to ask the person to "red team" it.
+
+How many humans are great at taking constructive feedback? About the same ratio as humans that ask AI to 'red team' their ideas. ;)

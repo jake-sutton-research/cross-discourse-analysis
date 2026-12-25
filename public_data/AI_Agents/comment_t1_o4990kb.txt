@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o4990kb
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Ok-Development-9420
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:19.534023+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qydazj/comment/o4990kb/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+So smart! How do you determine what’s a complex task vs not - how can I know which model to use where I’m saving money but not at the cost of performance and end-finished product?

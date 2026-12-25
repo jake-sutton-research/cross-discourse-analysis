@@ -1,0 +1,17 @@
+DOCUMENT_ID: 47f3947cc1cb7d65
+SOURCE_TYPE: institutional
+PLATFORM: web
+ORGANISATION: Anthropic
+SOURCE_CATEGORY: ai_companies
+DOCUMENT_TYPE: html
+TITLE: Recursive Self-Improvement and the Pace of AI Progress
+AUTHOR: Charles I Jones; Johannes Hermle; Benjamin F Jones; Anton Korinek; Christopher Tonetti; Peter McCrory
+PUBLISHED_DATE: 2026-12-10
+COLLECTED_AT: 2026-12-24T15:59:46.193905+00:00
+URL: https://www.anthropic.com/research/working-papers/2026-04
+WORD_COUNT: 114
+
+----- DOCUMENT TEXT -----
+
+Abstract
+This paper uses an economic model of recursive self-improvement (RSI) to interpret the recent acceleration in Anthropic’s version of the Epoch Capabilities Index (AECI), an overall measure of AI performance. In the model, capabilities accelerate when growing research inputs and the feedback from AI automating research outweigh the fact that ideas get harder to find. Absent efforts to pace AI’s progress, we find that the AECI, around 186 today, exceeds 300 by the end of 2028 in 69 percent of the cases we examine. For comparison, this is at least as far above today’s frontier as today’s frontier is above GPT-2, a 2019 model that could barely string together a few coherent sentences.

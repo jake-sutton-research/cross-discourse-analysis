@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o6mznyx
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Powered-by-Din
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.179520+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6mznyx/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+I used chatgpt to translate a songs lyrics once.
+
+Another day I was using it as my poor man's therapist, and it closed off by "go do something you enjoy - read a book, play a game, or translate some lyrics". Yeah.

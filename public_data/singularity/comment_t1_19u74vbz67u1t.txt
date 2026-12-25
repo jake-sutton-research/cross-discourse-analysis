@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_19u74vbz67u1t
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: tdp_equinox_2
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.095391+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u74vbz67u1t/
+WORD_COUNT: 114
+
+----- COMMENT TEXT -----
+
+You should use an LLM to write your reddit comments, I guarantee it has greater reading comprehension than you do.
+
+The obvious "we" in my statement is the chuds who try to push ai incredibly hard, who focus on useless shit like summarizing documents or generating terrible fucking food truck menus.
+
+What I'd like them to instead focus on is what benefit it can bring to society, such as deep research advancements, medical science discoveries, or mathematical exploration.
+
+But instead we get idiots in reddit comment threads who fail to understand the basic concept of a 2 sentence post; so maybe some of us do need it to summarize emails.
+
+Good luck with that.

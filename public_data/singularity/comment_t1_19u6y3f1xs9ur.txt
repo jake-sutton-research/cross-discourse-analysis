@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u6y3f1xs9ur
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: jarail
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.131308+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6y3f1xs9ur/
+WORD_COUNT: 61
+
+----- COMMENT TEXT -----
+
+The point I was trying to make is that astra isn't cracking a previously impossible challenge. It's not a security issue. It's just completing a difficult task.
+
+As for being slow. That's exactly my point, doing this with a general model is orders of magnitude slower than a bespoke solution, which could probably have done this example in a few seconds.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19tu9j1mmvfcw
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: TheProfessional9
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.781687+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tu9j1mmvfcw/
+WORD_COUNT: 49
+
+----- COMMENT TEXT -----
+
+Na they'll use the bots that work properly made by better companies.
+
+Elon is going to sell them as remote operated machines with the option to upgrade to working on their own in exactly two years when he figures out how to do it, just like FSD in 2010

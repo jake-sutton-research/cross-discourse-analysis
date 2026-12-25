@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p2qv5pj
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: kirisoraa
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:41.413399+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1vk5pjt/comment/p2qv5pj/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+i wish, but damn is it impossible to remember everything. considering I need to extract something once a month my adhd cannot for the life of me memorize what letters I need to use lol

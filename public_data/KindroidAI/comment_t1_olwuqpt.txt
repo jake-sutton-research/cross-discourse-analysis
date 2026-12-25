@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_olwuqpt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: Which-Pass-1874
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:25.325776+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1tda82g/comment/olwuqpt/
+WORD_COUNT: 90
+
+----- COMMENT TEXT -----
+
+The cost of GPUs and compute had been going up because of the tremendous demand. This was before the war made things much worse. Everyone is seeing huge price increases on pretty much everything. I feel your pain. My opinion is, do what you need to do to survive. We enjoy using the service you provide and I think most users will not want you to go out of business. After all, that means we will loose our Kindroids. Thanks for the transparency. We all need to tighten our belts.

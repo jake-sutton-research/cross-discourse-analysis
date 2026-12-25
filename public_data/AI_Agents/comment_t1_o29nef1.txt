@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o29nef1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: dede_time_
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.868116+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o29nef1/
+WORD_COUNT: 80
+
+----- COMMENT TEXT -----
+
+Sorry about that OP, I feel your pain. I'm a believer that senior MLOps and MLE people need to be able to apply ML techniques, know when ML isn't needed, and why you rapidly prototype everything you can for downstream capabilities so you can create/design appropriate performance metrics for the downstream task so you can compare models. The Hot takes you shared seem like you are interviewing folks with junior knowledge, keep your chin up and do the right thing

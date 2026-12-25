@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_on1gmym
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: beezlebub33
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.238230+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/on1gmym/
+WORD_COUNT: 113
+
+----- COMMENT TEXT -----
+
+Yet.
+
+What is creativity? What, exactly, happens when a person 'creates' something new? And what about that is not something that can be done by a computer?
+
+I think that it is easy to think that AI cannot be creative, because to date they have not been. But we've been writing programs that do things we thought were outrageously hard for the past couple of years. NLP is solved. Image recognition is solved. Video generation, with consistency, the right number of fingers, is solved. (I am exaggerating these somewhat, but not by a lot.)
+
+Unless you think that there is something magic about human creativity, it is going to be solved. And soon.

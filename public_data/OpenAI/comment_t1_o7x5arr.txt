@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7x5arr
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: researchmaven4673
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.058347+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7x5arr/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+He said he didn’t get how anyone could raise a baby without AI. Like if you don’t know how to ask OTHER HUMAN BEINGS for parenting advice when you need it you probably shouldn’t procreate in the first place

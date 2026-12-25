@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o6kl7ps
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: I_HATE_YELLING
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.160183+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6kl7ps/
+WORD_COUNT: 61
+
+----- COMMENT TEXT -----
+
+Nobody said calculators fucking did they though? Intelligence in this case is the capacity to learn "undefined parameters". So when people talk shit without knowing, that AI obviously learns things you tell it to learn, that doesn't even count as intelligence.
+
+It is Intelligent, because thanks to the hidden layers, it also learns things that it isn't necessarily supposed to learn.

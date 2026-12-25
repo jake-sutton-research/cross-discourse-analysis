@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_petexpt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: Kahvana
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.465338+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/petexpt/
+WORD_COUNT: 102
+
+----- COMMENT TEXT -----
+
+In that case, hope Voyage v4 testing can wait until sunday, hope to have released Voyage v4 full by then!
+
+If possible I would give it about 50 turns per preset, some subtle things you can only notice a few turns in.
+
+For example, I only noticed after 50 turns that I was stacking too many game systems, which made the exp version slide back into generic behaviour or dilute the effects of my prompts.
+
+Once again, thank you for trying my work, and thank you for featuring it with such a cute chibi design! (I need to design a proper mascot!)

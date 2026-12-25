@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_ph1u32i
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: makinenxd
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.715279+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/ph1u32i/
+WORD_COUNT: 84
+
+----- COMMENT TEXT -----
+
+Dont have any, mostly was just googling where to find files, find the data, feed AI data/files to look at, make the AI do plans on how to implement everything, have it do those steps it laid out individually in pieces, afterwards ask it to confirm is everything right, then just test and continue adding features.
+
+For example for the map I googled where the files are located and how to convert them into UE5, fed that info to AI and it did it.

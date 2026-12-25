@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_oqudq7l
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Worth-Novel-2044
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.230846+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/oqudq7l/
+WORD_COUNT: 82
+
+----- COMMENT TEXT -----
+
+With Claude 4.6 and later, at least, I've found I actually get disturbingly good (not just "harsh" or "direct" but actually good, quality) criticism if I ask it to "red team" a thing I wrote.
+
+As in (and I am an AI-phobe so when I say this I am saying a lot) some of its criticism of a short story I'm very proud of was indistinguishable from some of the kinds of things I know my mentors might have said about it.

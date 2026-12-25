@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_oekxqyx
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Marvellover13
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.897990+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oekxqyx/
+WORD_COUNT: 76
+
+----- COMMENT TEXT -----
+
+Every couple of days a similar pic comes up, unless you manage to recreate it in 3 separate accounts which will make it statistically significant enough it's just another case of the ai just giving you a response it felt like.
+
+On many of these posts some comments say they managed to apply this to everything, others didn't manage to apply to anything and other recreated your image.
+
+Put simply it's just a quirk of ai

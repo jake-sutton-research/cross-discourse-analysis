@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_p1k9uiv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: Dependent_Wave_5433
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:27.834401+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1vbzuv7/comment/p1k9uiv/
+WORD_COUNT: 127
+
+----- COMMENT TEXT -----
+
+According to Liang Wenfeng, the hardware cost of developing a new model can be recovered in around ten months, so they are probably still making money.
+
+DeepSeek is highly focused on squeezing maximum performance from hardware and reducing costs through architecture and engineering. It also started with only a few dozen people, so its salary and operating costs were tiny compared with OpenAI or Anthropic. Low cost is essentially its main competitive advantage.
+
+Before founding DeepSeek, Liang had already founded High-Flyer, a successful quantitative hedge fund, and DeepSeek grew out of its AI research efforts. So it had strong financial backing from the beginning. Some people speculate that High-Flyer may also profit from market movements caused by DeepSeek releases, although there is no hard evidence for this.

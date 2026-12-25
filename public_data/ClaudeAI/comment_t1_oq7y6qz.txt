@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_oq7y6qz
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: trevormead
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:59.293497+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1tz1tzv/comment/oq7y6qz/
+WORD_COUNT: 113
+
+----- COMMENT TEXT -----
+
+"I answered based on my general knowledge of past meeting attendance, which is highly consistent. However, my training set only includes data up to March 1, and today is June 6. I should have checked my calendar for the most recent information instead of guessing.
+
+Thinking...
+
+After checking my calendar, I see I had a conflicting item spanning one hour before to two hours after yesterday's meeting named 'fucking around'. It appears this obligation took a higher priority than yesterday's meeting, and I did not attend because I was busy fucking around instead. Would you like me to mark future instances of this meeting as important, so they take priority over fucking around?"

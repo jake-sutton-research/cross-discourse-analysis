@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o7yvnpv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: somedaveg
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.039431+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7yvnpv/
+WORD_COUNT: 85
+
+----- COMMENT TEXT -----
+
+There’s a good announcement from Anthropic here: https://www.anthropic.com/news/statement-comments-secretary-war
+
+Of note, their “red lines” sound totally reasonable and make me terrified of what OpenAI must have agreed to:
+
+We held to our exceptions for two reasons. First, we do not believe that today’s frontier AI models are reliable enough to be used in fully autonomous weapons. Allowing current models to be used in this way would endanger America’s warfighters and civilians. Second, we believe that mass domestic surveillance of Americans constitutes a violation of fundamental rights.

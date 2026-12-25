@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19soehgiitlz6
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: tecedu
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:19.453630+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1xwusve/comment/19soehgiitlz6/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+Gemini is projecting xD
+
+I have seen it lecture me on ethics and not carry out basic day to day work so many times whereas Opus is happy to do it. Gpt is extra on the fact that it will do whatever you ask it to do.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pepc3mk
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: InfamousCRS
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.581474+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pepc3mk/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+That’s what legislation is for: OpenA, alongside the current administration, is hoping they can get people scared enough about AI that they will have no push back when they try and propose a bill restricting AI use outside of “approved” models that can then be made insanely expensive.

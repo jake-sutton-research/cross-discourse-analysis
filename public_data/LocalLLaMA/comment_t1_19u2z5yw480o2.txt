@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19u2z5yw480o2
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: Sawses
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.248384+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19u2z5yw480o2/
+WORD_COUNT: 108
+
+----- COMMENT TEXT -----
+
+Exactly. I've got a pretty decent archive of media and software--enough that if I had a mind to start a private tracker I could probably do it all on my own.
+
+I figure if people really crack down on the free transmission of information, I'm in a good position to maintain myself and maybe even fight back.
+
+Tip for anybody else who wants to do this: Get some somewhat stable cryptocurrency paid for by somebody else, or bought with cash. Better to have a thousand dollars in a wallet someplace, in case you need to spend money with absolutely nobody being able to trace it back to you.

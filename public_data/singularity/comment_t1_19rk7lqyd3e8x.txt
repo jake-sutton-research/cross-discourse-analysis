@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rk7lqyd3e8x
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Future-Bandicoot-823
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.197415+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rk7lqyd3e8x/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+In writing only, in practice they hire enough lawyers to continue doing exactly what they like, and the worst case is a fine. What's a billion dollars to samsung, google, apple etc? More than worth it.

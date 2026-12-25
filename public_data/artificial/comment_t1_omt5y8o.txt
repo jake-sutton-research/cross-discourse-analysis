@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_omt5y8o
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: DreadChylde
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.247349+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omt5y8o/
+WORD_COUNT: 51
+
+----- COMMENT TEXT -----
+
+That's not how creativity works. It's neither random nor accidental. And it's not based on previous ideas directly. Techniques are of course iterations but it's refinement based on translatory accessorized refinement.
+
+The reason AI appears to do the same thing is due to lack of knowledge or insight by the observer.

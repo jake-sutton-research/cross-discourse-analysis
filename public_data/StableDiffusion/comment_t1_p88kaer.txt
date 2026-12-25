@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_p88kaer
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: Nexustar
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:51.873316+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1w97ssh/comment/p88kaer/
+WORD_COUNT: 112
+
+----- COMMENT TEXT -----
+
+OP.. any (good way) you found like here to go beyond 15 seconds? 
+
+Look again. 25ish cuts in 128 seconds of video averages at 5.12 seconds per shot. The longest shot here is about 14 seconds.
+
+That’s how regular filmmaking works too. You shoot individual shots or segments, edit them together, then color-grade and mix the sound so everything flows as a coherent sequence. You don’t need clips longer than 15 seconds. In fact, you often barely need more than 5 seconds per shot.
+
+Of course, if you do generate 15 second chunks, it gives you more either side of the piece you keep to cut from, but you don't need it.

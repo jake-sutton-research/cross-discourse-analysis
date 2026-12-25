@@ -1,0 +1,28 @@
+DOCUMENT_ID: edcc186c0404e28f
+SOURCE_TYPE: institutional
+PLATFORM: web
+ORGANISATION: UK Government
+SOURCE_CATEGORY: government
+DOCUMENT_TYPE: html
+TITLE: Loss of Oversight: How AI systems may become harder to audit, monitor, and investigate
+AUTHOR: 
+PUBLISHED_DATE: 2026-05-21
+COLLECTED_AT: 2026-12-24T15:42:54.073349+00:00
+URL: https://www.aisi.gov.uk/research/loss-of-oversight-how-ai-systems-may-become-harder-to-audit-monitor-and-investigate
+WORD_COUNT: 269
+
+----- DOCUMENT TEXT -----
+
+Jordan Taylor, Max Heitmann, Ed Fage, Thomas Read, Joseph Bloom
+The safety of advanced AI systems increasingly depends on the ability to oversee them: to audit models for concerning behaviours before deployment, monitor their activity during operation, and investigate incidents after they occur. This report maps the landscape of AI oversight and assesses how it is likely to change. Drawing on 25 expert interviews across frontier AI developers, government, NGOs, and academia, together with a literature review and internal analysis, we examine five sources of oversight signal: model behaviour, chain-of-thought reasoning, internals activations and circuits, memory architectures, and honesty training. For each source, we identify the properties that current oversight relies on, the pathways by which these properties could degrade, and the technical levers available to preserve them. Our central finding is that literature and expert opinion support the conclusion that current oversight rests on foundations that are likely to erode, absent effective intervention. We recommend that developers track and report shifts in oversight-relevant properties, preserve oversight affordances by design, and invest in emerging oversight techniques as fallbacks against continued degradation of current methods.
+For attribution in academic contexts:
+Jordan Taylor, Max Heitmann, Ed Fage, Thomas Read, Joseph Bloom, "Loss of Oversight: How {AI} Systems May Become Harder to Audit, Monitor, and Investigate", UK AI Security Institute, 2026
+BibTeX citation:
+@techreport{taylor2026lossofoversight,  
+title = {Loss of Oversight: How {AI} Systems May Become Harder to Audit, Monitor, and Investigate},  
+author = {Taylor, Jordan and Heitmann, Max and Fage, Ed and Read, Thomas and Bloom, Joseph},  
+institution = {UK AI Security Institute},  
+year = {2026},  
+month = {5},  
+url = {https://www.aisi.gov.uk/research/loss-of-oversight-how-ai-systems-may-become-harder-to-audit-monitor-and-investigate}
+}

@@ -1,0 +1,23 @@
+DOCUMENT_ID: t1_19txeghht1apv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Pretty-Balance-Sheet
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.881784+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19txeghht1apv/
+WORD_COUNT: 186
+
+----- COMMENT TEXT -----
+
+Yeah no. I'll be a long time out of the workforce and living the life of an intentional luddite.
+
+Look, I use AI constantly for my job as a software architect. 100% of my work is now designing AI integrations and automated ETL agents. I'm using AI 8 to 10 hours per day. It's amazing.
+
+However, I keep strict personal guardrails in place regarding my interactions with the technology.
+
+My engagement with AI and eventually robots will be as minimal as possible in the future. It's not just privacy concerns (we really don't have much privacy left to give away). I genuinely think the advent of robotics into people's everyday lives will be much more bad than good.
+
+I've hopefully got maybe three decades left on this planet and I just don't want that shit in my daily life at all. Since I don't plan to live as a hermit in the jungle I'll have to interact with it, but I'm not going to invite it in.
+
+To think that my kids will inherit a world that blends humanity with artificial humanity makes me genuinely sad.

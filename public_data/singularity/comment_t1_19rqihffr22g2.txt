@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rqihffr22g2
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: TV4ELP
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.251885+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rqihffr22g2/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+Since HDMI 1.4 we have Ethernet support in the cable... uses the same data lines ARC uses for Audio.
+
+That being said, i have not seen a single device that ever used this kind of tech. So it technically could if both sides wanted to.

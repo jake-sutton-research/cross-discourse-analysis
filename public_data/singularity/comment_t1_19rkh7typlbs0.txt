@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rkh7typlbs0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Scrawlericious
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.212446+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkh7typlbs0/
+WORD_COUNT: 68
+
+----- COMMENT TEXT -----
+
+That's not what they are saying. That's still ephemeral enough to skirt around the rules. It's immediately transcribed and converted to a different excusable format before being sent anywhere off-device. Legally that starts to get dicey. All voice assistant devices are doing this as we speak yet they are allowed to publicly claim they aren't recording anything. Whereas you and me know that technically counts as a recording.

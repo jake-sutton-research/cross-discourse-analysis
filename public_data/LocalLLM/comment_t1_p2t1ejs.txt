@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_p2t1ejs
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: enfly
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:41.400306+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1vk5pjt/comment/p2t1ejs/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+If you trained on manpages, do you think it would be any more accurate?
+
+I wonder how to extend this with data for commands that aren't in this model yet. Have you thought about that at all?

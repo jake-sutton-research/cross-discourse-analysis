@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o87kghf
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: One_Ad_5059
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.065003+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o87kghf/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+The thing is though, I don’t see why ANY lay person would need this for personal use. I totally get for business but personal makes no sense to me. Can people not think anymore or something?

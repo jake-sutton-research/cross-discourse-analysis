@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7wqy90
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: dr_sarcasm_
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.028636+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7wqy90/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+Just deleted my entire account and it's ridiculous I can't click a button but have to go to the FAQ, find the section about account deletion and then have the site beg me to stay lmao

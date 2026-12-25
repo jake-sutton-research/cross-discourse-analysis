@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ud7sx1mdd38
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: misterjustin
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.989733+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19ud7sx1mdd38/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+Dario is living in the “everyone wants to copy Claude” past. If he can’t build a business beyond an agent that increasingly is becoming outmatched in a crowded field, it’s not going to matter what Claude doesn’t do. I get a BlackBerry vibe with Anthropic.

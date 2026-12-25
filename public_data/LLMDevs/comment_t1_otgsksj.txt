@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_otgsksj
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: demaraje
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.234087+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/otgsksj/
+WORD_COUNT: 66
+
+----- COMMENT TEXT -----
+
+But do they actually use LLM tools calls to get conversations for distillation? I would think you just have some scripts that generate training data at scale, each with minor differences to try to approximate the underlying distribution well? You'd probably want to do different top p windows.
+
+I don't see the point of using a LLM to do this, unless it's for a different purose

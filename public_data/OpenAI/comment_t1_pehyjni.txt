@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pehyjni
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: RandomPantsAppear
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.582924+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pehyjni/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+Do you think the black market is people meeting up to exchange floppy disks or something?
+
+It’s the Darkweb. Same risk, you get stiffed. Except that a lot of places there have Escrow, so it’s actually a bit safer than bug bounties. In that way at least.

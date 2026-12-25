@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pbz3erq
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: Fiammetta-416
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:21.425942+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1wpa7oc/comment/pbz3erq/
+WORD_COUNT: 92
+
+----- COMMENT TEXT -----
+
+Easy peasy, friend. When you're chatting with your kin and you click on the three dots in the upper right hand corner, you'll see all the options like scene setting, view journal, tied user persona, and view social profile. Just drag to rearrange them & ensure the social profile is WAAAAY down at the bottom. This way, when their social profile is updated, you won't be pestered by the pesky red notification. I hope this helps. I like that I don't see it - feels like it's not even a feature anymore.

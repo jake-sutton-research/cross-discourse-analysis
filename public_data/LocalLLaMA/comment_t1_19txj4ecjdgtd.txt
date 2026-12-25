@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19txj4ecjdgtd
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: makingnoise
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.243013+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txj4ecjdgtd/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+The very first generation of 3.5" floppies didn't have a spring for their slider, you had to manually slide it open before putting it in the drive. (Yes I know this image is AI and not an early generation 3.5")

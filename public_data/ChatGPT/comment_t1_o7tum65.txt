@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7tum65
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: spongecakeinc
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.044330+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7tum65/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+It had just renewed, but I'm out too. Won't delete the entire account yet because I used it for work and have some relevant chats saved, but I just switched to the $17/mo option from Anthropic

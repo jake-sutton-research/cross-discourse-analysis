@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7z5e15
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: traitorgiraffe
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.065354+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7z5e15/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+this is great and all but openAI no longer needs consumers. They are sucking the fat titties of the US government and you are now paying them unwillingly through taxes
+
+imo chatgpt should just be free now since you are already paying them

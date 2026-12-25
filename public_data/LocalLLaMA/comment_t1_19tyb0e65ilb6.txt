@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tyb0e65ilb6
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: Easy1611
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.242384+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19tyb0e65ilb6/
+WORD_COUNT: 120
+
+----- COMMENT TEXT -----
+
+Not really. LLMs were definitely not unknown tech before ChatGPT launched. They just hadn’t reached the massive scaling phase yet and were still mostly research projects. OpenAI kind of broke the unwritten rules that Google, Microsoft, etc. had established around these kinds of models and just released ChatGPT to the world, kicking off the scaling race we’ve seen ever since. Remember how scared shitless Google was when OAI made its LLM available to the public through an easy-to-use interface? Google thought it was way too dangerous to do something like that, but then ended up being forced to do it anyway. I still remember using GPT-3 in AI Dungeon back in 2020, and it was absolutely crazy at the time.

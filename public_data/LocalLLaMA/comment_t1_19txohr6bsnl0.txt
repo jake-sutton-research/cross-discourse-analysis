@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19txohr6bsnl0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: GoodLuckCanuck2020
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.216711+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txohr6bsnl0/
+WORD_COUNT: 77
+
+----- COMMENT TEXT -----
+
+While I agree that RAID 10 is frequently a really good choice for performance and reliability, it uses mirrors, not parity. RAID6 tends to be strong for durability, but has slow rebuilds and crap write performance. I shudder when someone asks for RAID5, and only consider it for small SSD arrays where data loss is acceptable, while still having a chance of not getting an URE and actually being able to rebuild the array after a failure.

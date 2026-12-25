@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19s6fhiqc3iir
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: TimelyLivingCore
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:35.248870+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1xogtx2/comment/19s6fhiqc3iir/
+WORD_COUNT: 57
+
+----- COMMENT TEXT -----
+
+While the base fundamental of it is old they have redefined their version by allowing an LLM to actually give better in depth explanations as seen near the end of what the teacher had presented from what the demo showed, that is not something i think ive seen the old tech do, but i could be wrong

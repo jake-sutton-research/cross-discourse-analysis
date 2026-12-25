@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19s9bbvdfdl6p
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: dan-the-daniel
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:28.092350+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xpt7o2/comment/19s9bbvdfdl6p/
+WORD_COUNT: 60
+
+----- COMMENT TEXT -----
+
+I watched the 1st season back when I lived on the East coast. I picked the show back up after moving to the Bay Area, working at a couple startups, and then joining Google. I had to stop after one episode because it was too real. Working in big tech was already enough of that bullshit 5 days a week.

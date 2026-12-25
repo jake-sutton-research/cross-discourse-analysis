@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rsu7psxoe9u
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: Geekyre
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.455598+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/19rsu7psxoe9u/
+WORD_COUNT: 184
+
+----- COMMENT TEXT -----
+
+I love me Megumin, use the UI version and not the standalone. Plus the guy is SUPER active in helping folks out on the discord for it. Plus, I don't code, and been struggling to even learn ST so having that preset has been a game changer since the instructions posted for it are so easy to follow, with pictures! Really love it so much. Plus V11 is looking to be good with the beta stuff I've trying out, although isn't complete so would stick with v10.... but it's gonna have presets for popular models too! Currently GLM, Gemini 4(argon) and 3.1. Claude, and Deepseek. With what looks like plans for Gemini-flash, long thinkers like Kimi, Mimo, and even some smaller ones like gemma. Only issue I have with it is it isn't Cache-friendly, although there is a cache friendly version, just... not as much of a fan of it personally, so I tend to actually stick away from Claude due to it, or even the Gemini pro versions I use sparingly (which it works best for imo) It is my absolute favorite though!

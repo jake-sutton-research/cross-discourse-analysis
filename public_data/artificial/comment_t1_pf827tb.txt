@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pf827tb
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Dredgefort
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.726404+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf827tb/
+WORD_COUNT: 85
+
+----- COMMENT TEXT -----
+
+You won't be able to run a local model at Opus 5.5's scale. In fact, the future of local models is a dead-end; no one will be able to afford the hardware.
+
+Enjoy the future where instead of developers benefiting from their work, all the money just flows to the AI companies. You've traded one corporate entity for a much, much worse one. This is how the big AI companies capture all the value in the economy, and everyone else is left fighting for scraps.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u6gc0qhb1ls
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Nunov_DAbov
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.141942+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6gc0qhb1ls/
+WORD_COUNT: 97
+
+----- COMMENT TEXT -----
+
+Long ago I came across a secretary shredding payroll documents with a shredder that only sliced the pages vertically. She was ripping the pages in half and shredding them horizontally. I pointed out that her way was incorrect but she didn’t believe me. It took me about 20 minutes to tape together a few pages of the shredded documents to show her that she had done nothing to protect the information.
+
+Seeing this, we’re really screwed. Of course, the only protection is to shred many similar documents at the same time, making things harder. Then burn them.

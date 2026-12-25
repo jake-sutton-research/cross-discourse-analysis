@@ -1,0 +1,14 @@
+DOCUMENT_ID: t1_19txjum8klsv4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: krikke_d
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.212152+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txjum8klsv4/
+WORD_COUNT: 61
+
+----- COMMENT TEXT -----
+
+jeez man don't hold out on me like that, i just need a little stick of 8G's , I don't care if its green PCB with no heatspreader.
+you don't know what it's like out there man, been swapping to my harddisks for a Q2_K... the model doesnt even know what day it is bro...just one more little DIMM man, pleeeeaassee

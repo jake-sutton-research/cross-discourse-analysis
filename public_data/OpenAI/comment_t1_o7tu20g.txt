@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7tu20g
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Duchess430
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.207926+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tu20g/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+I'm so glad I did a chargeback for these assholes when he did the bait and switch for their models and usage.
+
+It's not much but I played a tiny part and hopefully this company going under and not becoming the dystopian leader of surveillance.

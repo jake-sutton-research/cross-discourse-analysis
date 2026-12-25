@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pc1mwgp
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: EqualityIsProsperity
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:51.863788+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1w97ssh/comment/pc1mwgp/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+Yeah, I don't want ai slop in movies, but for fun little things it's fantastic!
+
+And when it's good enough to go in movies without me being able to say "ugh, ai slop right there" then it's just another creative tool like digital fx.

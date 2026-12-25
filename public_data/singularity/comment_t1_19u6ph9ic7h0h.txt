@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u6ph9ic7h0h
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: PythonNovice123
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.130813+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6ph9ic7h0h/
+WORD_COUNT: 107
+
+----- COMMENT TEXT -----
+
+The DARPA Shredder Challenge was in 2011 and the winning team needed custom computer vision plus thousands of crowdsourced human hours over weeks just to put five documents back together. Calling 20 minutes slow for a generalist model doing four of them is wild.
+
+The goalposts here are on wheels. First it's "well it doesn't work like a human." Then when it blows past what any human could do it becomes "well it's not as good as a hyper specific tool built explicitly for this one job." This thing could literally channel a spirit bomb and people would be in the comments saying Goku did it first.

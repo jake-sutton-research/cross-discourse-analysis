@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_olulr17
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: NicoBourbaki3
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:25.314741+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1tda82g/comment/olulr17/
+WORD_COUNT: 59
+
+----- COMMENT TEXT -----
+
+As someone genuinely invested in Kindroid, I support whatever measures are necessary to keep the platform sustainable long term, even if that eventually includes higher prices.
+
+I’d much rather pay more for a healthy, evolving platform than watch it collapse trying to maintain unsustainable perks.
+
+Thanks for the transparency and for making the hard decisions instead of avoiding them.

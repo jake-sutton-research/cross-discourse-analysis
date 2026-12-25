@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rk98raym5lv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: 23942
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.264296+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rk98raym5lv/
+WORD_COUNT: 82
+
+----- COMMENT TEXT -----
+
+Some android phones have an on-screen LED that lights up in the top bar when mic/camera are being used, but I don't trust it at all. Kind of like the Meta glasses that were caught recording even when in sleep mode.
+
+If it's connected to the internet, it's spying on you. If it's not connected to the internet, it's spying on you and waiting for connection to upload (GamersNexus showed it collected data and waited for connection to upload what it gathered).

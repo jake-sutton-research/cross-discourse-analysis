@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19uir7h9lppsw
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: dmter
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.859585+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19uir7h9lppsw/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+such nonsense. at 24GB VRAM I can run deepseek4.1f q2 at 17 t/s and nomochonk q4 at 70 t/s, both at 1M context, and they are way out of the 24GB range according to this chart.

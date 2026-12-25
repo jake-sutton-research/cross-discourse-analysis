@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oen25da
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: eXeKoKoRo
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.885911+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oen25da/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+Im under the impression that ChatGPT knows when you frequently try to make content out of it like this and will actively try to disagree with you unless it knows you're not a negative nancy

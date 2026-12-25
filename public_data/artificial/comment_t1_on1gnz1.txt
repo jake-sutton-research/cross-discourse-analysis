@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_on1gnz1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: thinspirit
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.232783+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/on1gnz1/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+He already did say that. He said it's a great tool. It just won't make the entire game itself. Meaning if you're using it to help yourself be creative, then it's great, but it won't invent the next great idea on its own.

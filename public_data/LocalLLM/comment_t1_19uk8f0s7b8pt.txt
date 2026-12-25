@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19uk8f0s7b8pt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: Ecstatic-Wash-7667
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.852891+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19uk8f0s7b8pt/
+WORD_COUNT: 63
+
+----- COMMENT TEXT -----
+
+Yes!, but in think it’s being ignored or overshadowed my the mistral model simply because it’s from meta. Which is understandable because 🖕meta but this is a really really good model and it’s the exact same architecture as the previous version. This jump in capability is just from training. It’s wild and it almost makes me want to try those cloud models, almost.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oo4h975
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: CharacterAI
+AUTHOR: lollicraft
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:55:39.590029+00:00
+URL: https://www.reddit.com/r/CharacterAI/comments/1tmx5po/comment/oo4h975/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+The only problem with y/n is that it has WAY too much fandom content and expecially female oriented bots. And hey, usually it's the opposite, too much male oriented bots, an equilibrium would be good tho, even just by making more c.ai-ish bots.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rlg8z7qcyjm
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: NatseePunksFeckOff
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.267838+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rlg8z7qcyjm/
+WORD_COUNT: 106
+
+----- COMMENT TEXT -----
+
+You said "That is like arguing that you aren't allowed to pick your own lock for fun." I think it's a pretty reasonable read of the situation that it's a question of legality, not morality. OpenAI doesn't give a fuck about what you do outside of its platform, they're not telling you "you can't zero day exploit your own hardware", they say "you cannot use our tool to zero day exploit your hardware as we don't want companies to start exploring their options of suing us for it." Thinking it's about morality of the thing, "but it's my hardware I should be allowed to!!!", is childish.

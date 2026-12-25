@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pgfk8l9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: UnrelentingStupidity
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:42:05.358550+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1x4662c/comment/pgfk8l9/
+WORD_COUNT: 61
+
+----- COMMENT TEXT -----
+
+Sorry, what? Is this fake? If you ask Claude to review code, you should get way more content than this - suggested review comments, re written code snippets or at least breadcrumbs, receipts from tests Claude ran - this response contains zero helpful information. Why would the output stop here? This is extremely uncharacteristic of any model I’ve ever worked with

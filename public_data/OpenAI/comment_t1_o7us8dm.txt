@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7us8dm
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Glum-Carpet
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.117033+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7us8dm/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+Ok but Anthropic basically made the same announcement a couple of days ago and dropped their safety pledge? Sooooo what are you doing? I'm dropping support of this bad guy and supporting that bad guy instead?

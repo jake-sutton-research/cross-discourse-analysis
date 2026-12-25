@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o798t9x
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: kakhaev
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:40.853142+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1rc3nez/comment/o798t9x/
+WORD_COUNT: 84
+
+----- COMMENT TEXT -----
+
+ok I hear you, but this doesn’t explain empty repos for accepted cvpr papers, or just straight up dishonest depictions of architectures or/and training/evaluation pipelines (most codebases don’t even include those)
+
+the point of science is reproducibility, if this is not followed I can fake papers, put any numbers in tables and you will never even know. I can even generate code that looks close enough to begin legit but you will never be able to run it, due to intentional errors and officiations.

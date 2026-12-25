@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rk73geysauc
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: emptyharddrive
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.277724+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rk73geysauc/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+Are there some tried-and-true samsung tv (tizen?) OS replacements we could sideload onto it? I haven't bothered to research it, but I doubt PI-Hole is enough to block this...
+
+Curious if anyone has done it without bricking up the tv..

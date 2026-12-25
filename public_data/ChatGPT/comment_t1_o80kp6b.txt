@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o80kp6b
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: [deleted]
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.018981+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o80kp6b/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+Sure. I can even get behind the argument that AI shouldn't exist. But it does and it's not the users fault. Neither is it the users responsibility to not abuse that product, but it's the providers responsibility to make a product that isn't destructive.

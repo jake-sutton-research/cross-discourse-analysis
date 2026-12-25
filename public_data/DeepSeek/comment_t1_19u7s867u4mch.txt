@@ -1,0 +1,14 @@
+DOCUMENT_ID: t1_19u7s867u4mch
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: Serprotease
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:31.526701+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1ym53ur/comment/19u7s867u4mch/
+WORD_COUNT: 50
+
+----- COMMENT TEXT -----
+
+R1 was the blueprint for all major open-weight models and showed that they could be an actual alternative, not just toys for researchers and specific use-case.
+He didn’t took the throne, but he was the first one to break the door open and say that the king had no clothes.

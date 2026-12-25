@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u6fvc4gz8io
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Singularity-42
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.102148+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6fvc4gz8io/
+WORD_COUNT: 59
+
+----- COMMENT TEXT -----
+
+You're joking, but this is basically the premise behind Roko's basilisk. And not even from smoke, but from the current state if the universe you should be theoretically able to reconstruct any other previous state, the premise is that future ASI would be able to do just that.
+
+Also I think this was the premise behind the show Devs.

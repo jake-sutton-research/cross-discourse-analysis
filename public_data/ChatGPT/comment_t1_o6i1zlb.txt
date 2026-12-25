@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o6i1zlb
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Stormlightlinux
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.169994+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6i1zlb/
+WORD_COUNT: 132
+
+----- COMMENT TEXT -----
+
+I would actually ask, as you said, since everything they emit are a sheer guess, how can that possibly be called intelligence? It is making predictions based of its massive data set. But I just saw a guy ask it if his upside down cup was a functional cup, and it said no it clearly was a prank cup because the top was closed and bottom was open. Babies unable to articulate anything know to turn cups over, because they have basic intelligence. Because the LLMs don't have the ability to proactively take their guesses, self evaluate for their correctness, then make a new better guess based off new data they accrued with the intent to find the correct answer, I don't think you could say they have any semblance of intelligence.

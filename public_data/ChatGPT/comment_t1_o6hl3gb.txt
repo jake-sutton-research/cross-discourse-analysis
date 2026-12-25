@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o6hl3gb
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: LegitimateGreen7757
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.181164+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6hl3gb/
+WORD_COUNT: 55
+
+----- COMMENT TEXT -----
+
+Gemini is good in generating deliverables instead of bs… a huge difference tbh, I was able to get out of the chat with real results with Gemini, something I failed to do with chatgpt for few months now unfortunately… like the answers of chatgpt are always good but not good enough… plus they are draining

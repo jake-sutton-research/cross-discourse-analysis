@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19sd4wbxowl8i
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: just4nothing
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:28.131373+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xpt7o2/comment/19sd4wbxowl8i/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+Well, if they showed for P = NP, that the scaling is at most sub-exponential. So that means, in theory there could be something out there to break cryptographic encryption in reasonable time (maybe not quite yet)

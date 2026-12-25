@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rl888e0xejm
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: ThickyLicker
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.262881+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rl888e0xejm/
+WORD_COUNT: 61
+
+----- COMMENT TEXT -----
+
+The big difference is that TVs are plugged into the power outlet and access wi-fi. If your phone was transcribing voice then it would rinse battery, if it was sending the audio elsewhere to be transcribed it would rinse data. Also, no one has found any evidence for any of it despite master hackers investigating. You couldn't sneak that shit out.

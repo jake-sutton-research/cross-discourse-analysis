@@ -1,0 +1,14 @@
+DOCUMENT_ID: t1_19rk3ydumtbz9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: renob_ta
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.229160+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rk3ydumtbz9/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+I mean like what the fuck, govt ain’t gonna regulate even the most blatant invasion of privacy.
+America never got their shit together for any kind of data privacy law, I’m not holding my breath for any accountability.

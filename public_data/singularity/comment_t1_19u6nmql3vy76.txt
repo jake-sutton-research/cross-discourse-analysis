@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u6nmql3vy76
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: jug6ernaut
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.127640+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6nmql3vy76/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+It’s probably the exact opposite of what most ppl in this post are thinking. This is doing the same/worse job for probably 10000x the compute resources for what amounts to a CS final project kind of problem. And even that may be overstating the complexity of this.

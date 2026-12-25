@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ssnaoafznfo
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: aisafety
+AUTHOR: min_maxed_mage
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:44:01.206412+00:00
+URL: https://www.reddit.com/r/AIsafety/comments/1xyki1s/comment/19ssnaoafznfo/
+WORD_COUNT: 125
+
+----- COMMENT TEXT -----
+
+The classifier-safety discourse does kind of give the impression that classifiers and such is the full solution. It’s not, but the marketing really makes it seem like it is. General-purpose models are going to be deployed at scale, we can't fully control what they can do, so the responsible move is to reduce the expected harm at the margin — catch the easy stuff, raise the cost of the obvious bad use, make the default safe-ish. But being like… we've built classifiers and refusal training, therefore the system is "safe," therefore the safety problem is being handled, therefore you should trust the deployment and not regulate it further… is BS. They should stop presenting progress at filtering outputs as though it resolves the underlying problem.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19ude18y2impu
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: aerivox
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.986065+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19ude18y2impu/
+WORD_COUNT: 113
+
+----- COMMENT TEXT -----
+
+that's the problem. they have the best. best model, best harness, best website. the best cloud ecosystem. best value.. it's incredible is soo annoying. who would have stayed with them after the project glasswing? where they started the 2 tier society issue with models for them and models for us. they sneaked claude code changes while having the users boost after the dow fiasco. they are anti autonomous weapons and they propose autonomous swarms. they are anti spying and they were n 1 model on gotham. constant moralizing about everything. constant proposing fake two options or third ways to evenhand losing sides. they are just the worst, with the best models. 
+
+SO ANNOYING

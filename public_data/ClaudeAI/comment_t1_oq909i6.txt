@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_oq909i6
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: git_push_origin_prod
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:59.277047+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1tz1tzv/comment/oq909i6/
+WORD_COUNT: 83
+
+----- COMMENT TEXT -----
+
+That’s the problem with the AI though. I’ve switched to voice because it’s just faster to say what I want instead of typing it, which is what I’m doing right now actually
+
+I can’t help but talk how I talk. I grew up in New York in the 90s, so I sound like ghost face. The problem is I can’t get at the AI’s memory. Like once, it knows you like to take walks, can I see and edit what it has remembered?

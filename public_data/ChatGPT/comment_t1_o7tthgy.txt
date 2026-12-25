@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7tthgy
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: meyriley04
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.027015+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7tthgy/
+WORD_COUNT: 46
+
+----- COMMENT TEXT -----
+
+Been here since they first started offering subscriptions. So many mistakes throughout, but I kept holding out hope + basically required for my profession atp. Didn't know how advanced Claude was until recently, nor that Anthropic was a great company.
+
+Bye bye GPT, and hello Claude

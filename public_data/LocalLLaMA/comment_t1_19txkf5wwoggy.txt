@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19txkf5wwoggy
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: EmilPi
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.229441+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txkf5wwoggy/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+Would adding some percentage of recovery data help in case of optical disk degradation?
+
+Also, is that degradation the case for every BlueRay disc producer? E.g. my Asus disk claims 1000 years - should I ignore that number?

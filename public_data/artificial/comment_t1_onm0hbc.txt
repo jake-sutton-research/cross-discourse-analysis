@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_onm0hbc
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Unable_Dinner_6937
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.246149+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/onm0hbc/
+WORD_COUNT: 69
+
+----- COMMENT TEXT -----
+
+Many are, but at the same time, many people are addicted to its usage. The people using it know for sure that it is AI, but an increasing number are trusting it more than they trust other actual human beings.
+
+The more people use it to generate content, the more people will be inclined and accepting toward AI generated content in general. They may even begin to prefer it.

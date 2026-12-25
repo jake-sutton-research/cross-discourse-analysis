@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7ufdl8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: StaticSystemShock
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.070426+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7ufdl8/
+WORD_COUNT: 76
+
+----- COMMENT TEXT -----
+
+It's not. It's just greed. Anthropic said no because despite making money, they still have at least some core values and morals. Not even dumb threats from orange face idiot swayed them.
+
+Also OpenAi is full of shit to claim their Ai can ethically and morally be used for war and they came to that conclusion in a single day of Anthropic refusing the deal. Yeah, I'm not buying it. Not this deal and not otherwise.

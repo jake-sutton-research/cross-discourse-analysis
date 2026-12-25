@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_omx7420
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: HLCYSWAP
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.249202+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omx7420/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+a transformer (‘LLM’, ‘a.i.’, etc) produces a statistical probability distribution from the corpus of data it’s trained on. inherently, it doesn’t seek entropy (‘novelty’), it seeks the absolute opposite of that idea. creation is the seeking of novel configurations of previous data (‘high entropy’).
+
+they are diametrically opposed

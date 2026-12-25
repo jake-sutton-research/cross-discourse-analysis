@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7ukz6j
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: coffeekicksin
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.176793+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7ukz6j/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+Yep, I've just done the same thing. My use of chatgpt had dropped off a cliff in favour of Claude recently but I'd kept the openai subscription "just in case'.
+
+As of today, my chatgpt is cancelled.

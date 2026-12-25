@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19ttrbwd9smf8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Elvarien2
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.902118+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19ttrbwd9smf8/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+whilst I love a good shit on musk party any day what you described is a factory floor.
+
+Flat surface, perfectly controlled environment when the only moving things are robots. ANd slow is fine if it works 24/7 without breaks or going home.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p53xo5c
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: hazylofi
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:27.830744+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1vbzuv7/comment/p53xo5c/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+A good deal of stuff. But it's not gonna come fast to the US or any other country. I also wouldn't call them good guys since but comparing this to other LLMs,, they are better. Still the product but that's expected

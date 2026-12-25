@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19uhuwdxztqhv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: lungben81
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:59.350059+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1yqirq9/comment/19uhuwdxztqhv/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+This is not only talking. Mistral 5 is currently the best open weight model you can run on your own hardware (if it is a good gaming PC). It is comparable to frontier models 6-9 months ago.
+
+Not surprising Anthropic is afraid.

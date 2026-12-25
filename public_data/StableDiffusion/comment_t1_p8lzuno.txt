@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p8lzuno
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: BIGBADPOPPAJ
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:51.884424+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1w97ssh/comment/p8lzuno/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+Doing it for fun is vastly different than studios using it to make profit on it when they could be paying those small time independent artists. I use it for fun, hell I have swarmUI. But I don't support using it for profit.

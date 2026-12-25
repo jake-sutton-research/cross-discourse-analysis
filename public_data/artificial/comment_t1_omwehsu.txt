@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_omwehsu
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Redebo
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.228683+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omwehsu/
+WORD_COUNT: 127
+
+----- COMMENT TEXT -----
+
+That's 100% what I'm using generative tools for in the present timeline.
+
+I can come up w/ a business process idea, vette it out w/ Claude, refine it into a one-pager to share w/ my C-suite, and quickly get buy-in - uncover a different path.
+
+I can do this 'several times an hour' if my brain is pumping out ideas.
+
+Before generative AI, I might have never flushed out that idea and it may never have come to light because I didn't have the free time in my schedule to do the refinement process.
+
+One tip: Don't ask the AI what it thinks of your idea, because you'll always get a positively brilliant answer about how genius you are. Have other HUMANS go through the idea. :)

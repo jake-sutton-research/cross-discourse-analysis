@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19tvkmxn1eb9f
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: pm_me_your_pay_slips
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.893551+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tvkmxn1eb9f/
+WORD_COUNT: 130
+
+----- COMMENT TEXT -----
+
+hello fellow electrical engineer with experience in robotics.
+
+You argument is exactly the same argument poeple have done with LLMs since GPT-2 that goes "it still can't do X" and the X is done a year or two later.
+
+Btw, people know how to make robots walk on uneven terrain for more than a decade (Boston Dynamics had a demo or a humanoid walking in the forest around 17 years ago). Tesla demonstrated some capabilities in that regard last year (a demo of a robot walkign down a hill). And chinese robots are doing this: https://www.youtube.com/watch?v=0hy4KXcocOo
+
+People have been actively working on the problems you mentioned and there is a workable solution, actuators similar to the mini cheetah one (quasi-direct drives) and massively parallel training in simulation with domain randomization.

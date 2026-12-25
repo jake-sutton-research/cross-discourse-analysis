@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pep8rq4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: HubbleWho
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.457090+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/pep8rq4/
+WORD_COUNT: 94
+
+----- COMMENT TEXT -----
+
+Sure! It's not meant to be. But having consistentcy in your testing methods would be the most helpful in teasing out meaningful differences. The most difficult thing about this hobby, and LLMs in general, is that writing and entertainment are incredibly subjective. You did great work. It was well planned out and obviously effortful and the community appreciates it.
+
+Ex. I love Olivie Blake's writing. Her expression of character is the richest, most human piece of prose I've ever read. She has a 3.3 on good reads. Most people don't seem to like it.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u2l8pjun72a
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: RepressedOptimist
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.892834+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u2l8pjun72a/
+WORD_COUNT: 49
+
+----- COMMENT TEXT -----
+
+Oh they really are quite capable. At the bleeding edge. These robots are not meant as the most capable. They are what things like this has always been. A minimum viable product. It will just be good enough while Boston Dynamics will stay in the lab advancing kinetics etc.

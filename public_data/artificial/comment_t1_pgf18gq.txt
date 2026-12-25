@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pgf18gq
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Castle_Five
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.736965+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pgf18gq/
+WORD_COUNT: 149
+
+----- COMMENT TEXT -----
+
+Nah, I refuse to believe people just make software for money. I learned programming as a kid for fun because computers fascinate me and I still do projects for fun in my free time at 40. There are also people who voluntarily participate as audience members to watching programming streams of people writing drivers to try to make obsolete hardware from the 90s work with modern PCs. As long as the problem is challenging or interesting, there will be people willing to do it for free.
+
+You're right that I'd never work on a boring-ass crud web app like at my job for free because that's neither challenging nor interesting. That's why we should just have the LLMs poop out the boring enterprise crud slop. It frees programmers to work on stuff that's actually engaging instead of just duct taping or data plumbing. The future looks very bright imo.

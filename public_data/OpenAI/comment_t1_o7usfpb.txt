@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7usfpb
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Starslip
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.056718+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7usfpb/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+This guy literally oozes machiavellian politician vibes.
+
+I feel like that's ascribing more flattering traits to him than he really deserves, like he's a clever schemer. Dude's another soulless techbro who stumbled into something he's looking to monetize at any cost and lacks the empathy to care about consequences. He's this year's Zuckerberg

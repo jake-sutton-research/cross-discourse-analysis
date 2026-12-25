@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_oelgmpi
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Plank_With_A_Nail_In
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.872664+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oelgmpi/
+WORD_COUNT: 64
+
+----- COMMENT TEXT -----
+
+The definition of the word country in dictionaries does not include "What the UN says", the definition in English dictionaries is so vague that of course Taiwan is a country.
+
+an area of land with fixed borders that has full or limited control over its own government and laws:
+
+According to dictionaries a city is a country as is a county, state etc etc.

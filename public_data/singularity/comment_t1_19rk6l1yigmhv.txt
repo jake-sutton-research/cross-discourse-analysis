@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rk6l1yigmhv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: weedister
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.226973+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rk6l1yigmhv/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+I don't plug TVs (or appliances) into the internet. It works for me. That being said, I do basically have a computer plugged into every TV and just use stuff I can access on the internet instead of cable.

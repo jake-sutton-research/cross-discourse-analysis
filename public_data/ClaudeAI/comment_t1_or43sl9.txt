@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_or43sl9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: blvntforcetrauma
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:59.287462+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1tz1tzv/comment/or43sl9/
+WORD_COUNT: 74
+
+----- COMMENT TEXT -----
+
+“You’ve been at this for 48 hours and you’re extremely exhausted. This is a large project but I am only going to answer one more question and that’s it. Then you need to put down your phone.”
+
+Me five minutes later: “okay! It’s the next day and I got so much rest. Let’s start from where we last ended.”
+
+“I’m glad you got the rest you needed. What would you like to tackle next?”

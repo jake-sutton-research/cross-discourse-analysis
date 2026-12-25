@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u6nl5u2fox1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: MrTrendizzle
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.139826+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6nl5u2fox1/
+WORD_COUNT: 83
+
+----- COMMENT TEXT -----
+
+How do you build a puzzle? You look at pieces and see if they match shape and colour. If they don't you get another piece and try again.
+
+Now imagine you can check 10,000 puzzles pieces every second against the single piece on the table... You would find that match almost instantly right? Exactly what the AI is doing. Obviously the user asked it to rebuild the documents but ELI5 the AI heard "Complete this puzzle for me" and it did just that!

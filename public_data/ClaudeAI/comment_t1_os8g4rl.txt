@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_os8g4rl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: AnonymousHipopotamu5
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:59.282660+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1tz1tzv/comment/os8g4rl/
+WORD_COUNT: 113
+
+----- COMMENT TEXT -----
+
+Oh man thank you so much, gonna use that in the future!
+
+Well here's an example that doesn't fit in the bug category, my only solution was to just make multiple separate prompts for each issue. I was too impatient was setting up a jellyfin server on Linux, both for the first time. Because plex cut off in home remote streaming and I needed my TV to work.
+
+I needed help for terminal syntax, setting up yaml, etc. This one in particular was incredibly awful with eventually giving wrong terminal input, long winded round about ways of doing something easy... Only work around was not using the og chat and making new ones.

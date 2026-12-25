@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rk3q74cv6qo
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Extreme-Edge-9843
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.277051+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rk3q74cv6qo/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+Ngl the stretches "researchers like to make" like. The device which natively supports microphone for services like voice to text to search and for gaming and normal features, has the ability to connect to third party microphone decides to support those features.... "Hacker" ... This is so insidious that they do this.... Ffs...

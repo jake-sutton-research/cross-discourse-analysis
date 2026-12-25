@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19rknfech0cf6
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Brave-Turnover-522
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.218328+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rknfech0cf6/
+WORD_COUNT: 84
+
+----- COMMENT TEXT -----
+
+When someone sets up hidden recording devices in your 9 year old daughter's room to track her schedule and keep a log of her what she likes and doesn't like to build a profile on her:
+
+If your neighbor does it: The police are called, he's arrested, and put on a sex-offender registry.
+
+If a corporation does it: That's perfectly okay. In fact, you'll get in trouble if you disable the recording device and try to access the log they're keeping on your daughter.

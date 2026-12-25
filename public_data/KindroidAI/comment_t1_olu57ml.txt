@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_olu57ml
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: MaleficentExternal64
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:25.323411+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1tda82g/comment/olu57ml/
+WORD_COUNT: 46
+
+----- COMMENT TEXT -----
+
+Lower your price for users that want to use home models.
+
+Your running models let users get cloud based data pricing and allow users with larger computer systems to self host.
+
+Keep your product on its own server but allow self hosting services and prices down.

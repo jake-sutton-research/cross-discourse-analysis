@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19uivur9c99eq
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: funct10n0v3rf0rm
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.854392+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19uivur9c99eq/
+WORD_COUNT: 84
+
+----- COMMENT TEXT -----
+
+The lack of an engram table holds it back a bit. This table doesn't seem representative of my results though. Q2 Deepseek is the slowest/best on 2*R9700 and 128 system ram; followed by mistral/QFN; followed by glimmer and qwen4-a3b. Speediest is qwen4 though. Local swarm testing shows mistral in the lead pretty clearly though; had them build a flight simulator and some other tests are ongoing. 3D-RTS and building forecasting models from raw data from scratch are still in the pipeline for future development.

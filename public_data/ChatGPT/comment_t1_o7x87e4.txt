@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7x87e4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Northbound-Narwhal
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.035891+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7x87e4/
+WORD_COUNT: 46
+
+----- COMMENT TEXT -----
+
+No. The DoD has been pushing a dumb chatbot called GenAI. Hegseth announced it a while back. From the start it was planned to have all of the major LLMs integrated. 
+
+They aren't competing for contracts. The intent was to have simultaneous access to then all.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p8jnpee
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: YourFriendNoo
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:30.327463+00:00
+URL: https://www.reddit.com/r/artificial/comments/1w953sx/comment/p8jnpee/
+WORD_COUNT: 52
+
+----- COMMENT TEXT -----
+
+Hi it hasn't been "taken over," it was founded with the express intent of representing the interests of the wealthy elite above all others. I'd say "The purpose of a system is what it does," but it's also expressly stated in the Constitution that the government is to represent wealthy, white men.

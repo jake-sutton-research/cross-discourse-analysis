@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19ujs2ho9bxlt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: OkWalrus890
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.862567+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19ujs2ho9bxlt/
+WORD_COUNT: 65
+
+----- COMMENT TEXT -----
+
+It isn't better. This entire benchmark is a crock of shit. RE, 3D, Blender interfacing, most tasks, Nano obliterates Glimmer. With the Deepseek engram graft, it shits on its lifeless corpse.
+
+To understand how bad this benchmark is, its shitty testing single run methodology suggests that Q8 -> NVFP4 for Glimmer is a 7 point drop. That is physically impossible in a statistically significant test.

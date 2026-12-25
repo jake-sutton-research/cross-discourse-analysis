@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u6clnwmo542
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Mkep
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.117303+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6clnwmo542/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+Could also shake and dump on a surface 10 times and have a photo of each, or just ask their model how many shakes are needed to almost certainly get all the pieces on both sides

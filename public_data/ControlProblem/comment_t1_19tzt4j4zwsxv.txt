@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tzt4j4zwsxv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Ashamed-Mind-3819
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.841732+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tzt4j4zwsxv/
+WORD_COUNT: 49
+
+----- COMMENT TEXT -----
+
+its not going to stop at just laundry and housekeeping. Imagine robot police or robot soliders who just follow orders without a second thought, now imagine they turn those robots on it's country's citizens. Or how about all the blue collar jobs that would be lost from more robots.

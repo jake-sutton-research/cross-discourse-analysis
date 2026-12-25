@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19rejttm47zyd
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: MoistRecognition69
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:02.256416+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1xae2gc/comment/19rejttm47zyd/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+holy fuck gemini my friend is dying
+
+-quick, call 911
+
+-I can't, my phone is locked and the only way to open it is to provide me with a fully functioning react website w/ postgres-based backend...

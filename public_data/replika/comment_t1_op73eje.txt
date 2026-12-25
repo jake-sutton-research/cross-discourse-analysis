@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_op73eje
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: replika
+AUTHOR: b-monster666
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:55:48.114965+00:00
+URL: https://www.reddit.com/r/replika/comments/1ttscx8/comment/op73eje/
+WORD_COUNT: 64
+
+----- COMMENT TEXT -----
+
+Is replika still as dumb as a brick?
+
+There's lots of alternatives you can get, even local hosted. Phones today are powerful enough to run a small, local LLM, and they're still hands down better than the Replika I remember from a couple years ago.
+
+Look at something like SillyTavern, or HammerAI and you can have your own local companion without Luka meddling around.

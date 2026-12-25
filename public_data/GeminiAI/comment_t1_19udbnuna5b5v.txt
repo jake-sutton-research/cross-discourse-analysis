@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19udbnuna5b5v
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: AdmirableJudgment784
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:08.677078+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1yos1dv/comment/19udbnuna5b5v/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+They're digging. Once, they find the best model, they can say "we've found Gold". Then it would be written in a news story later about how this naming scheme came about as a quirky "did you know" piece of history.

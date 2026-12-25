@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7wgci6
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: roloplex
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.032031+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7wgci6/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+They are in place, because they are both considered "unlawful" today. If the DoD decides tomorrow they are "lawful" purposes, then the guardrails go away. Anthropic did not want the DoD to determine what was lawful and unlawful. OpenAI was fine with the DoD making that determination.

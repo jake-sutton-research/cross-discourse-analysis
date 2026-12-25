@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19uitcckcuvoj
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: atassis
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.842758+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19uitcckcuvoj/
+WORD_COUNT: 84
+
+----- COMMENT TEXT -----
+
+Q4 does really well. I do some ai kernel research and development and even there it does tasks, though it is better to lead it with a stronger model. But after planning- it can do way better that qwen4. It is also really does better token wise, though being slower in general. I want to try to use it with nemochonk in parallel (I have multiple gpus), though sometimes I think glimmer does better than mistral, have to check that out during next week.

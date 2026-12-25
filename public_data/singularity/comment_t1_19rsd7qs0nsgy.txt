@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rsd7qs0nsgy
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Django_McFly
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.211811+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rsd7qs0nsgy/
+WORD_COUNT: 60
+
+----- COMMENT TEXT -----
+
+Well, you would be inviting the person into your home and telling them, "hey you need to listen to me because I'm going to randomly call your name out and you should respond within like 3 seconds. Pay attention!"
+
+I don't think you could then sue that person when they enter your home and pay attention to what you say.

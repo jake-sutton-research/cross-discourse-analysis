@@ -1,0 +1,23 @@
+DOCUMENT_ID: t1_19sesh6buhmf4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: SvenSvenkill3
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:32:26.351391+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xscxhx/comment/19sesh6buhmf4/
+WORD_COUNT: 112
+
+----- COMMENT TEXT -----
+
+Genuine questions from an old fogey:
+
+What happens if job applicants ask these AI interviewers about THEIR career trajectory, experience, knowledge, skills and what THEY've gained (in terms of knowledge, financial rewards, etc) as "employees" of the company they are representing?
+
+I imagine this must have been done many times already, no?
+
+Also, am I right to assume it's not as though any of these AI bot "interviewers" are trying to pretend to be real, right? All parties know the score, yes?
+
+So as such, do these AI interviewers just outright state, "I'm AI. None of that applies to me"?
+
+What happens then if you ask to speak to an actual human?

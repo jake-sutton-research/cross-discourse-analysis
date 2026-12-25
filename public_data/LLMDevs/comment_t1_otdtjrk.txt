@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_otdtjrk
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: Dsphar
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.272729+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/otdtjrk/
+WORD_COUNT: 70
+
+----- COMMENT TEXT -----
+
+You're welcome.
+
+I should add that part of the reason this doesn't seem fishy is because earlier this morning, many/most users reported that claude went down all at the same time. Then shortly after it seemed to be working again. That is a common sign of them doing a major system-wide migration. And now we know from your post, that migration included almost certainly an upgrade to their memory system.

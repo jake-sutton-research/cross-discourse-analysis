@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19uh834e2xkyo
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: pizzababa21
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:59.357590+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1yqirq9/comment/19uh834e2xkyo/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+I have to say that back when Mistral were competing with OpenAI and Anthropic they were at least relatively open. They productized the first serious MoE model and made it open weights, and that architecture has now become the norm of the industry

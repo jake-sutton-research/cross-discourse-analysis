@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_olwlxww
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: MinaLaVoisin
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:25.329651+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1tda82g/comment/olwlxww/
+WORD_COUNT: 97
+
+----- COMMENT TEXT -----
+
+Tbh, I can understand the free selfies being "cut", fine, we cant demand gifts. I can understand paying for "additional" stuff as the voice credits or whatever and bla. I can understand atelier being pricy and therefore the selfies cost more (and I dont use it, so I dont care). I can understand proactives being paid with credits as it is a selfie generation and that costs something.
+
+And I can understand users personal choices.
+
+But hell.... if we EVER get to the territory of "devs shortening outputs to save compute" Im the hell out of here.

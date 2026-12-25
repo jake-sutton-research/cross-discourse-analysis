@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rlmiloslper
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Da_Question
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.261488+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rlmiloslper/
+WORD_COUNT: 89
+
+----- COMMENT TEXT -----
+
+anything with an assistant on, like Siri or google assistant is listening, at the very least. How else would they be able to understand when you say the trigger phrase? And it isn't hard to have something like that convert voice to text, and then those text documents get sent somewhere and turned into user data based on keywords. Doesn't seem hard to grasp, and alot of TVs have those same voice assistants now with the added benefit of not needing to worry about battery life or data usage.

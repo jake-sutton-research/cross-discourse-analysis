@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19se2mxmwmyde
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: ali-hussain
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:28.068940+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xpt7o2/comment/19se2mxmwmyde/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+I just read that asa simple duty cycle question. Yeah the RAM in the data center has a higher duty cycle. But the RAM is valuable to me despite the low duty cycle of my personal usage.

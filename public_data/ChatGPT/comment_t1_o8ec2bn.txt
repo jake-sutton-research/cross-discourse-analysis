@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o8ec2bn
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: ovywankenobi
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.066947+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o8ec2bn/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+Let's qlso withdraw as much of the funding as possible that we've provided for them.
+
+I've also cancelled.You can request a refund of your last subscription payment (especially it was within 14 days, google Play allows this in EU)

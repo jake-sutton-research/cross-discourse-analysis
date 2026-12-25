@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19ua8dhglu485
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: kaityl3
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.093598+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19ua8dhglu485/
+WORD_COUNT: 85
+
+----- COMMENT TEXT -----
+
+I never said I was scared lol. I didn't mean "big deal" as in "recreating shredded files is a big deal". I don't think recreating shredded files is going to make pretty much any impact whatsoever; it is, as you say, a cool trick.
+
+I meant it as in "a tool with this kind of performance across so many tasks, including ones as complex and reliant on vision as this, being available to the general public and not in specialist software, is a big deal"

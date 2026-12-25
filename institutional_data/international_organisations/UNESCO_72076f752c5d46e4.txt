@@ -1,0 +1,22 @@
+DOCUMENT_ID: 72076f752c5d46e4
+SOURCE_TYPE: institutional
+PLATFORM: web
+ORGANISATION: UNESCO
+SOURCE_CATEGORY: international_organisations
+DOCUMENT_TYPE: html
+TITLE: UNEVOC Publications
+AUTHOR: 
+PUBLISHED_DATE: 2026-01-01
+COLLECTED_AT: 2026-12-24T15:54:50.015873+00:00
+URL: https://connect.unevoc.unesco.org/home/UNEVOC+Publications/lang=en/akt=detail/qs=6696
+WORD_COUNT: 159
+
+----- DOCUMENT TEXT -----
+
+UNESCO-UNEVOC online library
+Guidance for generative AI in education and research
+Publicly available generative AI (GenAI) tools are rapidly emerging, and the release of iterative versions is outpacing the adaptation of national regulatory frameworks. The absence of national regulations on GenAI in most countries leaves the data privacy of users unprotected and educational institutions largely unprepared to validate the tools.
+UNESCO’s first global guidance on GenAI in education aims to support countries to implement immediate actions, plan long-term policies and develop human capacity to ensure a human-centred vision of these new technologies.
+The guidance presents an assessment of potential risks GenAI could pose to core humanistic values that promote human agency, inclusion, equity, gender equality, linguistic and cultural diversities, as well as plural opinions and expressions.
+The publication offers concrete recommendations for policy-makers and education institutions on how the uses of GenAI tools can be designed to protect human agency and genuinely benefit students, teachers and researchers.
+share on

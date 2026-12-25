@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u64x0fzmsm9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: fmaz008
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.221752+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19u64x0fzmsm9/
+WORD_COUNT: 64
+
+----- COMMENT TEXT -----
+
+Raid is great for things you could afford to lose, but don't really want to. Like a large media library for most people. I'm not going to back that up, but if I have a hard drive that fails, I want to have a plan B (buy a new disk, rebuild the raid, and pray for the other drives to survive the rebuild process)

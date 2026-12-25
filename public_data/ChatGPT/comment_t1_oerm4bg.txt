@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oerm4bg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: KelenArgosi
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.889493+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oerm4bg/
+WORD_COUNT: 85
+
+----- COMMENT TEXT -----
+
+Pareto Principal is 80% of the work is done in 20% of the time, not that everything is distributed 80-20. I would also add that I didn't say this to show that France was the greatest country in the world, just to show you that it was not as weak as you thought. Bonus fact : France has a much better soft power than the US currently, we don't have a mad leader blocking Hormuz, and we are the first touristic destination in the world

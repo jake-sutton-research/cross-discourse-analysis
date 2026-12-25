@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pffmzgu
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Badstaring
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.737269+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pffmzgu/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+As the top comment indicates, this will 100% cause companies to start putting considerable effort into streaming games so they can protect their IP. Now it’s awesome, but in a couple years we will not have any binaries on our computers anymore.

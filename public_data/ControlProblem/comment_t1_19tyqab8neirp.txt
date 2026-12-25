@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tyqab8neirp
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: CueBallJoe
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.865477+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tyqab8neirp/
+WORD_COUNT: 111
+
+----- COMMENT TEXT -----
+
+I took a car back because the remote start function i was told "came with the car", that worked at the dealership, stopped working when i declined their toyata plus services or whatever it was called in an email a few days later. No one told me it was tied to a subscription, and the fact it was remotely disabled 3 days after i took it home was enough to make me do it. I was still within my "no questions asked" return window but i made sure they didnt have to ask. They offered me a free year of the subscription to keep the car but i said fuck that.

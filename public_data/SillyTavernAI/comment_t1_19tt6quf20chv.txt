@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tt6quf20chv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: Rhone33
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:14.486576+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1yf2s42/comment/19tt6quf20chv/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+Okay, great, and do you know how to prompt out the weird quirky/quippy dialogue GLM 5.x does? That's far worse than the lawyering and accounting to me but I don't even know what to call it so I don't know where to begin with telling it to stop.

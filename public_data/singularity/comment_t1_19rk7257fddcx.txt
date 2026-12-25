@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rk7257fddcx
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: [deleted]
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.206286+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rk7257fddcx/
+WORD_COUNT: 69
+
+----- COMMENT TEXT -----
+
+Actually it’s completely legal and done by all your google Amazon and apple products. They record the audio locally but process the translation/action on their servers. They can’t function without doing that. And you agree to in their TOS. As long as they demark/mask the data, they can use it for whatever they want, like selling that “persona” to target advertising.
+
+Beautiful glorious capitalism is all that’s here folks.

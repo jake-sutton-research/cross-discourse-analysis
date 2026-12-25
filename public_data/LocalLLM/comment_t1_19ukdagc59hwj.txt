@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_19ukdagc59hwj
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: Traveler3141
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.878933+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19ukdagc59hwj/
+WORD_COUNT: 83
+
+----- COMMENT TEXT -----
+
+Rating an LLM with "intelligence" is akin to rating a magician with "magic". Magic isn't real at all, so a magician can't have "magic". Although intelligence is real, an LLM can never possibly be intelligent, nor have intelligence any more than a dictionary or an encyclopedia "has" intelligence.
+
+The promotion that LLMs "are" intelligent is a cult of marketing psychological manipulation.
+
+"Artificial" from the word artifice meaning:
+
+deception/trickery
+
+Modern AI gives a deception of intelligence like a magician gives a deception of magic.

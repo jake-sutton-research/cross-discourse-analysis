@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rluqozyzqoz
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: WhiskRy
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.253642+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rluqozyzqoz/
+WORD_COUNT: 58
+
+----- COMMENT TEXT -----
+
+Look I have no idea about any of this, but can someone who really understands this help clear up some things? Like couldn’t it be “always on” if it’s listening for voice commands? And couldn’t it be listening for babies and dogs to know what sounds to ignore? Or are there clear signs pointing away from benign explanations?

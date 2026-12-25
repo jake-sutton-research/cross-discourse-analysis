@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19tu2lc7x18ck
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: cultureicon
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.918145+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tu2lc7x18ck/
+WORD_COUNT: 111
+
+----- COMMENT TEXT -----
+
+If I had $20k for a home robot, I would just pay $8k per year for a really good home cleaner which is cheaper and better than a robot will be at least for the next 8 years, if ever. What does the robot do after the chores are done? Factories already have non-humanoid robots that are vastly superior to humanoid robots. Humans in factories operate robots and specialized machines using human intuition for novel problems and ever changing task variety.
+
+If robots do make sense, people would just by Chinese or any other brand. Tesla would have zero moat. Musk is one of the most hated people in the world.

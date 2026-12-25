@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o22h2ts
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: andlewis
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.846698+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o22h2ts/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+A lot of those tasks that people want LLMs to do can be solved by the strategic application of MCPs. They don’t need to know it’s not an LLM doing the hard work, because the chatbot is just a UI.

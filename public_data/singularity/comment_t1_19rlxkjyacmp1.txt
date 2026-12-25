@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rlxkjyacmp1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Adventurous-Crow-750
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.217123+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rlxkjyacmp1/
+WORD_COUNT: 54
+
+----- COMMENT TEXT -----
+
+"by agreeing to these terms you allow Samsung to take any required action to maintain its service standard including but not limited to gathering of personal data, selling of personal data, bending you over a table raw with these terms, etc"
+
+You guys gotta read what you sign. It's all there for a reason.

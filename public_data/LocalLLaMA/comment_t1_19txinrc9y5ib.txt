@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19txinrc9y5ib
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: LaminatedDenim
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.267871+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txinrc9y5ib/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+Okay, I just stumbled upon this thread through r/popular and I've just been getting into running ollama locally. Why is this thread so popular? What should I start learning about if I want to run AI locally and keep doing so in the future?

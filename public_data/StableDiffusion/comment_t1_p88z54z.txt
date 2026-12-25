@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p88z54z
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: Janek_Rated_R
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:51.885834+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1w97ssh/comment/p88z54z/
+WORD_COUNT: 46
+
+----- COMMENT TEXT -----
+
+Do people think that in the future companies and institutions will hire artists who use ai? No, in the future they will use ai themselves so they don't have to pay artists. This happens already. You have to be naive and stupid not to see that.

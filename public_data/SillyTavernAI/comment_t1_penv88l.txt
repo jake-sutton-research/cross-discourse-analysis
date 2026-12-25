@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_penv88l
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: kinkyalt_02
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.461428+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/penv88l/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+Whoa, another crossover event post!
+
+But yeah, thank you for mentioning the rewrite.
+
+My co-contributor is also finally tackling the Marinara Engine problem and soon, a Marinara version will be available for RF3.0 (working title, not the final name).

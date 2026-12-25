@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19uit3i3z4m3k
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: Embarrassed_Adagio28
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.848639+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19uit3i3z4m3k/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+I do not like it very much. It seems benchmaxed to me and qwen4 35b seems much better for my use cases. For example qwen4 is miles better at 3d modeling / game dev, and comfyui workflow / iteration.

@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_ots3pwa
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: Expensive-Win2802
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.261639+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/ots3pwa/
+WORD_COUNT: 80
+
+----- COMMENT TEXT -----
+
+I think people are focusing too much on the content of the leaked message instead of the architectural issue.
+
+Modern LLM products aren't just "the model." They're orchestrators with hidden context, tool calls, memory, routing, classifiers and system instructions. If one of those internal layers accidentally becomes visible, it can look like the model is "thinking out loud" when it's really exposing part of the orchestration stack.
+
+That's the interesting bug here—not whether the text was anti-distillation or a jailbreak.

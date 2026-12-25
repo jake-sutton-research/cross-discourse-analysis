@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_oa3vdyc
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: UnmannedConflict
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.060061+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/oa3vdyc/
+WORD_COUNT: 63
+
+----- COMMENT TEXT -----
+
+Your phone, Reddit, and all of your apps are also collecting information from you, and there's a high chance your devices or network are monitored by one or multiple actual spy programs as is the case in my country.
+
+Still not a death cult.
+
+If you don't want part of this, you're free to put the phone down and stop using these services.

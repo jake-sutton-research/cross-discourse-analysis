@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7yugym
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Legitimate-Gain426
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.042227+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7yugym/
+WORD_COUNT: 46
+
+----- COMMENT TEXT -----
+
+Acting like that has ever mattered in American foreign policy. War in the middle east, war crimes in Vietnam, removing a foreign president in Venezuela, the most recent unsanctioned war in Iran, Edward Snowden's whistle blowing, it's always been a legal and moral imperative that's ignored

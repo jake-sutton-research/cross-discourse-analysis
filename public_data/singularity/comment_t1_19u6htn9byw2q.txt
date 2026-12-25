@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19u6htn9byw2q
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: 3_Thumbs_Up
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.120507+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6htn9byw2q/
+WORD_COUNT: 55
+
+----- COMMENT TEXT -----
+
+You are assuming they cut cleanly and there are identifiable edges.
+
+No I'm not.
+
+Might be able to match a few pieces, but I'd doubt you'd get anywhere near a full reconstruction.
+
+I certainly wouldn't, but a very well resourced adversary with some high tech laboratory equipment and an entire team of researchers plausibly could.

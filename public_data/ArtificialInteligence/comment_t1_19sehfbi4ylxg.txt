@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19sehfbi4ylxg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: apocolipse
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:28.026050+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xpt7o2/comment/19sehfbi4ylxg/
+WORD_COUNT: 118
+
+----- COMMENT TEXT -----
+
+I worked at a startup when the show came out.  It was very literally like they were spying on us.  Plot points that were too on the nose, though they were just well researched. For example:  in the show they hired adderall addicted web dev wunderkid to build some shit and he fucked their whole git repo…
+
+Well… we literally hired this adderall addicted web dev wanderkund and he was brilliant and catastrophic in the exact same way.  Dude could whip up web apps faster than Claude, and then he also somehow fucked our GitHub so hard that only my physical backups could fix it.  He was let go, I still have his custom grip ping pong paddle.

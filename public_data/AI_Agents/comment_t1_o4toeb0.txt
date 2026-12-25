@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o4toeb0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Ok_Passion_5054
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:19.545122+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qydazj/comment/o4toeb0/
+WORD_COUNT: 49
+
+----- COMMENT TEXT -----
+
+Is there any way that I can get Claude pro to co design an app’s entire user flow, the Ui and front end and do the backend coding on it’s own? (I’m a designer trying to finish a project from scratch and relatively new to coding) can you help?

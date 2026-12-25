@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7u0e8x
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: slirkster
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.156218+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7u0e8x/
+WORD_COUNT: 49
+
+----- COMMENT TEXT -----
+
+ah okay i think i understand the distinction.
+
+so you share the same concern about anthropic re: domestic surveillance but the distinction is that you view the word "responsibility" specifically as being a weasel word which can allow an autonomous weapon as long as a human can be blamed.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7x6dqb
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: dr-doom00
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.102674+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7x6dqb/
+WORD_COUNT: 141
+
+----- COMMENT TEXT -----
+
+There is nothing purely logical about such a decision except under a fixed policy. It is always a question of policy whether you attack and what you estimate is actually happening when you have no data (or what you do on uncertain data). Will someone bomb someone when they know that is their own death sentence for instance? And will you make sure if you have some iffy data that you annihilate the other side, to make sure they annihilate yours? Those are policy and judgement calls and a lot of probabilistic guestimates unless you press them into a logic framework that covers all of these or rather more likely brushes over some and then either side can argue that the exact opposite is totally logically, coming from the assumption of different axioms in how they imagine this would be setup.

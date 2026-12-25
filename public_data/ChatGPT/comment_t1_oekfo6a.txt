@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oekfo6a
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: KlausVonChiliPowder
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.894215+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oekfo6a/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+But you understand that if it's not censoring everybody then it's something else affecting it, right? I's not some conspiracy by OpenAI or the government or the shadowy figures or whoever you think it is.

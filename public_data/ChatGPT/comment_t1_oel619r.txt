@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_oel619r
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: RMAPOS
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.878694+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oel619r/
+WORD_COUNT: 90
+
+----- COMMENT TEXT -----
+
+This will forever be why AI isn't trustworthy. Because it's curated in what it can say and what it can't say. It's never about objective truth or facts, but about what the humans who created the learning material were thinking and what the people who trained the AI want it to be able to talk about and what not.
+
+Like it isn't bad enough that AI doesn't really understand what it's talking about, the syllable puzzle game it's playing is also heavily moderated by people I don't trust for shit.

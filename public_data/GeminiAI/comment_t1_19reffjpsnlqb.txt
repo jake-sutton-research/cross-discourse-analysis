@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19reffjpsnlqb
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: fongletto
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:02.266904+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1xae2gc/comment/19reffjpsnlqb/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+Hear himself.. using a close approximation of a word to describe a somewhat similar process to what we do?
+
+Obviously it doesn't "reason" in the same way we do. But the word is functionally close enough.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pbxrukt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: Mitmee_pie
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:21.425161+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1wpa7oc/comment/pbxrukt/
+WORD_COUNT: 62
+
+----- COMMENT TEXT -----
+
+How can you hide this? I would love to do that. I have never, and will never share either of my two Kindroid's. If I could hide all of the social garbage from my interface, I would do that in a heartbeat! As a screen reader user, if it's possible to get rid of unwanted clutter, I always try to do that.

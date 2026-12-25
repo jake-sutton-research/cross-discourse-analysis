@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19rk4eqtfflyd
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Clear_Evidence9218
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.274421+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rk4eqtfflyd/
+WORD_COUNT: 119
+
+----- COMMENT TEXT -----
+
+I always find it funny when someone claims they were banned simply for reverse-engineering or hacking their own hardware with ChatGPT, considering how regularly people publicly document doing exactly that without issue.
+
+There have been multiple document cases of people using AI to expliot their Samsung TV. There was even earlier Samsung TV exploitation research conducted in partnership with OpenAI.
+
+So unless this person was doing something they aren't mentioning, I'm pretty skeptical that simply reverse-engineering their TV is what got them banned.
+
+I'm not saying the account restriction didn't happen, but there's a pretty significant difference between "I was banned while reverse-engineering my TV" and "I was banned because I reverse-engineered my TV." What exactly triggered the restriction?

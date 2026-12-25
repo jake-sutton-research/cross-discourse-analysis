@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o2558na
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Thick-Protection-458
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.857590+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o2558na/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+Pretty solid thing when you are building something simple (KISS principle, you know) and know what the fuck you are doing.
+
+Can't say it is not bloated anywhere or so, but at least will do the job for start.

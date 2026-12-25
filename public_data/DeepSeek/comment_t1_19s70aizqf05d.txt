@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19s70aizqf05d
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: i_should_be_coding
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:35.245512+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1xogtx2/comment/19s70aizqf05d/
+WORD_COUNT: 79
+
+----- COMMENT TEXT -----
+
+It probably doesn't need it for very specific use-cases. If you want it to work for a wide variety of different prompts that can be drawn on the board, or things like connecting multiple equations, and for the use of it to remain as intuitive as it seems here, you probably need something like deepseek.
+
+That being said, I'm not convinced it's something anyone actually needs, when you can connect a computer to a projector and just... show it.

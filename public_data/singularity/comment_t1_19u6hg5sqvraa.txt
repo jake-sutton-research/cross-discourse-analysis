@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u6hg5sqvraa
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: yamoth
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.147508+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6hg5sqvraa/
+WORD_COUNT: 78
+
+----- COMMENT TEXT -----
+
+This looks like a cross cut P-3 security level shred. There are algorithm over a decade ago that could already do this to a P-4 security level shred.
+
+If people are that worried, just buy a P-5 security level shred that are readily available online for like 200 or 300 dollars. Even going from a P-3 to a P-4 makes it exponentially harder to reverse and should stop most except for the most determined people from getting them.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pc4jk1l
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: Acceptable_Bat379
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:21.397610+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1wpa7oc/comment/pc4jk1l/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+It makes me think the llm and photos side is not going to advance for a while. Perhaps its a plateau or further improvements just cost too much.. but yeah especially after the mess of algorithms, tracking and privacy violations that most social media is i wouldnt touch any ai app replicating it

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tz69ojo8kg4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: ZMAUinHell
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.836408+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tz69ojo8kg4/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+All these people on their phones and computers virtue signaling in this thread about the dangers of having a technology in a labor saving device. . . The dissonance is actually making me feel high.

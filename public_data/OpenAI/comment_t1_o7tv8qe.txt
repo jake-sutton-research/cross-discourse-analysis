@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7tv8qe
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: francechambord
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.185707+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tv8qe/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+Sam Altman and the OpenAI team behind 5.2 are completely incapable of building an AI. I wonder if governments and enterprises that have tried their AI models will be just as disappointed as the majority of users. After all, GPT-4o and the 4-series models were created by the current legendary figures in AI.

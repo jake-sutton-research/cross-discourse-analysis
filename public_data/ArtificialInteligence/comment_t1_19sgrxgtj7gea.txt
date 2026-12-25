@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19sgrxgtj7gea
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: lilsnatchsniffz
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:32:26.335868+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xscxhx/comment/19sgrxgtj7gea/
+WORD_COUNT: 129
+
+----- COMMENT TEXT -----
+
+Hm I did a little more of a dive into the rabbit hole and it seems the information I had originally read was questionable, there is a comedian Graham Raabe which does a bunch of these AI interviews and many people on the original thread were saying he was advertising the AI, which seemed true as he has the logo multiple times on the video, he however swears that it's all just a comedy skit. This person may just be inspired by that content.
+
+I still absolutely refuse to believe this job interview scenario is real, however. Not because companies don't use AI interviews or anything but because of all the clear red flags that the model has been modified to overreact and argue and the $4 pay etc.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19txkt048va85
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: redlightsaber
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.914337+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19txkt048va85/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+This is true and reason enough to not listen to Elon, but on top of that Chinese robots are already doing unprogrsmmed backflips by imitating a human in real time...
+
+It's not even funny how this tech isn't one where the US is leading.

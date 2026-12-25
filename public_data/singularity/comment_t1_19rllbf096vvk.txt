@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rllbf096vvk
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: ak1knight
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.231196+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rllbf096vvk/
+WORD_COUNT: 56
+
+----- COMMENT TEXT -----
+
+This is such a reach, especially when the last image in the OP is clearly an AI write up defining what each event code means and the associated data. Using ChatGPT to zero day a device and reverse engineer the firmware is going to get you banned if they notice, no matter who makes the firmware.

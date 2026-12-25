@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19s6dnahfekxw
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: TimelyLivingCore
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:35.248154+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1xogtx2/comment/19s6dnahfekxw/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+yeah id love to find more information or demos about it, i was just scrolling twitter and his post appeared in my feed. im sure that there is a big learning curve to the use of it being efficient but its a nice thing to see overall

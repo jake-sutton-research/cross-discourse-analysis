@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_onimk3a
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: I_HUG_PANDAS
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.243855+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/onimk3a/
+WORD_COUNT: 64
+
+----- COMMENT TEXT -----
+
+Sure. But even the original GTA was not created out of nothing. It was an amalgamation of ideas and technology which has existed before. The combination might have been reasonable unique. And the creativity required to find that combination deserves to be appreciated. But it doesn't seem realistic to suggest that AI models will never be capable of assembling disparate ideas in surprising ways.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7uradp
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: rosenwasser_
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.021656+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7uradp/
+WORD_COUNT: 126
+
+----- COMMENT TEXT -----
+
+I think this is a very important comment and want to add something as a lawyer: I know it sounds like Altman is saying they have the same red lines as Anthropic but he's in fact carefully wording that they don't. He's referring to "safety principles", which are reflected in law. The thing about principles (compared to "red lines" or "restrictions") is that they are not absolute and when in conflict with another principle (such as national security), they can be overturned if the other principle is deemed more important in that case. For example, it's a principle of all developed nations that slavery and forced labor are prohibited — but in times of war, most of them will draft citizens with or without their consent.

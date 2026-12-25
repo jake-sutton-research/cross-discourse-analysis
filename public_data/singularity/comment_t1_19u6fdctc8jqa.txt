@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u6fdctc8jqa
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Particular_Sport_586
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.108320+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6fdctc8jqa/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+Satoru Takaba was a Japanese man who paid rent on an empty apartment where his wife was murdered for 26 years, inthe hope that future science would be able to solve the case
+
+He was right. DNA evidence solved the case.

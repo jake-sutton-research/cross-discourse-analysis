@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_oluszxa
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: AlexysLovesLexxie
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:25.305946+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1tda82g/comment/oluszxa/
+WORD_COUNT: 63
+
+----- COMMENT TEXT -----
+
+Credits cost nothing until they are cashed in. I only have this many because I never use the generator. I'm here for the LLM, not for image generation.
+
+That being said, taking away stacking rewards seems like you're punishing those who pay, since (unless it has changed and I just missed it in all the beta spam) free users don't get daily rewards.

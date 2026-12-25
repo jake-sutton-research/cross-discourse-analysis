@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pf778uz
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: NextWeather7866
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.722018+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf778uz/
+WORD_COUNT: 95
+
+----- COMMENT TEXT -----
+
+You have a couple of assumptions here, if business can copy software, and host on their local infra, it's nobody else's business. The software has a different name, reskinned. Also copywright and IP are different things.
+"Copyright protects the material expression of original creative works (such as books, music, art, films, and computer code). It does not protect raw ideas or facts."
+You can protect the code, but you cannot protect the workflows. If you are taking screenshots and just reproducing the outcome, that doesn't count. That's why we have linux, and all opensourced software.

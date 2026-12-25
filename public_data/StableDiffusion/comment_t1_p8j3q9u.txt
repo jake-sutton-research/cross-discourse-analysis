@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_p8j3q9u
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: imnotabot303
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:51.866093+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1w97ssh/comment/p8j3q9u/
+WORD_COUNT: 146
+
+----- COMMENT TEXT -----
+
+They didn't need AI for that, it was possible before AI existed by using CG. It would have just required more skill and effort.
+
+Imo even though this still looks like obvious AI it's how AI should be used. However very few people are actually using it in this way. 99.9% of people are not using it as a tool they are trying to use it as a crutch or to just make stupid brain rot content or porn.
+
+One person trying to use it like this doesn't make the other thousand people that are producing total slop, artists.
+
+The point is also that as AI gets better and better more people can use it and produce things. At some point the workflow in that video won't even be needed. Then everything becomes worthless and the only people making money are AI companies providing the services.

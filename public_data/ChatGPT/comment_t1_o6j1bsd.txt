@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o6j1bsd
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: diff2
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.177992+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6j1bsd/
+WORD_COUNT: 61
+
+----- COMMENT TEXT -----
+
+wish they can discover that every person has a unique personality and preference, so chatgpt could respond to a specific way to each person. Instead of averaging out the ideal response "most people" are content with.
+
+Like some people need guard rails, while other people don't need those guard rails.
+
+Not sure if the law is actually built for that though.

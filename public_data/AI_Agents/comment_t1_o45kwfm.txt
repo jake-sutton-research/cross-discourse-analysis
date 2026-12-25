@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o45kwfm
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: tristanryan
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:19.533320+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qydazj/comment/o45kwfm/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+Not sure the cost but I’m on 20x plan and I spawn teams of 4-6 agents and they all use Opus. Been refactoring for 12+ hours and I’m at 33% weekly usage and mine resets on Tuesday.

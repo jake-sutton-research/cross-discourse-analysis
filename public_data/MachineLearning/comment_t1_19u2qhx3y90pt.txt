@@ -1,0 +1,23 @@
+DOCUMENT_ID: t1_19u2qhx3y90pt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: marsten
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:37.127451+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yjh08x/comment/19u2qhx3y90pt/
+WORD_COUNT: 148
+
+----- COMMENT TEXT -----
+
+Yes we shouldn't blame Nature Communications for this. They have done the right thing by making data openly accessible.
+
+It is reasonable to assume that:
+
+every other journal has at least the same level of fraud, if not more
+
+there is a much larger amount of more sophisticated fraud that the detection methods used here cannot (yet) catch
+
+A culture problem for the scientific community is the lack of negative consequences. Universities, journals, funding agencies, and other researchers want these things to quietly go away, out of fear that it will tarnish their own reputations. It's a bit like sexual harassment before MeToo, where a general tendency to keep things quiet ends up protecting the perpetrators.
+
+I'm a huge fan of groups like Data Colada and Blacklight that identify fraud and are willing to take the heat. Step one of a culture change is to recognize the problem.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19trjzzwv4zsy
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: MomentJolly3535
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:14.501934+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1yf2s42/comment/19trjzzwv4zsy/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+FYI, GLM models are mostly distilled from google models and claude, i m pretty sure next GLM 5.5 will have some Argon/Neon in it (if 5.4 doesn't already).
+
+I m also waiting for Gemma 5, i m chocked that even after so many months, Gemma4 31B is still unmatched for writing under 200B,

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19uiw91tj0ctf
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: Mammoth-Error1577
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.866297+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19uiw91tj0ctf/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+Everyone in this thread praising the chart and I'm over here thinking this was r/dataisugly.
+
+Is this comparing models benchmarked while running on different tools? I'm confused how are Qwen and Unsloth and API run all equivalent for color coding?

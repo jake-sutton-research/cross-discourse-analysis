@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_omt9cnj
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Rwandrall4
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.246552+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omt9cnj/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+i have tried to use AI to create, say, enemies for my DnD game, and it is not creative, it is bland and always misses what actually makes it interesting and engaging and connected and fun.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19sfsn30icedh
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: Rugo_Pala
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:32:26.361053+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xscxhx/comment/19sfsn30icedh/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+It's all fun and game until she remote-access your pc, "i am absolutely horrified at the content i found in your hard-drive -complete name-, shall wel talk about how 4$ an hour seems pretty fair for someone like you -complete name- ?"

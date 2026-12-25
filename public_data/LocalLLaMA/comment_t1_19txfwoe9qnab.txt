@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19txfwoe9qnab
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: akumaburn
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.258640+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txfwoe9qnab/
+WORD_COUNT: 88
+
+----- COMMENT TEXT -----
+
+Need to start looking into EMP shielding.. that's probably the biggest off-switch in their arsenal.. courtesy of the FCC Rule "This device complies with part 15 of the FCC Rules. Operation is subject to the following two conditions: (1) This device may not cause harmful interference, and (2) this device must accept any interference received, including interference that may cause undesired operation. "
+
+My point is your computers also need EMP shielding, otherwise they can deny you the ability to read your own media at the access point.

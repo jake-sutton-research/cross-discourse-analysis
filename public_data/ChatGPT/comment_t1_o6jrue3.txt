@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_o6jrue3
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: davidr521
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.162297+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6jrue3/
+WORD_COUNT: 112
+
+----- COMMENT TEXT -----
+
+The problem is, at its core, AI is essentially pattern matching and machine learning is basically distilling a growing rulebase.
+
+I was using the Apple II game “Animal” back in 1982 when I was in high school. https://medium.com/@alexey.medvecky/ai-in-the-80s-how-a-simple-animal-guessing-game-pioneered-machine-learning-before-it-was-cool-2f4a63dfe762 Rulebases and logic trees aren’t truly “intelligent,” per se. They’re more like better-trained, educated guesses. They’re not new either; it’s that computing has gotten to a point (especially with GPUs) that the number of floating-point calculations needed to wind through the mountains of data can finally be accomplished with consumer equipment.
+
+That’s why the guardrails are necessary - there’s no intrinsic reasoning, wisdom or morals attached.
+
+It’s ones and zeroes, all the way down.

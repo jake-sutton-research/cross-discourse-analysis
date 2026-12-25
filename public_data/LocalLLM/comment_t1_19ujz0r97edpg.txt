@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ujz0r97edpg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: idk_break_and_build
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.878055+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19ujz0r97edpg/
+WORD_COUNT: 51
+
+----- COMMENT TEXT -----
+
+Great work. Ranking the actual quants instead of just the base models is nice. Could you show the spread in time per task too? Like the median and the slowest few runs. One agent getting stuck for 20 minutes is easy to miss in the average.(p95s or p99s to be exact)

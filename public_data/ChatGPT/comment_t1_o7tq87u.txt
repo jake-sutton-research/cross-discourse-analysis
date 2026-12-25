@@ -1,0 +1,14 @@
+DOCUMENT_ID: t1_o7tq87u
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: TyrKiyote
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.047704+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7tq87u/
+WORD_COUNT: 61
+
+----- COMMENT TEXT -----
+
+I used the free version of claude and it was pretty nice. sonnet is very capable of creative writing or whatever. I did that for about a month before switching to a paid version - because i wanted to see opus.
+the limits on just sonnet arent bad. Opus feels like overkill for a lot of stuff actually, it's very good.

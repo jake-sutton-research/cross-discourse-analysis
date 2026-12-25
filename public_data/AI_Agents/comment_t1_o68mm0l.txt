@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o68mm0l
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Organic_Special8451
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:19.546350+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qydazj/comment/o68mm0l/
+WORD_COUNT: 97
+
+----- COMMENT TEXT -----
+
+I used it a few days ago to see how it would parallel a dynamic complex problem resolution methodology I developed for working with live people either in person or using objects to represent. It was pretty good, very good. I had to reign it in a few times and only once did run free range. It stuck with 'live' processing framing and sub process that then had to present the sub results to the group & into the main problem resolution stream. I'm going to see how I can merge it with Celtx & Alice 3.0

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7wfhrg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: roloplex
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.022777+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7wfhrg/
+WORD_COUNT: 58
+
+----- COMMENT TEXT -----
+
+The issue is who gets to define "lawful" purposes. Anthropic wanted to use a normal definition. The DoD wanted to be able to define what is lawful on their own terms. OpenAi is letting the DoD define what is legal, which is why they are basically agreeing to the same contract, but it has wildly different potential outcomes.

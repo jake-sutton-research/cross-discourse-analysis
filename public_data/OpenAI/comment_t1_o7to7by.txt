@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o7to7by
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: quick_actcasual
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.180070+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7to7by/
+WORD_COUNT: 55
+
+----- COMMENT TEXT -----
+
+The story is completely different.
+
+Sam had a wonderful time with the DoW, and they were so incredibly reasonable. Clearly, the whole mess must have been Anthropic’s fault.
+
+Of the two options, people think Sam is the liar. The alternative - that the Department of War was the reasonable party - is challenging to believe.

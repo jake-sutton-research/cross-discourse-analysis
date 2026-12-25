@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ss44opqy5tx
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: myster1ouspapaya
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:59.979576+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1xwzqeg/comment/19ss44opqy5tx/
+WORD_COUNT: 90
+
+----- COMMENT TEXT -----
+
+The danger isn’t just bad foreign actors. There is a tremendous danger against our society with the amount of misinformation and propaganda that AI is capable of. We will have a handful of elites who control every possible narrative, and there is nothing stopping them from not only controlling narratives, but also creating them. There is also the problem of losing all expertise… when important jobs turn into just entering prompts into an LLM, the amount of people that will understand the problem or even the code will increase significantly.

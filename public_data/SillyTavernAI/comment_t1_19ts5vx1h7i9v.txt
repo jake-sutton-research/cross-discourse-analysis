@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ts5vx1h7i9v
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: onetonoffeathers1
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:14.503538+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1yf2s42/comment/19ts5vx1h7i9v/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+i think most people just care about dialogue and not so much the narrative prose (see how almost every reference in this image is to dialogue). gemma is fairly decent at dialogue, but the actual narration is pretty terrible

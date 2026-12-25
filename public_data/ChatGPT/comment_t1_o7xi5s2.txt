@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o7xi5s2
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Qc4281
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.033600+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7xi5s2/
+WORD_COUNT: 95
+
+----- COMMENT TEXT -----
+
+Your data and everything you do is currently aggregated and sold by data brokers. It’s not an issue at the moment because the data is all anonymized, at an aggregate level, and not really traceable back to you.
+
+Our current government is trying to use AI (before Claude, now OpenAI) to be able to reverse engineer and connect anonymized data with your identity.
+
+Essentially it means the Government is trying to use AI to be able to know every single thing you do that requires the internet. Everything you search, say, watch, read, type, etc.

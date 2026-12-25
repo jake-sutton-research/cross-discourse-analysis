@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u34lpi3412d
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: SpiritualUpstairs807
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.255442+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19u34lpi3412d/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+Where would one acquire an lol for at home use before it’s too late ? I’m only just starting to dabble but don’t want to get locked out by our gov if I can best them to it.

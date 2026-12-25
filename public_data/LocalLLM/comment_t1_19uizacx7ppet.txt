@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_19uizacx7ppet
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: AutomaticPart9655
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.868106+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19uizacx7ppet/
+WORD_COUNT: 125
+
+----- COMMENT TEXT -----
+
+I LOVE THIS
+
+I always had a hunch that uncensored versions of models are faster than regular versions at the same tasks since they don't spend a whole bunch of tokens arguing with themselves about policy and whatnot, but had no real way to prove it.
+
+This test does exactly that. Atomic's Glimmer 1.5 uncensored uses far fewer tokens than the regular versions.
+
+Sure, this hypo isn't exactly proven until we can get more models on to that chart, but it seems like a good start.
+
+On another note, wasn't DeepSWE the particular benchmark that those researchers showed was benchmaxxed by basically everybody? Wasn't there a variant of DeepSWE that uses small changes in the tasks causing benchmaxxed models to lose a lot of score?

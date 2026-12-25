@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_oem4jbs
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: QuintoBlanco
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.880898+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oem4jbs/
+WORD_COUNT: 77
+
+----- COMMENT TEXT -----
+
+I'm not saying people should trust AI, but the same argument applies to people. The major source for disinformation, propaganda and so on is people.
+
+Since this post used Israel as an example, and I have asked several LLMs (including ChatGPT) about Israel in a thoughtful way, and I got objective and detailed answers.
+
+If I ask the same questions to 20 random people, I would get (almost certainly) answers that were less objective, accurate, and informative.

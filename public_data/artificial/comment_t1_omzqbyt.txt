@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_omzqbyt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: e39dinan
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.239059+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omzqbyt/
+WORD_COUNT: 54
+
+----- COMMENT TEXT -----
+
+Definitely, it's always a collaboration. But if you get to a point in a project where the fundamentals are established and then ask it to start iterating on its own ideas with literal permission to innovate / dream / brainstorm, etc., I've had some amazing results that I absolutely wouldn't have come up with.

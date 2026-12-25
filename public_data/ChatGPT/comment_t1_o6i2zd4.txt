@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o6i2zd4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: wondertm
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.177626+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6i2zd4/
+WORD_COUNT: 126
+
+----- COMMENT TEXT -----
+
+So it turns out base models can actually write just fine. The issue is that they've achieved the current model's safety status by relentless human reinforcement learning (HRFL) Basically a huge number of people are constantly viewing ChatGPT outputs and giving them a thumbs up or down. Thumbs down are weighted more heavily, so ChatGPT always outputs the safest content possible, which is apparently the "you're not just stupid, you're retarded" word vomit we all know and hate.
+
+The HRFL made it safer, increased prompt adherence and decreased hallucinations, but now it can't write decent prose anymore and its writing range has become extremely narrow.
+
+Less HRFL trained models like Claude and Grok can still write okay. I have been especially positively surprised with Claude lately.

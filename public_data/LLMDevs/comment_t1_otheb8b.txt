@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_otheb8b
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: SpacePusseh
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.258328+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/otheb8b/
+WORD_COUNT: 69
+
+----- COMMENT TEXT -----
+
+Nah, don't think it came from the files. I didn't upload any into the project or chat directly, I only used my Notion integration and fetched a very specific small-ish database from a private Notion space. And I am 100% certain that database has nothing fishy in it (it's manually maintained by me, with an exception of a few log entries written by Claude at the end of chats)

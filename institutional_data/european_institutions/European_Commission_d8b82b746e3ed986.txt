@@ -1,0 +1,39 @@
+DOCUMENT_ID: d8b82b746e3ed986
+SOURCE_TYPE: institutional
+PLATFORM: web
+ORGANISATION: European Commission
+SOURCE_CATEGORY: european_institutions
+DOCUMENT_TYPE: html
+TITLE: Digital economy and society
+AUTHOR: 
+PUBLISHED_DATE: 2026-05-07
+COLLECTED_AT: 2026-12-24T15:49:59.281140+00:00
+URL: https://commission.europa.eu/topics/digital-economy-and-society_en
+WORD_COUNT: 415
+
+----- DOCUMENT TEXT -----
+
+What the EU does
+The EU works on shaping Europe's digital present and future. It supports, funds and regulates new technologies to strengthen our democracy and to make Europe safer, more competitive and technologically independent. The EU also sets rules for how online platforms and artificial intelligence (AI) are used.
+To secure Europe’s digital future, the EU aims at becoming a leading continent in artificial intelligence (AI) innovation and strategic technologies, while being able to rely on its own digital systems and tools.
+To strengthen democracy, the EU makes sure that digital laws provide a safe space and fair online markets, support free media and counter disinformation.
+To make Europe safer, the EU invests in cybersecurity to defend against cyber and hybrid security threats.
+The EU’s main digital policy objectives are to
+- make AI tools and services safe and trustworthy
+- increase European independence in strategic digital technologies (such as AI, semiconductors, cloud and quantum computing)
+- enable businesses and administrations to share data seamlessly
+- foster and protect Europe’s critical digital infrastructure
+- facilitate secure and fast connectivity
+- make online platforms safer and more trustworthy
+- protect media freedom and democracy online
+- reach Europe’s Digital Decade targets by 2030.
+Key figures
+Key achievements
+- The EU has pioneered a legal framework for governing online platforms and artificial intelligence in the EU, setting global standards for digital regulation.
+- It has created a framework to make Europe more competitive, facilitate innovation and encourage better use of data – through actions such targeted funding (for instance for semiconductors), and initiatives such as multi-country projects, or European Digital Innovation Hubs.
+- The EU has invested in cutting-edge technologies, including high-performance computing and quantum technologies, and has set up AI factories.
+- To support democracy and empower citizens, the EU has introduced tools like the European digital identity (eID) wallet, promoted digital skills, protected journalists’ rights and supported the fight against disinformation.
+- The EU has expanded digital infrastructures, and improved connectivity, while building capacity in numerous areas - from cybersecurity to electronic communication and submarine cables.
+In focus
+Quantum technologies have the potential to make possible things that simply cannot be done today. To unlock Europe’s potential and move quantum technologies from laboratories to products and services, the Commission has proposed a new quantum act. Building on the quantum Europe strategy, the act will bring together EU and national programmes to support research and industry.
+This page was last updated on 25 November 2026

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_p1b1ivt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: TopTippityTop
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:27.829187+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1vbzuv7/comment/p1b1ivt/
+WORD_COUNT: 93
+
+----- COMMENT TEXT -----
+
+You should wait to see the cost per task, not per token. Tokens as a measure are useless, as they have varying degrees of quality. Kimi looked great on cost, until people realized it needed to burn a ton of tokens to get anything done.
+
+If you're truly after a good measure of quality vs cost effectiveness right now, you should try codex/gpt. Luna is amazing value per task, and Sol is also great when you need the extra planning/power. They're also constantly resetting rate limits, and did away with the 5h one.

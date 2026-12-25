@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pf5supi
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: winer666
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.739208+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf5supi/
+WORD_COUNT: 62
+
+----- COMMENT TEXT -----
+
+The impressive part isn't just the speed -- PS2-era code is notoriously hostile to decompilers (custom MIPS toolchains, VU microcode, timing-sensitive tricks). If this holds up across more than one title, it's a big deal for game preservation. Curious how much is true decompilation vs. behavior-preserving reimplementation though -- does anyone know if the output is byte-accurate or just plays the same?

@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19soc3fxracud
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: Substantial_Let8970
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:19.447675+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1xwusve/comment/19soc3fxracud/
+WORD_COUNT: 82
+
+----- COMMENT TEXT -----
+
+Yep. He also made this comment:
+
+"Hot take but I see where you're coming from. The 2022 Bucs won their division at 8-9 and hosted a playoff game while the Lions at 9-8 sat at home. That's just broken.
+
+The rivalries argument holds up until you get a year where a 7-9 team limps in and gets blown out by 30. At that point you're not preserving tradition, you're just putting a participation trophy on primetime TV."
+
+Which screams ai even more.

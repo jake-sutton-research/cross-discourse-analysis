@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19tsndbwsg2md
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: Weary_Industry_706
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:14.516339+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1yf2s42/comment/19tsndbwsg2md/
+WORD_COUNT: 78
+
+----- COMMENT TEXT -----
+
+That "mouth opens and closes again" happens ALOT. Why? Someone please recommend me a model that doesnt speak with that dialogue that constantly references itself and tries to end every statement with witty remarks.
+
+I let the model make an npc and it made an npc a bookkeeping type that constantly says "Thats line xx in my ledger. I havent decided what line xx is" where X is some dumb number. Its actually counting events and logging them.

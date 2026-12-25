@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u0ub8umic9u
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: onehotoneshot
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:33.746649+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yj9jnm/comment/19u0ub8umic9u/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+Wow I can’t believe they’re actually doing it, it seemed like such a permanent fixture
+
+I haven’t done any sort of base level model building in ages, what’s the go to, PyTorch or something else?

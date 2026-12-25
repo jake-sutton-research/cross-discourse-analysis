@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pei21xq
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: joshuahtree
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.587403+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pei21xq/
+WORD_COUNT: 76
+
+----- COMMENT TEXT -----
+
+Well, considering if he only exploited it himself he could have easily bypassed their authentication and got the benefits of a $500/month subscription, probably ~$500 • number of people he could sell it too • number of months those users could use it before OpenAI notices the API traffic plus a little incentive on top or maybe minus a little because there's no risk of going to jail for reporting the bug vs selling the exploit

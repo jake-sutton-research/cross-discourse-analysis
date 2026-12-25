@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pffja1v
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: Traditional-Cry5021
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.460269+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/pffja1v/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+I really like sola v2 flame but there's a problem... for mobile on lumiverse (atleast for me) this thing is cropped. I checked on my other devices, it does the same thing too unless it's on a big screen (laptop and tablet it looked normal)

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7tu07k
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: alhanna92
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.195773+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tu07k/
+WORD_COUNT: 46
+
+----- COMMENT TEXT -----
+
+Sam Altman is desperate for a government bailout once Open AI crashes because it can’t pay its commitments. The government knows this. This far right administration will force him to do whatever they want because he has no other option, and we are fucked beyond measure.

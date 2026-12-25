@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o92bbq6
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: ponieslovekittens
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:59.171352+00:00
+URL: https://www.reddit.com/r/singularity/comments/1rmfrxb/comment/o92bbq6/
+WORD_COUNT: 55
+
+----- COMMENT TEXT -----
+
+Nope. I just tried it. I even chose Bernie Sanders to keep it relevant because he's been anti-AI lately.
+
+Thread was shut down in under 8 minutes. Direct link still works, but go to r/singularity and sort by new...thread doesn't appear.
+
+Rather than simply deleting it, they hid it to try to cover their tracks.

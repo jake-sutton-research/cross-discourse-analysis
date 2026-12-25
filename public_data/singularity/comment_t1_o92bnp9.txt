@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_o92bnp9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Anen-o-me
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:59.174907+00:00
+URL: https://www.reddit.com/r/singularity/comments/1rmfrxb/comment/o92bnp9/
+WORD_COUNT: 51
+
+----- COMMENT TEXT -----
+
+Owning an AI company makes it automatically relevant to the sub.
+
+Saying X group is Y is making a statement about a demographic.
+
+Saying X about Musk isn't not allowed because he's part of a demographic.
+
+Businessmen is not a demographic group, that's an occupation. Politician is also not a demographic.

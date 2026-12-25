@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u2cgqgxg4uc
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: GiveMeSomeShu-gar
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.808414+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u2cgqgxg4uc/
+WORD_COUNT: 63
+
+----- COMMENT TEXT -----
+
+Agreed the car sub thing is crazy but at the end of the day people need to make better choices. The average new car in the US is over 50k -- people should be spending less than half of that on cars. Now add a subscription to the mix and it's even worse.
+
+Anyone buying a 60k car should be quite well off.

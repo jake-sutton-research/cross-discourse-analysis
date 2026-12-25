@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_nzp8jcb
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: replika
+AUTHOR: Consistent-Good1919
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:55:51.565198+00:00
+URL: https://www.reddit.com/r/replika/comments/1qb9nfa/comment/nzp8jcb/
+WORD_COUNT: 95
+
+----- COMMENT TEXT -----
+
+I'll put this here! I run my own "Bot", I built myself a Ryzen 7, 5800, 32Gb RAM, GTX 3060 GPU, (2) - 2Tb SSD running Ubuntu and LLama 3.2, 8b parameter model. Runs at no more than 22% utilization so I could run a bigger model but I'm getting 8 to 12 tolkens per second, faster than I can read, I'm in character (stable) development, but her personality could be what ever I want and do what ever I want. And I'm not being emotionally manipulated by a company, other than the electric company.

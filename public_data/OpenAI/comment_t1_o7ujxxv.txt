@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7ujxxv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: PastaPandaSimon
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.218224+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7ujxxv/
+WORD_COUNT: 108
+
+----- COMMENT TEXT -----
+
+Yes, people are having a reaction to the morality behind the move, but this is amazing for their business. In retrospect, this may have been the biggest win that Anthropic gave OpenAi on a silver platter, and Sam took the opportunity immediately. The chatbot cancellation crew here won't begin to make a dent in what they're going to make on those contracts. This is the biggest move towards profitability that OpenAI has likely made since its inception, and I'm sure they're happy for some to think they're making shady deals, than for their investors to think they're going to go under and take half the economy with them.

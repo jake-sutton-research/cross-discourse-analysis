@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rluldfbc5wg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: LFC9_41
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.217868+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rluldfbc5wg/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+Two party consent isn’t relevant here I don’t think. That applies to communications and there is no active participant who is consenting. So really it’s breaching wiretapping laws. This shit wouldn’t fly in a one party state either.

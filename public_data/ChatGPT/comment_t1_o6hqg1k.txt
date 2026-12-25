@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_o6hqg1k
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: unqualified2comment
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.167988+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6hqg1k/
+WORD_COUNT: 89
+
+----- COMMENT TEXT -----
+
+Depends on your definition of intelligence. On the surface you could argue that AI has a lot of what is defined as intelligence but its only surface level. Anyone thats ever used AI knows this. You have to be very clear and exact. It cant reason or use abstarct thought.
+
+I have many saved Copilot chats where it attacks like a confused pokemon and hurt itself.
+
+It lacks basic reasoning skills that human babies have.
+
+This is all from my experience using AI prompts for a out a yr

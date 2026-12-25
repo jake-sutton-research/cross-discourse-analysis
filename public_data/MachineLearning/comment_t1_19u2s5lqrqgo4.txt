@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u2s5lqrqgo4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: chusmeria
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:37.150890+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yjh08x/comment/19u2s5lqrqgo4/
+WORD_COUNT: 74
+
+----- COMMENT TEXT -----
+
+Ahahaha - people thought Sokal was so clever in the '90s with his call out of social sciences and comparing them to the hard sciences. The "science is objective and social sciences are not" sycophants/ideologues always end up at science as their religion. and that the Sokal hoax missed the forest for the trees. Wonder if anyone can trace back author's relationships to these peer review journals because it's probably a lot of nepo-research.

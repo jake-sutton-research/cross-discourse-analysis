@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7ueo41
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: PalladianPorches
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.214584+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7ueo41/
+WORD_COUNT: 65
+
+----- COMMENT TEXT -----
+
+from chatgpt: Any agreement involving OpenAI and the U.S. military or national security apparatus would legally and formally be with the Department of Defense (or a DoD sub-agency), not a “Department of War.”
+
+what sycophantic nonsense! to think, a year or so ago, they were arguing over morals for not for profit status. now, they are begging to use their research to kill brown kids.

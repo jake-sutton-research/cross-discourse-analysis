@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rk4m52w1g4l
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: aschwarzie
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.221111+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rk4m52w1g4l/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+Which means you have the installed or installable apps (like dedicated tv channels like netflix or appletv) won't work anymore? Unless you "cast" a browser tab from the mini-PC where the channel website is playing.

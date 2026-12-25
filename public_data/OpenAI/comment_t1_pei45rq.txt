@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pei45rq
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: gaytarded69420
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.562569+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pei45rq/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+we've got a generation growing up right now that can't fucking read. once they hit adulthood, they will pay whatever the AI companies tell them to pay. literally no different than drug dealers giving out a free hit.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p2vrq37
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: PicassoOnPause
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:41.423137+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1vk5pjt/comment/p2vrq37/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+Genuinely wasn't expecting this much support. Thank you very much all 😄 . I have gotten some really good advice and feature requests; I will definitely keep on working on this. Glad I could be useful. xD

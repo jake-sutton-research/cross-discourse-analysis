@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o6hlltv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: I_HATE_YELLING
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.151264+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6hlltv/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+I think it is quite telling about this subreddit, that a PhD holder is getting downvotes for expressing their opinion, while people who have no comparable education think their opinion on the matter has more value.

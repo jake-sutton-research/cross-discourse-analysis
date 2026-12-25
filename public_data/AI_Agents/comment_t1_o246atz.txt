@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o246atz
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: LastDayz123
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.896327+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o246atz/
+WORD_COUNT: 52
+
+----- COMMENT TEXT -----
+
+Thats like saying that someone is close minded for not using a semi truck to transport single person from point a to b...
+
+No they wanted the LLM to "SOLVE" the problem, they wanted me to drop years of raw network telemetry data to prompt and tell llm to find the anomaly...

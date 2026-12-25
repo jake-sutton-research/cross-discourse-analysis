@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o22vb2c
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: AdditionalWeb107
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.841535+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o22vb2c/
+WORD_COUNT: 107
+
+----- COMMENT TEXT -----
+
+It depends really - we had a budget of $50k for GPU training + $10K to acquire specific data sets for comprehensive distribution of tasks + labor. I would say $100k all up? So its a pretty penny, but that investment pays itself back if you have a few at-scale folks like HuggingFace pay you some share of their traffic volume to handle routing/orchestration. We are fortunate that the investment paid off in this case. These models are neatly integrated in our open source project so you can get started there without any manual integration and hosting work or just the models too. Would love the feedback

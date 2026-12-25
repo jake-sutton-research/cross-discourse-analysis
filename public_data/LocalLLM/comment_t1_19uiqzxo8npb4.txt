@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19uiqzxo8npb4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: throwawayformobile78
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.870749+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19uiqzxo8npb4/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+So I guess I’m lost, I see guys here running 1080s with “good” results, but it doesn’t look like it can do much here? I’m kind of lost.
+
+I’m still hardware shopping and was looking to do a 1080 build for now until I could find 1090 or something else down the road.

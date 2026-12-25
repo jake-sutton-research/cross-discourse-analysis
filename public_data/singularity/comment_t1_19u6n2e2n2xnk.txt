@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u6n2e2n2xnk
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Jatt_Grewal_13
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.129095+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6n2e2n2xnk/
+WORD_COUNT: 98
+
+----- COMMENT TEXT -----
+
+I think the bigger realization is that where one needed skills and a in depth understanding of how CV worked, implementation was a big challenge as that understanding was only a handful of people worldwide,
+That with AI any random person can have a shot at producing similar that fits their use case. Not saying that it would be efficient or would be the best fit product.
+And this goes for everything we are seeing with AI these days, given the people developing these implementations are really skilled and its a lot of marketing on top of it.

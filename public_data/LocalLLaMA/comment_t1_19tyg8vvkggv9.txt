@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19tyg8vvkggv9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: Dr_Allcome
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.211062+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19tyg8vvkggv9/
+WORD_COUNT: 61
+
+----- COMMENT TEXT -----
+
+One of my employers at the time had volume license and we were looking into a possible data breach for a week when that key started popping up all over the internet, before realizing microsoft had simply handed out the same volume key to at least the whole region.
+
+I'm still pissed they didn't let me keep the official printed certificate.

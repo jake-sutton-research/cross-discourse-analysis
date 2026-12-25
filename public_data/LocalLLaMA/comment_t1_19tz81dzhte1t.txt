@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tz81dzhte1t
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: DataPhreak
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.256161+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19tz81dzhte1t/
+WORD_COUNT: 102
+
+----- COMMENT TEXT -----
+
+For business automation, using older, local source models is fairly standard. If you are automating many business processes, you have to reevaluate each of those processes individually on the new model. This is the main reason companies are moving away from corporate models, since they change their models every 6 months, and newer models don't always handle specific tasks the same way. This is also why major corps are lobbying for regulation, since local models can handle probably 75% of the task that any business is already automating. This is the real threat open models pose, a threat to the bottom line.

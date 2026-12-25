@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rkygzaar7c0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: karmavorous
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.196268+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkygzaar7c0/
+WORD_COUNT: 79
+
+----- COMMENT TEXT -----
+
+My Samsung TV, at least twice a week, has a pop up that tells me they've changed the TOS and I have to click "accept" to make the pop-up go away. There's no way to read the Terms of Service on the device. Just to acknowledge whatever changes they made.
+
+I think we need to lobby Congress for a law that makes it illegal for companies to change the Terms of Service on a device once you own it.

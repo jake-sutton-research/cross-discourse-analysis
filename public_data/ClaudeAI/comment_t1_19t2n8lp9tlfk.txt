@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19t2n8lp9tlfk
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: silver_wear
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:42:23.049116+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1y3epq2/comment/19t2n8lp9tlfk/
+WORD_COUNT: 96
+
+----- COMMENT TEXT -----
+
+Anthropic's official API token pricing page has it that way.
+
+https://platform.claude.com/docs/en/about-claude/pricing
+
+When studying AI models and neural networks, it's important to note that output quality is not always exactly equal to cost. While higher inference cost does give more room for larger neural networks (more parameters), there are several other engineering decisions and dataset optimization methods that can offer quality at lower cost.
+
+This is particularly noticeable since 2025, when MoE algorithms became widespread industrial standard for frontier LLMs. Chinese models were actually a pioneer in that field, because they were trying to save compute capacity.

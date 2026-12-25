@@ -1,0 +1,23 @@
+DOCUMENT_ID: t1_o254zxk
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Thick-Protection-458
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.858822+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o254zxk/
+WORD_COUNT: 85
+
+----- COMMENT TEXT -----
+
+> How can you orchestrate an AI agent without an agent orchestration framework
+
+Ahem...
+
+Wait, seriously?
+
+Why the fuck anything should be agent in the first place? Do they even realize they can fuckin do a fixed workflow which just use LLMs as information extractor (not even processors) steps?
+
+Than unless certain degree of complexity is here - asking "How can you orchestrate an AI agent without an agent orchestration framework" is like
+
+> How can you write a while loop without while loops framework?

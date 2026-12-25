@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7upj1k
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: antariusz
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.197288+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7upj1k/
+WORD_COUNT: 150
+
+----- COMMENT TEXT -----
+
+The u.s. wants to ensure that Iran, which may have nuclear capability isn’t able to use that weapon against the u.s. or Israel. This is as real and as high of stakes as you can get. I’ve seen clips online mocking Netanyahu about he has been fear mongering about Iran nuclear capabilities for literally the past 30 years, but the reality is, 40 years (mid 1980s is when they first began enriching uranium) is a long time for them to NOT have had any success. The u.s. was able to produce the first nuclear bomb with the manhatten project, 70 years ago, in only 3 total years of uranium enrichment. Iran has been working with uranium for more than 10 times as long. Even if they were unable to produce enough for a nuclear explosion, a dirty bomb exploding in New York City could make it uninhabitable for a generation.

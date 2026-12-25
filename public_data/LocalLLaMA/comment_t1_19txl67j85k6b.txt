@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19txl67j85k6b
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: ttkciar
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.227358+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txl67j85k6b/
+WORD_COUNT: 83
+
+----- COMMENT TEXT -----
+
+In an enterprise environment, 35K hours is the "best practices" threshold for HDD replacement, but many businesses stretch that.
+
+In a homelab environment, it's common to go much further. I have Nagios configured to alert when a HDD reaches 52.5K hours.
+
+I have no good answer for SSD :-( sorry. We didn't use SSD for bulk data storage at archive.org, and I don't at home, either. I use SSD for boot/root drives only, and HDD for bulk storage, so cannot speak from experience.

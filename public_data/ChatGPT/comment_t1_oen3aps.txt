@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_oen3aps
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: FreeRangeEngineer
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.878182+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oen3aps/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+LLMs are incorporating randomness. That's why asking the exact same question with the exact same context won't produce exactly the same results - the randomness produces variations.
+
+Here, the randomness lead to constellations that made it weigh certain parts of the input differently - i.e. it paid less attention to the censorship input.

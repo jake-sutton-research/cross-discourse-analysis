@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pejgqk5
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: PeechCore
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.584600+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pejgqk5/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+No, exploit devs sell exploits on the gray market, and make a killing. It is *not* illegal to do so in most circumstances. This is why companies need to offer more for bounties, and a lot used to.

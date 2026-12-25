@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pgmu5wv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: _crackerjack73_
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.730814+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pgmu5wv/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+As I understand it, it still wasn't generated from the original source code. The AI never saw the original code; it only imitated the end result... which, apparently, other than IP claims (using character names etc) is legal... for now.

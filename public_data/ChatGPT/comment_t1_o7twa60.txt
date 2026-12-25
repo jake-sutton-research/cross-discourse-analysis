@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7twa60
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: TheM0nkB0ughtLunch
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.036258+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7twa60/
+WORD_COUNT: 58
+
+----- COMMENT TEXT -----
+
+Sam Altman posted that OpenAI would be signing a contract with the US government to integrate their AI services into the US Department of War’s classified systems. This comes on the heels of Anthropics refusal to kowtow to the Trump admin and Trumps subsequent announcement that Anthopic services would no longer be used by any US government entity.

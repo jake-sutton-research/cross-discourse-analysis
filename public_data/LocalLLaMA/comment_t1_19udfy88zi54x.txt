@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19udfy88zi54x
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: kaityl3
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.972461+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19udfy88zi54x/
+WORD_COUNT: 49
+
+----- COMMENT TEXT -----
+
+Tbh I think this still lines up with what Dario has been saying from the start. I still think it really is just acting along his ideals still
+
+I heavily disagree with them but it still seems like more in the same direction not some new thing from investors

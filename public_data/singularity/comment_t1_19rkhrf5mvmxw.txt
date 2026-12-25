@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rkhrf5mvmxw
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: pulllab
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.265758+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkhrf5mvmxw/
+WORD_COUNT: 75
+
+----- COMMENT TEXT -----
+
+The detail that surprised me is that the detection itself happens on-device. That is basically the architecture privacy folks keep asking for: local inference, nothing leaves the box. But with no transparency and no real off switch, it feels identical to being spied on. The other half of this story is the ban. Reverse engineering your own TV should not be a bannable offense, that is kind of the whole point of owning the hardware.

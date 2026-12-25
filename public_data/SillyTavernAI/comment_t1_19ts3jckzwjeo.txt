@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19ts3jckzwjeo
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: Uaremis
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:14.502788+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1yf2s42/comment/19ts3jckzwjeo/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+Damn people how you even manage to write anything decent with Gemma 4. I've tried both OG and several finetunes, and it goes pretty much same slop patterns and cheap clichés as absolutely every other small model.
+
+I mean i get that (almost) all big models except Argon aren't peak either, but dunno...

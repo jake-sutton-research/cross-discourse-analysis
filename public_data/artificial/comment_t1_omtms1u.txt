@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_omtms1u
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Hazzman
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.236793+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omtms1u/
+WORD_COUNT: 187
+
+----- COMMENT TEXT -----
+
+I think what is fundmenetally missing is intent, desire, will, motivation.
+
+You can give an AI an objective like "make maximum profit making video games" but it won't be games geared towards the AIs specific desires and tastes for game ideas it genuinely wanted to explore or felt passionate about, it would be based on graphs of best selling titles, their genres and maximizing appeal. And the games themselves may be fine and derive profit but underlying all of this was the AIs instructions that came from a human.
+
+All that to say, you and I could feel compelled to create by nothing more than a desire to want to experience a game idea weve always wanted to try but isnt available.
+
+I think it speaks to what is lacking from AI in its current form. A lack of curiosity, a lack of a desire for novelty. Those are major drivers for what motivates us. We strive for novelty all the time and it leads us into all sorts of places, sometimes troublesome places.
+
+AI in its current form simply doesnt have anything lm close to that.

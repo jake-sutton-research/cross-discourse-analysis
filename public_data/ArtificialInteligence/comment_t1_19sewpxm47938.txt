@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19sewpxm47938
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: GaptistePlayer
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:32:26.346542+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xscxhx/comment/19sewpxm47938/
+WORD_COUNT: 59
+
+----- COMMENT TEXT -----
+
+Sign up for Micro1, a shitty company that promises they will take your AI interviews and send them to companies looking to hire (but actually 99% of the positions they say are open to interviews are not real and they just take your interview and resume and use it for AI training data that they sell to larger companies)

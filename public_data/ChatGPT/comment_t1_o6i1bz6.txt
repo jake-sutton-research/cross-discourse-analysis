@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o6i1bz6
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Nowin
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.157807+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6i1bz6/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+Because self proclaimed experts in one area of science (machine learning) are making conclusions in a field they do not have expertise (neurology and intelligence). The edits clearly indicate he or she is not an expert.

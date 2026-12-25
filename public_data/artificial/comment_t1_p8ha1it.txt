@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_p8ha1it
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: TooOldToGaffAboutYou
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:30.333673+00:00
+URL: https://www.reddit.com/r/artificial/comments/1w953sx/comment/p8ha1it/
+WORD_COUNT: 68
+
+----- COMMENT TEXT -----
+
+> Anyone bypassing any safeguard via jailbreak or whatnot makes xAI and any LLM provider liable for up to $500,000 in fines per generation. Pretty absurd.
+
+Not really. They made the images, they weren't given them by users. Its on them to make sure their tool isn't making illegal images. If their argument is that they can't make their product safe, thats not a great look for them.

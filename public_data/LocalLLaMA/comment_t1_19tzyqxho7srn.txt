@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tzyqxho7srn
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: tekzer0
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.265404+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19tzyqxho7srn/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+Just don't forget that the sharpie Ink can eat through into the data layer depending on the type. All my old burnt CDs are see through where the sharpie was written on it. Is why I originally switched to lightscribe drives way back when

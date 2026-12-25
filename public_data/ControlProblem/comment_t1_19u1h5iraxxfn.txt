@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u1h5iraxxfn
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: SuperCoffeeHouse
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.900466+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u1h5iraxxfn/
+WORD_COUNT: 75
+
+----- COMMENT TEXT -----
+
+Problem is Tesla is a company not an industry. Sure robots might be a thing in 50 years. Robots might be working in every industry imaginable in 50 years. Tesla needs to sell cars until that happens and this is like the 4th SKU they’ve discontinued in a year with nothing significant to replace them. He needs to sort out his bread and butter before he starts adding peanut butter and jelly to the sandwich.

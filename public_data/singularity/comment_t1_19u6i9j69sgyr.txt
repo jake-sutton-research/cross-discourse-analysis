@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19u6i9j69sgyr
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: maxfields2000
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.150351+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6i9j69sgyr/
+WORD_COUNT: 145
+
+----- COMMENT TEXT -----
+
+It's more than 20 minutes when you factor in the time to gather/confirm all the pieces belong to the one document you're looking for and organize them face up on a table (and what about double sided docs). It's impressive for sure, but this is still a very reductified use case. It will be much more investment.
+
+The power in shredding documents isn't that they can't be reconstructed (they always could and have been) it's that you are "scrambling" the message when combining that shredding in a monumental pile of other trash to the point where any two pieces may not clearly be seperate or part of the same documents.
+
+This example doesn't show that level of disambiguation.
+
+And for the record, anyone shredding a piece of paper as small as a social security card can reassemble it quickly without AI for crying out loud.

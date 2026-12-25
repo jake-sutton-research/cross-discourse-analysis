@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19udqwow0l56s
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: Tartooth
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.971578+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19udqwow0l56s/
+WORD_COUNT: 61
+
+----- COMMENT TEXT -----
+
+IMO Dario got the big payday cash injection and now the real money is using the AI to discover crazy shit and mega solutions like cures for diseases (drug patents), cyber sec algos (licenses) and whatever other things they can discover and license
+
+The AI got them to having ultra intelligence now they can use it to diversify the income streams

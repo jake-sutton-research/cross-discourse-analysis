@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o6jbtwv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: stilltwerkin
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.169616+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6jbtwv/
+WORD_COUNT: 159
+
+----- COMMENT TEXT -----
+
+:) each of the top 100 research universities in the USA has ~1 prof who researchers NLP. the top 5 have at least 2, w/ CMU being the outlier. most profs have 4-7 PhD students at any given time, and most students graduate in 5-7 years. so, it's fair to say that most profs graduate 1 NLP PhD students per year, while factoring in the start-up cost of 5 years before the profs first graduating student. so, you have roughly 100 PhD students w/ an NLP dissertation each year. throw in tangential fields that may also publish in top NLP conferences, such as theory folks, pure ML, HCI, etc, then, it's fair to loosely say that 150-200 students graduate each year w/ a PhD concerning NLP. let's say we only care about the last 10 years, that's nearly 2,000 "NLP" PhD'ers from the top 100 programs in the USA. of course some of them will look at this sub-reddit.

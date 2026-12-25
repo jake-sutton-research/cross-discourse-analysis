@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rm4jip6ubj4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: matthewpepperl
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.225712+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rm4jip6ubj4/
+WORD_COUNT: 92
+
+----- COMMENT TEXT -----
+
+I personally know im far enough away from anything that could receive a signal. i have checked it by wifi scanning and and using a software defined radio they aint sending shit. Besides that is pure speculation that they may be using open wifi automatically to bypass blocks there is also no evidence they are doing mesh shenanigans. Plus connecting to an open network without permission is easy to detect and likely illegal i seriously doubt a tv manufacturer is going to open themself up to begin sued for shit like that.

@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19u6jdtyb923o
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: notanotherpyr0
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.099704+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6jdtyb923o/
+WORD_COUNT: 111
+
+----- COMMENT TEXT -----
+
+20 minutes is really short for a human, programs for this type of shredder have existed and are faster for a while.
+
+This is just a task computers have been better at than humans for a while, and has been using learning algorhythms for improvement for a decade+, but it's like being impressed that AIs can find a website you are looking for. Yeah humans aren't able to do it at the scale some of these programs can, but computers have been good at doing this for a while.
+
+There is a reason most places that deal with a lot of sensitive data don't end with shredding, and burn after shredding.

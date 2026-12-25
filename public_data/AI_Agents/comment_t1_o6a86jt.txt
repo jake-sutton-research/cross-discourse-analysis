@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o6a86jt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: docgpt-io
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:19.546946+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qydazj/comment/o6a86jt/
+WORD_COUNT: 59
+
+----- COMMENT TEXT -----
+
+Dude, that sounds insane. Claude spinning up a whole team that actually chats and parallelizes a refactor? And it just works first try in 15 min? Wild.
+
+Tried it yet on anything bigger than a quick refactor? How's the coordination hold up when things get messy?
+
+Also, anyone notice if it burns tokens like crazy with multiple agents running?

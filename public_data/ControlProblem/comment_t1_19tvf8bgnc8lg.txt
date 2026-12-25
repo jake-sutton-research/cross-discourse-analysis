@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19tvf8bgnc8lg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: DontListenToMe33
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.930703+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tvf8bgnc8lg/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+Tesla isn’t doing well. Model S & X are clearly no longer profitable (if they ever were), and the “we’re shifting to Optimus and robots-taxis” crap is probably all just a ruse to keep the stock price up.
+
+Tesla has one product keeping the company afloat: Model Y.

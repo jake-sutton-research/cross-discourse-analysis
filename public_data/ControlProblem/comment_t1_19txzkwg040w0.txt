@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19txzkwg040w0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: epelle9
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.926902+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19txzkwg040w0/
+WORD_COUNT: 54
+
+----- COMMENT TEXT -----
+
+That’s why they are making humanoid robot that can do what human can, like get steel for the fiberglass equipment robots, or dig and refine ore, then they don’t need us.
+
+And yeah, some billionaires would get left behind if they don’t but into AI/ robots, that’s why Zuckerberg is going for Meta AI.

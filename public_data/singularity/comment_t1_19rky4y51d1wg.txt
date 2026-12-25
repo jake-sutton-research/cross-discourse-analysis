@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19rky4y51d1wg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: RotundCorgi
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.254392+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rky4y51d1wg/
+WORD_COUNT: 114
+
+----- COMMENT TEXT -----
+
+Not that it makes it better, but the OpenAI ban likely came from him using ChatGPT to help reverse-engineer the device. This type of activity is commonly redflagged by OpenAI and results in account-related warnings or bans.
+
+So the ban didn't likely stem directly from something in the TV code or any security awareness from within the TV. It was from his separate use of ChatGPT while working on the TV.
+
+All the findings from his work are still scary and concerning, as is the implication that the best AI tools to use to discover that kind of activity are explicitly not permitted to be used for that kind of work in their EULA.

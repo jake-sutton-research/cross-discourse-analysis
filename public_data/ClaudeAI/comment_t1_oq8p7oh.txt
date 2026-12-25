@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_oq8p7oh
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: _Chaos_Star_
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:59.299316+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1tz1tzv/comment/oq8p7oh/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+It's not that I wasn't attending --- the strength of my work was my real participation here.
+
+To be honest: I deemed the meeting low-priority as the meeting time is already in the past. Would you like me to attend at a future time?

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_ote9a8e
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: redballooon
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.255154+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/ote9a8e/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+I have no idea what it is, but keep in mind what you see is whats coming from your API endpoint, not necessarily what's coming from the model. There are systems in between, for example routers that may not behave as they should.

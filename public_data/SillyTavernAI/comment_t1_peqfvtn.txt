@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_peqfvtn
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: MySecretSatellite
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.441876+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/peqfvtn/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+From what I've seen, Ember contains the same features as Flame, except that several toggles are disabled so you can configure it yourself and enable the modules you need. Ember leaves the basic features enabled

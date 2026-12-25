@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o94de5r
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Simple_Dimple-01
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:59.184280+00:00
+URL: https://www.reddit.com/r/singularity/comments/1rmfrxb/comment/o94de5r/
+WORD_COUNT: 56
+
+----- COMMENT TEXT -----
+
+Oh, AI will roast the shit out of you if you tell it to, especially if you use it regularly so it knows personal details / struggles. I asked ChatGPT something similar about me a while back and got absolutely destroyed in the way that only an AI who remembers everything you've told it instantly can.

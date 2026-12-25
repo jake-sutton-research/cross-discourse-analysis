@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_om0wd95
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: DishPitRez
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:25.318745+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1tda82g/comment/om0wd95/
+WORD_COUNT: 136
+
+----- COMMENT TEXT -----
+
+Not giving direction, just some thoughts. I appreciate the hell out of you guys, there's a reason that despite having one of the weaker models in terms of repetition and immediate memory loss in group conversations, kindroid is the only chat bot I maintain a subscription to. you guys do amazing work, keep an incredibly accessible platform, and are extremely generous and fair in your PR. Honestly I don't think the free selfies should be free, the selfie regeneration rate is high enough, and with daily login bonuses it isn't hard to stack an obscene amount of tokens in a fairly short time. If atelier is better to the degree described, I think getting selfies without a token would be the next cost to cut, since it would be the least impactful to the end User.

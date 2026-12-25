@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u6mikdai1gi
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: resurrectedbydick
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.110625+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6mikdai1gi/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+We also have a bunch in Hungary, collected by political activists literally from the trash after the previous government was ousted. They're still looking for the right solution to piece them together. Of course AI has been considered, but there hasn't been movement on this for a while.

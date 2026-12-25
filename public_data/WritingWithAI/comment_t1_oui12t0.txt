@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oui12t0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: WritingWithAI
+AUTHOR: Chessking02038
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T19:00:41.590148+00:00
+URL: https://www.reddit.com/r/WritingWithAI/comments/1qpiulx/comment/oui12t0/
+WORD_COUNT: 58
+
+----- COMMENT TEXT -----
+
+I am looking for an AI that allows cnc content. I have been using type AI. At first I thought I found the platform I wanted but now I am finding that I am getting the old switch r roo. Just lots of I can't generate that content when before it did. I need to replace my AI

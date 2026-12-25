@@ -1,0 +1,35 @@
+DOCUMENT_ID: t1_o8253m8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Mr_Compyuterhead
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.190124+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o8253m8/
+WORD_COUNT: 121
+
+----- COMMENT TEXT -----
+
+The distinction you're making simply doesn’t exist.
+
+New Oxford American Dictionary:
+
+pro•hi•bi•tion
+
+noun
+
+the action of forbidding something, especially by law: they argue that prohibition of drugs will always fail.
+
+a law or regulation forbidding something: those who favor prohibitions on insider trading.
+
+Congressional Research Service: 
+
+https://www.congress.gov/crs-product/LSB11336
+
+“On May 15, 2025, the Supreme Court issued a decision in Barnes v. Felix, a case addressing the question of when a police officer's use of force violates the Fourth Amendment's prohibition on unreasonable seizures.”
+
+United Nations: 
+
+https://legal.un.org/avl/ha/cpdpsbbtwd/cpdpsbbtwd.html
+
+“Proposed principles, outlines and draft treaties included prohibitions on WMDs, including bacteriological weapons. Initiatives went beyond the prohibition on the use in war, already imposed by the Geneva Protocol, and suggested imposition of comprehensive bans. “

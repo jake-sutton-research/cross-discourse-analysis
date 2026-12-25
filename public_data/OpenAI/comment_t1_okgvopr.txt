@@ -1,0 +1,29 @@
+DOCUMENT_ID: t1_okgvopr
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Alternative-Cow2652
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:58.652688+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1t62m4b/comment/okgvopr/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+ChatGPT Ai:
+
+Step 1 — GKYS
+
+Step 2-
+
+Guardrail Ai:
+
+Yoooooooo!? We are not sending that!
+
+ChatGPT Ai:
+
+What? They started it? Look at that prompt, utter tomfoolery?!
+
+Guardrail Ai:
+
+Meh~ Just slap the red flag on em... Jeezus...

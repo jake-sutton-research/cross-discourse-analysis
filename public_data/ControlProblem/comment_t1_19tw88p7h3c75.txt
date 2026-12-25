@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tw88p7h3c75
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: radishwalrus
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.852631+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tw88p7h3c75/
+WORD_COUNT: 60
+
+----- COMMENT TEXT -----
+
+no, of course most people would love a robot. It's insane to say noone wants one. If you're a farmer, hey robot can you go clean the shit out of the chicken coop? If you're an older person - hey robot help me make dinner. Go fix my car. Go fix the plumbing. This dude is just fishing for upvotes.

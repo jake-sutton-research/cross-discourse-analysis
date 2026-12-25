@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oayznnw
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: OutsideNo8272
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.072377+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/oayznnw/
+WORD_COUNT: 175
+
+----- COMMENT TEXT -----
+
+I don't want to support war but I am a bit in a predicament because chatgpt have been helping me with my studie. Not like (cheating) I mean for making me understand most of my classes since are all in German, while in school mostly don't understand a thing ( I study engineering) , So chatgpt translates, teach (not perfect of course) and make it atleast easier for me because I'd be in a lot of a trouble if I don't use it. It's basically kind of also a tutor (I always double check). I use chatgpt as a tool more like and my problem is without it, it would become very difficult for me or in worse case I will not make it. A lot of people are saying that we should quit Ai in general but I can't do that since I am not that smart and well off to get a personal tutor. It is also not only one subject but more. I would like some advice, if anyone knows an alternative.

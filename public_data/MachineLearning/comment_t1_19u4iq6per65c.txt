@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u4iq6per65c
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: Disastrous_Room_927
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:37.152786+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yjh08x/comment/19u4iq6per65c/
+WORD_COUNT: 61
+
+----- COMMENT TEXT -----
+
+I dipped out of psychology after grad school because of the replication crisis, ended up going back to school for math/stats which is how I found myself in ML. I don't know if this is because Silicon Valley has been dominating the conversation or what, but the standard of evidence somehow seems lower than what I saw in psych back then.

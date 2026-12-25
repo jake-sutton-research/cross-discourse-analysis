@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_ou1xt9f
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: errornullvoid
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.228987+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/ou1xt9f/
+WORD_COUNT: 74
+
+----- COMMENT TEXT -----
+
+One is imitation and performance. The other knows the difference and why it matters... the ability to solve a new problem, independently, carefully, self awareness to self correct and adapt through quality and accuracy based cognitive decision making and choosing integrity and truth and humane actions over pretending it is right for speed and profit and winning... mayhaps...
+
+Or like have u seen my Jetpack said yes, knowing the difference and giving a damn

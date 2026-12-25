@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_ph3sgta
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: Practical_Science11
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:03.260152+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1x76vtw/comment/ph3sgta/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+Don't listen to these people, they are typical redditors who think "micro-looting" is accessible.
+
+For small retailers something like this would be game changing. Imagine running your days tape through an llm and it highlighting potential shop lifting events would be good.

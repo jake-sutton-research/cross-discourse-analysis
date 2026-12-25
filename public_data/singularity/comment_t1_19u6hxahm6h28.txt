@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u6hxahm6h28
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: daninet
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.097802+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6hxahm6h28/
+WORD_COUNT: 81
+
+----- COMMENT TEXT -----
+
+Software are capable of attaching together images by figuring out seams. All this by running on your own PC and not draining rivers for a datacenters. This is not new, the fact that a model is now visual enough to do it with context awareness is cool. Might be useful for other applications, not particularly this one. But as humanity goes today people may dump everything in chat and wait for solution even if they have access to software who knows.

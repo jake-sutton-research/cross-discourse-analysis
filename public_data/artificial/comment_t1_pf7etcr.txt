@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_pf7etcr
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: tracagnotto
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.720024+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf7etcr/
+WORD_COUNT: 88
+
+----- COMMENT TEXT -----
+
+Yall have a bit too much faith in this. Current models cant do shit about making a game like that. First let's tackle the elephant in the room: graphics and assets. No ai can do anything as good as in the original game nor do it identical. This includes animations which are another whole bunch or work.
+
+Second this means losing the sales of whoever hasn't decent internet or regular internet access
+
+Third ai cant remake game logica identical it's too rudimentary now
+
+And I can keep going

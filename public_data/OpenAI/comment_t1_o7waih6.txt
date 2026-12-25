@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7waih6
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: KeyMyBike
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.175020+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7waih6/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+NDAs only work in favor of the corporation. They'll kill themselves to have it enforced if it means destroying the defiant.
+
+By all means as a private citizen who isn't a billionaire try and get one enforced.

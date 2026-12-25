@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rl2obc37083
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: _learned_foot_
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.210018+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rl2obc37083/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+Only if you agree to it. The same argument applies, if the contract is not binding neither is the arbitration clause. The binding nature also happens to be one of the few things not automatically moved to the arbitrator if alleged.

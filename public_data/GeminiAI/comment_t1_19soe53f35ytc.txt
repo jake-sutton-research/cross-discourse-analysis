@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19soe53f35ytc
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: hugcraver
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:19.448219+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1xwusve/comment/19soe53f35ytc/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+Yeah... It's going to get much worse as models get better and cheaper. And obviously reddit or any platform for that matter doesn't give a shit about AI-generated images/comments.
+
+There should be an option to flag certain accounts/comments as "Possibly AI-generated".

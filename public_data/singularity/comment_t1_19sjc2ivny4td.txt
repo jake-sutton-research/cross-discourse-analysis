@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19sjc2ivny4td
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: joshcam
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.239162+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19sjc2ivny4td/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+No connection to command and control, no Netflix, Hulu, Disney+ for you…
+
+But I agree with you, do this if you can. Maybe an agent on your network constantly updating black lists would be nice. Even just keeping ad blockers updated has become a bit of a chore.

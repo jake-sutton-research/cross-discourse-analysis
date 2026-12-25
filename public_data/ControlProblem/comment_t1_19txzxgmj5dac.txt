@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19txzxgmj5dac
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Hot-Significance2387
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.927535+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19txzxgmj5dac/
+WORD_COUNT: 52
+
+----- COMMENT TEXT -----
+
+A humanoid robot can't do what a human can. Humans adapt and change. We grow muscles and calluses. We sweat in the heat amd shiver in the cold. We heal. Robots don't. 
+
+A robot that cleans dishes is never going to be the robot that mines gold or works a blast furnace.

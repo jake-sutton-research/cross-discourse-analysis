@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rksdj5rvs9w
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: whoknowsifimjoking
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.264645+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rksdj5rvs9w/
+WORD_COUNT: 64
+
+----- COMMENT TEXT -----
+
+Nope, this has been tested many times. You can also see what actually gets send via wireshark.
+
+They can serve you ads like this based on a bunch of small info, if you want to buy a bike it's very likely that you searched for something connected to that at some point or you look at something on social media for longer than usual.

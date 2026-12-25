@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19svtaz1gay9u
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: AttackedUberDriver
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:59.988002+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1xwzqeg/comment/19svtaz1gay9u/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+China isnt going to slow down their development of AI. Its not if AI progresses its for whom will it progress. America getting to the singularity first is literally a matter of life and death for West.

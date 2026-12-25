@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7zk8g1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: [deleted]
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.042797+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7zk8g1/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+You mean the CIA and NSA then. There are provisions in the Patriot act that have those issues, not in the military. It’s literally illegal for the military to do anything including mass surveillance inside the United States.

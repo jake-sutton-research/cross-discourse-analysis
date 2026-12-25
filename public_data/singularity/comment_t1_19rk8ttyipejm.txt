@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rk8ttyipejm
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Ok-Computer-8726
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.219301+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rk8ttyipejm/
+WORD_COUNT: 46
+
+----- COMMENT TEXT -----
+
+Why would I update the TV? Its just a screen at this point. I'm not going to trip and accidentally plug an ethernet cord in.
+
+But if it helps you feel better my router blocks the TVs MAC address and my DNS blocks connections to Samsung.

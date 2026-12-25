@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19uirbtczjffo
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: tetsuzankou
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.845394+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19uirbtczjffo/
+WORD_COUNT: 83
+
+----- COMMENT TEXT -----
+
+I did not see this big of a difference between 4 and 8 bit (at least nvfp4) so the reality is this model works like qwen flesh next at a third of the params and also with much less reasoning like running muse on X High feels like I'm running flash next on reasoning off or low reasoning it's crazy how efficient it is with how many output tokens and how fast the reasoning is for the quality of output that it gives

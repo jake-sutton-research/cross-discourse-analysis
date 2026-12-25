@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p2ripg0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: PicassoOnPause
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:41.404926+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1vk5pjt/comment/p2ripg0/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+i dont know. if i go any smaller, the results it produce might not be usable for general everyday toolkits, but if we were to train for a specific niche or only on a specific toolset or comamnds it might just work.

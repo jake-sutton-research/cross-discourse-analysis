@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19rn24mdpunky
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Ok_Fee8525
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.215592+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rn24mdpunky/
+WORD_COUNT: 99
+
+----- COMMENT TEXT -----
+
+You literally posted a mess of AI Slop having missed the word "equivalent". Talking about LCD TVs and panels in 2026 lmfao. At least distinguish AHVA/VA/TN/IPS from OLED/QLED and things like dimming zones.
+
+The actual answer is the BOM being offset by metadata sales.
+
+With things like configurable Chroma 4:4:4 subsampling and low input latency gaming modes at 120hz or above on modern TVs the gap is basically non existent and the same panels are used across tv and monitor lines in a huge amount of cases.
+
+Even signage and video conferencing stuff in offices rarely use IPS monitors.

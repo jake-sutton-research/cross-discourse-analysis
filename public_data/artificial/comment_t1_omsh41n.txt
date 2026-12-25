@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_omsh41n
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Superb_Raccoon
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.248822+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omsh41n/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+It is very much like "record label bands" that record lables put together to "produce" music they control completely.
+
+You can make "The Monkees", but they won't be "The Beetles". Its just good enough to sell for a starved market.

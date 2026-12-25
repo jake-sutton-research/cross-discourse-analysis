@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19txw8z292sg3
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: meltbox
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.780235+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19txw8z292sg3/
+WORD_COUNT: 63
+
+----- COMMENT TEXT -----
+
+You realize 15 years ago Boston dynamics was capable of making a better robot than anything Tesla has put out so far? In another 15 years we will have marginal improvements.
+
+Sci-fi robots require way denser power sources, materials we only theoretically can produce, and AI we don’t have yet.
+
+So I expect them to get good around when we get flying cars.

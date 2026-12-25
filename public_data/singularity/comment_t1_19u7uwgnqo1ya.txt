@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u7uwgnqo1ya
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: noisydata
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.108936+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u7uwgnqo1ya/
+WORD_COUNT: 86
+
+----- COMMENT TEXT -----
+
+Agents have access to a wide variety of tools, and can build their own tooling. They are frighteningly good at tasks like this.
+
+Of course it used both image recognition and image manipulation software as part of this process but it likely wrote parts of that itself, along with its own reasoning input. This is not an off the shelf document reconstruction software, the LLM agent will have developed pieces of software as part of the task given to it, and used its own available tools.

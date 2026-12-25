@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pf5t5vd
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: BullockHouse
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.711267+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf5t5vd/
+WORD_COUNT: 69
+
+----- COMMENT TEXT -----
+
+These days you can just have the AI play the game, mark up every screenshot, reverse engineer timing and mechanics, form hypotheses and test them against the engine autonomously, etc. clean room isn't quite as far along as decomp is, but it's very doable and will get easier over time. Very plausibly this can be one shot by the internal models the labs have that haven't been released yet.

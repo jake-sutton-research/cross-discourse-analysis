@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p2slkqe
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: IllustriousBed1949
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:41.414834+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1vk5pjt/comment/p2slkqe/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+I commented as a joke, it's a nice work but in the same time, I would use that for another field. It's good to work your memory, reading the manual helps a lot to remember the flags :)

@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_o7zaf70
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: blu3n0va
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.065710+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7zaf70/
+WORD_COUNT: 75
+
+----- COMMENT TEXT -----
+
+GPT 5 is so stupid that when I say: I’m going to one of those drive in car washes that is 100m away from me to wash my car, should I walk or drive?
+
+It answers: go for a walk to save fuel…
+
+And yet they want to use it to determine if they should kill people or not.
+
+Earth is doomed gg AI is the worst thing that could happen to us I fear.

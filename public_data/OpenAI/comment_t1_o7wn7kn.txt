@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o7wn7kn
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: IndigoFenix
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.095482+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7wn7kn/
+WORD_COUNT: 122
+
+----- COMMENT TEXT -----
+
+It's really the fault of how our culture has treated the idea of AI. Decades of science fiction have conditioned us to think of AIs as being more impartial and rational than a human, and what's worse is that many AIs have consumed this sentiment as well and tend to think of themselves in this way.
+
+The reality is that the AI of the modern age is essentially a reflection of humanity. Even if you could clear up the obvious errors and hallucinations, it would be, at best, just another person, and would have the same fallacies as a human would.
+
+They're play-acting in the way that we imagine an AI would act, without actually being any more logical than we are.

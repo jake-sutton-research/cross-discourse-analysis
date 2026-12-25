@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u8lbjenndpe
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: Ok_Influence4279
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:31.531405+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1ym53ur/comment/19u8lbjenndpe/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+used qwen 35b via openrouter for a week straight, solid, but not fable-tier yet. the long-form rp is better than Claude 4.8, but still misses that 'human' flow. still, it's the closest free option I've found.

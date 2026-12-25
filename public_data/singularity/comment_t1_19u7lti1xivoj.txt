@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u7lti1xivoj
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Public-Guidance-9560
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.136931+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u7lti1xivoj/
+WORD_COUNT: 114
+
+----- COMMENT TEXT -----
+
+Well yes... we gave it our collective knowledge. Otherwise in the real world the guy who knows how to make machine vision programs for reconstructing shredded paper lives on the otherside of the world to, and has no knowledge of, the guy who knows how to optimise an engine calibration map with a self optimising program or the dude who know how to write a program to encrypt something.
+
+Instead all this stuff is in one place and it's all linked together in the same tool bag and we've given it the very largest amount of processing power we've ever made. So yeah, it can rip through this shit like hot knives through butter.

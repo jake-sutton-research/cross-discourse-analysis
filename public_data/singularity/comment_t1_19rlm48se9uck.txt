@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19rlm48se9uck
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Thin-Foundation4900
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.236442+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rlm48se9uck/
+WORD_COUNT: 143
+
+----- COMMENT TEXT -----
+
+I'm starting to get the whole build your own cyberdeck trend, allowing to building on-off switch for every feature currently not in use. mic, webcam and speakers have no need to be physically connected to system most of the time. If integrating mobile carrier sim works well, no need to have wifi available either.
+
+All those companies should pay me for the privilege for accessing any of my data. It is a commercial product of value users provide and set price for, stealing it with sensors is theft and needs to be criminalized. I decide who can listen what goes in my home and what I watch and to whom I sell this data, outrageous to think anyone can just go and take it and make it worthless. Data is major business and rights to it belong to the users.
+
+Also, fuck OpenAI.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7uj404
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: raisedbypoubelle
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.088526+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7uj404/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+Oh thank god it’s not just me. I thought that maybe a saved memory had triggered ChatGPT to talk to me like that. I use the free version sometime for a one off and often find myself saying “just shut the fuck up and answer the question”.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_othex7i
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: SpacePusseh
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.275120+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/othex7i/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+Is the post that stupid? 😅 I don't know much about LLMs beyond "slightly above average common knowledge", an advanced user at best. So it just got me genuinely confused and this subreddit felt like the most natural place to ask...

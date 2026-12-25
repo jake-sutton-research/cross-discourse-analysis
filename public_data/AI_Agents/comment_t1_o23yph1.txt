@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o23yph1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: LastDayz123
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.876342+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o23yph1/
+WORD_COUNT: 197
+
+----- COMMENT TEXT -----
+
+Good question, and the answer basically reflects the state of the whole software development industry. No they are to lazy to actually read and learn something new, they are bombarded by sales pitches and Linkedin posts and they don't invest any more time in the matter... Here is a example... I`m making a very complex flow for our agent to be able to write a query to ClickhouseDB, to retrieve stringify and explain the data to LLM so it can summarize for the answer, VP`s go to some conference someone is pitching MCP there, they come back tell me that I `m an idiot and that I should use MCP for Clickhouse and that MCP will take care of everything... There is one tool in Clickhouse MCP, a tool to accept a written query. I tell them that we still need the work I am doing and that MCP is just a vaporware on top of all that, and that we dont need more code just to send a query to ClichkouseDB server... Noo they made me add MCP so now the app instead of just running a query against the chdb uses MCP to do that

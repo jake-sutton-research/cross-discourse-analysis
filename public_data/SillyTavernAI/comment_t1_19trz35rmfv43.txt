@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19trz35rmfv43
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: IllustriousRule9238
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:14.492809+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1yf2s42/comment/19trz35rmfv43/
+WORD_COUNT: 119
+
+----- COMMENT TEXT -----
+
+It used to be, back in the Opus 3.x/4.x days, but it was clearly an accident of training and not something Anthropic themselves intended. Modern Claude is great at coding (the thing it's optimized for), but it's abysmal dogshit at writing. Even in plain Q&A sessions, Claude cannot resist the urge to drop shit like "the third leg of this is load bearing" or "the provenance signals are valid, and that's worth stating upfront". Google models have much less inhuman prose, which is why people glaze Argon as the best expensive model to use right now.
+
+And of course GLM 5.x followed the same trajectory, both with Z.ai's goal being coding, and their training data literally being Claude's output.

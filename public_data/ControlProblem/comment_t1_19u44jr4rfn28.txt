@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u44jr4rfn28
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: MikeExMachina
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.790076+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u44jr4rfn28/
+WORD_COUNT: 62
+
+----- COMMENT TEXT -----
+
+Exactly, of course specialized machinery will always be more efficient, but that frequently requires a lot of forethought and design. Every problem effectively already has a solution that only requires a human body.
+
+A human form robot gets to leverage that entire existing solution space. It also means tooling becomes dual-use in hybrid environments where you have both people and robots working.

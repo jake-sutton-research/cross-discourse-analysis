@@ -1,0 +1,27 @@
+DOCUMENT_ID: t1_o6grxuc
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Sarcolemna
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.175596+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6grxuc/
+WORD_COUNT: 65
+
+----- COMMENT TEXT -----
+
+The [title header] [useful emoji] -
+[Statement about stuff you were not interested in] it is:
+bullet point
+bullet point
+bullet point
+bullet point
+
+The [next title header] [useful emoji] -
+[Second useless statement] but you have to remember:
+bullet point
+bullet point
+bullet point
+bullet point
+
+It's not x, or y, or z. You're saying it's Q. That's real, that's power [statement] [useful emoji]

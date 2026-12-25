@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o8i0qkd
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: suronal
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.067312+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o8i0qkd/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+Ya .. switched to Anthropic ... No difference to me on what bot I use but just didn't sit right with me how quick OpenAI was to starting up skynet with the military contract there.
+
+Has nobody watched Terminator lol 🤣

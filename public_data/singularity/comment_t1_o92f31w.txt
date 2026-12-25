@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o92f31w
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: ponieslovekittens
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:59.172986+00:00
+URL: https://www.reddit.com/r/singularity/comments/1rmfrxb/comment/o92f31w/
+WORD_COUNT: 49
+
+----- COMMENT TEXT -----
+
+The mod you're talking to you is lying to you.
+
+Direct link to a thread asking Grok to roast Bernie Sanders using the exact same language as in OP. I chose Berne to keep it especially relevant because he's been anti-AI lately.
+
+Mods removed it in under 8 minutes.

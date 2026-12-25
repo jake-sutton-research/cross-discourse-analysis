@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_19txhdjkbxm5c
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: _EleGiggle_
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.289138+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txhdjkbxm5c/
+WORD_COUNT: 161
+
+----- COMMENT TEXT -----
+
+Too bad most laptops have no space for a Blu-Ray burner. My PC doesn’t have one either, so an external one probably makes the most sense. Are they throttled by USB-C?
+
+External USB-C burners seem to cost 80€ to 200€. Empty discs on Amazon (sorted by most sold) start at 25 GB, then 50 GB, and the pricier ones have 100 GB. Is that the limit for consumer discs? I found nothing bigger on amazon.de.
+
+Only my PS5 still has a disk drive. If Sony and MS keep going down that road, it’s the last console generation with one.
+
+I’m focusing on prices in Germany & Austria (amazon.de, €). I doubt consoles with disks only come out in the USA, skipping the EU, or that many US laptops have Blu-Ray burners, since they’re all trying to be extra flat.
+
+The EU has legally supported backups of CDs & DVDs in the past. Even region-locked PAL vs. NTSC disks were extremely anti-consumer.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rkwrkxaundu
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Metariaz
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.270070+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkwrkxaundu/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+Sure but smartphones (at least Android ones) are rootable or at least you can block most requests using apps like BlockAds
+
+Most tvs can't function at all if you disable tracking settings and tinkering with them is a lot harder

@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_pethzx7
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: SilencedLover
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.466095+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/pethzx7/
+WORD_COUNT: 172
+
+----- COMMENT TEXT -----
+
+That sounds much better actually! Can't wait till sunday to try the full version.
+
+Do you think I should use Gemma 4 31B or GLM for the 50 turns or ideally both to prove it can work with not only Gemma 4?
+
+And please make a proper mascot the community NEEDS it 😭 I still think Voyage is a little unknown in the community compared to something like Sola or RF so a mascot can maybe help a lot.
+
+Edit: also can you add color-coded dialogue? Maybe I'm stupid but I didn't find it. I think it could help especially for larger cast. 
+
+Second edit: on desktop it's fine (which is probably why you haven't noticed it.), but on mobile it has the same problem as Sola. Like every prompt unnecessarily starts with "Voyage: Rule" or "Voyage: System" which makes you unable to read the prompt's actual name. I guess this isn't a big problem if it will stay only as a local preset, but if you wanna expand... I'd do something.

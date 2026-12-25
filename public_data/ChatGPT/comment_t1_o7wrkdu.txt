@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7wrkdu
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: RadioLoud9750
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.021324+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7wrkdu/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+i dont know about "boosting openAI" from a consumer perspective. it's certainly not good publicity, but anthropic losing out on govt contracts and being seen unfavorably by the current admin is already disadvantageous in and of itself.

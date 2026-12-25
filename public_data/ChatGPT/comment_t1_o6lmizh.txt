@@ -1,0 +1,16 @@
+DOCUMENT_ID: t1_o6lmizh
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: dryfire
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.197718+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6lmizh/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+Meanwhile, sometimes I find myself responding to my 5 year old's questions like a broken Google home.
+
+5yo: Why do the Muppets do again and again always?
+Me: I'm sorry, I don't know the answer to that. Here's some music from the Muppets movie.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_oekvk11
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: SweedishThunder
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.903790+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oekvk11/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+And people wonder why the AI gets skewed because of the data it's trained on.
+
+From OpenAI's site: "AI improves [?] by further training on the conversations people have with it" - unless they opt out. Source: https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance

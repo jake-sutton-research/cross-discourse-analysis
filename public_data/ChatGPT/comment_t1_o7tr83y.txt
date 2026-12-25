@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o7tr83y
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: zaxo666
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.077055+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7tr83y/
+WORD_COUNT: 56
+
+----- COMMENT TEXT -----
+
+Claude was in the news today for standing up to this corrupt administration. Folk seem pretty happy with that.
+
+Claude is a little too expensive for me and I needed a catalyst to stop using AI anyway. But I hear Claude is pretty damn good.
+
+If you use AI for everything, maybe give it a break?

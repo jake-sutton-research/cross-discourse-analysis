@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p2dnk01
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Meatbot-v20
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:54.887022+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1vfwjuh/comment/p2dnk01/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+To be fair, current AI devs are giving up their billionaire status willingly. They won't be able to control an emerging AGI, for better or worse. All that money won't mean anything when that happens.

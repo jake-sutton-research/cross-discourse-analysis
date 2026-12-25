@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7y3ebj
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: hansblixkilldslmshdy
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.183276+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o7y3ebj/
+WORD_COUNT: 50
+
+----- COMMENT TEXT -----
+
+you should. I did, its a massive difference. gemini sounds normal and makes sense. it still makes mistakes occasionally but if it does it goes shoot my bad and carries on. does not write a page explaining passive aggressively why it made the mistake or its the userss fault etc

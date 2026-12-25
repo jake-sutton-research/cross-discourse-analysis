@@ -1,0 +1,64 @@
+DOCUMENT_ID: 5db06554fb6511d5
+SOURCE_TYPE: institutional
+PLATFORM: web
+ORGANISATION: UK Government
+SOURCE_CATEGORY: government
+DOCUMENT_TYPE: html
+TITLE: A major step change in AI's offensive cyber capability demands a response
+AUTHOR: Peter Haigh
+PUBLISHED_DATE: 2026-12-01
+COLLECTED_AT: 2026-12-24T15:44:44.749615+00:00
+URL: https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response
+WORD_COUNT: 1409
+
+----- DOCUMENT TEXT -----
+
+A major step change in AI's offensive cyber capability demands a response
+The unrelenting progress of frontier AI models changes the risk calculus for all organisations.
+Over the past year, we have repeatedly seen increasingly capable AI models complete cyber challenges that previous versions were unable to. The latest testing of the ‘GPT Astra’ models, conducted by the AI Security Institute (AISI) working with the NCSC, provides further evidence of that trend.
+In the challenge, frontier AI models were given a high-level objective to compromise a simulation of a hardened company network. Unlike earlier challenges, there was no planted route to compromise.
+Despite this, the most capable models were able to find and execute a complex attack path, combining information from across the network, developing hypotheses, testing them and building or adapting their own tools. The models conducted original research that went beyond the application of existing techniques, showing greater autonomous problem-solving capability than we’ve seen before.
+This represents a significant step up in cyber capability. In this blog, we’ll discuss what this means for senior leaders and cyber defenders, and point technical teams at actions to prioritise.
+A shift in capability
+There’s no doubt that the completion of the challenge represents a shift in the offensive cyber capabilities of frontier AI models.
+At the beginning of 2026, the latest models could not complete far easier cyber challenges set by AISI, even when given an initial foothold. Several months later, the 'Claude Mythos’ generation could complete challenges containing a complicated known-vulnerable attack path, although this was inconsistent. The GPT Astra generation completed a significantly harder challenge, despite no vulnerable path for models to identify and exploit, demonstrating innovative capabilities.
+The direction of travel is increasingly clear; successive versions of frontier AI models are quickly becoming more capable at offensive cyber security. Cheaper and more powerful models are emerging, and are vastly more capable than models released earlier.
+It is important to be precise about what the completion of the challenge demonstrates. On the one hand:
+- the challenge was not designed to be a perfect attack simulation of a live enterprise network
+- the test model did not have the cyber guardrails that the public models have in place
+Therefore, the results should not be read as proof that AI can reliably compromise any hardened organisation today. Nor do they provide evidence that a model could evade a capable security operations team.
+Equally, we should not dismiss what the evaluation tells us. It is likely that the simulated environment is more secure than many enterprise networks, particularly those that do not meet Cyber Essentials or CAF standards. Therefore, it is possible – perhaps likely – that the latest models could independently compromise a proportion of the UK’s enterprise networks (based on the security practices the NCSC often sees). Such AI-driven attacks would likely be detectable, noting that this only acts as a mitigation when defenders respond in time.
+What does this mean for cyber risk?
+Threat actors can and do compromise UK networks today, but the emergence of this generation of frontier AI models and agentic offensive frameworks will rapidly increase the ability of adversaries to automate these attacks.
+It is evident that our collective cyber risk has significantly and rapidly increased over the last year. To explain, we consider cyber risk as determined by adversary intent, adversary capability, our vulnerability and our exposure to the adversary. Over the last year, a number of these factors have worsened. Rising geopolitical tensions have increased the harmful intent of a number of adversaries. AI is undoubtedly accelerating attackers' cyber capability and better identifying our vulnerability. Until recently, the scale of cyber activity was constrained by attackers’ time, expertise and operational capacity. AI is reducing those constraints, with attackers already using agentic offensive frameworks to investigate more systems, test more possible routes and carry out some complex activities more quickly (or with less expert human input).
+There remain important barriers between capability in a controlled evaluation, and effective use by real-world adversaries. Frontier models are subject to safeguards and monitoring, and an attacker would need to operationalise the model’s capability to obtain initial access, and avoid or outpace any detection or security team actively monitoring and responding. The testing does not show that these barriers have disappeared, but conversely, depending on the security of the target network (and the speed of defenders), these barriers may also not meaningfully impede an attack.
+Unfortunately, the attacker’s task is likely to continue to get easier. Model safeguards may be circumvented or removed. AISI reporting suggests that open-weight releases lag the frontier by 4-6 months, so Astra-comparable cyber capabilities will likely become available in open models during 2027. Furthermore, better agentic frameworks, larger computational budgets or skilled human direction might improve performance beyond that demonstrated in AISI’s test.
+Organisations must respond now
+The cyber risk has significantly increased. Our digital infrastructure now sits in a more dangerous threat environment. The world of cyber has fundamentally changed compared to a year ago.
+Given all this, organisations must respond now and urgently reassess their resilience:
+- a cyber risk analysis from 2025 or earlier is now likely out of date
+- any cyber risk earlier accepted by the organisation as ‘manageable’ and left unaddressed may well need to be reviewed
+- to bring the cyber risk down, organisations must rapidly reduce their exposure and vulnerability
+The most important response is to reduce the opportunities that any capable attacker (human or AI-assisted) can exploit. Technical teams should prioritise the following areas:
+-   1 Start with your internet-connected edge If a service or system does not need to be accessible from the internet, remove that access. Every unnecessary internet-facing service is an avoidable opportunity for an attacker, and will require resource-intensive, ongoing maintenance and oversight investment from your network and cyber defence teams. As we have said before, any internet-addressable device is within a hostile and contested environment, and needs to be treated as such. If a system or service must remain online, answer these questions: 
+  - Do you know what’s exposed? You should know which systems and services are exposed to the internet, and who is responsible for them.
+  - Are you actively maintaining the system, and identifying and addressing its vulnerabilities at the necessary pace?
+  - Can you detect and quickly respond to any suspicious activity on the system?
+  - Can you isolate and recover the system should it be compromised, while maintaining any critical services?
+In practice, this will mean: 
+  - moving many internet systems behind identity management systems or corporate VPNs
+  - maintaining an accurate view of any remaining internet-facing assets (and testing their security regularly)
+  - patching vulnerabilities within hours (rather than days)
+  - continuous proactive monitoring for indications of compromise, and detailed recovery planning
+-   2 Take legacy systems offline Legacy systems require particular attention. If an internet-facing system cannot be scanned, patched or monitored effectively, you should plan to replace it or take it offline as soon as possible. Until that happens, you should work on the assumption that it may already be compromised. Segmentation, restrictive access, strong authentication and carefully controlled privileges can reduce the potential harm that adversaries can cause.
+-   3 Apply strong cyber foundations to your wider estate Beyond the internet-addressable edge, your wider systems should be built on strong cyber foundations: 
+  - use passkeys wherever you can, and multi-factor authentication where you can't, particularly for privileged and remote access
+  - protect administrative accounts and systems
+  - maintain tested backups
+  - exercise your incident response, ensuring that security teams can act quickly when a weakness or compromise is identified
+  - diligently maintain your systems, including rapid or automated patching, and removing unsupported software or systems
+The NCSC’s Cyber Essentials is the minimum standard of cyber security recommended by the government for organisations of all sizes. The Cyber Assessment Framework sets a benchmark for cyber resilience for essential services and other organisations that are critical to the UK's security and prosperity.
+A new urgency
+None of this is new advice.
+The tools, standards and frameworks that can protect the UK from conventional and AI-powered cyber attacks already exist. What is new is the urgency with which these need to be implemented and assured.
+As the cyber capability of frontier AI models continues to accelerate, the organisations that act now will be better protected from today’s threats, as well as threats from more capable tools that will inevitably emerge in 2027.

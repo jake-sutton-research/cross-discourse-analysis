@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_omtm556
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Meritz
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.241471+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omtm556/
+WORD_COUNT: 111
+
+----- COMMENT TEXT -----
+
+No, the monkeys writing Shakespeare is not about creativity, it's about the probability of getting very specific results from a large enough number of completely random attempts.
+
+AI models don't operate on such principles.
+
+The argument in this case is that a human artist creates by observing and learning from others and then creating a derivation of the absorbed information.
+
+Which is exactly how an AI works. The difference is that the current generation of AI have no agency or volition of their own. That's the crucial component of creativity. LLMs cannot create stuff any more than Photoshop filters can. It takes a human to push things into a specific direction.

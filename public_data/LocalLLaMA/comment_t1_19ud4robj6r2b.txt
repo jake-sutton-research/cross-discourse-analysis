@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ud4robj6r2b
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: Federal_Signature708
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.994004+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19ud4robj6r2b/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+History in this space is pretty consistent: whatever's behind an API today shows up in open weights 6 to 12 months later anyway. At this point, the ladder isn't really at risk from model architecture it's whether legislation or compute costs end up locking smaller labs out first.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o43sumt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Creative-Paper1007
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:19.539625+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qydazj/comment/o43sumt/
+WORD_COUNT: 89
+
+----- COMMENT TEXT -----
+
+Still it (ai models in general) struggles on anything that is genuinely new, for example I've been trying to make it refactor an mcp tool client I'm building for my own domain, and asked it for better suggestion to improve with enough context still any plan it proposes is not that great, I think still the highlevel thinking and reasoning i prefer I'd do and let it just write the code to implement it... Also any new tech stack or lib that out of its training data it struggles

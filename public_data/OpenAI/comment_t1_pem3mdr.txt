@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pem3mdr
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: qwouw
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.588672+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pem3mdr/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+Look at it from the other angle, how much money they would lose on resources alone in just a day if this exploit was leaked online ? The point of rewards is to stop that so they can fix it asap.

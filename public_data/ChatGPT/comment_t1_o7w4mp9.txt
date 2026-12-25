@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7w4mp9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: smokingsinger
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.062935+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7w4mp9/
+WORD_COUNT: 56
+
+----- COMMENT TEXT -----
+
+It’s also interesting that on Feb. 17th in United States vs. Heppner - it was ruled that conversations with AI tools including Claude are not protected by client attorney privilege. Pretty crazy a subpoena will grant access to your AI history and can be accessed regardless if a personal case was discussed. Delete them all now!

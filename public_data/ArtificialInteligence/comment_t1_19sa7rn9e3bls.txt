@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19sa7rn9e3bls
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: echomanagement
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:28.040180+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xpt7o2/comment/19sa7rn9e3bls/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+I've been in that scene for 25 years and it was entirely obvious they had done this kind of research. It's the only time I've ever seen any piece of media accurately convey what software development was like.

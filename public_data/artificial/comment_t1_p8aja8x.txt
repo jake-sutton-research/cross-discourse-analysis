@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p8aja8x
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: IAmRobinGoodfellow
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:30.338235+00:00
+URL: https://www.reddit.com/r/artificial/comments/1w953sx/comment/p8aja8x/
+WORD_COUNT: 90
+
+----- COMMENT TEXT -----
+
+No, there’s an interesting argument here. There’s the obvious 1A angle here, but even just limiting it to generated nudes of other non-consenting adults is problematic. Posting revenge porn is already a crime in many states, and adult entertainment agencies have to comply with laws about documented consent and releases. The question is whether you can use AI to generate photorealistic pornography of a person without their consent, and those laws may be adequate precedent. This isn’t t Larry Flint kind of case, it’s suing to make nonconsensual pornography legal.

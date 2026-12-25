@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u7b0k4xvt2b
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Vondi
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.130151+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u7b0k4xvt2b/
+WORD_COUNT: 65
+
+----- COMMENT TEXT -----
+
+This is a good illustration of how AI is harming security. There are exploits and vulnerabilities which just demand a lot of time and effort. This applies to cybersecurity as well.
+
+And now exploits people wouldn't really bother with, equivalent of stealing a whole bin full of shredded documents and re-assembling them, are suddenly not prohibitively intensive investigation but rather a low effort probing attack.

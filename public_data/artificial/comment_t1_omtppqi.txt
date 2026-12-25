@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_omtppqi
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Psebi99
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.247851+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omtppqi/
+WORD_COUNT: 65
+
+----- COMMENT TEXT -----
+
+Every human creation is built on past experiences and influences, so I’d have to disagree. Just look at Spielberg, some of the greatest films ever made were inspired by stories, movies and ideas that came before him. The uncomfortable possibility is that humans may not be as fundamentally different from AI creativity as we’d like to believe. And this doesn’t feel great to say btw!

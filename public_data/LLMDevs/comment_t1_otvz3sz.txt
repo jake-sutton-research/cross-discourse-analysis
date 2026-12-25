@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_otvz3sz
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: Odd-Restaurant-1696
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.267560+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/otvz3sz/
+WORD_COUNT: 71
+
+----- COMMENT TEXT -----
+
+I mean it's not really a weird or unreasonable request seeing as people make fake screenshots all the time nowadays about stuff like this.
+
+It's not like people are asking for the link to the entire conversation. But if you're uncomfortable with doing so then that's that.
+
+I was more interested in what Claude would have said to you after you replied to that message. Guess the world will never know.

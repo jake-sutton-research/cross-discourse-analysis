@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o2jogk2
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: one-wandering-mind
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.887779+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o2jogk2/
+WORD_COUNT: 134
+
+----- COMMENT TEXT -----
+
+Sounds familiar.  I joined a company a year and a half ago and one of the first things I tried to get collected was a small set of validated ground truth question answer pairs for a chatbot they were building. From the subject matter experts we were building the tool for. The product owner and multiple people have been "working on it" for a year and half now. They still have none. 
+
+So many times also some po or executive things we need to fine a model to improve results, but can't articulate what the results they actually want. Using a frontier LLM is often a good default approach for getting to an Mvp for something that requires classification. Depending on the task, it can sometimes do a great job and be cheap enough.

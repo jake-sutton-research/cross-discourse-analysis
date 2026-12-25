@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rnmd2hw1dc0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: mack-y0
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:02.283124+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1xae2gc/comment/19rnmd2hw1dc0/
+WORD_COUNT: 56
+
+----- COMMENT TEXT -----
+
+i notice they also have 0 sense of time , ill tell it im in bed ready to sleep and if i keep chatting it’ll keep saying “now get to bed you need it for tomorrow!” and if you say its 11pm and talk to it an hour later or 2 it’ll still say its 11pm

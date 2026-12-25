@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o7ttu76
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: zaxo666
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.043860+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7ttu76/
+WORD_COUNT: 67
+
+----- COMMENT TEXT -----
+
+I love your post. It's like they degraded it so much it became simple to cancel... they lowered our dependency on them.
+
+I absolutely believe it inhibits true creativity. My argument used to be: You need to become an expert first before you use AI.
+
+But I don't think that's true anymore, I think the brain rot happens no matter what skill level you are with AI.

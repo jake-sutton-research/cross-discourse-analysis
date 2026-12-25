@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tzlwdgbph1f
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Colonel-Turtle
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.904509+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tzlwdgbph1f/
+WORD_COUNT: 51
+
+----- COMMENT TEXT -----
+
+Even the current industrial robots are dogshit unless you only produce a handful of things or have very specific repetitive tasks. If you are in a facility producing a large variety of unique products (different shoe sizes are functionally unique) then robots are not all they are hyped up to be.

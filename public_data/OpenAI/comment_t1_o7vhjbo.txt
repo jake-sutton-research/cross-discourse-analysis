@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7vhjbo
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: ginandbaconFU
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.100169+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7vhjbo/
+WORD_COUNT: 84
+
+----- COMMENT TEXT -----
+
+So logical it gives away free PlayStations and all the snacks for free, orders wine, within like an hour. Anthropic set one up in their office and it tried to contact the FBI because it kept getting a $2 charge after it went out of business because nobody bought anything for a month. It didn't recognize it so it tried to contact the FBI but was firewalled. When the first version had issues they created an AI CEO and it was just as terrible.

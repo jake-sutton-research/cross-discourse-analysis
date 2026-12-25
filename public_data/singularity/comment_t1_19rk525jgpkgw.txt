@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rk525jgpkgw
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: SilasTalbot
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.221462+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rk525jgpkgw/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+A TV is just a really big monitor. I have treated it as such for the last 20 years. It plugs into a PC, and only a PC, to serve content. I have a keyboard and a mouse, not a remote.
+
+What can't you watch from a Windows, Mac, or Linux desktop environment?

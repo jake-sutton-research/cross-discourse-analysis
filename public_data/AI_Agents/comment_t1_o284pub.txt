@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o284pub
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Ran4
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.861445+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o284pub/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+That blanket statement used to be true, but not any more.
+
+It really depends. On some tasks an LLM is more accurate, on some a human is more accurate. And in many of those, a human and an LLM working together can be the best.

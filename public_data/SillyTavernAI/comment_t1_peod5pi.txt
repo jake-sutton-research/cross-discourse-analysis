@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_peod5pi
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: kinkyalt_02
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.440311+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/peod5pi/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+You can take my CoT templates and Realism/Freaky Mode and place them exactly the same way into your preset as in RF (Assistant role, injection depth 0).
+
+This way, you get a relatively light preset AND breaking the censorship.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19ukj56quz1eq
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: bibober
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.850153+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19ukj56quz1eq/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+I downloaded the only one I could find set up for basalt at the time. I agree it's tough to see which "uncensored" one is gonna result in the least knowledge loss though, as the methods vary so much.
+
+https://huggingface.co/pfrdn/Muse-Glimmer-1.5-30B-NVFP4-Uncensored-Basalt

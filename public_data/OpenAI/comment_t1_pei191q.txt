@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pei191q
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: ComradeJohnS
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.583368+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pei191q/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+well you risk your information getting in the hands of people with bad intentions, and having any trust in any system of illegal transactions is silly lol.
+
+there’s more risk, idk why i would need to describe every risk in detail for ya lol

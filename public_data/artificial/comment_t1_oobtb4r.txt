@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oobtb4r
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: naNyxxAA
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.232176+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/oobtb4r/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+this is what Ive been thinking. as a creative person with ideas and writing/ art skills ai teaching me how to code gives me hope I can make something out of the ideas despite the rise in fast food ai content

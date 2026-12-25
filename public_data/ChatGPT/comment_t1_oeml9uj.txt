@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_oeml9uj
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: BallB6
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.881892+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oeml9uj/
+WORD_COUNT: 195
+
+----- COMMENT TEXT -----
+
+Perhaps the reason why people are more susceptible to trusting AI is because it, generally, produces better answers? Not to say that it is infallible but the repertoires of information it offers are likely better than the overwhelming majority of the population.
+
+Furthermore, the safety parameters which most people critique are making the AI safer to use. If you ask most LLMs for serious medical advice, they will defer to a medical professional since that's what they are trained to do. Many deaths in the link you mentioned would likely be prevented by having stronger safety guidelines.
+
+For controversial political events, they generally try to remain neutral or disengage entirely, which is better than misinformation. Of course this varies by model and company but I'd say this is true for the popular ones atleast.
+
+I also have more faith in the general population. If a popular public LLM started blatantly spouting propaganda, then I assume most users and news sources would be able to identify the biases. I'd argue that most users are more skeptical about Grok than Anthropic.
+
+I sure AI is being trained for disinformation but this is likely covert ops for now.

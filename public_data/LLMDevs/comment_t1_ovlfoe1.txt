@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_ovlfoe1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: pier4r
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.269758+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/ovlfoe1/
+WORD_COUNT: 55
+
+----- COMMENT TEXT -----
+
+I know that cannot be proven, but I strongly believe that companies look (and possibily train on after anonymization) into any system prompt, at least from those accounts without deep pockets for legal battles.
+
+Otherwise ban, blocks and things like OP wouldn't happen.
+
+As the Palantir's CEO says, they will see your IP (if any).

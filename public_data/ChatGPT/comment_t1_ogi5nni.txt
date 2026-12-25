@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_ogi5nni
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Hammer_Dwarf
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.879635+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/ogi5nni/
+WORD_COUNT: 49
+
+----- COMMENT TEXT -----
+
+If people take AI as a guide on how they should think, the problem is on them. "Programming the masses" is an overstatement though. You'd need tight government control over all sources of information to do that. What we have is just corporations managing their PR and legal risks.

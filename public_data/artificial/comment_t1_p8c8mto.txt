@@ -1,0 +1,14 @@
+DOCUMENT_ID: t1_p8c8mto
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: AIerkopf
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:30.344237+00:00
+URL: https://www.reddit.com/r/artificial/comments/1w953sx/comment/p8c8mto/
+WORD_COUNT: 51
+
+----- COMMENT TEXT -----
+
+This is not how it works pro. You don't need to train on CSAM to be able to create CSAM. All it needed was to be trained on porn and trained on children. The AI can then make the combination.
+My solution would be to make including children in datasets illegal.

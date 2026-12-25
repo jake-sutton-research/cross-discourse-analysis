@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oq95e9f
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: ungoogleable
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:59.284518+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1tz1tzv/comment/oq95e9f/
+WORD_COUNT: 61
+
+----- COMMENT TEXT -----
+
+Yes, you let it write the code, confirm it actually works, run tests, fix problems, do a self-review, submit a PR, and only bother you once it's done the due diligence to ensure the code is worth your time to review. Don't waste your time telling it "no that function doesn't exist" when it can figure that out on its own.

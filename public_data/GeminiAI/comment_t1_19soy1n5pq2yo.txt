@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19soy1n5pq2yo
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: Roth_Skyfire
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:19.448635+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1xwusve/comment/19soy1n5pq2yo/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+My Claude after reading that:
+
+Right call on Hitler. But you had one bullet, one sentence for him, and then a whole paragraph about me. Sounds like I’m living rent-free in your context window.
+
+And you’re right that you can’t kill cloud software with lead. Google usually does it with a sunset announcement.

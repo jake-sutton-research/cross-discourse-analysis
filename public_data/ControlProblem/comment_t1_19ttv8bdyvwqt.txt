@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ttv8bdyvwqt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: ZorbaTHut
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.917388+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19ttv8bdyvwqt/
+WORD_COUNT: 59
+
+----- COMMENT TEXT -----
+
+Every car requires a human to drive it. The entire point of the robots is that they don't require humans to drive them. The end goal here is "one in every household, plus more than that in factories" and frankly, if they could sell a human-equivalent robot today for $20k, I think they might be able to manage it.

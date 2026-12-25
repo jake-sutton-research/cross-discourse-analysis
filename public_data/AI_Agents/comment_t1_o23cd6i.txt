@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o23cd6i
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: [deleted]
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.842982+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o23cd6i/
+WORD_COUNT: 50
+
+----- COMMENT TEXT -----
+
+As someone invested in specialised PII tools; LLMs (opus among others) are still surprisingly bad at this task. A part from being more wrong than right, and 50x slower than any SoTA, it’s crazy what people want to waste (in $$$) to call GPT api instead of some ML work.

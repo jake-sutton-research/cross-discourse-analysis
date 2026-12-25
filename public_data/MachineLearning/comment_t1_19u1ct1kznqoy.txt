@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u1ct1kznqoy
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: Moist-Perception-751
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:37.147630+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yjh08x/comment/19u1ct1kznqoy/
+WORD_COUNT: 56
+
+----- COMMENT TEXT -----
+
+I'm interested in learning more about how the conclusions was drawn. Did they find usages of randn() in the paper's code repos?
+
+What is the meaning of for something to 'follow' randn() or reproduced by it? Was a seed found that can reproduce the reported numbers? The title says they found loss curves was print outs?

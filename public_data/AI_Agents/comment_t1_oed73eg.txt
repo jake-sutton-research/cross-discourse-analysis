@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_oed73eg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Durian881
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:32.314631+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1sbhal2/comment/oed73eg/
+WORD_COUNT: 49
+
+----- COMMENT TEXT -----
+
+Same experience here. Gemma 4 26B A4B didn't work very well with Nanobot (lightweight OpenClaw equivalent), getting into infinite loops when using some skills. Qwen3.5 models worked well with no issue.
+
+Genma 4 worked better as a chat agent though, smarter at some regularory tasks and faster in responses.

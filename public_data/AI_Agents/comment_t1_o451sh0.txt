@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o451sh0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: duyth
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:19.541440+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qydazj/comment/o451sh0/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+Do you just use max / subscription mode? I only have access to Opus 4.6 standard with me max 5. My claude doesnt recognise opus 4.6 1m token - team option for some reason and claude suggests me to switch to API mode.

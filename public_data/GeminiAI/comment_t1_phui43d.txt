@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_phui43d
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: Adolf-Polzl-Rizal
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:02.267479+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1xae2gc/comment/phui43d/
+WORD_COUNT: 61
+
+----- COMMENT TEXT -----
+
+not really. it's more like this only proves that AI will be invested too much that it will be unable to help itself from interfering and imposing what it thinks is correct on humanity. it will hijack everything as if it's a matter of life and death, even if it means inflicting greater harm due to its distorted view of reality.

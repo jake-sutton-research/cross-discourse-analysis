@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19rxknpixiy5c
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: Hefty_Development813
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:41.645600+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1xka3rd/comment/19rxknpixiy5c/
+WORD_COUNT: 140
+
+----- COMMENT TEXT -----
+
+Someone should make an h3 lora or something for this style. I definitely agree on a lot of the old styles feeling nostalgic. I first got really sucked into this space bc of deforum on auto1111, it just blew my mind. I can look back at some of the stuff I made now and it's like it was from an alternate timeline feeling. 
+
+The crazy part is how quickly people adapt and just feel normal about these sort of models existing. Like this is absolute sorcery to be able to just call this stuff into being. All of the AI stuff is just insane to really think about. 
+
+I still like to use an animatediff workflow with animateLCM and sparsectrl with qr code monster controlnet. H3 is obviously worlds better, but the imperfections of old styles can definitely be engaging

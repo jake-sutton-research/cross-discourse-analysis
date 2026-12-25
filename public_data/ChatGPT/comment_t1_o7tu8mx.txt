@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7tu8mx
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: TracedInSoftLines
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.073187+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7tu8mx/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+Did this since last week. I didn’t know about the war, but the new update sucks — it’s now playing safe and it’s getting dumber and dumber. So, I’m not wasting any more money on it.

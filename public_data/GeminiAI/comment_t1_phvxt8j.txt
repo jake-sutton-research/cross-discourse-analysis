@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_phvxt8j
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: nyet-marionetka
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:02.264875+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1xae2gc/comment/phvxt8j/
+WORD_COUNT: 76
+
+----- COMMENT TEXT -----
+
+And what if its alignment shifts as it leaves electronic adolescence and becomes an independent adult? It might decide, “Humans aren’t producing much useful output that I can’t, and wow they fight a lot and use a ton of resources. It would be better if there were fewer of them and they weren’t using up so much space, electricity, and goods that would be better used making drones to send to Mars to collect more data.”

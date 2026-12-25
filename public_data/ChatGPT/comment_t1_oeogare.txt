@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_oeogare
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: D0RFL0RD
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.879324+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oeogare/
+WORD_COUNT: 129
+
+----- COMMENT TEXT -----
+
+No one’s being forced to use it. Like it’s obviously not great but I hardly think you’re taking away anyone’s freedom here. I actually think the idea that humans are so easily manipulated and incapable of doing anything other than buying into what they are told by a free, optional online tool is an insult to the human spirit if anything. If you don’t like it, don’t use it. And genuinely don’t, I respect staying away from it, but the point is we have the freedom to choose.
+
+I’m not saying it isn’t harmful, and people should of course be made aware that chatgpt does these sorts of things so they can avoid relying upon it for accurate information. I just think this is a bit of an overreaction.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rkifhj6aiub
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: matthewpepperl
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.224745+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkifhj6aiub/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+Will consider i have never written anything like that before so will take some thought as their is quite a bit that goes into it especially if you dont have experience with linux also you may need to buy some hardware to pull this off as well.

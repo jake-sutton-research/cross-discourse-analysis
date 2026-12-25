@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_o7toivv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: seattlesbestpot
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.125331+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7toivv/
+WORD_COUNT: 103
+
+----- COMMENT TEXT -----
+
+No.
+
+From the article (italics mine):
+
+Al safety and wide distribution of benefits are the core of our mission. Two of our most important safety principles are prohibitions on domestic mass surveillance and human responsibility for the use of force, including for autonomous weapon systems. The DoW agrees with these principles, reflects them in law and policy, and we put them into our agreement.
+
+This regime has absolutely no respect for either law or policy. Placing wording into the agreement is only worth the paper it was written on.
+
+Whether it’s autonomous war or civilian surveillance, it’ll come down to: “so sue us”

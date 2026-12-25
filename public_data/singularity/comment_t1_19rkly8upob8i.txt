@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rkly8upob8i
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: bobsmissingdesire
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.205285+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkly8upob8i/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+It doesn't record your dog, it records metadata that a dog is present.
+
+We've got lots of legal precedence around the world that metadata is fair game. Reading someone's mail is illegal, recording that they got mail ... only metadata.

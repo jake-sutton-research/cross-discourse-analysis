@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19uj1lx9wuqxx
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: enternoescape
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.854874+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19uj1lx9wuqxx/
+WORD_COUNT: 87
+
+----- COMMENT TEXT -----
+
+Given the "preview" doesn't have a table, I'm guessing whatever the final cut ends up being won't either. I really like the ngram approach, but after running Mistral 5 Flash for the better part of today, I'm not convinced the lack there of makes it much behind DeepSeek. It's also got very good ideas and methodology I never seek DeepSeek use. Every model is a little different, so I appreciate having two heavy weights that are similar in ability I can swap between performing at good speeds.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oem828l
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: NaV0X
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.874410+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oem828l/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+At least GLM is consistent in its refusal. The fact that models are “cognitively biased” based on human feedback is very concerning to me. These models are likely far more politically biased than people realize.

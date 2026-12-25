@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pd16twg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: Pine21
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:04.175067+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1wu7dqd/comment/pd16twg/
+WORD_COUNT: 50
+
+----- COMMENT TEXT -----
+
+Kimi K3 has been driving me INSANE overthinking. It’s my favorite but I basically have a preset telling it multiple times to stop overthinking, then I have to tell it OOC that it’s IMPORTANT that it not overthink again, and sometimes it still thinks over 5000 tokens and outputs nothing.

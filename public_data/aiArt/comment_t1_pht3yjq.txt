@@ -1,0 +1,27 @@
+DOCUMENT_ID: t1_pht3yjq
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: aiArt
+AUTHOR: AutoModerator
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T19:00:23.300389+00:00
+URL: https://www.reddit.com/r/aiArt/comments/1xaejep/comment/pht3yjq/
+WORD_COUNT: 110
+
+----- COMMENT TEXT -----
+
+Thank you for your post and for sharing your question, comment, or creation with our group!
+
+Our welcome page and more information, can be found here
+
+For AI VIdeos, please visit r/AiVideos. If you are being threatened by any individual or group, contact the mod team immediately. See our statement here -> https://www.reddit.com/r/aivideos/comments/1kfhxfa/regarding_the_other_ai_video_group/
+
+Looking for an AI Engine? Check out our MEGA list here
+
+For self-promotion, please only post here
+
+Find us on Discord here
+
+Hope everyone is having a great day, be kind, be creative!
+
+I am a bot, and this action was performed automatically. Please contact the moderators of this subreddit if you have any questions or concerns.

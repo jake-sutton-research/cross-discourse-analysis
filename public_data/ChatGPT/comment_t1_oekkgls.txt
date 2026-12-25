@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_oekkgls
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Yoyle0340
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.899886+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oekkgls/
+WORD_COUNT: 57
+
+----- COMMENT TEXT -----
+
+The censorship on Deepseek gets frustrating, it would be one thing if it simply stopped its output mid work - but to remove the entire thing? That is insane.
+Deepseek is probably the best free LLMs out there, which makes the censorship/sensitivity a pity.
+I do find it still useful for general historical, political and world building.

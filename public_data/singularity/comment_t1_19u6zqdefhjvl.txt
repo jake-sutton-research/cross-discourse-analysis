@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u6zqdefhjvl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Own-Improvement-2643
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.136182+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6zqdefhjvl/
+WORD_COUNT: 57
+
+----- COMMENT TEXT -----
+
+I think it's crazy that in this particular sub, people are debating about the fucking problem of shredding/papers/docs,etc. This is a general software that looked at a fucking video of shredded paper pieces and developed a solution to reconstruct everything. Forget document destruction solutions, or document recovery solutions, this is about AI, and it is fucking scary!

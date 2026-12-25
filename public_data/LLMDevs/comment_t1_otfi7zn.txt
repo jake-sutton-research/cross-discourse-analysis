@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_otfi7zn
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: gabrielesilinic
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.271994+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/otfi7zn/
+WORD_COUNT: 76
+
+----- COMMENT TEXT -----
+
+I think the other users theory of being an attempt to prompt inject bots is more plausible to be honest. There is no way they would make this as a mistake. Doing this is like very difficult without preparation. I mean unless their backend for inference is stateful but even then you'd have to round up a bunch of hot sessions and you could just migrate offline and often while not calling your LLM like that.

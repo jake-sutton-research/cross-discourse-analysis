@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pf998xg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Own-Poet-5900
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.721645+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf998xg/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+I'm on the case! Literally just cracked this. Model learns the environment from API calls and creates a simulation. Modifies the simulation until it can exactly reproduce. Been testing it against Hubspot and Dolibarr. Recent tests are 100% accuracy across the board.

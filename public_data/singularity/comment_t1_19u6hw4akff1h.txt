@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u6hw4akff1h
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Ma_Al-Aynayn
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.149504+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6hw4akff1h/
+WORD_COUNT: 57
+
+----- COMMENT TEXT -----
+
+For those who studied combinatorics, a napkin calculation will show that if 3 pages mixed together take 20 minutes, 1000 pages mixed together will take... 10^433 minutes... or the age of the universe. (Because every piece needs to be compared with every other piece until they mate and then you have n-1 pieces and continue the process...)

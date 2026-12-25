@@ -1,0 +1,14 @@
+DOCUMENT_ID: t1_p2sq3fz
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: PicassoOnPause
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:41.416374+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1vk5pjt/comment/p2sq3fz/
+WORD_COUNT: 86
+
+----- COMMENT TEXT -----
+
+well hard to list all,but it mostly has find, git, coreutils, few docker, aws, gh, systemctl, npm and a lot others. and to the point of larger orchestratoer agent, frontier models already wirtes way better shell than this, so routing that request through this 1.5b /3b model makes it worse. it only pays off as a single small local tool win for latency and privacy reason. I feel like this has a decenlty long journey before i can claim anything SOTA. xD
+thanks for the question.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_ocqwc6s
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: WritingWithAI
+AUTHOR: Blind_Dreamer_Ash
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T19:00:45.429374+00:00
+URL: https://www.reddit.com/r/WritingWithAI/comments/1s43uod/comment/ocqwc6s/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+It's simple tbh, the training data was stolen from various books. And models use that and if given that data again confidence will be much higher in content generation which is ultimately used by the ai detectors.

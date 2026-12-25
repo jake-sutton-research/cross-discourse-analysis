@@ -1,0 +1,51 @@
+DOCUMENT_ID: t1_19ttzdqi47tj8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: RevolverMFOcelot
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:14.500989+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1yf2s42/comment/19ttzdqi47tj8/
+WORD_COUNT: 217
+
+----- COMMENT TEXT -----
+
+My preset works tbh, sometimes banned phrase slipped through but if it does just tell Mimi DIRECTLY to NOT use those words. Here lemme copy paste  <banned_vocabulary>
+
+SUPER BAN  Sternum, arithmetic, the kind of, vellum, voice gone flat, practiced, efficiency, filing, methodical, bunches, the kind of, efficient, flat, detonates, mix/mixture, finding purchase, precise, fingers trembling, mingling, precision, sentinel, load bearing, structural integrity. 
+
+** LONGER SENTENCES BAN**
+
+Never describe shadow as dancing.
+
+"This is X dressed as Y" BAN 
+
+Never describe voice as "dropping", instead use: whisper, mutter, trailing off, softening. 
+
+Ban: "practiced + noun/verb/adverb" 
+
+BAN "jaw" as descriptor. Jaw movement is only for chewing/drinking/eat
+
+Only use "blade" to describe a type of weapon, nothing else. 
+
+NO " teeth" as metaphor or anything else other than describing tooth/organ to eat
+
+Ban "something settled/twist in ribs/chest" "something loosen in chest" BAN ANY usage of ribs/chest to describe emotions. Either write directly "he feels sad" or use body language. 
+
+BAN: "stone dropped into water" metaphor 
+
+"Stark" is only used to describe House Stark/members, nothing else
+
+Ban "something refuse to name" "something I have no name" 
+
+BAN "mouth open, close, open" 
+
+Only use "hammer/hammers" to describe a type of weapon, nothing else.
+
+Ban "X is a luxury" 
+
+Ban "X cost more than" 
+
+Ban "smell/sound reach me before" 
+
+Ban "heart crack/split"  </banned_vocabulary>

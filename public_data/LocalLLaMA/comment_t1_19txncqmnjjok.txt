@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19txncqmnjjok
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: neuropsycho
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.225801+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txncqmnjjok/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+No, he doesn't, he's conflating redundancy with backup, and storing all data in the same kind of media (spinning hard drives). There's many ways things can go wrong. He's not being protected from accidental deletion, ransomware, software-caused corruption, widespread electrical failures, or things like floods or fires.

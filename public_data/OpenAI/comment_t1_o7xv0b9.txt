@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_o7xv0b9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: notboky
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.157535+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7xv0b9/
+WORD_COUNT: 70
+
+----- COMMENT TEXT -----
+
+Which is vague enough to mean whatever he wants it to mean. What does "as they should" actually mean?
+
+An explicit statement would be "OpenAI models will include technical safeguards to ensure they cannot be used for domestic mass surveillance or lethal force".
+
+There's a good reason that statement is in a separate paragraph from the statements about principles. It's a different subject.
+
+This is intentional ambiguity and ethics washing.

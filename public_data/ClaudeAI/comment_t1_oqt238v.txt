@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oqt238v
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: BYPDK
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:59.303447+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1tz1tzv/comment/oqt238v/
+WORD_COUNT: 54
+
+----- COMMENT TEXT -----
+
+man, I was working with a guy who outsourced all his thinking to claude and he would constantly talk about all things with absurd levels of technical detail but sound like he didn't know what he was talking about (voice calls). I am pretty sure he was constantly reading off of whatever claude said.

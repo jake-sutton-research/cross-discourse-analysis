@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_pf77unv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Magacommunist3873
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.722320+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf77unv/
+WORD_COUNT: 134
+
+----- COMMENT TEXT -----
+
+You have a couple of assumptions here, if business can copy software, and host on their local infra, it's nobody else's business.
+
+Incorrect, it depends on how they copied their software. For example, another business cannot take these reverse engineered games and sell them, doesn't matter what you change the name of the game to.
+
+You can protect the code, but you cannot protect the workflows. If you are taking screenshots and just reproducing the outcome, that doesn't count.
+
+Correct, and if you read my comments, I didn't say this was copyright infringement, I specifically said in the first comment that is all they can do with streamed games and those will be absolute AI slop.
+
+These reverse engineered games are not from taking screenshots and reproducing the outcome, they are complete IP theft.

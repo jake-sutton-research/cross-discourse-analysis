@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19ud9py1r4tkz
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: MorgrainX
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:08.678240+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1yos1dv/comment/19ud9py1r4tkz/
+WORD_COUNT: 52
+
+----- COMMENT TEXT -----
+
+Yeah, it doesn't make any sense. A normal person will have no idea which one is better by simply seeing the names.
+
+That's why it's a bad naming scheme. An ordinary person should always be able to tell which one is the low and higher tier product by hearing the name alone.

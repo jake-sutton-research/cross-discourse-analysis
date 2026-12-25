@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7yanrn
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: scubawankenobi
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.064625+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7yanrn/
+WORD_COUNT: 49
+
+----- COMMENT TEXT -----
+
+Almost sad that I never subscribed because feel like I'm missing out on this revelation. 
+
+Claude's been good to me so far. Certainly concern & worrisome reports related to P.Theil's evils & other potential bad actions. But also slightly more optimistic (/better option at moment) about Anthropic vs Google.

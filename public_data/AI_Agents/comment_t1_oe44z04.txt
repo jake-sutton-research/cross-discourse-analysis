@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_oe44z04
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Chupa-Skrull
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:32.318612+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1sbhal2/comment/oe44z04/
+WORD_COUNT: 80
+
+----- COMMENT TEXT -----
+
+They'll always lose for huge tasks but the little LLMs can be very useful for small, locally scoped stuff like scripting, agenda management, file classification and organization. There are also the specialized models.
+
+Whisper and other speech to text models run great locally. Lots of small local translation models do perfectly with most content that most people encounter. Marker and Docling do really nice OCR work, Marker just dropped a handwriting model that works perfectly at least for me, etc.

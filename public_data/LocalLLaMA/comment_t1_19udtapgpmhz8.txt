@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19udtapgpmhz8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: KadahCoba
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.996243+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19udtapgpmhz8/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+*Laughs in local deepseek 4.1, glm 5.3 and qwen4*
+
+Not that I would complain if I had even more flavors of cake, though I do lack the tables large enough for their latest sizes of their cake.
+
+My metaphor got kinda dumb, but now I'm kinda hungry. lol

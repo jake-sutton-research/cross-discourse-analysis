@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_oergb5k
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: am2549
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:32.329689+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1sbhal2/comment/oergb5k/
+WORD_COUNT: 69
+
+----- COMMENT TEXT -----
+
+Very high intelligence does not win by operating the farm better hour by hour. It wins by changing what the farm is. It's not great tomatoes vs perfect tomatoes. It's ordinary field farm vs a redesigned food-production machine.
+
+And this is the reason why people like you will be crushed in the next wave. Because they simply cannot fathom that there is a level of intelligence beyond their own.

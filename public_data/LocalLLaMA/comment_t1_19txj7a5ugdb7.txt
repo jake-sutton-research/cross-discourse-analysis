@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19txj7a5ugdb7
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: Ok_Carry_8711
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.291065+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txj7a5ugdb7/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+I haven't done any local LLM work yet but I'm interested in it. How can I do part? I have an HDD...
+
+Edit: I guess I can go get an archival disk as well... I would need a BDR though, right?

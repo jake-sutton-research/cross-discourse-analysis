@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u0rdq5gxocj
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Cute-Bar2698
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.793227+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u0rdq5gxocj/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+When exactly has this been proven? So far we have never been in a situation where obly the rich consume. Mass production - for which these robots would be the only use case - are directed towards, well, the masses.

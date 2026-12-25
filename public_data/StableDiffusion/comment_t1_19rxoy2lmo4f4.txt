@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rxoy2lmo4f4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: ItsAMeUsernamio
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:41.646665+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1xka3rd/comment/19rxoy2lmo4f4/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+I would watch a full movie of this shit.
+
+And this was closed source. I don’t think LTX could make this (because of motion issues) or Wan (5 second limits). H3 would still be the best to make this and would follow whatever you prompt.

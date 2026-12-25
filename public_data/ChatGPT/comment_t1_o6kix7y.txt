@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_o6kix7y
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: sbeveo123
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.180054+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6kix7y/
+WORD_COUNT: 67
+
+----- COMMENT TEXT -----
+
+Gemini seems to context mine a lot, and shove random bits of information into places that end up making non-sequiturs. 
+
+I was doing some world building, and it wss asking questions like.
+
+Considering unions are a tool for collective bargaining, what is the number one food type people eat for lunch?
+
+Taking into account thorium is a vital reource, what kind of music do people listen to?

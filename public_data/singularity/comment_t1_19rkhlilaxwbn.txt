@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rkhlilaxwbn
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Substantial-Fact-248
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.279902+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkhlilaxwbn/
+WORD_COUNT: 49
+
+----- COMMENT TEXT -----
+
+We have known that SmartTVs have this capability for years, and thanks to Snowden, we know that governments put their surveillance devices in our gadgets. The reverse engineering is impressive, but let's not pretend like we started caring about our privacy. We ceded that away a long time ago.

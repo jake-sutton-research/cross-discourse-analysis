@@ -1,0 +1,25 @@
+DOCUMENT_ID: t1_19udladngz1c3
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: Last_Day_2091
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.979084+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19udladngz1c3/
+WORD_COUNT: 181
+
+----- COMMENT TEXT -----
+
+Absolutely! They're all pretty new and mostly placeholders right now, as I get everything situated correctly and finish some projects for actual release! 
+
+MetisAegis.org  Theopencodex.org 
+
+And check out OMEGA-AI-FOR-ALL on my public github repo! It's a free alternative to openAI dots or claude duet, that encapsulates the ability to train models. (If you have the hardware) go from conversations to immediate agent actions, sequentially load in image models to generate images like gemini and nano banana, then continue the conversation. All accessible via tailscale, so you can use it on your phone anywhere and have your agents working at home! 
+
+https://github.com/Metis-Aegis-LLC/OMEGA-AI-for-All
+
+I'm also working on a project called "Mixture of LoRAs" the idea that you can train multiple LoRAs in different specialties,  with one router LoRA, and a python program that swaps them in llama.cpp based on the router's decisions, allowing for a specialized agent swarm off of one model! 
+
+But I also just started a youtube, twitch, discord, and more! Anybody who wants to join the fight on keeping the tech open source can join the discord here ☺️
+
+https://discord.gg/mgrYzJGhR

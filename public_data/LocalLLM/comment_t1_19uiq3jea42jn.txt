@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19uiq3jea42jn
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: brainExploded99
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.853727+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19uiq3jea42jn/
+WORD_COUNT: 49
+
+----- COMMENT TEXT -----
+
+This is exactly what we need! Thank you.
+
+Can you guys replace DeepSWE with MaxxBench? It's DeepSWE with less benchmaxxing. TB2.1, TB4/TB4.1 are also likely benchmaxxed, so newer benchmarks would be nice.
+
+A verification of MaxxBench by a neutral 3rd party like you guys would also be nice.
+
+https://unlap.ai/maxxbench/

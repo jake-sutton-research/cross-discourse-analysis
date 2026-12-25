@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rkby0ic0xyb
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Tashum
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.222787+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkby0ic0xyb/
+WORD_COUNT: 82
+
+----- COMMENT TEXT -----
+
+The only way to really be sure is to just nuke it all from orbit lol. But yeah pi hole is good and just never connecting your TV to the internet in the first place and never giving it login info is good.
+
+I do need to remind myself to play around with my router settings and figure out how to block Mac addresses. I know how to reserve their IPs with DHCP but I haven't actually blocked yet I don't think.

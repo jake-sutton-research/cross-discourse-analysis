@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u89veumesio
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: jarail
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.126064+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u89veumesio/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+The real problem is it undermines development in those areas. If 95% of the value of being an expert is undercut, who goes on to specialize in that area? Pretty quickly AI is the only thing that can operate at our current level of understanding.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tztvgaho96o
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: EksDee098
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.887955+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tztvgaho96o/
+WORD_COUNT: 64
+
+----- COMMENT TEXT -----
+
+The data centers in space thing is just his new hyperloop, the physical requirements for radiative cooling of that much heat generation and the semiregular replacements that'll be need for the whole thing would beggar even musk. The other stuff are legit concerns but the space centers will end up being a complete joke when we look back at what he's promising right now

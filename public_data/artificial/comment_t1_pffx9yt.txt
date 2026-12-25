@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pffx9yt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: nixtracer
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.731131+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pffx9yt/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+Haven't you heard? Copyright violation was evil back when the little people did it, but now that the companies keeping the US stock market up and enabling lots of layoffs are doing it, it's good.

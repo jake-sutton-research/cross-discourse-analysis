@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o6yilj1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: StingMeleoron
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:40.846380+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1rc3nez/comment/o6yilj1/
+WORD_COUNT: 46
+
+----- COMMENT TEXT -----
+
+I think it ought to be? Or at least it remained stable.
+
+Can't wait for the moment it gets indexed on scimago btw, I believe it will be a Q1 (I don't have publications there, so bias-free judgement as much as possible here).
+
+Related meme: SOON...

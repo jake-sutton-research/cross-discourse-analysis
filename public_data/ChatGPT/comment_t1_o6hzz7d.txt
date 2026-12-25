@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o6hzz7d
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Zealousideal_Cow_341
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.176265+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6hzz7d/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+I don’t know man. I know custom institutions and mine talks to me like a condescending academic and always challenges me even when I’m right lol. Like if I say something correct it will go deeper to show me what that’s only partially correct

@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19ttnevtr76v9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: markth_wi
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.942535+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19ttnevtr76v9/
+WORD_COUNT: 202
+
+----- COMMENT TEXT -----
+
+There is a day fast approaching when his diet is gonna be a steak , medium-rare and 8 peas.....served just so. I'm not saying we won't see 10-15% robotic automation in the next 15 years, I'm just thinking that Tesla will not be the only player in the room and markets even if they more than trippled the total deployed fleets, that would only be about 40 million bots, ABB , Epson, Mitsubishi , not to mention various Chinese and Korean vendors where workplace robotics are a definite factor in their economies.
+
+Do we have the ability to absorb that much automation and what sort of worker unrest would that cause - 40 million factory workers out of work, Or do we even have 40 million factory jobs or jobs with firms that could have the capital to deploy in a timeframe that short?
+
+So I'm going to put it this way, if we only have 5-6 million bots now, and see two doublings of market in the next 10 years, where does that put us in relation to Mr. Musk's billions of robots. Perhaps I'm wrong but the alternative would be perhaps Mr. Musk is a tiny bit off as well.

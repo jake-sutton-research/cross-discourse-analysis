@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_ol1tiy7
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: CharacterAI
+AUTHOR: Civil_Top4683
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:55:09.449476+00:00
+URL: https://www.reddit.com/r/CharacterAI/comments/1t94h6b/comment/ol1tiy7/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+does anyone else feel like the new mode literally eliminates all the dialogue when they respond? like i swear, it's like some chatgpt response every time of their actions, but they never actually respond properly bruh

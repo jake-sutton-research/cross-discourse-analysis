@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o25uzvp
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Far_Personality_4269
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.862543+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o25uzvp/
+WORD_COUNT: 55
+
+----- COMMENT TEXT -----
+
+You’re not crazy, this is super common right now.
+A lot of “AI engineering” is vibes, demos, and execs thinking LLMs are magic.
+Anyone who’s actually done ML knows 100% accuracy and LLM-for-everything is fantasy.
+Backend skills age way better than hype-driven AI roles.
+Ride it if you must, but don’t feel bad wanting out.

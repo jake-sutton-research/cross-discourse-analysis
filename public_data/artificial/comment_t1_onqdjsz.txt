@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_onqdjsz
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: colblair
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.246865+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/onqdjsz/
+WORD_COUNT: 51
+
+----- COMMENT TEXT -----
+
+AI tools just average out the most common tropes, so you get generic orcs and goblins with no hooks. Try feeding it a specific theme or constraint like "a merchant who made a deal with a hag for eternal youth" and see if that narrows the output enough to be useful.

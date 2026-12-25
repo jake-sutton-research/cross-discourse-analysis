@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7tsxw7
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Hot-Camel7716
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.178152+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tsxw7/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+These are all very typical patterns of manipulating language to weasel out of saying something.
+
+Normal people say stuff like "no surveillance" or "no autonomous weapons" not "agreed to principles that were put into the agreement" or some other such bullshit.

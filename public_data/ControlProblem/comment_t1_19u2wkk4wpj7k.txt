@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u2wkk4wpj7k
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: 40ozCurls
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.771200+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u2wkk4wpj7k/
+WORD_COUNT: 76
+
+----- COMMENT TEXT -----
+
+why mars? there isn't enough gravitational pull, there is too much UV radiation, the soil is poisonous, and the low pressure would literally boil any liquid, including human blood… why would anyone want to live there? you’d be confined to a space suit/sealed environment with extremely limited food (if even possible to have enough to survive), riddled with osteoporosis, isolated as all hell, working all hours just to maintain, and any mechanical hiccup would kill you….

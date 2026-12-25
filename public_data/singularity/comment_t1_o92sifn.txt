@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o92sifn
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: ponieslovekittens
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:59.180481+00:00
+URL: https://www.reddit.com/r/singularity/comments/1rmfrxb/comment/o92sifn/
+WORD_COUNT: 55
+
+----- COMMENT TEXT -----
+
+You have no idea how bad it is. I tried posting a thread about Bernie Sanders with the same exact Grok prompt as in the OP except with the names changed. Bernie's been actively crusading against AI for while now, so it should be super relevant right?
+
+Nope. Mods deleted it in under 8 minutes.

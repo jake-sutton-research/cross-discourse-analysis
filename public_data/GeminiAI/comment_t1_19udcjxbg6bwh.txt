@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19udcjxbg6bwh
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: itsdoneanditsover
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:08.674124+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1yos1dv/comment/19udcjxbg6bwh/
+WORD_COUNT: 76
+
+----- COMMENT TEXT -----
+
+I mean to be fair maybe I just haven't seen it yet but I don't see anyone dunking on Claude for naming their models after poetry forms. Do you reason about those forms before choosing a model? Probably not
+
+I do think the names are silly no doubt, but I mean it doesn't effect your day to day usage of the model, the fact its higher on the hierarchy is what implies its "better" i guess

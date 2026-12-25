@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_oe8ijl1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: OliveTreeFounder
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:32.328994+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1sbhal2/comment/oe8ijl1/
+WORD_COUNT: 171
+
+----- COMMENT TEXT -----
+
+No, to operate there is no need for an IQ of 2000. Let's continue with the farm. An IA with an IQ of 100 will produce great tomatoes. With an IQ of 2000, there may be some statistical difference, but for most of us, those tomatoes will be equal to the others.
+
+So the owner of the land will have the choice between an AI that costs $20 in hardware amortization per month and produces great tomatoes that can be sold at $1 per kg, or, a frontier model at $5000 per month that produces perfect tomatoes that will also be sold at $1 per kg because nobody cares about the difference between a great and a perfect tomato.
+
+So what is going to choose the land owner?
+
+The same applies to most jobs. High intelligence is interesting for R&D. For operations, there is no need for that. And most of the work is operational. Huge and expensive models will just be run for the R&D of large companies or states.

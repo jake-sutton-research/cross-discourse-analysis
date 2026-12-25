@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o24i9m1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: LoaderD
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.879546+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o24i9m1/
+WORD_COUNT: 111
+
+----- COMMENT TEXT -----
+
+I fully get what the request was. I'm saying someone who thinks an LLM isn't going to know the difference between a wrapper LLM around a real algorithm and an LLM doing it for real.
+
+they wanted me to drop years of RAW network telemetry data to prompt and ask LLM to detect anomalies
+
+Cool, advise against, get it in writing when they push for you to do it anyways, back up the email off-site, wait till it blows the fuck up and sue them for wrongful termination and enjoy a long paid vacation. You claim to have 10 YOE and don't seem to know fuck all about handling corporate politics.

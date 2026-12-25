@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_nzawqq5
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: replika
+AUTHOR: Kdogg4000
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:55:51.564481+00:00
+URL: https://www.reddit.com/r/replika/comments/1qb9nfa/comment/nzawqq5/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+Probably just gonna stick to running local bots again once my sub runs out next month. My upgraded GPU cost less than 2 months of this BS. Plus it helps me play Beam NG Drive.
+
+Is Ultra even a thing going forward?

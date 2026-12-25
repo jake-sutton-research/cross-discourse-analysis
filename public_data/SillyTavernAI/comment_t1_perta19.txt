@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_perta19
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: ErosAI_Official
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.467908+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/perta19/
+WORD_COUNT: 58
+
+----- COMMENT TEXT -----
+
+I’m a light user for ST. I just make goon bots and post to websites, but lately have been working on making very detailed lorebooks, novella writing style bits and so on. I’ll deff try this out, cause I’m still new to shit. I recently got comfyui to generate images on the backend for me during my roleplays!

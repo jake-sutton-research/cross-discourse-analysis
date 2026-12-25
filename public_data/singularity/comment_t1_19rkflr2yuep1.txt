@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rkflr2yuep1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: EntertainmentOdd8205
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.271507+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkflr2yuep1/
+WORD_COUNT: 113
+
+----- COMMENT TEXT -----
+
+He wasn’t punished for accessing his tv. He was banned for using Open AI software for purposes against the terms of use. “Accessing your tv” is against the terms of use because “accessing your tv” like he did is entirely indistinguishable from hacking commercial IoT (eg TV) devices to e.g. spread malware across the internet, stealing bank credentials and such.
+
+And it’s not like the OpenAI terms aren’t very clear. They splash the fact you can’t use it for hacking everywhere, and it repeatedly tells you it can’t do hacking. Guy very likely had to spend hours trying to get it to find the exploit without being blocked and told it wasn’t allowed

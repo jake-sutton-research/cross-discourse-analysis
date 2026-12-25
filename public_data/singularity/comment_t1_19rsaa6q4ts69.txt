@@ -1,0 +1,14 @@
+DOCUMENT_ID: t1_19rsaa6q4ts69
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: dd_tch
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.204945+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rsaa6q4ts69/
+WORD_COUNT: 79
+
+----- COMMENT TEXT -----
+
+Most of all I like how those "agreements" are built. like you reading something and then... more about our "privacy" read here and link on another page, where you can find section that is relevant for you and its another link somewhere deep.... and so on.
+and second best is you signed once and then.... Oh we changed our policy here what have been changed: "You owe your ass to us now" and no option to decline or reject!

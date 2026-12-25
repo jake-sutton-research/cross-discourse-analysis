@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19s9y94asykch
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: manikfox
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:28.035078+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xpt7o2/comment/19s9y94asykch/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+This reminds me of a job i had in 2009 where we made start up companies prototypes.
+
+One of the apps that gained traction was MyVibe for iPhone.  Turned your iPhone into a vibrator.  It got some news coverage.
+
+Edit: found a news article https://gizmodo.com/myvibe-thighs-on-first-iphone-vibrator-app-approved-by-5295987

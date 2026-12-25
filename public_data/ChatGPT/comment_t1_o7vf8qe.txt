@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7vf8qe
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: universalaxolotl
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.054061+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7vf8qe/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+seriously. i use it mostly to gossip about hot boys. but when i need to ask about specific work stuff man i run in circles. always gives me wrong answers. i wonder if claude would be better.

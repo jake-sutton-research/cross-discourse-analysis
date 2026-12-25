@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19thkeeszuxlv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: FirefighterOk3832
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:34.771844+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yagojy/comment/19thkeeszuxlv/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+not yet, kept the .HC files plain ASCII so they'd be easy to read on github and backport to the linux branch, but adding an inline DolDoc 3D sprite for /god in a future update would actually be sick.

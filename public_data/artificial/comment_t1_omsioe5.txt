@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_omsioe5
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Unable_Dinner_6937
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.244584+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omsioe5/
+WORD_COUNT: 169
+
+----- COMMENT TEXT -----
+
+It does not take into consideration the effect widespread and continuous consumption and reliance on AI generated content will have on the tastes of future audiences. It is possible that eventually the ubiquitous slop will condition people to want more of it as it drowns out any alternatives.
+
+However, it seems more likely this would just lead to some kind of global model (and possibly cultural) collapse making AI simply unusable and incomprehensible.
+
+Increasingly, A.I. is starting to mean "Automatic Internet" rather than Artificial Intelligence. Like a variation on Dead Internet Theory, having been trained on all available online content and massive data processing and the algorithms, a person could potentially go onto the web and have the expected experience of the Internet without interacting with any other person or human-generated content at all. They would not be able to tell the difference.
+
+The real question is whether anything that AI can do that might help productivity is actually worth the cost in both economic terms and social consequences.

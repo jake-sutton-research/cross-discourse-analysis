@@ -1,0 +1,14 @@
+DOCUMENT_ID: t1_p2qwal8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: PicassoOnPause
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:41.399469+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1vk5pjt/comment/p2qwal8/
+WORD_COUNT: 61
+
+----- COMMENT TEXT -----
+
+No man pages at all. Actually. It's a LoRA fine-tune of Qwen2.5-Coder-1.5B (a fairly decent model for this task) on about 126k natural-language/command pairs,
+The dataset is mostly Fig's autocomplete specs and tldr-pages with few others. I merged it and then quantized the model to run on cpu. Full data breakdown are in the README if you want to reproduce it.

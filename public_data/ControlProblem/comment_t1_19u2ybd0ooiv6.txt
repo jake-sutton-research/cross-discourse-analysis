@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u2ybd0ooiv6
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: growth_asset
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.846315+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u2ybd0ooiv6/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+Brother, robots being maids/butlers/whatever has been a dream of Americans since Rosie was putting around in the Jetsons. The argument of "I WANT to do the menial chores that I have to do to survive" is a pretty narrow one.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19txettopl090
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Vertonung
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.862400+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19txettopl090/
+WORD_COUNT: 60
+
+----- COMMENT TEXT -----
+
+I don't like them knowing what the manufacturers will do with them (collect even more of our personal data).
+
+I only want a robot if it's not connected to the Internet and if I can program it myself and I'm sure that will be impossible as the billionaires insist on their devices not being technically "owned" by the end user.

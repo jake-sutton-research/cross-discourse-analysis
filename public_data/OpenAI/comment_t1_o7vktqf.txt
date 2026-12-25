@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o7vktqf
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: donnerwetter41
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.169650+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7vktqf/
+WORD_COUNT: 63
+
+----- COMMENT TEXT -----
+
+Yeah I was wanting to get the raw file and hope it can be read somewhere else in one fell swoop.
+
+Like when one switches from Spotify to Apple Music there’s usually a transfer process and a third party app is usually the only one that can do so.
+
+Surely it’s the same with these AI platforms? That’s what we’ll see shortly. 😂

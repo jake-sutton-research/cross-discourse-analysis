@@ -1,0 +1,45 @@
+DOCUMENT_ID: 3a5538b806d1d01f
+SOURCE_TYPE: institutional
+PLATFORM: web
+ORGANISATION: OpenAI
+SOURCE_CATEGORY: ai_companies
+DOCUMENT_TYPE: html
+TITLE: OpenAI Deployment Safety Hub: System cards
+AUTHOR: 
+PUBLISHED_DATE: 2026-12-23
+COLLECTED_AT: 2026-12-24T15:56:53.509066+00:00
+URL: https://deploymentsafety.openai.com
+WORD_COUNT: 147
+
+----- DOCUMENT TEXT -----
+
+Deployment safety
+Sharing the technical work we do to make our systems safe, including how deployed models perform in evaluations, the risks we measure, and the steps we take to improve over time.
+Updates
+Dec 23, 2026
+Sound System Card
+Dec 21, 2026
+Addendum to GPT-6.3 Astra System Card: GPT-Ada
+Dec 21, 2026
+GPT-6.2 Cyber System Card
+Dec 18, 2026
+GPT-Live-1.2 system card
+Dec 11, 2026
+GPT-6.3 Astra System Card
+Dec 02, 2026
+Expanding Dots to ChatGPT Plus System Card
+Nov 23, 2026
+GPT-6.2 in ChatGPT System Card
+Nov 17, 2026
+GPT-6.2 System Card
+View more
+Explore more
+Safety approach
+Learn about our approach to building safe and beneficial AI for everyone.
+Learn more
+Trust and transparency
+Read our transparency reports detailing data requests, content  moderation, and child safety efforts.
+Read reports
+Research
+Review technical research advancing the capabilities and safety of our AI systems.
+Review research

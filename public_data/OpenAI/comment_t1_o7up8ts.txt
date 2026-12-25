@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7up8ts
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: [deleted]
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.167140+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7up8ts/
+WORD_COUNT: 125
+
+----- COMMENT TEXT -----
+
+Getting things right the first time is not what I'm looking for and I don't believe that is what anyone should be looking for in using AI. In the context of my work ChatGPT changed my professional life positively in many ways. It impacts my speed of work (analysis, synthesis), the way I communicate (succinct, clarity), and mostly what I am able to communicate (well thought through). From day 1 I treated Chat as a fallible, high performing assistant. It knows what I look for, my preferred tone of voice, understands the contexts I work in. I started using Claude last month. It's not at that level. Given latest developments I do need to spend more time in trying to optimize it for my use.

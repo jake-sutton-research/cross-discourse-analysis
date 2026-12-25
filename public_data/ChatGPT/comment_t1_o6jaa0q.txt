@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o6jaa0q
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: truecrisis
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.167646+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6jaa0q/
+WORD_COUNT: 102
+
+----- COMMENT TEXT -----
+
+So back before LLMs, we called them neural networks. There's evidence of this with Nintendo "learning" amiibo in Super Smash Brothers. Also I remember someone made a computer play Mario by itself by giving it a reward for progressing right and a penalty for dieing.
+
+Do modern LLMs have these reward centers? I feel that's the difference between human intelligence and LLMs. LLMs seem to only be auto-complete. Whereas humans are rewarded with dopamine, seritonin, and try to avoid pain both emotional and physical.
+
+I feel if LLMs/neural networks were given these same reward centers, they could exhibit human-level motivation and intelligence.

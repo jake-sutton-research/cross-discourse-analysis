@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p2r7xg8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: Psionatix
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:41.411079+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1vk5pjt/comment/p2r7xg8/
+WORD_COUNT: 57
+
+----- COMMENT TEXT -----
+
+AI for stuff like this seems kinda crazy and wasteful when you could have deterministic aliases and scripts. Couple those with previous command history search. I get the fun of it, but I feel like we're absolutely going to get out of touch and just be throwing AI ruthlessly to do everything, even when it isn't needed.

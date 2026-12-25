@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o241ylm
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: LastDayz123
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.849076+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o241ylm/
+WORD_COUNT: 68
+
+----- COMMENT TEXT -----
+
+The problems with logprobs I had is that the instructions in the prompt influence their values especially if you ask LLM to always respond with each classification and what he things about the sample data for each of the offered classification. I didn't know about logit bias I`m reading now that that technique might help to overcome this gap, I will try it out, thanks for the tip

@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19ss1mbrn8rgh
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Exarch92
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:59.977639+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1xwzqeg/comment/19ss1mbrn8rgh/
+WORD_COUNT: 52
+
+----- COMMENT TEXT -----
+
+Yes. Its a new form of power balance. We must use the potential of this technology to protect ourselves from its misuse.
+
+If the US would pass laws to slow down development, other actors might not share this sentiment.
+
+We must prioritize cyber security above all other qualities regarding software systems henceforth

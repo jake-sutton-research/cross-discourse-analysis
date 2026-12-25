@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o6w00gz
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: impatiens-capensis
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:40.841402+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1rc3nez/comment/o6w00gz/
+WORD_COUNT: 77
+
+----- COMMENT TEXT -----
+
+I think there's value in that sort of evaluation, though. Like, if the data is for a new subproblem, then that's actually quite useful, even if the data is contaminated by the risk of self-curation.
+
+Many of the existing benchmarks are saturated, and to beat the big foundation models you either have to go lateral or you have to go niche. Niche requires additional evaluation tools. I'm not sure what else you can do in that scenario!

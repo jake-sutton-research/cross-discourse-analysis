@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u6grf5fqj1f
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Background-Stick2160
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.119232+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6grf5fqj1f/
+WORD_COUNT: 59
+
+----- COMMENT TEXT -----
+
+breaking bad in the AI era would be crazy, imagine jessie asking chatgpt how to cook meth and then walt gets furious at how inaccurate the chemistry is. meanwhile you got saul asking chatgpt the best ways to launder money for a middle age chemistry teacher with terminal cancer but all it can do is recommend local business investments

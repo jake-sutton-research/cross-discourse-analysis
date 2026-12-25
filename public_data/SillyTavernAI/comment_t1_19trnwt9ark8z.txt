@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19trnwt9ark8z
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: WPBaka
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:14.511396+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1yf2s42/comment/19trnwt9ark8z/
+WORD_COUNT: 75
+
+----- COMMENT TEXT -----
+
+Yeah, same with GLM 5.2. I tried GLM 5.3 for a few stories and it just felt more rigid and assistant-pilled. However, mouths opening and closing and white knuckles are hard to stop. "You can't just" comes up pretty constantly too.
+
+Same with counting things for no reason, you have to nip that in the bud or the character will never stop. It's kinda endearing at first but very annoying after the half dozenth time.

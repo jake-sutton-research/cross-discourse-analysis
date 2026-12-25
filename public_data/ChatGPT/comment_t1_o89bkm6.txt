@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o89bkm6
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: No_Interest5078
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.030834+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o89bkm6/
+WORD_COUNT: 71
+
+----- COMMENT TEXT -----
+
+Lots of boycotts have been successful throughout history. I'd argue this is more extreme circumstances and more in the public interest than any other boycott I know of.
+
+This isn't a small subset of people - a lot of people hate this company with a fiery passion. Having no consumer trust is going to be detrimental for their subs revenue, but in particular their advertising revenue they're trying to expand into.

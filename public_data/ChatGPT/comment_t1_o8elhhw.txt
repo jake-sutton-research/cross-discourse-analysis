@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o8elhhw
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: CarbonCrawler
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.032408+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o8elhhw/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+Altman is a pathological liar. He keeps playing the same pathetic card over and over again, where he'll tell people that he stands by them and their interests in order to get them to trust him, and then just do the polar opposite of what he promised.
+
+This video covered it pretty well

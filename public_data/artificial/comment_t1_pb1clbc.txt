@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_pb1clbc
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Dangerous_Stretch_67
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:30.339848+00:00
+URL: https://www.reddit.com/r/artificial/comments/1w953sx/comment/pb1clbc/
+WORD_COUNT: 79
+
+----- COMMENT TEXT -----
+
+Nudified images of identifiable persons, yes. Aka deep fakes. 
+
+" The actual legal challenge is about whether Minnesota drafted an excessively broad law that imposes disproportionate liability on AI providers and infringes the First Amendment."
+
+The first amendment doesn't protect deep fakes my dude. You turning my body naked with creep software (or providing creep software that enables other people to do that) isn't a constitutionally protected right. Look up "The Miller Test" and try to tell me otherwise.

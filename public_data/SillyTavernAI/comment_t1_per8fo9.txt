@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_per8fo9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: CondiMesmer
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.458623+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/per8fo9/
+WORD_COUNT: 100
+
+----- COMMENT TEXT -----
+
+Oh shit I didn't know most of these, and I've still been on Chatfill 2.4. I've been enjoying Writer's Block Unlimited v2 and it has a pretty quick CoT, but that may change as I experiment with some of these. 
+
+A lot of the presets I use try to focus on creating scene plots and honestly that's not what I find interesting, it's the character dialogue. So I find it annoying sometimes as I'm trying to roleplay and the model keeps trying to force in a segway to a different plot too quickly instead of giving it time to breathe.

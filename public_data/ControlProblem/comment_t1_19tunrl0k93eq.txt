@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19tunrl0k93eq
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: aPiCase
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.787708+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tunrl0k93eq/
+WORD_COUNT: 46
+
+----- COMMENT TEXT -----
+
+No consumer wants these bots, plenty of companies would love to have robots that work 24/7, don’t need to sleep, don’t need food, and don’t need insurance or health care.
+
+edit: I don't personally want robots, I am just explaining who would want them and why

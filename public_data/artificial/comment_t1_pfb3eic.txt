@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pfb3eic
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: JJE1992
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.734123+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pfb3eic/
+WORD_COUNT: 114
+
+----- COMMENT TEXT -----
+
+That what every fucking machine does. Car vs by foot.
+
+Using an example that has literally transformed how far around people can easily get is probably not the best if you want to downplay it. For anyone growing up before the car era, cars were something incredible. Yes, they "just" allow you to get around faster, just as AI allows you to speed up the process of something that could have been and has been done before. But that alone can transform something that would have been an immense task to do in your free time to something that becomes managable for many people, just as cars made quick visits over longer distances possible.

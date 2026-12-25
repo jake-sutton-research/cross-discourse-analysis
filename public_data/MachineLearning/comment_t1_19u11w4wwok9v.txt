@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u11w4wwok9v
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: addictzz
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:33.749996+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yj9jnm/comment/19u11w4wwok9v/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+So sad. I played with it through keras sometime back. I think it is losing to pytorch.
+
+I believe Jax is replacing tensorflow going forward. Tensorflow is deprecating but ML ecosystem in google is not.

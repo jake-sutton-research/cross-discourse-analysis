@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o29xqfk
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: USToffee
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.868801+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o29xqfk/
+WORD_COUNT: 46
+
+----- COMMENT TEXT -----
+
+The problem is people use ChatGPT and think all they are doing is calling a model when the reality is ChatGPT has a lot of loading, parsing, guardrails, orchestration etc basically deterministic code around the LLM to give the illusion that the model is doing everything.

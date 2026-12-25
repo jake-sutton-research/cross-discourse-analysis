@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7w6kxg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: SomberArtist2000
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.022162+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7w6kxg/
+WORD_COUNT: 79
+
+----- COMMENT TEXT -----
+
+This comment needs to be higher. Yes, the OpenAI connections to the Trump regime should be noted, but it is very clear that Altman is being clever with his wording to mislead people (successfully, it appers) into thinking they (OpenAI) have the same red lines as Anthropic and that the US Government agreed to those red lines. They don't, and they didn't.
+
+Altman is simply a liar and a con man, and he's right at home in this moment.

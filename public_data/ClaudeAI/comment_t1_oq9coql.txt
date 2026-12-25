@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oq9coql
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: NurseNikky
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:59.288397+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1tz1tzv/comment/oq9coql/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+I have a service, my husband's Claude suggested that I wire in a "you need to go to sleep it's X" I said.. absolutely not, sir. Absolutely not. My product will not be SHOOING PEOPLE

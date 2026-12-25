@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rksn6wxqi8z
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Vectoor
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.282181+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rksn6wxqi8z/
+WORD_COUNT: 72
+
+----- COMMENT TEXT -----
+
+The dog and baby thing is from a feature that samsung tried out where the tv could warn you in your app if it heard those sounds. No one used them naturally so they discontinued it. Most smart TV's do look at everything you watch and send that info to advertisers though, that parts not even a secret it's in the terms of service you accept when you first install your tv.

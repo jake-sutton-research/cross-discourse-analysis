@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o2sr322
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: sunflowerroses
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.847380+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o2sr322/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+What does MCP stand for? I’m not technical but I’ve been trying to get more aware of the field; whenever I try to search for MCP I either get results about Montgomery Community Projects or radio stations etc.

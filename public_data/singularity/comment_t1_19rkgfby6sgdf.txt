@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rkgfby6sgdf
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: dexters_trap_house
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.206590+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkgfby6sgdf/
+WORD_COUNT: 89
+
+----- COMMENT TEXT -----
+
+It's also wild hundreds of millions of laypersons in America are expected to read, and be able to fully understand 20+ pages of indepth legal terminology, phrasing, logic, etc written by some of the best attorneys from the best schools you couldn't even dream to attend. There's a total imbalance between the user, and the developer.
+
+Sorry Dave in Nebraska who works for a beer distributor and was just trying to watch college football, a team of Ivy League grads in Cupertino, and engineers in Seoul SCHOOLED YOUR ASS.

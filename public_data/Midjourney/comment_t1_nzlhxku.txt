@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_nzlhxku
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: Midjourney
+AUTHOR: dragonandphoenix
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T19:00:10.453546+00:00
+URL: https://www.reddit.com/r/midjourney/comments/1qcmj4t/comment/nzlhxku/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+What part of your prompt is giving the intricate (and plentiful) lines? And the layered(?) color gradients?
+
+Don't need anything exact if you don't wanna give it, but figured I'd ask you before I ask the AI to define this what I imagine is Japanese art style

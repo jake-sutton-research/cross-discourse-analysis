@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_p8ap4bf
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: Federal-Inevitable-9
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:51.879867+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1w97ssh/comment/p8ap4bf/
+WORD_COUNT: 107
+
+----- COMMENT TEXT -----
+
+This should be the manifesto
+
+I've been so mad about this since stranger things... I liked s5 but there are so many obvious signs of studio manipulation... I was tempted to learn unreal engine just so I could turn my fav fan fiction into a season for my own viewing pleasure not monetization... And it looks like with gpt 6 I'll be able to do it without learning unreal engine lmao...
+
+I have a rig with 4070 super but how you did this in comfy I'll never comprehend I literally can even generate a turd in there.. I've done well with images via automatic11111 but that's it

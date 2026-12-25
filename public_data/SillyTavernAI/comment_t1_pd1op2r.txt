@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_pd1op2r
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: LowerReporter1229
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:04.170980+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1wu7dqd/comment/pd1op2r/
+WORD_COUNT: 49
+
+----- COMMENT TEXT -----
+
+Kimi gotta be the ONLY really good model that actually allowed me to do like, legitimately unhinged NSFL RP, DeepSeek R1 level
+
+It takes a bit and some tries, but it 100% does it, its crazy
+
+Also damn, wish every single Ai and also person thought like this lol

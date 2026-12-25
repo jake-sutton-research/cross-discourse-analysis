@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19trk9houqlhd
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: TriumphantWombat
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:14.517649+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1yf2s42/comment/19trk9houqlhd/
+WORD_COUNT: 59
+
+----- COMMENT TEXT -----
+
+I haven't used the newer glm models but it sounds so hilarious to have an AI just being like that's a new rule I just made it. Like that explains everything. Lol I stopped using the newer ones because it felt like they were all really short and compacted and I like the older more expressive creative longer replies.

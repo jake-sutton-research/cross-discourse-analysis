@@ -1,0 +1,23 @@
+DOCUMENT_ID: t1_19rkpn3bpltya
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: IchirareCF
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.248623+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkpn3bpltya/
+WORD_COUNT: 115
+
+----- COMMENT TEXT -----
+
+Well, it looks like you tricked yourself :)
+
+Just because they advertise some legal features which use the same systems does not mean they are not using it for other stuff. This is just plain disguise.
+
+They obviously know that people don't know ToS word for word, so they advertise these legal features only, but keep all the other stuff deeply in the terms.
+
+They are doing it. 100%. Every company selling TVs.
+
+You can find a lot of it in ToS, obviously a lot of it obfuscated due to linking to other documents or laws.
+
+They are not sending anything directly, but using hash based content / context recognition to target you with ads.

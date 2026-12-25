@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rkedczkpmu8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Ridtr03
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.279539+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkedczkpmu8/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+Checks out - I have a Prism+ that does exactly the same thing. Since I discovered it - it’s camera and mic’s have been physically removed and now I just use it as a disconnected screen hooked up to an Apple TV device

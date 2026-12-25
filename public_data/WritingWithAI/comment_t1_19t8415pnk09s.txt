@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_19t8415pnk09s
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: WritingWithAI
+AUTHOR: Kalmaro
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T19:00:49.345800+00:00
+URL: https://www.reddit.com/r/WritingWithAI/comments/1vg3xfs/comment/19t8415pnk09s/
+WORD_COUNT: 193
+
+----- COMMENT TEXT -----
+
+My point was more that, when people are reading something, they're typically more focused on the final product (what they're reading) than the steps it took to get there.
+
+Right now, AI is a great tool for brainstorming, maybe even catching grammar issues, but it can't write anything that sounds good without spending a lot of time tweaking it. Most people in this subreddit, however, actually like the writing process; they just like AI as a tool to handle some of the repetitive stuff.
+
+I personally use it for basic grammar checking (I still have to go over it myself) or to help when I'm at a point where I'm mentally drawing a blank on where to go next.
+
+In the past, I would actually use a table and roll on that to generate ideas. Now with AI, I can feed my story to it and ask what makes sense, then I start writing from there.
+
+Obviously, there are some people who just prompt something and try to sell a book or write an article that way. I'm not as interested in them. I'd say people who do that are similar to plagiarists.

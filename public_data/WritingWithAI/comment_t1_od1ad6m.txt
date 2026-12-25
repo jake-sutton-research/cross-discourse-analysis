@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_od1ad6m
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: WritingWithAI
+AUTHOR: mistercliff42
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T19:00:45.430083+00:00
+URL: https://www.reddit.com/r/WritingWithAI/comments/1s43uod/comment/od1ad6m/
+WORD_COUNT: 86
+
+----- COMMENT TEXT -----
+
+I tested an ai generator with writing I did and the content which had never been shared usually was given low percentages but it went higher the more gramatically correct I was. The writing which scored the highest as being AI generated was stuff I'd ghost written as web content. It had likely scrapped that writing in its training and this assumed it was AI. Probably anything an AI was trained on it will see as ai generated since that's what it can most similarly produce.

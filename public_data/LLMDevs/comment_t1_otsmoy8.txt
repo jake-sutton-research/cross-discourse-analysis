@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_otsmoy8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: theleller
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.250502+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/otsmoy8/
+WORD_COUNT: 55
+
+----- COMMENT TEXT -----
+
+Anthropic uses XML tags in their system prompts. It’s also a best practice in their documentation. Still plain text but their formatting includes XML because Claude models were trained on a lot of data where XML-like tags carry structure, so the models are very good at attending to content that is scoped inside named tags.

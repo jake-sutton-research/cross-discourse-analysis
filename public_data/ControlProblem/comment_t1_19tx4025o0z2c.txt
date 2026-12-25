@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19tx4025o0z2c
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Elvarien2
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.908373+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tx4025o0z2c/
+WORD_COUNT: 58
+
+----- COMMENT TEXT -----
+
+every scenario where a big rectangle can replace humans, has been done. billionaires and big corpo's are greed maxing here. Of course any savings they can make have already been done. This means the humans on a working line are either cheaper, or hard to replace with your machine rectangle.
+
+In comes humanoid robotics to do that niche.

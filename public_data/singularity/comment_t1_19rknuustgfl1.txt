@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rknuustgfl1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Wickywire
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.243880+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rknuustgfl1/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+This is not a "strongly worded complaint" level event though, provided the allegations by OP are true and the software has been actively used for unconsenting surveillance. That'd be a serious criminal offense. In the EU they'd be absolutely smoked by GDPR.

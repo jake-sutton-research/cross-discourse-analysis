@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o6l6aan
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: FoxSideOfTheMoon
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.191363+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6l6aan/
+WORD_COUNT: 64
+
+----- COMMENT TEXT -----
+
+This is helpful, but what works even better is a loader prompt with all of the rules. Stupid it has to be done but you can have GPT help you maintain the loader in a txt file. Start every chat with it, do a review at the end to discuss how the chat went and make adjustments to the loader if things went sideways.

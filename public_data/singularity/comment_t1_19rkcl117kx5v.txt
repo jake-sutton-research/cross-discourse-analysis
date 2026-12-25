@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19rkcl117kx5v
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: LiftingCode
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.271160+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkcl117kx5v/
+WORD_COUNT: 50
+
+----- COMMENT TEXT -----
+
+they are data-logging our lives.
+
+Well of course they are. But that doesn't mean the OP here is real, or that Samsung TVs are "listening all the time," or that Alexa is spying on you, or any other commonly disproven conspiracy theories.
+
+They don't need to do any of that.

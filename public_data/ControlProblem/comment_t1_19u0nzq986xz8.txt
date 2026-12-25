@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u0nzq986xz8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: ScribosBack
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.842509+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u0nzq986xz8/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+Do you really think we are getting personal robots when we can’t even get regular computers? Be for real, shit is about to get wicked if it stays the course.
+
+You will get robot police before the average person sniffs an actual robot

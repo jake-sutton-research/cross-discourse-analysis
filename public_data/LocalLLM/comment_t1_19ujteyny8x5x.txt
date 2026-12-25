@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19ujteyny8x5x
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: YehowaH
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.876362+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19ujteyny8x5x/
+WORD_COUNT: 132
+
+----- COMMENT TEXT -----
+
+Idk nice try, but you skipped all the real quants of Qwen 4 fp8 etc. And well you do not explain anything about your intelligence measurements and tests. Looks like ai slop too me without any comparison value. Sorry but glimmer is not better than qwen4 actually, tested both. I would say bby max on par and it is dense model and the output speed is low against that moe.
+
+Sorry but for me who works daily with different open source llms it makes no sense, especially the q2 or q1 are so lobotomized that you cannot speak of any intelligence. And these models should be better than any Q4 I doubt it. Tried DeepSeek 4 once as q2 and q1 and no way they are not better as a fp8 qwen4.

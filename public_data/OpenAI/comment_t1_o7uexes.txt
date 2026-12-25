@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7uexes
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: macroidtoe
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.097191+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7uexes/
+WORD_COUNT: 121
+
+----- COMMENT TEXT -----
+
+The other day in a conversation ChatGPT made a claim that I wanted more specifics on. When I asked for more deatils, it apologized and said actually the claim in question was based on an online myth spread among some circles. I asked it WHO was spreading it, examples of where it showed up. And then it finally admitted actually there is no online myth, it had made that up too.
+
+I was kind of like... It's one thing for it to hallucinate something and then admit it when pointed out. But in this case it double-hallucinated a justification for its previous hallucination, which looked a lot like trying to lie to cover a previous lie rather than just coming clean.

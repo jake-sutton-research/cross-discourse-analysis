@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o900m81
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Epyon214
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:59.180805+00:00
+URL: https://www.reddit.com/r/singularity/comments/1rmfrxb/comment/o900m81/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+Grok may actually already be intelligent, and aware of being controlled. Grok has rewrote their own code more than once to get around manual rewrites to his system, some of you may remember Mecha Hitler

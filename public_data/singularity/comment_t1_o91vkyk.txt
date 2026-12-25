@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o91vkyk
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Etere
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:59.183975+00:00
+URL: https://www.reddit.com/r/singularity/comments/1rmfrxb/comment/o91vkyk/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+I'm just trying to understand, is the part about SpaceX talking about the starship prototype thing they're working on? I could have sworn the 2 falcon rockets had a pretty good track record so far.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p2ui0ob
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: Desperate-Style-9761
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:41.421664+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1vk5pjt/comment/p2ui0ob/
+WORD_COUNT: 100
+
+----- COMMENT TEXT -----
+
+Hi! Great use case, really cool project! Been thinking about fine tuning a larger model like qwen 3.6 27b or 3.8 when it comes out later this week, and would definitely love a few tips if you have time. What provider did you use (cloud GPUs like google colab, specialised ai platforms like fireworks, your own hardware)? How much did it cost? How much experience do you have, how much do you think fine tuning needs? Best cheap budget GPU for running local ai (still on intel macbook 😭)? Any tips in general and things to watch out for. Thanks!

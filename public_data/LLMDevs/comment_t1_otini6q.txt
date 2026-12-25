@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_otini6q
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: nyd_det_nu
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.238003+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/otini6q/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+If Claude is interacting with a third party llm, they want the system prompt of that third party llm, which they do not already have as it's not in the conversation.
+
+Not that I think the theory is plausible but that part does make sense

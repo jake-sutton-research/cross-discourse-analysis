@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o7ublxv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Deadline_Zero
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.087799+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7ublxv/
+WORD_COUNT: 54
+
+----- COMMENT TEXT -----
+
+It's not that complicated. Tell it what it's doing, use exact quotes if you have to. Ask it to explain what it's doing when it does that, and then tell it to stop doing it.
+
+And like magic, it ends.
+
+If you're using thinking mode. Probably useless if you're using fast shit like auto/instant.

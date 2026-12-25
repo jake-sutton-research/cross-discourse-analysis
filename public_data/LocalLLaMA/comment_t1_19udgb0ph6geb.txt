@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19udgb0ph6geb
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: moonlitpawprints
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.977495+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19udgb0ph6geb/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+I'm cautiously keeping an eye on thinking machines, would be cool to see them get somewhere and not fall to the same fate as openai and anthropic. That said I'll believe "values over profit" long term when I see it.

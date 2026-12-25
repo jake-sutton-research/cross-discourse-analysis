@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pda1gbk
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: irrharm12
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:04.169466+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1wu7dqd/comment/pda1gbk/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+I don't know what TF is, though now I'm interested :). One of these cards is very heavily edited from an old, old one (generic, no franchise) and the other is a generic simulator card which I prompt for scenarios.

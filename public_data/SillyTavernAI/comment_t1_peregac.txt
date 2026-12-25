@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_peregac
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: haneybaterchimkin
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.467059+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/peregac/
+WORD_COUNT: 83
+
+----- COMMENT TEXT -----
+
+hi, sorry if this is a dumb question. I just downloaded a few presets (DEM, Lazergeit and Purachina). When I imported them there was a read me section, and its toggle was on. So I should switch it off before using the preset, right?
+
+Also, the prompts dropdown next to total tokens; some presets set it to 'experimental', 'read me' and other labels in that dropdown. Do I need to change it to the 'main prompt' section or just leave it alone? Thanks!

@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19rfnf7oqagua
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: Ichmag11
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:02.269094+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1xae2gc/comment/19rfnf7oqagua/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+I'm talking about the reasoning they do when outputting. Obviously not talking about human reasoning, lol
+
+The Google AI model reasons too, I'm pretty sure
+
+https://www.ibm.com/think/topics/reasoning-model
+
+There's plenty of other resources online too, of course

@@ -1,0 +1,23 @@
+DOCUMENT_ID: t1_o7uydrh
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: DAUK_Matt
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.074957+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7uydrh/
+WORD_COUNT: 116
+
+----- COMMENT TEXT -----
+
+You can export your ChatGPT data (Settings → Data Controls → Export Data), which gives you a zip file containing all your conversations as JSON. However, there's no direct import into Claude—you'd need to:
+
+Copy key stories, character sheets, worldbuilding docs etc. into files (Google Docs, .txt, .md) and upload them to Claude conversations or Projects
+
+Claude's Projects feature (on Pro) lets you store persistent reference documents that Claude can draw from across conversations, which is the closest equivalent to ChatGPT's memory + custom GPTs
+
+There's no way to replicate "Elliot" as a persistent persona natively, but you can set up a Project with detailed system-level instructions that achieve something similar.
+
+---
+
+From Claude itself :)

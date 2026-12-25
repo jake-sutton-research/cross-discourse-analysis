@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7uxc4w
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: LowOne11
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.117786+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7uxc4w/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+Got my upvote. I think anyone who talks down Anthropic, Palantir and gasp Peter T are downvote barraged by certain bots and (redacted) symps. I had a comment auto-deleted for “hate speech” regarding (redacted) and (redacted) even though it wasn’t. Probably because I used the (redacted) proper noun.

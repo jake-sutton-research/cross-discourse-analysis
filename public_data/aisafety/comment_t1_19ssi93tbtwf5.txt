@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_19ssi93tbtwf5
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: aisafety
+AUTHOR: PvtRoom
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:44:01.201311+00:00
+URL: https://www.reddit.com/r/AIsafety/comments/1xyki1s/comment/19ssi93tbtwf5/
+WORD_COUNT: 128
+
+----- COMMENT TEXT -----
+
+Great, so your recommendation is to say that the following is a good approach?
+
+Human: Hey, I wanna die.
+
+AI: Have you considered skydiving without deploying your parachute? Here are links to local skydiving event days and some vouchers so you can take friends to traumatize when you become a splat of human detritus.
+
+Maybe a bit of "Here's the local hotline to call, please call it, I care about you" followed by a bit of "nah, I'm not telling you how many apple seeds you need to consume to die of cyanide poisoning" is enough to discourage someone seeking harm, especially if the AI goes into "supportive mode".
+
+The harder it is to get around protections, the less likely it is that a randomly chosen person will.

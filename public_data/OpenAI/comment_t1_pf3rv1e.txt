@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_pf3rv1e
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Willing_Mission3903
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.585810+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pf3rv1e/
+WORD_COUNT: 60
+
+----- COMMENT TEXT -----
+
+they are mostly focused on growth now, they are funded by investors not users, so they probably don't care.
+
+Also at the same time, there's gonna be another bounty hunter willing to report it for a lower sum of money.
+
+But 300$ is just crazy for this, you could sell it on the blackmarket for 100k literally in 1 hour.

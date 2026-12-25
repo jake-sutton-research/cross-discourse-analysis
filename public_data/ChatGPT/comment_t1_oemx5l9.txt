@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oemx5l9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: DepressingBat
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.873617+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oemx5l9/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+So if we can somehow just get a majority world to agree that a place isn't a country, they just lose their status as a country? That makes very little to no sense. If it looks like a country and acts like a country, it's a country. Taiwan is definitely a country imo.

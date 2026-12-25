@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19u6hdid916ud
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: AkamasTotem
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.105952+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6hdid916ud/
+WORD_COUNT: 64
+
+----- COMMENT TEXT -----
+
+There are AI models that can reconstruct the contents of old Roman scrolls that got burned/turned into ash/coal whatever it is.
+
+https://en.wikipedia.org/wiki/Herculaneum_papyri
+
+I think if I remember correctly it does some kind of x-ray and patterns emerge that are supposed to come from the fact that the parts on the scroll with ink are burned slightly different than the parts that didn't have ink.

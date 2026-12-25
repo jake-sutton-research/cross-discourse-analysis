@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19rkht7xdlext
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: WinninRoam
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.223447+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkht7xdlext/
+WORD_COUNT: 101
+
+----- COMMENT TEXT -----
+
+Even that is just a trust exercise. There is nothing preventing a manufacturer from creating a blind-trust ecosystem that doesn't rely on your home network at all. Especially if it's a popular device and your in a somewhat densely populated area.
+
+That's how Apple's "Find My" system works. They have a configuration setting that turns it off...or at least it presents itself as being turned off.
+
+But short of tearing everything down to its micro components or wrapping a device inside of a Faraday cage, it's hard to be absolutely certain that some electronic device you have isn't reporting back information.

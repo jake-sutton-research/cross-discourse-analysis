@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u09z9w1otq9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: RGBedreenlue
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.888743+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u09z9w1otq9/
+WORD_COUNT: 125
+
+----- COMMENT TEXT -----
+
+I mean it could be some grand strategy more complicated and long term than the hyperloop but I don’t think so. There’s been no federal funding announced for starmind, they’re not competing with other companies for subsidies. I guess it could be a supply chain denial strategy? Or justification to invest in suppliers for an enigmatic goal? I don’t think the benefits of such a strategy would outweigh the costs.
+
+He’s obviously not stupid, he knows small-scale satellites won’t out-scale breaking ground on earth for another 50-100 years. People view this from a cost-effectiveness standpoint, I don’t. I ask what he could potentially get out of it that warrants the exhorbant cost. Systems synergy, degrees of freedom, control all seem much more motivating and cost-effective.

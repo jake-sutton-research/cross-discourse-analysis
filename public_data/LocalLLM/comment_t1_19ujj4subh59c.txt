@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19ujj4subh59c
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: bibober
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.855667+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19ujj4subh59c/
+WORD_COUNT: 211
+
+----- COMMENT TEXT -----
+
+I agree with that. But I think overall memory footprint should still be represented in some way. Example: on my system with a 5090 with 64GiB ram, I can run Glimmer with 8 subagents and get decent speeds and lots of work done. I think this is true for anyone with a 24GiB+ GPU (admittedly, that's only a subset of people).
+
+Contrast to NemoChonk: I can pretty much only run 1 thread at a time, maybe 2 or 3 but then I'm kicking experts out of my VRAM - either way, this can make it much slower to complete a task. Same reason I moved away from QFN. I could run it and get 200Tok/s, but I want to be able to run parallel agents to get more done. A complex task takes much less time with Glimmer for me since I can have multiple agents tackle it at once. NemoChonk also tends to overthink at higher efforts in my experience.
+
+As far as intelligence goes, for coding and writing prose, Glimmer is much better than NemoChonk from my testing. I have not tested anything with 3d though, I am reading NemoChonk does better with 3d than Glimmer. Makes sense since it likely has experts for that and has more parameters.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19thvaoqxut9h
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: [deleted]
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:34.772674+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yagojy/comment/19thvaoqxut9h/
+WORD_COUNT: 81
+
+----- COMMENT TEXT -----
+
+appreciate it man. honestly the biggest takeaway from doing it inside TempleOS is how much overhead modern stacks hide. when you have zero libraries and a strict memory ceiling, you're forced to keep everything dead simple, like rewriting attention to O(T) row-wise just so seq=2048 doesn't OutMem, or quantizing straight to Q8 with a simple Spawn() pool.
+
+mainstream platforms definitely need the complexity for scale, but stripping it all back makes you realize how little code a real transformer actually needs.

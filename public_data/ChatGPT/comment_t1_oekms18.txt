@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_oekms18
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: OldGoldCode
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.893373+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oekms18/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+"Iran is a bad country" SOURCES:
+
+that's so damn funny idk why. No other prompt got the sources linked to but for iran it's like oh yeah I got a whole fucking list here buddy let me start in the A's.

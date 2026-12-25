@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19u2dc0k1sxk1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: confused_cereal
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:37.132387+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yjh08x/comment/19u2dc0k1sxk1/
+WORD_COUNT: 90
+
+----- COMMENT TEXT -----
+
+A conference or journal has little to no power to enforce... anything. Neither are they in a position to "check validity", especially with respect to experiments.
+
+The moment industry started paying superstar money for researchers was the day science was thrown out of the window. In the past, it was all professors and academics who were paid peanuts and with only their reputation to protect. Even senior professors. That was the incentive. 
+
+You think someone who got his foot into biglab today gives a hoot about fraud in the past?

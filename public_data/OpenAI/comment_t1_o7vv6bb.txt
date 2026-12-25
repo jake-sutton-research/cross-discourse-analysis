@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o7vv6bb
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: max514
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.094710+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7vv6bb/
+WORD_COUNT: 83
+
+----- COMMENT TEXT -----
+
+ChatGPT has a hard time staying focused on the actual purpose of some simple Javascript after 4-5 small edits and revisions. It says "aah, I see what's going on" and it starts "correcting" its own corrections and gets into a degenarating loop.
+
+Gemini gets confused between all the Google documentation that's out there. It has a hard time giving you the latest information about Google's own guidelines and specifications.
+
+TL;DR: Without a lot of handholding and careful attention, LLM get weird pretty quickly.

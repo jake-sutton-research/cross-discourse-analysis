@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o70dugj
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: yahskapar
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:40.848441+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1rc3nez/comment/o70dugj/
+WORD_COUNT: 94
+
+----- COMMENT TEXT -----
+
+Posed that way, the question literally only applies to people who use # of papers accepted as a means of determining prestige. Those people existed a decade ago as well. If we were to search for another field / past conferences as an example, such people also existed perhaps five decades ago. I just don't get why it's worth spending time on this aspect of discussions around large conferences (to be fair, the sheer volume and whether or not community being able to deal with said volume is a more interesting and productive discussion).

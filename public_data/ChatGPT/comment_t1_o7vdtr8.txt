@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7vdtr8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: StaysAwakeAllWeek
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.019375+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7vdtr8/
+WORD_COUNT: 65
+
+----- COMMENT TEXT -----
+
+It absolutely can, just not natively. There are endless ways to connect it to external image generation tools which it will use autonomously.
+
+Once you've watched opus sit for half an hour thinking about your project, questioning your design choices, calling you dumb in its thinking, then it completes the entire thing in one go seemingly out of spite, you'll get why people are switching

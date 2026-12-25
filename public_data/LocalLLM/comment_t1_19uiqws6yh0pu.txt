@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19uiqws6yh0pu
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: Sijder
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.855295+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19uiqws6yh0pu/
+WORD_COUNT: 60
+
+----- COMMENT TEXT -----
+
+Pretty cool! The main problem I see is that the "minimum vram" is a bit of an outdated metric nowadays, where we have engines that can run MoE across combined vram, ram and ssd. Althought I can understand that constraining to vram is the easiest way to standardize the ranking.
+
+Also really surprised that glimmer ranks higher then nemo chonk.

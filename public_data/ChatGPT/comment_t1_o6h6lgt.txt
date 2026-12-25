@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o6h6lgt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: drinks_rootbeer
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.187289+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6h6lgt/
+WORD_COUNT: 71
+
+----- COMMENT TEXT -----
+
+I haven't used ChatGPT as a standalone service, does it not support user-supplied system prompts?
+
+With VeniceAI, I can set up system prompts that let me shape the output however I want. I've made assistants for coding, a car mechanic (for research into a car purchase), a framework for remembering chat context and sticking to designated characters while using a specified strict chat formatting . . . It works really well.

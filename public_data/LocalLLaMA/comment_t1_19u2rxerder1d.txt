@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u2rxerder1d
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: Porespellar
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.284370+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19u2rxerder1d/
+WORD_COUNT: 79
+
+----- COMMENT TEXT -----
+
+Congress has legislation under review to make downloading difficult by placing Know Your Customer (KYC) registration requirements for obtaining models. People are worried places like HuggingFace won’t want the liability risk of allowing people to download them and may just stop offering them altogether. One bill is called TRACE Act and the other is SAFE AI. Tell your congressman that no one but the big AI companies want this so that they won’t have competition from open source models

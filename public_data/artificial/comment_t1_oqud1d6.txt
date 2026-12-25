@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oqud1d6
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Worth-Novel-2044
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.231464+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/oqud1d6/
+WORD_COUNT: 81
+
+----- COMMENT TEXT -----
+
+For some kinds of work AI prototyping and brainstorming etc can be fine, but in my experience even then, because its prototypes, suggestions, etc, tend towards the mid and average, I (the creative) find myself accidentally being kind of anchored to that mid/average/typical type of output. For truly INTERESTING creative work, the presence of AI at all in the process seems to have mostly deleterious effects. (Barring a work being self-referential explicitly w.r.t. AI but that's a different can of salmon.)

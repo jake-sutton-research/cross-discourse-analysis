@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_oele2yo
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: theguidetoldmetodoit
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.871396+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oele2yo/
+WORD_COUNT: 107
+
+----- COMMENT TEXT -----
+
+France just shouldn't be on that list, it's overall negative reputation is literally a meme and many countries absolutely hate it. And while Poland certainly has overcome a fair bit of that, there are still struggling with deep negative stereotypes. Italy is probably the only country on that list I'd call well liked, but they are also drifting very far right atm. So it's probably the only country where I wouldn't expect AI to have more to add.
+
+So yeah, that list very much has "I have no idea about the actual reputation of those countries because I only think of them as holiday destination" kinda vibes.

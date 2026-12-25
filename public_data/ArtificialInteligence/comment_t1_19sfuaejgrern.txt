@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19sfuaejgrern
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: bbuerk
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:28.134937+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xpt7o2/comment/19sfuaejgrern/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+I remember thinking this ending was goofy, unrealistic, and jumping the shark.
+
+If it came out today I would’ve thought it was too on the nose, and that the only unrealistic part was them shutting themselves down

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rkv4yf62g2q
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: NatseePunksFeckOff
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.267142+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkv4yf62g2q/
+WORD_COUNT: 56
+
+----- COMMENT TEXT -----
+
+This is stupid. OpenAI is not a legal enforcer. You're using it to abuse exploits, they don't want the stink, even if it's within your rights to abuse the exploit on your TV. You're not entitled to the service, if they deem it against their TOS then morality or legality has nothing to do with it.

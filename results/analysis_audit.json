@@ -1,0 +1,39 @@
+{
+  "created_utc": "2026-12-24T21:34:43.168790+00:00",
+  "input_file": "annotation\\annotations.csv",
+  "rows_in_input": 11104,
+  "rows_included": 11104,
+  "rows_excluded_as_invalid_source": 0,
+  "source_unit_counts": {
+    "institutional": 8046,
+    "public": 3058
+  },
+  "source_document_counts": {
+    "institutional": 116,
+    "public": 3058
+  },
+  "label_columns_used": {
+    "anthro_cognitive": "anthro_cognitive",
+    "anthro_emotional": "anthro_emotional",
+    "anthro_intentional": "anthro_intentional",
+    "anthro_social": "anthro_social",
+    "agency_human_directed": "agency_human_directed",
+    "agency_delegated": "agency_delegated",
+    "agency_collaborative": "agency_collaborative",
+    "agency_autonomous": "agency_autonomous",
+    "agency_distributed": "agency_distributed",
+    "responsibility_human": "responsibility_human",
+    "responsibility_institutional": "responsibility_institutional",
+    "responsibility_corporate": "responsibility_corporate",
+    "responsibility_ai": "responsibility_ai",
+    "responsibility_shared": "responsibility_shared",
+    "responsibility_unspecified": "responsibility_unspecified"
+  },
+  "notes": [
+    "All valid rows are analysed using the AI-proposed label columns.",
+    "No human-review status or adjudicated label columns are required.",
+    "Rows are annotation units, not necessarily independent observations.",
+    "Chi-square/Fisher tests are unadjusted exploratory comparisons; account for clustering by document/thread in inferential models.",
+    "Results describe the collected sample and do not establish population prevalence or causality."
+  ]
+}

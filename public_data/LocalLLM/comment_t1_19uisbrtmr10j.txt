@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19uisbrtmr10j
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: zxspectrun
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.851161+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19uisbrtmr10j/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+I work at meta and can tell you, their models are impressive and so good, I have no doubts this model is good.  The internal AI we have at work is at other level. The quality meta has gained in the last year is tremendous 
+
+No joking!

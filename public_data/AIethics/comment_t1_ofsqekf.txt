@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_ofsqekf
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AIethics
+AUTHOR: venkattalks
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:39.923619+00:00
+URL: https://www.reddit.com/r/AIethics/comments/1s8hph1/comment/ofsqekf/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+organoid computing always hits a weird line for me ethically, because once you're using human-derived neural tissue as a substrate it's not just "alternative hardware" anymore. curious if dr. ewelina kurtys gets into consent/provenance standards there, or if it's mostly framed as performance research

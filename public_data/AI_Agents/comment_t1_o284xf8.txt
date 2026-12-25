@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o284xf8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Ran4
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.858132+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o284xf8/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+They're both shit.
+
+They don't scale and they're very much not production ready. They download large models from the internet randomly and dynamically (and sometimes not even at import time), documentation is extremely lacking, there's so many security holes...
+
+It's not worth it.

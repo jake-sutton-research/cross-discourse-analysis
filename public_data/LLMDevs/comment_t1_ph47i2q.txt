@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_ph47i2q
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: Ok_Tea_8763
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:03.251952+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1x76vtw/comment/ph47i2q/
+WORD_COUNT: 67
+
+----- COMMENT TEXT -----
+
+It collects a tonne of personal information. Face, figure, hight, gait, clothing etc. This footage alone may be rather safe, in combination with all the security cameras everywhere now, that's a dystopian machine that now knows, not only where you went, but also what you bought.
+
+You might make it safer by "streaming" the heatmaps into the store's digital twin, while immediately deleting any actual video footage.

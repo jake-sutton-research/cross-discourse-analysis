@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p1wm3hg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: CharacterAI
+AUTHOR: Sage_The_Crow
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:55:20.868901+00:00
+URL: https://www.reddit.com/r/CharacterAI/comments/1v9xtnl/comment/p1wm3hg/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+Well, haven’t been getting good paragraphs for a while actually. Ever since they removed all the old models, pipsqueak has been a shitshow. It takes(more like took) persuasion to get good responses (writing big paragraphs and good dialogue yourself consistently). Now its long replies with empty filler sentences

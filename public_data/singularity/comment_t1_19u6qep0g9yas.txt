@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u6qep0g9yas
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: auth0r_unkn0wn
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.106957+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6qep0g9yas/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+My friends and family would call me crazy for ripping sensitive documents and throwing the pieces into separate trash cans. I mean, I'd ensure I tore through important numbers and separated the pieces. I wound up buying an expensive shredder instead, but this video makes me think my original tactic is more intelligent.

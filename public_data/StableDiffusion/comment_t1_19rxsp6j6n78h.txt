@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rxsp6j6n78h
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: tchek
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:41.645274+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1xka3rd/comment/19rxsp6j6n78h/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+I can picture in the future, nostalgia horror games called "stablecore" or something based on early stable diffusion slop, the way there are VHS horror, to remember the good ol' days of the early 2020's

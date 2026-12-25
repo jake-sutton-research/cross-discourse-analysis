@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_omtbizg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: ApprehensiveStart380
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.249875+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omtbizg/
+WORD_COUNT: 90
+
+----- COMMENT TEXT -----
+
+The weird thing is AI is both impressive and creatively flattening at the same time.
+
+It’s amazing at remixing patterns, speeding up iteration, lowering the barrier to execution, etc. But a lot of corporate AI discourse treats creativity like a content factory problem instead of something deeply human.
+
+The danger probably isn’t “AI replaces all artists.” It’s that companies optimize for speed/volume so aggressively that originality becomes economically inconvenient.
+
+Human creativity is messy, slow, emotional, sometimes irrational — which is exactly why people connect to it in the first place.

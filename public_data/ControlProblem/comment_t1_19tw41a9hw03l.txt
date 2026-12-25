@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tw41a9hw03l
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: SharkSalesman
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.817038+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tw41a9hw03l/
+WORD_COUNT: 73
+
+----- COMMENT TEXT -----
+
+Value-wise, I'd buy a Chinese one before I get a Tesla, frankly. There's many better options for EVs in the American market. I feel like people were insufficiently conned by the Boring Company (which was never real, and only ever a PR effort to undermine fundraising for high speed rail in California, if I remember correctly) He rolled that con into Tesla, so I'd rather go for something from a (more) trustworthy company.

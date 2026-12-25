@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rljb9z6domb
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: PlayfulSurprise5237
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.244580+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rljb9z6domb/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+LG, Samsung, and Sony are notoriously shitty companies.
+
+TCL and Hisense probably don't spy honestly. They're Chinese brands IIRC, and China has already got into so much trouble with spying on Americans with tech, they probably don't even risk it honestly.

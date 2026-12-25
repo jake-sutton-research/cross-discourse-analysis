@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_p1kc1ex
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: Dependent_Wave_5433
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:27.835379+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1vbzuv7/comment/p1kc1ex/
+WORD_COUNT: 93
+
+----- COMMENT TEXT -----
+
+I remember reports that Xiaomi and a few other companies had already poached some DeepSeek researchers, so talent retention is probably a real problem.
+
+My guess is that the recent $7 billion funding round is partly intended to solve that through better compensation and equity incentives, helping the core team remain stable while Alibaba, Huawei and others are hiring aggressively. The round was also reportedly meant to improve employee benefits and expand computing capacity.
+
+And, of course, they will probably spend the rest buying every GPU they are legally able to get, lol.

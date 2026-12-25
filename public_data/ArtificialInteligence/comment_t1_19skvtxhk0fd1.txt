@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19skvtxhk0fd1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: madogvelkor
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:32:26.331283+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xscxhx/comment/19skvtxhk0fd1/
+WORD_COUNT: 79
+
+----- COMMENT TEXT -----
+
+Bias is tricky, and AI training reinforces existing bias. You can explicitly tell it to ignore race and gender but it might draw correlations we don't expect that end up discriminating.
+
+For example, looking at data it might see a pattern that top ranked candidates and employees have small earrings or no earrings. And then decide that large earrings are a red flag. If black and Latina women are more likely to wear large earrings they get filtered out.

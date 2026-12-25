@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7tnnqn
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: meltbox
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.206434+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tnnqn/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+Go watch some stuff about him and his previous… ventures? He’s a snake, he lies, and what hes doing with OpenAI is just a bigger version of before. Scam Altman isn’t just something people say because it’s close to his name, he earned it.

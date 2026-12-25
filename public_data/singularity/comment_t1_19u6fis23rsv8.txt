@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u6fis23rsv8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: freedomfucker2
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.103790+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6fis23rsv8/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+US government stopped shredding documents since probably at least Iran in 1979. They either pulverize to dust or just burn it. It's the same with HDDs; only sure way is to physically shred your hdd. Or burn it.

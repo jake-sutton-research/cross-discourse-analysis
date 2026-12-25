@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o44czw9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: LBTUK
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:19.548873+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qydazj/comment/o44czw9/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+I wish u understood more, im using claude to write a sql based inventory system and flask. But its all back n forth id love to have a few agents working together to debug etc.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_perfxp2
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: FroggyRibbits
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.593929+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/perfxp2/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+Wow, this wouldn't even cover a fraction of a percent of the damages this would have caused to OpenAI had it become public. Even if they stopped it relatively quickly, it could have been millions of dollars of compute.
+
+It's safe to say you got the shortest end of the stick possible here.

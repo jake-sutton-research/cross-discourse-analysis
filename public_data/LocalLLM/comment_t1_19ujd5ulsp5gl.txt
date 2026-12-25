@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19ujd5ulsp5gl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: willee_
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.864611+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19ujd5ulsp5gl/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+We talking about the same 30b glimmer?
+
+I’ve got it running at 215 t/s chat, 900 t/s JSON, on 2x 5070ti’s
+
+The next basalt patch after 0.10.0 will have those changes in it for glimmer

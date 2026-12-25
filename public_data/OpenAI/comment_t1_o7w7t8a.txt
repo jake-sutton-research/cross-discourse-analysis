@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7w7t8a
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Winston_Carbuncle
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.080171+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7w7t8a/
+WORD_COUNT: 50
+
+----- COMMENT TEXT -----
+
+You were right to push back on that.
+
+Ive prompted it multiple times to be direct and stop blowing smoke up my arse but the best I get is few interactions in the style you describe then I'm back to being the smartest, bravest boy in the whole wide world.

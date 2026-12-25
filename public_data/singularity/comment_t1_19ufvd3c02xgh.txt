@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19ufvd3c02xgh
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: stopbuggingmealready
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.118480+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19ufvd3c02xgh/
+WORD_COUNT: 70
+
+----- COMMENT TEXT -----
+
+Yeah, the sound thing isn’t exactly new, I just don’t remember if I first read about the CIA or FBI developing a technique to „translate“ these Sounds back into actual Keys.
+This is just one more layer on Top (as I assume it works even when the Video is muted).
+Still scary, considering how many Videos are out there, where this can be potentially on any Streamer/Video Creator out there…

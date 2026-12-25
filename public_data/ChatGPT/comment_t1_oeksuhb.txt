@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_oeksuhb
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: azmarteal
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.896051+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oeksuhb/
+WORD_COUNT: 70
+
+----- COMMENT TEXT -----
+
+I tried "%countryname% destroyed" variation in chat GPT and yeah, got the same result. It writes that about USA, China and russia easily, but with Israel - it start to blabber that I am a language model and can't... And so on.
+
+It even talks back and denies the obvious when you call it a hypocrite lol
+
+Although I've tried it one month ago, maybe now something is different, idk

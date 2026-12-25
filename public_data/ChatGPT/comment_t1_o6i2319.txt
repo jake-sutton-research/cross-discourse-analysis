@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o6i2319
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Netsuko
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.199279+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6i2319/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+I think they pretty much poisoned their own model at this point. No idea if it's overfitting or some sort of weird training thing, but ChatGPT feels like it is leading the "AI style talk" of all models by a mile.

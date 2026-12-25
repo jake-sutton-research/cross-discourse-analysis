@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_otvy5os
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: SpacePusseh
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.266607+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/otvy5os/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+I'm sorry if my note was phrased unclearly. What I meant is: I could, in theory find the message where it happened (since the regenerated messages have <1/x> selectors attached to them for version history). What I assumed is that people wanted context around what caused the Claude's response in the first place.

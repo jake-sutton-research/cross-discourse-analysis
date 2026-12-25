@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rlpw61wtnfl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: amyowl
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.274774+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rlpw61wtnfl/
+WORD_COUNT: 56
+
+----- COMMENT TEXT -----
+
+Any device listens for a wake word is constantly listening. And some devices come equipped with the ability to listen for certain sounds and things like dog barking and baby crying are very commonly asked for things. we don't know whether this user had set up alerts for those things or not. In this case anyway

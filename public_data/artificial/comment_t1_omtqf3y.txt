@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_omtqf3y
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: nindza-22
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.252315+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omtqf3y/
+WORD_COUNT: 84
+
+----- COMMENT TEXT -----
+
+The problem with AI is - having the entry level design jobs annihilated, who will have an incentive to start studying/doing art at all?
+
+AI is not killing the current artists, they can use the tools and navigate smartly, but it is killing the art, because there will be no artists in the future who will bring something new and fresh.
+
+Art was never really high paid profession, with AI it will simply die. It made a cap on what will ever be created.

@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_pei6m6h
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: RandomPantsAppear
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.584163+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pei6m6h/
+WORD_COUNT: 101
+
+----- COMMENT TEXT -----
+
+You pretty clearly don't know how any of this works. I'm pretty familiar with that side of the internet (when I was a lot younger).
+
+There's no one who is going to have any information about you from that transaction. The places running escrow can do it because they've been around for ages. Those communities run on trust and reputation, as weird as that sounds.
+
+Realistically you're getting paid a bit more if you've been around for awhile, a bit less otherwise. Money is likely going into some kind of escrow, you're paid in monero and that's the end of it.

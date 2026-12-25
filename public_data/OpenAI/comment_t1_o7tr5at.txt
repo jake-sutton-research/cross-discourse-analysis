@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7tr5at
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Weak_Armadillo6575
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.182458+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tr5at/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+Anthropic is far from a virtuous company, although I have enormous respect for them standing up to the department of war here.
+
+But the fact that anyone still thinks OpenAI is anything but a blood sucking, opportunist, evil company blows my mind

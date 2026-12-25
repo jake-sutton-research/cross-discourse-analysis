@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u2l2pkj7boj
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: Net_Lurker1
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:37.133313+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yjh08x/comment/19u2l2pkj7boj/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+Especially since the tip journals charge thousands of dollars to publish a single article. They absolutely could do a better review, but instead they are incentivized to publish anything that pays and passes the sniff test

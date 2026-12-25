@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_p1gts0w
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: xTopNotch
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:55.739688+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1ve4ja4/comment/p1gts0w/
+WORD_COUNT: 130
+
+----- COMMENT TEXT -----
+
+In terms of reference conditioning it is on par with Seedance 2.0. Like it’s really good at reconstructing characters during generation by providing image, audio and video refs (sampling time will be slower tho)
+
+I’d put the model in terms visual quality to be around Kling 3. It’s a fully uncensored model too.
+
+It does struggle with more complex scenes such as fighting but I believe this can be fixed by training strong loras.
+
+Overall it’s really meeting Seedance 2.0 capabilities but fully open source. It’s a revolutionary model imo and the response by the open source community speaks for itself.
+
+I still have to run tests how good it is in vague prompts like Sora 2 was. But its prompt adherence with more complex camera direction has been superb.

@@ -1,0 +1,29 @@
+DOCUMENT_ID: t1_19txt3eirntr9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: emptyharddrive
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.278108+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txt3eirntr9/
+WORD_COUNT: 211
+
+----- COMMENT TEXT -----
+
+For practical purposes, and to keep the cost sane, I don't do a classic 3-2-1. I keep (2) archive copies (the 3rd is only the active in-use copy of a limited portion of the data), and I keep 1 of those archive copies in the cloud.
+
+I'm not sure where that lands against the rule, but I won't pay to close the gap.
+
+So my compromised solution is 2 single 24TB drives.
+
+An IronWolf Pro & a Western Digital Red Pro each in their own ACASIS USB enclosure. I write a model to both drives, then power them off (the external enclosure has a power button). Those are the 2 primary copies.
+
+The 3rd is in the cloud (Hetzner). I'd only go there if the local drives both failed.
+
+On my primary server's internal NVMe, I only keep the models I am actually running. The archived models sit on the drives & cloud.
+
+I'm not claiming that a cold drive lasts 20 years untouched.
+
+I power the drive up, I check the files, and I recopy the archive every "once in a while" ...
+
+But I'll say as new models come out ..... better and smaller, I just purge the older, less capaable (often larger) models from the drives & cloud.

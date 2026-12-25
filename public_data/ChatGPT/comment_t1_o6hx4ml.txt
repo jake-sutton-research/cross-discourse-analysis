@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o6hx4ml
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: stilltwerkin
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.167198+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6hx4ml/
+WORD_COUNT: 119
+
+----- COMMENT TEXT -----
+
+thanks. great question. it must be due to the post-training techniques and reward functions that the developers are using. basically, the large labs (e.g., openai, anthropic, etc) can afford to spend millions of dollars having humans provide preference data as to which outputs they like the most. this helps w/ learning style, which 'tools'/agents to use under the hood, brevity, etc. whatever openai is doing, their post-training techniques that cause the base-trained model to align w/ this human-preference data is clearing overfitting or reaching some weird local minimum (w.r.t. loss function space). it wouldnt' surprise me if this shifts in the next few months because it's becoming so formulaic and borderline annoying. (so, they'll probably adjust the post-training algorithms)

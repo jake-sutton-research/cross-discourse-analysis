@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_oard6h5
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: WritingWithAI
+AUTHOR: GenshinLens
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T19:00:41.578635+00:00
+URL: https://www.reddit.com/r/WritingWithAI/comments/1qpiulx/comment/oard6h5/
+WORD_COUNT: 145
+
+----- COMMENT TEXT -----
+
+I'd say the answer definitely depends on your use case. This is a subreddit specifically for writing with AI so I'm assuming the main priority is to keep characters, lore, and tone consistent.
+
+In this case, SillyTavern.app is best because it gives you more control over memory, lore, and character behavior. You can load a lot of background information and organize it in a smart way. It is better for serious custom writing than most normal chatbot app
+
+If Silly Tavern is too difficult for you then NSFWBots.com is the easiest option because the bots are already made and ready to use. You do not need to build a character, tweak settings, or set up lore files. You can search a huge database of characters from many apps all in one place. Then you just pick the bot that feels closest to what you want.

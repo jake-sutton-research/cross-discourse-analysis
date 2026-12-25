@@ -1,0 +1,14 @@
+DOCUMENT_ID: t1_19rl66u3d3wf7
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: AisleSeatJunkie
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.225058+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rl66u3d3wf7/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+I know very little about tech behind tech. But turning off your devices after use would be the best way no?
+Unless you’re using Alexa or such, in which case it makes sense for it to always listen.

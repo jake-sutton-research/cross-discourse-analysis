@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tw6sw259e9t
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: delveccio
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.843146+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tw6sw259e9t/
+WORD_COUNT: 66
+
+----- COMMENT TEXT -----
+
+My pets require a lot of care right now and a robot that could help with that would be cool. I walk my pets twice a day. One of them had an eye operation and now requires something like 18 Eye drops and 2 shots a day. If I could have a robot help with that or help make the surgery more affordable count me in.

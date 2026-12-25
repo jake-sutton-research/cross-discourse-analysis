@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_oqdjm67
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: Dragonbonded
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:59.286487+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1tz1tzv/comment/oqdjm67/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+yeah..... Ive found that to be a 'value' thing rather than a 'time' thing, however.
+
+Like.... 8 hours turning into 2 weeks?
+
+So long as you stick to date and time as the record, and stay away from adding any time calculations, that kind of recording works fine

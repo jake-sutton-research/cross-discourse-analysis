@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_phx4eyy
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: ANONYMOUSEJR
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.470971+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/phx4eyy/
+WORD_COUNT: 52
+
+----- COMMENT TEXT -----
+
+Lol.
+
+Are you planning on playing it when it gets emulated by the community, or do you plan on waiting for the full game?
+
+Also, maybe use DLSS 4.5 in lieu of DLSS 5, as 4.5 won't actually alter the way the game looks while still giving you a measurable performance bump.

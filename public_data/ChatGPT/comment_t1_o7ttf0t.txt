@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7ttf0t
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: blindexhibitionist
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.044660+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7ttf0t/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+I’ve just switched to Claude a few weeks ago. It’s awesome. The biggest thing that I appreciate is how it asks questions to clarify before it moves on. Also how it writes in paragraphs and not one liners

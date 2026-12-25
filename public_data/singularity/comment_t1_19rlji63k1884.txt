@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rlji63k1884
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: VisitOk621
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.256598+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rlji63k1884/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+Everything after activation is send. Everything. So what does it matter that hey siri isnt?  There is a a study for accidental activation which are quite frequent too.  https://moniotrlab.khoury.northeastern.edu/publications/smart-speakers-study-pets20/
+
+And everything after is send.  https://www.sciencedirect.com/science/article/abs/pii/S0885230821001212

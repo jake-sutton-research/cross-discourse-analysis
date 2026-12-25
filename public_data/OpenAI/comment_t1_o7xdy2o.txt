@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7xdy2o
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: ScissorFight42069
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.059156+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7xdy2o/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+If he can look at millions of years of human evolution and genuinely not understand that other humans have the intelligence to raise a baby sans AI, he might not be as smart as we think.

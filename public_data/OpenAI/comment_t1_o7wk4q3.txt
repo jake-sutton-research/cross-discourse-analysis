@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7wk4q3
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Mammoth-Win2833
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.172492+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7wk4q3/
+WORD_COUNT: 93
+
+----- COMMENT TEXT -----
+
+Hey, I deleted my account about a month ago. I’m happily off the train. I just wonder if it will have a more meaningful effect than liking any controversial post on social media. A cursory glance at many peoples’ socials would realistically offer the same amount of reason to target them as asking ChatGPT controversial questions. Unless you were asking how to build bombs or something lol. Even then, with 2.5 billion queries per day, with a sizable minority no doubt being questionable, I doubt this will have much of a meaningful effect.

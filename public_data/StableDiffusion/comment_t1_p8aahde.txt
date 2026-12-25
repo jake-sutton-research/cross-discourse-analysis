@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_p8aahde
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: balltongueee
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:51.887945+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1w97ssh/comment/p8aahde/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+It is all fun and games until the new "artists" become an abundance and drown the internet in content nobody will see =)
+
+Output scales up, but consumption is hard limited. Only so many people on planet earth.

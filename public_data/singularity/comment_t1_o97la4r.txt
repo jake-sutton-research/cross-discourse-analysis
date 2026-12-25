@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o97la4r
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: ponieslovekittens
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:59.178545+00:00
+URL: https://www.reddit.com/r/singularity/comments/1rmfrxb/comment/o97la4r/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+Sort by all time/top: https://www.reddit.com/r/singularity/top/?sort=top&t=all
+
+It's the #4 most upvoted thread in r/singularity going back eighteen years. It already had 28,000 upvotes within the first 9 hours after it was posted.
+
+I'm guessing, bot swarm.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_ofpr3g0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AIethics
+AUTHOR: benbyford
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:39.922947+00:00
+URL: https://www.reddit.com/r/AIethics/comments/1s8hph1/comment/ofpr3g0/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+in the episode she explains she doesnt believe its a problem...butttttt welcomes more research and writing from academics and philosophers. I don't believe she thinks its an issue for organoids as they're not brainstructures but neurons grown with no explilict structure... though I'm not a neural scientist

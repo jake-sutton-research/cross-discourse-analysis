@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u6glxaprroj
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: tdp_equinox_2
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.091449+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6glxaprroj/
+WORD_COUNT: 61
+
+----- COMMENT TEXT -----
+
+It's cool but it's not that far off traditional ocr. This is a terrible shredder, and a human could have done this given a few hours. Even the most midrange of midrange shredders will give you tiny little crumpled squares instead of giant easily scanable strips.
+
+Rebuild it from that and I'll start burning my docs instead. This isn't a threat.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7y77x7
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: againstadvice
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.109372+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7y77x7/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+I used Claude last week to see what it would do with a minimal input on a business plan I had. It gave me 10 fantastic pages that I was able to download and tweak a little. Cancelled GPT that day.

@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_p88qgnl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: MrSparkle86
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:51.870365+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1w97ssh/comment/p88qgnl/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+To my ear, it was the pacing of the sentences. Sentences come out at the same speed, like reading a paragraph with no punctuation.
+
+'My friends think you are using AI just because its easier.'
+
+That sounds AI to me.

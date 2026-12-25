@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7ttcow
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: grhabit56
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.058773+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7ttcow/
+WORD_COUNT: 65
+
+----- COMMENT TEXT -----
+
+This is why I hate the whole “10 years ahead of what they give to the public” cause shouldn’t the department of war have like SkyNet level agi in there bags already? Why would they need gpt? Also, what are the concerns you people have anyway? Nuclear access? People are dying either way cause that’s what war is. How does this appall you any further?

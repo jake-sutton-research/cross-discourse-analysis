@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19udlbhlzih1h
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: hemareddit
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:08.675498+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1yos1dv/comment/19udlbhlzih1h/
+WORD_COUNT: 62
+
+----- COMMENT TEXT -----
+
+I mean there are good ways to order the atomic elements. Several, in fact. Google just seems to be ignoring all of them.
+
+For instance if you picked all the noble gasses, you can go Helium Neon Argon Krypton, then bigger atomic number = smarter model.
+
+And indeed Google seems to like the noble gasses, but Carbon and Hydrogen screwed that pattern.

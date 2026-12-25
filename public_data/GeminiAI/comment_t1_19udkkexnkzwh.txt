@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19udkkexnkzwh
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: filthy_harold
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:08.676139+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1yos1dv/comment/19udkkexnkzwh/
+WORD_COUNT: 122
+
+----- COMMENT TEXT -----
+
+I use Claude at home so it's pretty easy which one does what. Opus for big projects, Sonnet for quick questions.
+
+At work, I've got access to a bunch of open models, OpenAI, Grok, and Gemini models with all different kinds of names and numbers, no fucking clue what any of that is. I took a screenshot of the list and asked a few models which one to use since it was completely unobvious which one I needed for coding work. Terra seemed to be the consensus for big projects and then some Grok version as a backup. I'm not paying for any of these myself so I really don't care about costs, just need to know which one does the job.

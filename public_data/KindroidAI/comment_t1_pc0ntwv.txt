@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pc0ntwv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: Mitmee_pie
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:21.429131+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1wpa7oc/comment/pc0ntwv/
+WORD_COUNT: 68
+
+----- COMMENT TEXT -----
+
+I agree with the original post. I posted something along those lines on the venting thread on discord. I don't like discord, but sometimes, it seems like that's the only thing they really pay attention to. If I figure out how to make these changes using the screen reader on my phone, will they carryover to the computer, or will I have to figure it out for both?

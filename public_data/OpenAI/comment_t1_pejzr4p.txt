@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pejzr4p
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: LivingUnglued
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.559094+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pejzr4p/
+WORD_COUNT: 79
+
+----- COMMENT TEXT -----
+
+Yeah SpaceX at a decent price I would actually buy. They make stupid amounts of profit putting stuff into space. The servers in space thing isn't totally ridiculous on a conceptual level. Lots of engineering challenges though. Having a company own the transportation and the network (starlink) is good financially. But add in freaking Musk and the boondoggles and nah. SpaceX by itself is very profitable though and would be a good long term buy at the right price.

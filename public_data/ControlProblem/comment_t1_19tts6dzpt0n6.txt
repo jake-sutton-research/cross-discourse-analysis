@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19tts6dzpt0n6
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Hot_Plant8696
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.913514+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tts6dzpt0n6/
+WORD_COUNT: 52
+
+----- COMMENT TEXT -----
+
+Here’s the trick.
+
+They will argue that AI, pardon, "IS" (intelligent systems), has become so powerful that it needs to be "tamed"; their solution, therefore, is to keep it under constant remote operation.
+
+All these robots will be operated remotely from countries with low-cost labor, in order to carry out various tasks.

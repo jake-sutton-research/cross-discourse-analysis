@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19tl6qsrd6hsy
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: jzatopa
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:34.773779+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yagojy/comment/19tl6qsrd6hsy/
+WORD_COUNT: 71
+
+----- COMMENT TEXT -----
+
+I've already done some project crosscoding from pascal to C#, we could make it a fully modernOS that is 100% AI deved and maintained and cross code whatever we want into holyC. Just a whole bunch of we did it because we can.
+
+In 10,000,000 years, when HolyC runs the place, it will say again, "Let there be light" and there will be light (Asamov Referance if you don't know it)

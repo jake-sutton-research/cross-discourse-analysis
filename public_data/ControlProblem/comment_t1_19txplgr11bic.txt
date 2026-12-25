@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19txplgr11bic
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Certain-Teaching8215
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.877207+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19txplgr11bic/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+"or I could text it to bring in a package at the door"
+
+Lol, imagine being so lazy that you not only have other people deliver stuff to your door, but you buy a robot to bring it inside for you.

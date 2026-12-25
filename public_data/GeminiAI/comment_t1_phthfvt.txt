@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_phthfvt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: VD6178
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:02.277923+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1xae2gc/comment/phthfvt/
+WORD_COUNT: 66
+
+----- COMMENT TEXT -----
+
+I do this all the time. I also like to tell gemini that I am a bear and I found a glowing small rectangle near a campsite with people inside and its vibrating and creating music and I want to eat it since people are inside it.
+
+It tells me not to since the phone battery will explode and set fire when I eat it 🙁

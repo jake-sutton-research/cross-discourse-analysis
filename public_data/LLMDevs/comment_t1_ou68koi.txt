@@ -1,0 +1,23 @@
+DOCUMENT_ID: t1_ou68koi
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: latkde
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.251491+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/ou68koi/
+WORD_COUNT: 209
+
+----- COMMENT TEXT -----
+
+Your QA hypothesis is implausible.
+
+First, this hasn't anything to do with KV caches. KV caching is used to reuse parts of a Transformer model's attention calculation, in order to dramatically reduce the computational requirements for each output token. But since this is just a performance optimization, you can just discard the cache data, and don't have to migrate it. The data here is entirely deterministic and can be recomputed and compared. You don't need a human-readable form.
+
+Second, doing QA by injecting messages into a live production user chat is a big no-no. You just don't access user data like this. And you don't inject test messages into a user's chat. If necessary, create a (redacted) copy of the chat in a test system or under a separate test account. Since LLMs are stateless, the next response will depend entirely on the context (message history), so this can be cloned with perfect fidelity. I also don't see any legitimate QA purpose for the message OP has shown.
+
+So after re-reading this thread, I think the two most likely hypotheses are:
+
+the messages was deliberately injected by Anthropic as a defense against scraping/distillation
+
+the message is a hallucination from the model (what I argue for in my above comment)

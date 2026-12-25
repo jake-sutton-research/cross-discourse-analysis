@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p1eesoi
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: Sixhaunt
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:55.742816+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1ve4ja4/comment/p1eesoi/
+WORD_COUNT: 102
+
+----- COMMENT TEXT -----
+
+no it didn't. It seems to have over 50 sources and has official pages, some huggingface ones and the various built-in jsons from comfy and reddit posts and all sorts of chinese posts I can't read but it's missing that one which would be the most important but I also can't find that one when I look for prompting guidelines on google so it likely didn't find it because it's not well indexed on search engines yet. I'm going to try it again but specifically include that link for it, It should give me a better result overall for my future prompts.

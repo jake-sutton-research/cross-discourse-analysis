@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oe9ise4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: OliveTreeFounder
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:32.325865+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1sbhal2/comment/oe9ise4/
+WORD_COUNT: 46
+
+----- COMMENT TEXT -----
+
+I do not know why Deepseek, Alibaba and other are developping open source models. But they do. Mistral develop models that run localy and sell licences. That the good old economical software model. Many says Saas is dead, and I bet that applies to LLMs too.

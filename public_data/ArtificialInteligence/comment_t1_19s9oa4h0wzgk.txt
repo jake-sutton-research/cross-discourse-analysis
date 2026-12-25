@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19s9oa4h0wzgk
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: SatansFriendlyCat
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:28.084865+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xpt7o2/comment/19s9oa4h0wzgk/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+You forgot to escape the markdown characters, so they activated and you just made a working spoiler instead. I will assist!
+
+>!This is how to format the spoiler markdown!<
+
+To escape a character, stick a "" (sans quotation marks) before it.

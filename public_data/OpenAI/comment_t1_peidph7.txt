@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_peidph7
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Da_ha3ker
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.578524+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/peidph7/
+WORD_COUNT: 52
+
+----- COMMENT TEXT -----
+
+Yep, I am really tempted not to submit my bug bounties for Google home hacks. The rewards used to be over 100k for a full root over unauthenticated wifi, but now it caps at 25k. Still a lot, but boy would the homeassistant community love a way to de-google these Google homes.

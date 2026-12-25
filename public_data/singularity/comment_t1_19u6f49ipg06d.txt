@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_19u6f49ipg06d
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: ruffles589
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.135861+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6f49ipg06d/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+Been a hot second since I read up on paper shredding methods but this looks to be one of the less sophisticated shredding.
+
+This looks like p2?
+
+There are like 7 grades of shredding.
+
+P1-p7
+
+Real talk what is cheaper? Ai or a warehouse full of iranian children?

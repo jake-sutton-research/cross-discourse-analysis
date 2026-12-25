@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7txmtf
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: slirkster
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.149592+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7txmtf/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+he wrote "two of our most important safety principles are prohibitions on domestic mass surveillance and human responsibility for the use of force [autonomous weapons]. the DoW agrees with those principles, reflects them in law and policy, and we put them into our agreement."
+
+isn't that saying those prohibitions are in the agreement?

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_omtkar3
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: julick
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.244174+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omtkar3/
+WORD_COUNT: 83
+
+----- COMMENT TEXT -----
+
+i have to agree that is not that straightforward. i remember reading theories that creativity is linked to domain knowledge. to be creative in music you need to understand music, match elements, be good at it and then there is a bit of experimentation to get to what to something new and unexpected. a non-musical person can get to new and unexpected, but it won't be good music. if AI can get deep domain knowledge, which would be possible, then creativity is next.

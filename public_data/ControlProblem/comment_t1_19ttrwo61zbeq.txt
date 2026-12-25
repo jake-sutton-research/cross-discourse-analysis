@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19ttrwo61zbeq
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Elvarien2
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.906076+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19ttrwo61zbeq/
+WORD_COUNT: 81
+
+----- COMMENT TEXT -----
+
+So, this will never outperform a pick and place at it's task of course but that's fine. WHere a factory can use those, they are already used.
+
+These are there to fill the spot where a line of 30 human underpaid overworked slaves I mean employees would be standing in a factory line.
+
+And they will work slower but that's fine 24/7 never tired and the longer they work the less errors and faster they go with training, yeah that'll do.

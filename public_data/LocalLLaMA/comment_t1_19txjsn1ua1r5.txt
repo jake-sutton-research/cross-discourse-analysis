@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19txjsn1ua1r5
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: SoilMassive6850
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.223146+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txjsn1ua1r5/
+WORD_COUNT: 60
+
+----- COMMENT TEXT -----
+
+From what I've read, DVD M-DISCs were a more reliable alternative for DVDs as regular DVDs used to be burnt on organic material, while M-DISCs were inorganic, giving them longer life. But in the Blu-Ray landscape its supposedly all inorganic and M-DISC is claimed to be mostly marketing and using the old branding to upsell.
+
+Reality? Who the fuck knows.

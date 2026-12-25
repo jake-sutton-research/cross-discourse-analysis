@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o2an3xu
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: LastDayz123
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.885045+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o2an3xu/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+Yes but this is corpo my friend, I can't just add development hours to my team or scale the app to have anomaly detection model that will analyze hundreds of threads data per minute without, requests approvals, meetings and discussions...

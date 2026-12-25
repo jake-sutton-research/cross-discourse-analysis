@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_oelbgw3
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: BenFoldsFourLoko
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.872395+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oelbgw3/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+Are you in r/ChatGPT and this is your first time seeing a models thoughts?
+
+Because in the grand scheme of things, sure yeah it's wild
+
+But I suspect you've used AI a bit and aren't here marveling at the general wonder of AI for the first time.

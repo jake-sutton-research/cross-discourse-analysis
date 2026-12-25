@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19uj2waev9u5c
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: Zarainia
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.869063+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19uj2waev9u5c/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+This doesn't seem the most practical way to compare different types of models. Consider that with a 16GB VRAM card, I can easily run Qwen4 at Q8 and full 1M context, but I can't even run Muse-Glimmer-1.5 at Q4 with the full context...

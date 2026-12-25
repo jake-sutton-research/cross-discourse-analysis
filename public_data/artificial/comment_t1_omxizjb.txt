@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_omxizjb
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: loveloet
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.233464+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omxizjb/
+WORD_COUNT: 46
+
+----- COMMENT TEXT -----
+
+But it's also very debatable. Back a few years ago Goglle's AlphaGo was about to beat humans at Go by creating an entire new game strategy that had never been seen before. More info here. So it's entirely possible for AI to creat something completely new.

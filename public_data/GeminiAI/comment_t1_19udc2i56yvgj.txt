@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19udc2i56yvgj
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: TheMildEngineer
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:08.679252+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1yos1dv/comment/19udc2i56yvgj/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+I like the names. I just think they need to be consistent. The fun names from like Astra, Sol, Luna, sonnet, opus, fable, etc. I like them. They just can't change all the time. Because then it's confusing

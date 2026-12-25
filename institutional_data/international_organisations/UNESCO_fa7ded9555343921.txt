@@ -1,0 +1,23 @@
+DOCUMENT_ID: fa7ded9555343921
+SOURCE_TYPE: institutional
+PLATFORM: web
+ORGANISATION: UNESCO
+SOURCE_CATEGORY: international_organisations
+DOCUMENT_TYPE: html
+TITLE: Artificial Intelligence
+AUTHOR: 
+PUBLISHED_DATE: 2026-09-10
+COLLECTED_AT: 2026-12-24T15:54:28.016523+00:00
+URL: https://ich.unesco.org/en/artificial-intelligence
+WORD_COUNT: 594
+
+----- DOCUMENT TEXT -----
+
+Artificial Intelligence and Living Heritage
+The widespread use of artificial intelligence (AI) platforms presents new opportunities for communities to safeguard and transmit their living heritage. In particular, AI can assist heritage bearers with the development of inventorying platforms, enable the reinterpretation or introduction of living heritage practices in new digital and multimodal contexts, and increase the reach and awareness of living heritage more generally. These opportunities can contribute to the objectives of the 2003 Convention for the Safeguarding of the Intangible Cultural Heritage.
+However, there are several risks associated with the use of AI, which have already been extensively documented in other fields. These include AI’s potential for spreading misinformation, reinforcing biases and xenophobia, and the violation of privacy and intellectual property rights. These are all risks that are also present in the field of living heritage, where communities may not possess the knowledge or awareness of how their heritage is portrayed and publicized with AI.
+Above all, the governance and regulatory frameworks for artificial intelligence are not yet well-established, given the novelty of this technology. While several countries have outlined guides or principles on AI governance, these frameworks do not usually have a global scope, are focused primarily on data governance, and rarely envision the inclusion of culture or living heritage as a priority for AI policymaking. This is a serious gap, for without an overarching strategic framework in this field, it will be more challenging for living heritage practitioners to understand how (and when) to safely use AI to safeguard and transmit their practices. This challenge has also been described as an ‘AI divide’ by the UN Advisory Body on Artificial Intelligence in its Interim Report (Governing AI for Humanity), referring to unequal access to the digital infrastructure, data, skills and resources required to benefit from AI technologies. One manifestation of this divide is that almost half of the world’s population still lacks reliable access to the Internet and related digital services. As AI-enabled platforms become increasingly integrated in daily life, there is a heightened risk that existing inequalities in access to digital technologies may further affect the transmission and safeguarding of living heritage. This could weaken opportunities for participation, contribute to social exclusion and, ultimately, diminish the capacity of communities to transmit their heritage, creating a sense of alienation.
+Developing guidance
+Recognizing these challenges, the Committee encouraged the Secretariat in its Decision 19.COM 11 to ‘explore the implications of emerging technologies on living heritage, and to take steps toward developing guidance on how to effectively harness digital tools for safeguarding purposes while addressing potential risks.’ The Secretariat of the 2003 Convention has since taken the following steps to develop guidance on this topic:
+- - 2024 Global Webinar – Artificial Intelligence and Intangible Cultural Heritage: This webinar was organized to commemorate the first International Day of the Intangible Cultural Heritage (17 October 2024), bringing together a global panel of experts to reflect on how AI may affect sustainable development and the safeguarding of living heritage practices by communities.
+- - 2026 Conference – ‘Generative Traditions. Living Heritage and Artificial Intelligence. New Horizons - Exploring Cultural Possibilities’: Organized by the national authorities of Greece in partnership with UNESCO, and with the support of the UNESCO Chair on Intangible Cultural Heritage in Public and Global Governance (University of Warsaw), this conference explored the opportunities and challenges emerging at the intersection of intangible cultural heritage and artificial intelligence. The discussions explored how AI is reshaping approaches to living heritage, from documentation and research to the safeguarding and transmission of cultural practices in digital environments.

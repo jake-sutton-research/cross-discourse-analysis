@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19u9cx0ivqfs0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: DylanRayAllDay
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.267053+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19u9cx0ivqfs0/
+WORD_COUNT: 169
+
+----- COMMENT TEXT -----
+
+Over the past week I’ve been working on; and have, a way to store a quant and the info needed to recover the bf16 (with sha-256 bit exact accuracy confirmed) on < ~40%; sometimes better, of the storage space. Perfect for cold storage or maybe even torrents if people were to get behind it. My initial purpose was for local cold storage backup but I could see other ideas I’m not smart enough to consider.
+
+Initial tests included Qwen3.5 and SmolLM2 for smaller models & faster testing. An axample I can offer is 6 tiny bf16 Qwen 3.5 models are 31.23GB raw. 2 days ago I was able to get it to 16.62GB. Yesterday, down to 16.20GB. About 48% smaller and able to de quantize them back to BF16 100% accurately.
+
+Currently, I am adapting to Qwen 3.8 Flash Next which is taking much longer to test and review but the larger models are where I see huge potential for storing. Other notable models are on my list after.

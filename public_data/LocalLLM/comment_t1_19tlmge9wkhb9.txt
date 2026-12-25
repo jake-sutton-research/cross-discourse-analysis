@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19tlmge9wkhb9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: aria_____51
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:34.768974+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yagojy/comment/19tlmge9wkhb9/
+WORD_COUNT: 200
+
+----- COMMENT TEXT -----
+
+I think keeptheace did a good job of explaining.
+
+In my opinion Terry was an absolute genius at programming. We don't know too much about his personal life, but to me, it's clear to me that he didn't get the treatment he needed. Just a product of the times, he was far from alone in that regard. The reality of raising someone with a mental illness is probably harder than I can imagine, especially back when it was much less understood, but I just can't help but feel like society failed him.
+
+I just can't help but admire the fact that he was so good at what he did and even in the throws of his mental illness, he still talked to people about what he was working on. As a programmer who got started in 2018, his work absolutely blows my mind.I really think that in another life, a more modern one, Terry would be one of the wisest greybeard developers out there.
+
+Of you want to learn more about him, I would recommend the Down The Rabbit Hole YouTube video about him. I think it treats his mental health issues with the respect and understanding that it deserves.

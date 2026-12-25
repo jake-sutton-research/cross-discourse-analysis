@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19ts506e4c4e9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: toothpastespiders
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:14.515149+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1yf2s42/comment/19ts506e4c4e9/
+WORD_COUNT: 86
+
+----- COMMENT TEXT -----
+
+I have a regex step, small de-slop model, 4B prose rewriter model, and a seperate rewrite call to a non-GLM model. Along with a detailed style guide for the first GLM 5.3 call and the non-GLM call. With all of that together I still don't feel like I can say it's beaten yet.
+
+I'm thinking now that a better option might be GLM setting up scaffolding and then a very early model, a nemo tune or the like, fleshing it out. 'Then' a simple de-slop pass.

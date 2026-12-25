@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u1xkj7r69oj
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: bcostco
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.856548+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u1xkj7r69oj/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+What are you talking about? FSD just drove me from Miami to DC without touching the wheel once. Its been driving me to work and back two months with no issues. FSD is amazing right now. FSD is far safer thn a human driver already

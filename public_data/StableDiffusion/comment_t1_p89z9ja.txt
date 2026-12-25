@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p89z9ja
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: AlterDays9
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:51.877928+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1w97ssh/comment/p89z9ja/
+WORD_COUNT: 82
+
+----- COMMENT TEXT -----
+
+I know most people would call this as a meme/joke but this has some grounded truths to it. AI gives easier access to wider population to express themselves and at the same time it also helps already established artists (3D, VFX, graphic designers, etc) to enhanced their work and saves a lot of time. People call it a slop just for the hate when in reality people would appreciate a beautiful craft when they are not aware if it's AI or not.

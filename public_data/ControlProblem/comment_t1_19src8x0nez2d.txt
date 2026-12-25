@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19src8x0nez2d
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: u2nh3
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:59.983042+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1xwzqeg/comment/19src8x0nez2d/
+WORD_COUNT: 65
+
+----- COMMENT TEXT -----
+
+AI Capacity will be more important than material wealth for protecting Human Rights against mal-aligned AI. The democratic public MUST have ownership and access to AI capacity being built- which we are all investing our 401Ks, our planet’s resources and 1000s of years of cultural ancestral evolution into. It’s simple- if not, the elites will have exponentially more power over us than they do now.

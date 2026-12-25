@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tv8q2e0ddhc
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Dubious-Decisions
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.783772+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tv8q2e0ddhc/
+WORD_COUNT: 62
+
+----- COMMENT TEXT -----
+
+We have had robots that kill for the past 50 years. That is what cruise missiles are. ICBMS with MIRV warheads are more or less that, too. The difference now is that you can give a $500 drone some facial recognition capability and send it off to murder a specific person instead of an entire city. Just a matter of scale though.

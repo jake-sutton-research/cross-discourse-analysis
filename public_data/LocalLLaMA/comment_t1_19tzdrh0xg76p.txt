@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19tzdrh0xg76p
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: IAmSnort
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.221114+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19tzdrh0xg76p/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+That's the silliest thing I've read in a long time.
+
+RAID isn't about size.  It's for drive failure mitigation. RAID 10,50,60 all came later to much rejoicing. 
+
+If your fat drive fails, you're still fucked without some method of block redundancy.

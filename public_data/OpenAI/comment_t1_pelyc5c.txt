@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pelyc5c
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: ContentPolicyKiller
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.566137+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pelyc5c/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+Selling a gun to a robber because cops didnt pay you enough for a gun you found on the street is immoral, and its akin to your stance. What's a fair price for you to be morally just?

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tyn3b3thkzl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Ancient-Hunter-820
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.855594+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tyn3b3thkzl/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+But like..there is self driving with Tesla and waymo? Obviously that's the way things are going. Saying that This Guy promised it in 10 years but it actually took 25 isn’t a good argument against the thing happening.

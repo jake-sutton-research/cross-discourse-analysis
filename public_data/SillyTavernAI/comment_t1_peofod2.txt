@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_peofod2
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: eteitaxiv
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.445581+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/peofod2/
+WORD_COUNT: 69
+
+----- COMMENT TEXT -----
+
+Just follow what is new, there is not much. 3rd was mostly about the extensions. Continuity Switch is new, you can copy that one. You can replace main prompt and the switch reminder.
+
+I separated First Message Regenerator from the Initial User Message. You can copy those too, it does better when First Message Regenerator isn't in every message.
+
+For Summary and Genres, just recreate them with their variables.

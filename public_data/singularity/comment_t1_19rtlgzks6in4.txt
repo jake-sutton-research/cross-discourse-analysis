@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rtlgzks6in4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: LewdObservation
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.252209+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rtlgzks6in4/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+Both sides would still have to implement the HEC protocol and then agree. The Apple TV for example doesn’t even implement the spec, so it simply doesn’t accept/send any data over the HDMI ethernet channel if it exists.

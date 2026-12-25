@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19tvt4ewm8akl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Mr_Deep_Research
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.771697+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tvt4ewm8akl/
+WORD_COUNT: 51
+
+----- COMMENT TEXT -----
+
+What exactly is the point of sending people to a planet with constant dust storms where they need to live underground where there is no breathable atmosphere, food or liquid water (it is in permafrost).
+
+Answer: there's no point at all
+
+The moon? Fine. Hang around on the moon.
+
+Mars? Nope.

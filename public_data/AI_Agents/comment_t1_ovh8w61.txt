@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_ovh8w61
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Aligator-Kun
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:32.340740+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1sbhal2/comment/ovh8w61/
+WORD_COUNT: 151
+
+----- COMMENT TEXT -----
+
+I like this, as someone who is "Anti AI" and mostly more privacy conscience I have mixed feeling about it though, It's great for teaching, that without a doubt and mind you I am running it from a 2020 Dell Latitude, it churns but I do stuff on my other PC for the time being...
+
+I think with all the recent token maxing from companies going hail marry instead of hiring devs and burning holes in their pockets, It's definitely got a place locally in the hearts of many independents and enthusiasts. Google just has this thing...... Gemma will benefit them similar to the Android paradigm before they started fucking everyone over, they are definitely getting major press from this though... Local.... for now but once it's optimized by some cracked enthusiast Google will definitely have a say in this and monetize it back on the cloud. They have the infrastructure.

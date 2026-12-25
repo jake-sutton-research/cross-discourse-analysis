@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ts0l67ehnwi
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: AltpostingAndy
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:14.493566+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1yf2s42/comment/19ts0l67ehnwi/
+WORD_COUNT: 81
+
+----- COMMENT TEXT -----
+
+This is the difference between scaling pre training vs post training. Opus 3/4.x were still heavier on the pre training than post, where basically any model after that is primarily scaling post training on settled pre train sizes for haiku/sonnet/opus/fable. A little bit of RL gets you instruction following and a basic assistant persona that can be changed by prompts. A fuck ton of RL gets benchmark scores, coding performance, highly persistent assistant persona, the death of swipe variety, and slop.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rkdmgwzv8ip
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: No-Nrg
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.279177+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkdmgwzv8ip/
+WORD_COUNT: 57
+
+----- COMMENT TEXT -----
+
+I said this when the whole LG thing came out. If you own an internet connected device, it is tracking everything you do, listening to you and collecting your data. Tvs, smartphones, hell even your smart fridge, all are spying on you.
+
+I guarantee it's buried in the mile long user agreement we all sign without reading.

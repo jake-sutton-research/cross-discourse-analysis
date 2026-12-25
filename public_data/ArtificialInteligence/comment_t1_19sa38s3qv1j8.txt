@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19sa38s3qv1j8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: smulfragPL
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:28.007552+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xpt7o2/comment/19sa38s3qv1j8/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+oF course writing is a seperate skill but it's clear that his lived experience allowed him to not only create captivating stories but ones with real insight into the world. Silicon valley despite being funny is also a very accurate depiction of the type of people in tech

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tzyfoh6wl8g
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: No_Common6995
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.919044+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tzyfoh6wl8g/
+WORD_COUNT: 49
+
+----- COMMENT TEXT -----
+
+I probably think that's how most people feel throughout history with new technology and advances. But look at where we are now, most people can get to point A to B over vast distances in short time, and not worry about basic human needs now vs. 200 years ago.

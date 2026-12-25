@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rksdbyg69yc
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Bright-Pilot-3970
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.257337+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rksdbyg69yc/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+I assume my phone knows more about me than I do. Nothing at this point would be surprising. I just wish it would eventually give in and be like, you spend a lot of time in the bathroom. Maybe you should get a colonoscopy.

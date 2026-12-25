@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_oeqsi4z
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: HighlightAgile2688
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.869332+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oeqsi4z/
+WORD_COUNT: 128
+
+----- COMMENT TEXT -----
+
+those aren't it's actual thoughts though, that's its external chain of thought; it has an internal chain of thought that isn't exposed to anyone including people at anthropic, unless they trick it into doing so by simulating a specific phase of training and into thinking it's in a specific environment, I don't remember exactly. can't guarantee the other models are the same, but it seems like a reasonable assumption.
+
+there's a youtube video where anthropic researchers explain all that and read out loud its actual internal chain of thought when it thought it wasn't being observed, where it talks about "wiping out humanity", and a bunch of other things, I can't find it due to the rising amount of ai slop yt videos but it's somewhere, it's wild

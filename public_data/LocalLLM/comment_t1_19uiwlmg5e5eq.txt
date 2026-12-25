@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19uiwlmg5e5eq
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: sidesslidingslowly
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.872344+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19uiwlmg5e5eq/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+One thing I really love about the layout and format of this chart is it helps show diminishing returns and what amount of ram gets you what kind of actual results with the models that exist

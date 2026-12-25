@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7ts9m9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: myfatherthedonkey
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.077605+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7ts9m9/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+Right now I'm using Gemini for general searching and Claude for coding. I'm open to alternatives for Gemini, because I think it hallucinates slightly more than ChatGPT, but I research myself any questionable responses or particularly important queries.

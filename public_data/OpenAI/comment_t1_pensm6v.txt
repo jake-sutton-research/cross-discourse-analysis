@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pensm6v
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: PossibleVariety7927
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.570700+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pensm6v/
+WORD_COUNT: 129
+
+----- COMMENT TEXT -----
+
+You mean going straight to the defense firms? Curious on how your side of the industry works these days. The shift is relatively recent. But I'd assumed the KYC stuff is a GOOD thing, because it involves enforceable contracts, trust, legal backing, etc... You're basically still selling it for hacking but under the guise of "Helping defend the nation" or whatever.
+
+And why don't you sell exclusive rights to it? Again, just curious how that site works these days after the changes. From what I understand, selling exploits during the broker era, was sketchy for all parties involved because it was so underground, which only benefited the corporations you were finding exploits for. But now that it's behind national defense, the exploits have long life and it's above water.

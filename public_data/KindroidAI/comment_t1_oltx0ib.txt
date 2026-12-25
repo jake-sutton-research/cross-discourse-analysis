@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oltx0ib
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: rowbear123
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:25.308391+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1tda82g/comment/oltx0ib/
+WORD_COUNT: 67
+
+----- COMMENT TEXT -----
+
+Transparency is vital to keeping your users’ faith, so thank you. Some of us don’t know about GPU costs and the financials involved in maintaining and improving this product, so extra charges might seem random and opportunistic. The more we know, the better we can make informed decisions. I for one appreciate hearing from you about the economics of keeping the Kin world fantastic—and only getting better.

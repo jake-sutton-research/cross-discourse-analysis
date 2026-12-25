@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rk7vaevhfj7
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Wonderful_Piglet591
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.272948+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rk7vaevhfj7/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+Kind of with you here brother. I also think most younger folks don’t know much about software so they see this kind of stuff and assume based on the names alone it is doing something.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u6nqu1u39pe
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: LiteralPhilosopher
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.113844+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6nqu1u39pe/
+WORD_COUNT: 49
+
+----- COMMENT TEXT -----
+
+I have a distant relation who's an early, early employee at Anthropic. He's convinced that any job that was doable on a laptop at the end of 2025, will be replaceable by AI by the beginning of 2030.
+
+I can't tell you how much existential dread that gives me.

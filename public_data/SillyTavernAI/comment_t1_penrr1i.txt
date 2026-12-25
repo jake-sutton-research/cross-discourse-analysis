@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_penrr1i
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: eteitaxiv
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.443719+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/penrr1i/
+WORD_COUNT: 102
+
+----- COMMENT TEXT -----
+
+I can give my rationale for the jailbreak with its own boundaries. In my own use I found out the models already have (as we all know) boundaries for NSFL, and when you also enforce those and instruct that NSFW that won't be illegal or could exist legally in online in story sites and such is not forbidden, it works for them without breaking the model or bending it through rationalizations. You get better NSFW when you limit it with NSFL boundaries. Positive jailbreak. Works with almost all models.
+
+But if you want NSFL, there are many out there, and up there.

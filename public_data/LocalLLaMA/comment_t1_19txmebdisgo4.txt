@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19txmebdisgo4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: ttkciar
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.271806+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txmebdisgo4/
+WORD_COUNT: 65
+
+----- COMMENT TEXT -----
+
+GGUF-encoded quantized models are a fraction of the size of full-precision Safetensors.
+
+Because of that, my hoarded weights are mostly quantized GGUFs, to make my storage stretch, but I also keep select high-value models stored as full-precision Safetensors.
+
+That's a compromise. Whether that makes sense for you depends on your storage hardware, your budget for buying more storage, and how much you want to worry.

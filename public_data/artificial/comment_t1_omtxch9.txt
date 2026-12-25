@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_omtxch9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: gravitas_shortage
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.242502+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omtxch9/
+WORD_COUNT: 86
+
+----- COMMENT TEXT -----
+
+An art collective called Oulipo experimented in the 60s with automatic generation of art, using machines and algorithms (executed by hand) as a mean of creativity. It's been a thing for a while.
+
+The problem with defining art as dependent on the intention of the creator, rather than the viewer, is that you soon run into logical paradoxes and art universally acknowledged as masterpieces falling outside of the definition and becoming not-art.
+
+And I say this as someone who does not attribute any self-consciousness to LLMs.

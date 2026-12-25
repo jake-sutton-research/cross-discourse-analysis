@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_p11o1f2
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: DonguinhoXd
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:27.842525+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1vbzuv7/comment/p11o1f2/
+WORD_COUNT: 68
+
+----- COMMENT TEXT -----
+
+Dumb question: DeepSeek ans other Chinese models are really cheap or the price is stipulated by the enterprise thst created it? Because one of the famous strategies for gaining market is selling a product cheaper by being partially paid by China, or simply not making any money out it.
+
+Could this be the case? Or the models are really a game changer in terms of price per tokens?

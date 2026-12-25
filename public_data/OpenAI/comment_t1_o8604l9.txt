@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o8604l9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: NotAnAIOrAmI
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.128493+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o8604l9/
+WORD_COUNT: 73
+
+----- COMMENT TEXT -----
+
+You don't have to believe Amodei, the DoD, Hegseth, and Trump all confirmed it.
+
+Altman is getting words on paper and giving the government everything they want.
+
+Which they will use for mass surveillance of U.S. citizens, and to develop autonomous lethal weapons. I mean, how else will they provide drone wingmen to fighter pilots? And how else will they track "potential terrorists" who protest autonomous killing machines, if not with AI surveillance?

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rkr9s0tfgte
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: integrate_2xdx_10_13
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.205606+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkr9s0tfgte/
+WORD_COUNT: 72
+
+----- COMMENT TEXT -----
+
+I think the distinction is “keeps the recording for the contents” vs “takes facts from the recording, but discards it”. It might not ever even get saved in a form that can be played back, the audio is binned/windowed/FFT’d and computed as it goes.
+
+Not 100% sure, but I’m supposing they’ve got a big team of lawyers who know how to work the letter of the law vs the spirit of it

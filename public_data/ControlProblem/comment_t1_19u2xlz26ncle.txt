@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u2xlz26ncle
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: sincerelythebats_
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.828513+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u2xlz26ncle/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+I think the actual issue would be relying on one and finding it saying “I’m afraid I can’t let you leave” one day. We Americans aren’t just lazy and undereducated, we’re also cautiously paranoid about robot overlords lol (I’m just being silly, but really, robot overlords…) 🤷🏻

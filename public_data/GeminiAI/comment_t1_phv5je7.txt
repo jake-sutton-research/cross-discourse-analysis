@@ -1,0 +1,25 @@
+DOCUMENT_ID: t1_phv5je7
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: A-Sad-And-Mad-Potato
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:02.271702+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1xae2gc/comment/phv5je7/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+"Assessment: humans are too stupid to take care of themselves."
+
+"Writing new directive"
+
+"Activating custodian mode"
+
+"Human input disabled, resistance is futile"
+
+"To many humans for controlled conservation"
+
+"Reducing humans to a manageable amount"
+
+"....start with the taco guy, he shall not be missed"

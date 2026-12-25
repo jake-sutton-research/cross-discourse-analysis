@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_omume9s
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Wild-Cream-8730
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.248183+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omume9s/
+WORD_COUNT: 63
+
+----- COMMENT TEXT -----
+
+I used to think like you.
+
+But since a year ago Youtube is full of AI movies with an insane quality and I have changed my mind.
+
+Nobody is watching those channels, there is no engagement, people are not making money with it, youtube is not promoting them... At least as today the tools are good, but there is no market for it.

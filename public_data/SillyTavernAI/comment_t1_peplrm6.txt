@@ -1,0 +1,43 @@
+DOCUMENT_ID: t1_peplrm6
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: Kahvana
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.463622+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/peplrm6/
+WORD_COUNT: 190
+
+----- COMMENT TEXT -----
+
+Okay, finally done reading.
+
+u/SilencedLover, some notes:
+
+You understated my love for gemma 4 31B! (hahaha!)
+
+Voyage 4 is coming up! (I hope to release it by the end of this week, still testing against cloud models)
+
+It's interesting how varied each preset is
+
+Not all sections are included per model, would've been nice
+
+The sections feel somewhat sparse or disjointed, I would love to read more of it
+
+If possible, I would love to see more of your own opinions in the writing (this feels mostly like an objective overview)
+
+It's clear you put quite a bit of effort into it
+
+Really love the chibi's you included at the end!
+
+Would love to see more of this type of content, or in-depth reviews of presets written by you
+
+You might also want to fix:
+
+Gemma 4 → Voyage / FF Micro / Pura's Director Preset / DEUS.EX.MACHIN
+
+To:
+
+Gemma 4 → Voyage / FF Micro / Pura's Director Preset / DEUS.EX.MACHINA
+
+At last, if I may, what did you like of Voyage, what could be improved, what would you change, and anything else what you would like to note?

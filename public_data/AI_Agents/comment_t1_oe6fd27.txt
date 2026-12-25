@@ -1,0 +1,18 @@
+DOCUMENT_ID: t1_oe6fd27
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Live-Bag-1775
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:32.334814+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1sbhal2/comment/oe6fd27/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+Big shift tbh—local-first is finally real.
+
+I think it settles hybrid:
+local for privacy + control, cloud for heavy lifting + scale.
+
+But yeah… once local models get “good enough,” a lot of everyday use moves off the cloud fast.

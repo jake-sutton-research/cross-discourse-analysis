@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7udb83
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: 73-68-70-78-62-73-73
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.174209+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7udb83/
+WORD_COUNT: 50
+
+----- COMMENT TEXT -----
+
+I don’t want to be profiled by the warmongers.
+
+Once your data leaves your router, you don't own it anymore. It's extremely naive to think that NDAs and agreements are anything except for a pinky promise. We don't have privacy anymore, unless we choose not to use these services period.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7yzu9f
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: arsoga85
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.030146+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7yzu9f/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+It’s like they don’t seem to think their users are plugged into the ethics of what they are using. There is a lot up for debate amongst users, I’m sure, but mass surveillance and war machines is a clear line.

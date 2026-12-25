@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p8acau3
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: ZHName
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:51.872017+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1w97ssh/comment/p8acau3/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+Yeah about one of hundreds of videos. This clip passes the audio sniff test due to context of dialogue here and Denzel's speech being rather compelling and charged. Works, and grandma would think it is 100% off the bluray original.

@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_omx5q85
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: HLCYSWAP
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.257757+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omx5q85/
+WORD_COUNT: 110
+
+----- COMMENT TEXT -----
+
+machines can create perfect bricks. they can even arrange them into a very well built pre-conceived house
+
+ai cannot iterate and know if its iteration is an improvement without a human helming the project. ai doesn’t have theory of mind or self-justification built into its training
+
+the minutia of ‘why is this tiny change better than previous?’ explodes in compute combinatorially from all of the humans previous life experiences combined. childhood experiences, cultural aesthetics, failed and succeeded states through adulthood.
+
+a project becomes appealing to other humans because in effect it’s a very abstracted representation of the preferences for a group of lived experiences. ai doesn’t have lived experiences, yet

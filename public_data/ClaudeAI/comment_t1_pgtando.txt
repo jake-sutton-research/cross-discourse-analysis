@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_pgtando
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: raunchyfartbomb
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:42:05.356725+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1x4662c/comment/pgtando/
+WORD_COUNT: 61
+
+----- COMMENT TEXT -----
+
+Me having a niche problem with an open source library, only to find out that I submitted the PR that was supposed to correct that exact problem a year prior.
+
+It passed extensive tests in the library, and performs identical to the alternate implementation in the test app and unit tests.
+
+still can’t figure out why it breaks in my app.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p2zor0e
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: Due_Warthog749
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:41.407423+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1vk5pjt/comment/p2zor0e/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+Phones are already doing this. I bought the Pixel 10 fold last Nov and it comes with a llm built in for basic phone stuff. Go check out NOMAD.. "survival" that runs locally via docker container + llm module (llama.cpp) for AI assistance.

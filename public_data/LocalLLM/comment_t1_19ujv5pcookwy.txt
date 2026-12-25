@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ujv5pcookwy
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: dmter
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.860341+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19ujv5pcookwy/
+WORD_COUNT: 129
+
+----- COMMENT TEXT -----
+
+well the 17t/s I quoted is for Q2 quant with Q4 being the same as BF16 on this model, and i think at lowest quant OR some lossy optimizations it can go up to 60 t/s which is as I heard considered ok by cloud model users these days. and 17 t/s is not that bad if you're leaving it for the night or something like that. it's not like you have to ONLY use this model and nothing else. most simple things are solved by models that run at 120 t/s. it's only in cases when several attempts to find a bug have failed do you have to resort to this 17t/s treatment. and unlike your case, this solves the problem in a couple hours, not in weeks.

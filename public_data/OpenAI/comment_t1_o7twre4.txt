@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7twre4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: [deleted]
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.198708+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7twre4/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+They had 2 different AI LLM competing against each other in a war scenario and with 85% possibility they will drop tactical nukes. Which have been avoided by humans due to our collective memory / angst of the nuclear bombings that ended Second World War

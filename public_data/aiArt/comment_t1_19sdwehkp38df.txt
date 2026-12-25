@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19sdwehkp38df
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: aiArt
+AUTHOR: Beforeandart
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T19:00:23.284259+00:00
+URL: https://www.reddit.com/r/aiArt/comments/1xaejep/comment/19sdwehkp38df/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+love that the subject is tiny and barely in focus, thats exactly what sells the "real sighting" feel. did you have to fight the model to keep it from making him sharp and centered? in my experience they really want to make everything look perfect

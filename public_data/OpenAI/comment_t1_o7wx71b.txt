@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7wx71b
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: SeanBlader
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.168914+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7wx71b/
+WORD_COUNT: 57
+
+----- COMMENT TEXT -----
+
+To be fair, and despite the naysayers, Copilot has given me some solid advice on personal questions. Just a few days ago it helped me solve a performance issue I was having on my PC and suggested given my use I could send Microsoft $80 less per year on my 365 subscription, dropping from personal to basic.

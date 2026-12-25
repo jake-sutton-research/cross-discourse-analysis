@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19rlkl6el923k
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: PlayfulSurprise5237
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.255160+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rlkl6el923k/
+WORD_COUNT: 98
+
+----- COMMENT TEXT -----
+
+OpenAI buys a good portion of their precious HBM from Samsung. It doesn't matter if he didn't use OpenAI for this.
+
+People think AI companies are the most powerful companies right now, or think NVIDIA/AMD are some shovel sellers so they're the most powerful. Wrong, the most powerful companies are the 3 HBM manufacturers. They have a cartel and hold every AI company in the palm of their hand, including NVIDIA/AMD themselves.
+
+HBM manufacturers basically rule the world right now, so if you want to live as an AI company, you defend them like a good little peasant.

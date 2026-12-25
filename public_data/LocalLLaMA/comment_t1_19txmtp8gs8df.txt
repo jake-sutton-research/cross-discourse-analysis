@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19txmtp8gs8df
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: Interesting-Cut-6032
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.275883+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txmtp8gs8df/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+Re: the cat- I actually have a diffusion image model prompt that generates simple line art of the topic I give it. Then I hand copy this drawing on to whatever surface that i want with a Sharpie.

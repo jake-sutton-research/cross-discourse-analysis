@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rkqbww3z9wg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: QuailAndWasabi
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.256962+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkqbww3z9wg/
+WORD_COUNT: 52
+
+----- COMMENT TEXT -----
+
+Because they dont, because they dont have to. The amount of data your phone has on you without listening is.. staggering. I've worked with ads and data collection (sorry) and if you actually knew the amount of information we know about you without listening, you would be frightened out of your mind.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rkvs4jwf17o
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: LewdObservation
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.251530+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkvs4jwf17o/
+WORD_COUNT: 106
+
+----- COMMENT TEXT -----
+
+So the answer is no. OP said no WiFi. If that claim is true then no. No WiFi is no WiFi. Either to your own AP or another piece of spy trash in your house, that TV will still need that other trash’s and how does it reach that? Over WiFi. Second point is that yes it can sample what the Apple TV puts out image wise, but if it has no WiFi so it can’t send it anywhere. It can’t piggyback off of the Apple TV’s connection to send it.
+
+You’re not interpreting their video correctly or you need to start linking timestamps with evidence.

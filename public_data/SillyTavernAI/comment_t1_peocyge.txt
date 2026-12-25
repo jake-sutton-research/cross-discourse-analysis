@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_peocyge
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: Armored_Violets
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.444701+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/peocyge/
+WORD_COUNT: 64
+
+----- COMMENT TEXT -----
+
+Hey eteita, been using Chatfill since v2. In fact I wanted to ask you about updating the preset. I've made so many little to medium changes to v2, including adding a couple switches myself, that I'm not sure what's the best way to update to v3 in SillyTavern. Do you have any suggestions for how to do it as seamlessly and quickly as possible?

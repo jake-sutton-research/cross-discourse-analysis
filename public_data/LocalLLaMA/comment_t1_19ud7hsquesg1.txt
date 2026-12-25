@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ud7hsquesg1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: TarDegradient
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.983619+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19ud7hsquesg1/
+WORD_COUNT: 50
+
+----- COMMENT TEXT -----
+
+Not this time though, autonomous systems that categorize a threat and execute a function independently loaded onto a robot dog with an AR strapped to it is definitely acting somewhat on its own once deployed. Remember the AI that thought the kid with a bag of chips had a gun?

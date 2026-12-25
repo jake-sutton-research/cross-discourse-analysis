@@ -1,0 +1,14 @@
+DOCUMENT_ID: t1_p0ze0ly
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: manwithgun1234
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:27.831917+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1vbzuv7/comment/p0ze0ly/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+Cheaper, better AI will eventually make downstream developers in China more competitive than the ones in the US, no? ( vibe code slop asides, LLM is really doing heavy lifting work in daily development)
+How do ban cheap model not affect US economy?

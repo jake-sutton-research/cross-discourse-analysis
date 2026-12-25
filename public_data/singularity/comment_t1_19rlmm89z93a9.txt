@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rlmm89z93a9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: foramperandi
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.239517+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rlmm89z93a9/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+It's always on listening for the voice assistant. All voice assistants have to have the mic active all the time. In addition, Samsung has some safety features that the baby crying/dog barking stuff is for: https://news.samsung.com/us/samsung-celebrates-debut-samsung-vision-ai-tvs-special-offer/

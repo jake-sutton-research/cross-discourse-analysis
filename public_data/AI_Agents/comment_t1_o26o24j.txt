@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o26o24j
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Emma_exploring
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.883598+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o26o24j/
+WORD_COUNT: 142
+
+----- COMMENT TEXT -----
+
+Totally feel you on this. The hype cycle around LLMs has created a huge disconnect between what’s technically possible and what leadership/interviewers think is possible. Anomaly detection, sentiment analysis, PII filtering. These are all areas where specialized models or pipelines make way more sense, but people hear 'LLM' and assume it’s a magic hammer for every nail.
+
+My approach has been to keep pushing back with clear explanations, show small proofs of concept that highlight the limits, and document trade-offs. Sometimes it lands, sometimes it doesn’t, but at least it sets a baseline of reality.
+
+If you’re thinking about switching back to backend, I’d say don’t discount the value of your AI experience. It’s still rare and valuable, even if the market feels messy. And posts like this are great because they remind others they’re not the only ones fighting the hype!

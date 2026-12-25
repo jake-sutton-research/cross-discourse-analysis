@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_odnvlu2
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: emax7
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.895012+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/odnvlu2/
+WORD_COUNT: 116
+
+----- COMMENT TEXT -----
+
+As an MLE (10+ years, since 2015), half of my job since LLMs became mainstream has been convincing ppl that you don’t necessarily NEED an LLM or agentic AI for everything - even for natural language use cases.
+
+Recently, I had to explain to another team how you can just do semantic analysis and topic modeling for getting sentiment and topics from individual customer reviews, a whole foundational model is not required to analyze every single line. Are LLMs good for summarization, topic extraction, and sentiment (among other things)? Yes. But the former is FREE for their extremely basic use case.
+
+Maybe I’m old school. But I like speed… and LLMs and agents are often slow.

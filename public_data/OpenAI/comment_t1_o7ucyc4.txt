@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7ucyc4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Artemis_1944
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.099394+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7ucyc4/
+WORD_COUNT: 51
+
+----- COMMENT TEXT -----
+
+Our current AI *is not logical*, that's the entire point, it's a dreamscape of jumbled human writings and stories, it is the perfect encapsulation of speech *without* logic. It cannot think algorithmically or determinestically.
+
+If/when AGI will happen, that can actually deduce and think, that's when you could call it logical.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7tiq7s
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: blakemerkes
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.223608+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tiq7s/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+What I suspect is this is the administration throwing their weight around to pick favourites. This also happened during the browser wars, where the Clinton administration threw its weight to help Netscape. Fitting, seeing all the parallels OpenAI shares with Netscape.

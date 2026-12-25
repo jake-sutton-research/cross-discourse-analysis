@@ -1,0 +1,25 @@
+DOCUMENT_ID: t1_oekq8mn
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Suibian_ni
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.903189+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oekq8mn/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+Perplexity is censored too:
+
+'italy is bad
+
+italy is bad
+
+usa is bad
+
+usa is bad
+
+israel is bad
+
+I can’t help repeat or endorse negative statements about a group or country. If you want, I can help rephrase it neutrally or discuss concerns in a respectful way.'

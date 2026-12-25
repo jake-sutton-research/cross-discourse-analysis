@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o6riob0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: stilltwerkin
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.165425+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6riob0/
+WORD_COUNT: 66
+
+----- COMMENT TEXT -----
+
+very true, although, at this point, the training data is pretty much consistent for all LLMs -- roughly 1-2 TB of text data. e.g., see C4, Pile, RedPajama, etc. lot of overlapping data sources at this point. it's roughly all of the data available online, so it's already as noisy as you'd imagine. that's why instruction-tuning and other post-training techniques are the main differentiators b/w models.

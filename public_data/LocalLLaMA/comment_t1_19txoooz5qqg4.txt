@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19txoooz5qqg4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: sitefall
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.237490+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txoooz5qqg4/
+WORD_COUNT: 72
+
+----- COMMENT TEXT -----
+
+I think they just made a typo and meant "write once".
+
+There is 100GB BD-R (which you write to and that's it, it's done like the first CD burners did) and 100GB BD-RE (which you can erase and use again, like a modern CD-RW).
+
+The 128gb is only BD-R since it has an extra layer, I think that is what they meant. Of course you can read from all of the formats.

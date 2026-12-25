@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tz98tmg4f42
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: machambo7
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.924494+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tz98tmg4f42/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+The thing is, you’re not kidding. It’s not unrealistic, it’s not sci-fi fantasy. I could easily see it eventually becoming a civil war of working class vs robots (and the traitorous few working class humans the billionaires hire). Scary af

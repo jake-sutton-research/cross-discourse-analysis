@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oop9n6k
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Ok_Tangelo_3132
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.261819+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/oop9n6k/
+WORD_COUNT: 113
+
+----- COMMENT TEXT -----
+
+Me parece reveladora la postura de este texto porque refleja una mentalidad hipercapitalista que cada vez es más evidente en la industria digital y del marketing. Aunque el tono extremadamente cínico y frases como 'hardware biológico obsoleto' suenan a una sátira casi distópica, considero que el mensaje de fondo expone una verdad muy cruda: para el sector corporativo, la creatividad corre el riesgo de dejar de ser un valor humano para convertirse en una simple métrica de rentabilidad. Nos advierte sobre el peligro real de que, en la búsqueda obsesiva por el engagement y la optimización de costos, terminemos deshumanizando por completo el trabajo y reduciendo el arte a un modelo de suscripción

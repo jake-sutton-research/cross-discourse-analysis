@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o6k8hyp
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: CrapNeck5000
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.154564+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6k8hyp/
+WORD_COUNT: 52
+
+----- COMMENT TEXT -----
+
+AI isn't new. It wasn't called AI 20 years ago but it was very much a thing, and it wasn't new 20 years ago either.
+
+What's new about AI is its accessibility and ease of implementation. Kind of like how electricity was a thing well before people had it in their homes.

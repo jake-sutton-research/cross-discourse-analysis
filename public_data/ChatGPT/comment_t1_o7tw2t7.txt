@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o7tw2t7
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: AmputatorBot
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.036958+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7tw2t7/
+WORD_COUNT: 55
+
+----- COMMENT TEXT -----
+
+It looks like you shared an AMP link. These should load faster, but AMP is controversial because of concerns over privacy and the Open Web. Fully cached AMP pages (like the one you shared), are especially problematic.
+
+Maybe check out the canonical page instead: https://www.cnbc.com/2026/02/27/openai-strikes-deal-with-pentagon-hours-after-rival-anthropic-was-blacklisted-by-trump.html
+
+I'm a bot | Why & About | Summon: u/AmputatorBot

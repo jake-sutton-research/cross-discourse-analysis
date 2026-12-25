@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19sba8spsjb7l
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: Swimming_Airport3964
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:28.104187+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xpt7o2/comment/19sba8spsjb7l/
+WORD_COUNT: 57
+
+----- COMMENT TEXT -----
+
+Completely right, the idea of neural nets has been  around since like the 1970s. The cold winter of AI happened because the hardware just didn’t catch up to it and nobody was crazy enough to label stuff.  The combination of cheap data collection & labeling (think Amazon Turks) , GPUs and transformer’s architecture allowed AI to happen.

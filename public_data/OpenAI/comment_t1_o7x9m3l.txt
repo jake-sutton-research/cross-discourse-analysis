@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7x9m3l
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: outer--monologue
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.191646+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7x9m3l/
+WORD_COUNT: 109
+
+----- COMMENT TEXT -----
+
+He tarnishes every last moral, principle, best practice and long term goal and is the everlasting servant only to money. He is literally a perfect CEO.
+
+It's just that CEO's shouldn't be the people leading the frontier on AI. The fact that Anthropic thought OpenAI or most other Silicon Valley AI companies would follow their moral high ground is unbelievably naive. But I am very happy they are holding firm. I mean...did anyone really think that OpenAI wouldn't happily dance for anything the government wanted when an imminent IPO and a published cash burn "plan" over the next several years that is unlike anything the world has ever seen?

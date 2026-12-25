@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o6gkzs6
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Synnapsis
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.202380+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6gkzs6/
+WORD_COUNT: 86
+
+----- COMMENT TEXT -----
+
+Im not sure what I did, but I've had a modified version of that "Absolute Mode" prompt that got passed around a long time ago and my ChatGPT is a fucking asshole (positive), it does not talk like this at all. It doesn't talk like any of the examples. It tells me exactly what I need to hear about topics, and if I say something that is entirely stupid to it, it makes sure to let me know that what I am saying is entirely stupid.

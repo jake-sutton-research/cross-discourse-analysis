@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_orz1s9d
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: Dragonbonded
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:59.281684+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1tz1tzv/comment/orz1s9d/
+WORD_COUNT: 120
+
+----- COMMENT TEXT -----
+
+the issue THERE is when you ask it to check for bugs, its goal is 'find bug'.
+
+thing is, if there ARENT, it will MAKE one to find, as 'i couldnt find any' isnt an acceptible answer for it.
+
+You need to say something like "See if this has any bugs. If not, thats better than generating one".
+
+That gives it a fallback conclusion that isnt "i found a bug" and ALSO not "I DIDNT find a bug, so i made one".
+
+I dont know why that kind of null answer/capability isnt standard, and it wont fix every issure, but even a standing order that 'not finding something is better than hallucinating it' fixes way more issues than you'd think

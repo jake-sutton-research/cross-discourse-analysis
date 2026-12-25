@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tu395svbeki
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Ok-Lobster-919
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.896664+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tu395svbeki/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+You guys sound like this. "Millions give up on the internet as it becomes a passing fad" or "LLMs are a stochastic parrot with no intelligence and will never be able to do something like solve the Riemann Hypothesis even in 50 years"

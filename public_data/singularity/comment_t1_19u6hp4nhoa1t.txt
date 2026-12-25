@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u6hp4nhoa1t
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: theColeHardTruth
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.148755+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6hp4nhoa1t/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+Okay but what's with the overly-optimistic feel-good music playing at the same time? Isn't this like, actually a terrible thing? Aren't things that get shredded supposed to be not be able to be put back together?

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pehao89
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: _DuranDuran_
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.591002+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pehao89/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+The value of bugs has dropped of late because the barrier to finding them now is so low.
+
+Looks like this didn’t give access to anything but a responses API - if it had allowed lateral access, or exfiltrating user data it would likely have been higher.

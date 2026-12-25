@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19t2fhqa2stkw
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: Cruhhhhh
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:42:23.050403+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1y3epq2/comment/19t2fhqa2stkw/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+Maybe that's how OP's wish is fulfilled in the end: Claude hacks the Fed, crashes the dollar, causes hyperinflation, and builds a crap webshop selling AI Art worth $1tn, which is enough to buy a bagel.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o23wlvu
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: SufficientPie
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.849790+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o23wlvu/
+WORD_COUNT: 61
+
+----- COMMENT TEXT -----
+
+and whats really cool about them is that for their results they provide a confidence score, something that decoder models like LLM`s cant'do.
+
+Out of curiosity: If you constrained the output of the LLM to only output a set of sentiment tokens and then looked at the softmax output of those tokens you could get a confidence score for each, right?

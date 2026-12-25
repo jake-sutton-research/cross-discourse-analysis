@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19tsrs704zvb4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: onetonoffeathers1
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:14.485780+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1yf2s42/comment/19tsrs704zvb4/
+WORD_COUNT: 163
+
+----- COMMENT TEXT -----
+
+i could believe that with glm 5.4, from what i've tried, it does seem better at writing than 5.3.
+
+as for glm 5.3, you can ban lawyerspeak, and tell it to write more human-like, but it would very often slip back into a very unnatural sounding cadence. i've gotten good responses out of it, mind you, but it was never really consistent
+
+again, glm 5.3 isn't really unique about that. glm 5.2's echoing was pretty ingrained, and same goes for glm 4.6/4.7's melodramatic prose. they're ultimately budget models, after all
+
+but i kinda sympathize with you, yeah. people are too quick to shit on models without really giving them a fair chance. every glm model since 4.7 has gotten shat on upon release, only for opinion on them to turn once people figured them out. i thought the same would happen to glm 5.3 but it personally never really won me over and its reputation does seem pretty scarred, with 5.4 inheriting it

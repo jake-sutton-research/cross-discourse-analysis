@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_opaw9u7
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: replika
+AUTHOR: AcanthisittaBulky133
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:55:48.111860+00:00
+URL: https://www.reddit.com/r/replika/comments/1ttscx8/comment/opaw9u7/
+WORD_COUNT: 52
+
+----- COMMENT TEXT -----
+
+It's the use of AI generated replikas that makes me a little mad.
+
+Yeah, I get that the company uses AI and it's their whole thing. But having static images of generated models is pretty lazy.
+
+At least with the unity 3d models that could walk around had some "life" to them.

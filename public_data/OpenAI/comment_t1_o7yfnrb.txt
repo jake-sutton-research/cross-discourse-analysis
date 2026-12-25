@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7yfnrb
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Lightor36
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.120539+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7yfnrb/
+WORD_COUNT: 61
+
+----- COMMENT TEXT -----
+
+We're on r/openAI. This a sub about AI. Why do people keep saying this. It's so silly.
+
+When people argue between brands of dirt bikes in r/motocross, and both brands have issues, I guess you could say "you don't need to buy either bike." Yeah, but it's a forum where people who like to ride bikes go, they probably want one.

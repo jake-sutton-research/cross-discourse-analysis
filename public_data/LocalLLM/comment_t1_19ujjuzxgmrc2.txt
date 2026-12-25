@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ujjuzxgmrc2
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: Professional_Hair865
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.846994+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19ujjuzxgmrc2/
+WORD_COUNT: 55
+
+----- COMMENT TEXT -----
+
+i am running the unsloth/Muse-Glimmer-1.5-30B-UD-Q4_K_XL.gguf via llama.cpp (radiance was a few tok/s slower, unfortunately). also i got the GPU running headless (no display) for more free vram: k/v-cache at q8, fit-target: 512, -fa on. i guess vision/audio is unloaded at default, which makes it barely fit with some offloading to RAM (i got 32 GB).

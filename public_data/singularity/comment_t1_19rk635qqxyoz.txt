@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rk635qqxyoz
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: buttplugs4life4me
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.226338+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rk635qqxyoz/
+WORD_COUNT: 56
+
+----- COMMENT TEXT -----
+
+Have a firewall and block internet access for the TV and then hope/make sure there's no open WiFi access point for the TV to reach. 
+
+I know it's more than should be necessary but it's also not the end of the world. Takes an evening if you're not tech-savvy and maybe 5 minutes if you are.

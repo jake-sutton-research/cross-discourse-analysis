@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_phoknrr
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: Megapixelicious
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:03.258562+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1x76vtw/comment/phoknrr/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+There are a few cases, ex: camera system to ensure employees are wearing their personal protection equipment for example or models built in factories to support production. But overall, you are right, most of the projects I see people posting are based on tracking people and their behaviour.

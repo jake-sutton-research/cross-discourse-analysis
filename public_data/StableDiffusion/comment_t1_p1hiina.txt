@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_p1hiina
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: Fizassist1
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:55.746134+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1ve4ja4/comment/p1hiina/
+WORD_COUNT: 64
+
+----- COMMENT TEXT -----
+
+interesting.. I have gpt plus and a pc with a 5060ti and want to try this out. I have no idea what comfy ui is or a lot of other things in your comment though. is there a good resource for this to look through?
+
+I would love to try to create newer cutscenes for severed chains (legend of dragoon port) if I could!

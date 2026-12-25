@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7ty8gm
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Outis918
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.061283+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7ty8gm/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+I cancelled before I heard about any of this because the safety responses have gotten so bad shit is gaslighting me when I explicitly tell it something it doesn’t want to hear. I’ll be moving to Grok because yolo.

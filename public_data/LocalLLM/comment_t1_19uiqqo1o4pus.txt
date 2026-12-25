@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19uiqqo1o4pus
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: anttttti
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.857229+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19uiqqo1o4pus/
+WORD_COUNT: 78
+
+----- COMMENT TEXT -----
+
+A bit limited, but great that HF has something set up.
+
+"Self-served models run on NVIDIA H200 (141 GB) or RTX PRO 6000 (96 GB) GPUs on Hugging Face Jobs, 1–4 GPUs per job depending on the model's size". Most people won't have these GPUs. There's also AMD, Apple and Intel GPUs that are becoming popular for local use, not just the CUDA stack.
+
+And the setup doesn't look at RAM/SSD-aided compute, or t/s for prefill or decode.

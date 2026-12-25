@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19sf2tv3xwm9t
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: StaticSystemShock
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:32:26.355153+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xscxhx/comment/19sf2tv3xwm9t/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+Do companies really use this Ai bullshit for interviews? I hated live interviews of the old, but this is so fucking cringe I'd not even be able to do one seriously and with intent to get the job.

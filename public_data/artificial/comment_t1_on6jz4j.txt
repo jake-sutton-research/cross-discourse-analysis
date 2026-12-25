@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_on6jz4j
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Classic-Cockroach-45
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.240438+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/on6jz4j/
+WORD_COUNT: 89
+
+----- COMMENT TEXT -----
+
+This is a nice notion, but if you prompt an ai to do something for you, and it expands on it and presents you with work you didn't do or think of, then the ai is creating original work. Simple as that.
+
+"Dear ai, please create an excel sheet detailing my personal budget in a convenient way that I can refer to every day with ease".
+
+*ai creates excel table that you could not or would not have designed that way*
+
+The ai just created original work for you.

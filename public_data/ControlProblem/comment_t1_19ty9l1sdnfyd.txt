@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ty9l1sdnfyd
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: metal_medic83
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.767920+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19ty9l1sdnfyd/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+It takes 9 months for spacecraft to get to Mars, at its closest distance to earth. If anything goes wrong en route or on planet, there is no one coming to save them. We will not be using interplanetary travel with humans anytime soon.

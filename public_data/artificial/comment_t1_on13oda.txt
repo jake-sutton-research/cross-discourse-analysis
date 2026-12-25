@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_on13oda
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: grafknives
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.260081+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/on13oda/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+Sure, it will be just a sloppy clone...
+
+But it will be cheaper and faster. And cheaper. You could flood the market with your creations - that are quick and cheap to make.
+
+Isnt that wonderful?

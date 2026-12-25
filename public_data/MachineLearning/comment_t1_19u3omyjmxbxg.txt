@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u3omyjmxbxg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: ablacklama
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:33.740114+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yj9jnm/comment/19u3omyjmxbxg/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+Yeah figuring out where in tensorflow the thing you wanted was was a nightmare. Or you'd be making something with keras but need to pull in some normal tensorflow at the end or some tf.contrib. and actually it turns out everything you want to use is in contrib

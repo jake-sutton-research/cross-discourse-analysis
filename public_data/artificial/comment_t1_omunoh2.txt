@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_omunoh2
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Psebi99
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.248519+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omunoh2/
+WORD_COUNT: 151
+
+----- COMMENT TEXT -----
+
+Totally agree but let’s face it, just as many indie films get made and are never seen by the masses. I totally understand there is a general push back when it comes to AI and tech but I do think their is a level of hubris to what humans think we can do that nothing else can. Perhaps this is built into our psyche as an evolutionary trait to protect ourselves and humanity but I just think to dismiss AI and say it can’t replicate human creativity or even reach consciousness is dangerous. I personally think consciousness is the next big scientific leap and whilst I don’t want AI to destroy us I do think it raises some important questions such as what it is to be human. And yes maybe the fix to prevent AI destroying the creative industries is a conscious human effort to seek authenticity over AI creation.

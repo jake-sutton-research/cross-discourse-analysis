@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p8d4xog
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: princetrunks
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:51.876642+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1w97ssh/comment/p8d4xog/
+WORD_COUNT: 138
+
+----- COMMENT TEXT -----
+
+True that it could make people more jaded to any online content. That is up to the audience. If they really love it, then that is all that matters. It raises the question though on who the art is for.. the artist or the audience. I feel that most of the people upset are artists who were doing it more for themselves....which, ironically, as this video shows.. is ok too. I can still see a nicely made image, or listen to a wonderful score done by AI and still like the content, still want to envelope in the art of it. I'm not chasing the artist.. I'm after the content. Some artists need to come to terms with that. And I say this as somebody who has slaved away, lost nights and weekends to developer and creative hells.

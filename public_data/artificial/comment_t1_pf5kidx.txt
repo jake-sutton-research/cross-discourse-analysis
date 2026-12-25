@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pf5kidx
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Djorgal
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.728716+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf5kidx/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+I don't really see what's supposed to be the huge problem with this. If you wanted to play any of those games without paying, you could already download a pirated version.
+
+In what way is the new possibility exacerbating the piracy issue?

@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19tu3ru2pixz9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Moniker187
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.776317+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tu3ru2pixz9/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+There’s already robots in some factories like Amazon and Elmo’s robots are dog shit compared to the competition.
+
+The thing is human shaped robots are not the best at some jobs having ones with wheels and a gyro that can move things is far more effective
+
+https://www.aboutamazon.com/news/operations/amazon-robotics-robots-fulfillment-center

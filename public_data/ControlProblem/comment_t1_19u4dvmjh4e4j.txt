@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19u4dvmjh4e4j
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: possumdal
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.790961+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u4dvmjh4e4j/
+WORD_COUNT: 138
+
+----- COMMENT TEXT -----
+
+Exactly, why build a robot that has to bend over and pick up a box, when you could simply build a boxy robot on treads with an adjustable claw that turns 360 degrees? Fewer points of articulation mean fewer points of failure.
+
+Let's be real: humanoid robots exist as an idea solely to satisfy the human vice of slavery. You want human decision-making and service without having to compensate a human for it.
+
+Which, fine, there are valid use-cases like home care, elder care, emergency response, what have you. The problem is, bots are only as good as their programming. And Tesla is a machine company, not a programming company. Their bots are going to suck. Even after they buy a robotics programming firm, it's gonna suck, because Tesla's managment is some of the most incompetent on earth

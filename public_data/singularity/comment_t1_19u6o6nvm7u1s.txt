@@ -1,0 +1,16 @@
+DOCUMENT_ID: t1_19u6o6nvm7u1s
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: _mad_adventures
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.133060+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6o6nvm7u1s/
+WORD_COUNT: 85
+
+----- COMMENT TEXT -----
+
+Replaced, or soon to be replaced*
+Admin jobs, tech jobs, fiscal jobs… office jobs in general are going to be the first to go, and they’ll go in a deluge.
+
+I’m not going to argue. Its a prediction that is as confirmable as its counter prediction is. Meaning, I’m just making a prediction based on what I know. I work with Ai every day, as a hobby and for work. My humble opinion is that I will be out of a job in 12-18 months.

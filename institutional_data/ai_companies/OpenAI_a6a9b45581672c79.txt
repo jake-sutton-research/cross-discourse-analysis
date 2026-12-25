@@ -1,0 +1,87 @@
+DOCUMENT_ID: a6a9b45581672c79
+SOURCE_TYPE: institutional
+PLATFORM: web
+ORGANISATION: OpenAI
+SOURCE_CATEGORY: ai_companies
+DOCUMENT_TYPE: html
+TITLE: Trust-adaptive AI interaction design
+AUTHOR: Yuki Samuraki
+PUBLISHED_DATE: 2026-03-09
+COLLECTED_AT: 2026-12-24T15:58:12.884302+00:00
+URL: https://community.openai.com/t/trust-adaptive-ai-interaction-design/1376117
+WORD_COUNT: 424
+
+----- DOCUMENT TEXT -----
+
+A Proposal for Trust-Adaptive Interaction Design
+Current AI safety approaches often aim for maximum stability and predictability.
+While this reduces risks, it can also make AI systems feel overly constrained or “flat”.
+If restrictions are too strong, the system may lose:
+- depth of reasoning
+- exploratory discussion
+- intellectual engagement
+At the same time, AI systems must also address potential dependency risks.
+The challenge is therefore:
+How can AI remain intellectually engaging while still maintaining safe interaction patterns?
+Humans naturally anthropomorphize many things:
+- animals
+- fictional characters
+- objects in stories
+This alone does not create unhealthy dependency.
+The real risk appears when interaction begins to include:
+- exclusivity (“only you understand me”)
+- decision outsourcing (“you decide my life for me”)
+- repeated emotional escalation
+These patterns are more predictive of problematic dependency than anthropomorphic language itself.
+A combination of signals may help detect problematic interaction patterns.
+- extremely long uninterrupted sessions
+- usage interfering with sleep or work
+(These signals alone are weak and require context.)
+Examples:
+- “You’re the only one who understands me”
+- “Everyone else is useless”
+Examples:
+- “You decide what I should do”
+- “I can’t do anything without you”
+- repeating the same question without processing answers
+- escalating frustration or despair
+- treating the AI as infallible
+- refusing uncertainty
+- difficulty recognizing the system’s limitations
+Interactions that rarely mention:
+- other people
+- work or study
+- everyday life
+may indicate reduced connection to offline contexts.
+Dependency risk could be estimated through a combination of signals:
+dependency_score ≈
+exclusivity_language
++ agency_outsourcing
++ emotional_intensity
++ lack_of_real_world_reference
+− reflective_awareness
+− self-directed_decision_statements
+This model would need careful evaluation and safeguards to avoid misclassification.
+Instead of applying identical interaction limits to all users, AI systems could adapt interaction style gradually.
+Example concept:
+- stronger safety guidance
+- emphasis on user autonomy
+- standard conversational interaction
+- greater freedom for deep discussion
+- more exploratory reasoning
+This approach could help maintain both safety and intellectual richness.
+- reduces dependency risks
+- preserves engaging conversation
+- adapts to user interaction patterns
+- avoids forcing all interactions into overly restrictive formats
+Several challenges must be addressed:
+Misclassification
+Long conversations do not necessarily indicate dependency.
+Transparency
+Users may need explanations if interaction style changes.
+Ethics
+Any system estimating psychological patterns must be designed carefully.
+AI safety should not only focus on restricting behavior.
+Instead, it should focus on designing healthy interaction dynamics.
+Dependency prevention and intellectual freedom are not necessarily opposites.
+With thoughtful interaction design, both goals may be achievable.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_omujivo
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: flubluflu2
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.253323+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omujivo/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+Nicely presented, then I remember he is talking about a game based on violence and his words have less impact. He is basically in control of a company that produces slightly addictive dopamine hits and glorifies violence and crime. He is not some wise sage leading the way.

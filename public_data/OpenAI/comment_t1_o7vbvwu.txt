@@ -1,0 +1,23 @@
+DOCUMENT_ID: t1_o7vbvwu
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: the_Q_spice
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.075318+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7vbvwu/
+WORD_COUNT: 70
+
+----- COMMENT TEXT -----
+
+So that lasted all of 2 hours…
+
+Even if they weren’t involved in this, the optics for them are fucking terrible.
+
+The narrative business implications are awful as well;
+
+If the US wipes the floor with Iran, they come off as war criminals.
+
+If the US suffers severe losses, their models don’t work.
+
+Either way, companies either won’t want to be associated with OpenAI or won’t trust them ever again.

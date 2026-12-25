@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rln20362vvp
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: foramperandi
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.231528+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rln20362vvp/
+WORD_COUNT: 88
+
+----- COMMENT TEXT -----
+
+Samsung's business units can't even cooperate with each other. You think the TV division has the internal political power to get the chip division to threaten OpenAI and that OpenAI acquiesced? That's what we call a conspiracy theory.
+
+It's also well established that OpenAI's models are completely ok with you doing reverse engineering. It's way more likely some model had a false positive and banned him, or he said all kinds of crazy stuff in the session and the model doing the evaluation thought he was a threat.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o2epynd
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: LastDayz123
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.860036+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o2epynd/
+WORD_COUNT: 64
+
+----- COMMENT TEXT -----
+
+I dropped you a DM with a video of one of my POC, ecommerce bot that gets listing from amazon, wallmart, target and ebay. No langchain no ML just pure anthropic and xai with their packages... react frontend connected via websocket ... esentially you can do a lot even without langchain but my experience on the interviews is that everybody is asking about langchain...

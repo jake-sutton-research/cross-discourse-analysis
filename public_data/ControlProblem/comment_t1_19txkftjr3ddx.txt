@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19txkftjr3ddx
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: U03A6
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.873350+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19txkftjr3ddx/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+I kinda want it, too, but I believe when they are from Mr. Musk I they'll do more harm than good. For one, he'll know every detail about our lives and use it to train Grok.

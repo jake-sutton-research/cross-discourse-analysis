@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oflazog
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AIethics
+AUTHOR: venkattalks
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:39.921622+00:00
+URL: https://www.reddit.com/r/AIethics/comments/1s8hph1/comment/oflazog/
+WORD_COUNT: 46
+
+----- COMMENT TEXT -----
+
+Organoid computing always raises the same issue for me: if the training signal is reward/punishment on living neural tissue, isn't the ethical line pretty different than with neuromorphic chips? Curious whether Dr. Ewelina Kurtys gets into any concrete welfare criteria or if it's still mostly speculative?

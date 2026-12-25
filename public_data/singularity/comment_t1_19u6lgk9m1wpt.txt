@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_19u6lgk9m1wpt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: 2ChicksAtTheSameTime
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.096760+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6lgk9m1wpt/
+WORD_COUNT: 82
+
+----- COMMENT TEXT -----
+
+From the video, it does not look like AI did this.
+
+It looks like AI wrote an "assemble strips" app that used traditional non-AI computation to do it.
+
+If AI did it on its own, you wouldn't see the visual process of it outlining things etc.
+
+It's possible that was just for illustrative purposes.
+
+also 4 pages is easy. Most of the time paper shredders have 100s of pages all mixed together double sided. Still not impossible, but increases the compute time

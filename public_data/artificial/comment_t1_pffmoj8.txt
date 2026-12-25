@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pffmoj8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: broshrugged
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.717582+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pffmoj8/
+WORD_COUNT: 56
+
+----- COMMENT TEXT -----
+
+I think it's enough of a difference to matter. Yes you can create a decent copy, but full of bugs and exploits and tons of work if your intention is to make a playable copy.
+
+Decompiling the binaries is so much more direct, and you could actually fix bugs and make improvements in pretty short order.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pek2onf
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: BullockHouse
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.587834+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pek2onf/
+WORD_COUNT: 99
+
+----- COMMENT TEXT -----
+
+OpenAI's bug bounty caps out at 100k. This is free API access. I know people who personally spend about 100k on the OpenAI API per month (funded by their employer). This isn't infinitely scalable, eventually someone would notice if the traffic volume got large but the black market value is likely in the low millions. And that's assuming you can't leverage the same intrusion to get access to more sensitive stuff. Even the max wouldn't be close to the black market value, but I think at least tens of thousands so you aren't actively insulting the person informing you.

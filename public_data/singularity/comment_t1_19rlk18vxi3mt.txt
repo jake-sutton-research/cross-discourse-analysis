@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rlk18vxi3mt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Brilliant-Suspect433
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.286952+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rlk18vxi3mt/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+Thanks to AI we will soon see a lot of firmware for our products that got stripped of ties to the manufacturer and i think a big part if consumers is willing to sacrifice their warranty for privacy and control over their devices.

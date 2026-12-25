@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19uisy09e5nfp
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: daphatty
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.871508+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19uisy09e5nfp/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+It’s an interesting leaderboard. Could be better if they broke it down by host hardware. There’s not much value in knowing that Deepseek is popular when most people can’t run it on their hardware. This really should be broken down by the host’s available RAM.

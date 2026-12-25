@@ -1,0 +1,25 @@
+DOCUMENT_ID: t1_p88qygg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: Early-Cry1113
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:51.869698+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1w97ssh/comment/p88qygg/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+Step 1: Sit down and think what message you want to emit.
+
+Step 2: GPU go brrrrrrrrrr 
+
+Step 3: realise you made a made a logic error.
+
+Go to step 1
+
+Step n: you have something okay 
+
+Go to step 1
+
+Step nn : you have something good

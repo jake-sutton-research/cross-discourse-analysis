@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_p8wg5k4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: paprikouna
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:30.339222+00:00
+URL: https://www.reddit.com/r/artificial/comments/1w953sx/comment/p8wg5k4/
+WORD_COUNT: 95
+
+----- COMMENT TEXT -----
+
+I don't see the issue in forckng AI providers to prevent the generation of nude pictures. The abuse will come and I am tired of large companies having no responsibilities or liabilities, with everything shifted to consumers, who may not necessarily be identified.
+
+The question came in my country about the legality of meta glass. The answer was ridiculous: it is legal and fine to buy and own meta glass. You cannot however record and store images without getting consent of all the people you may film around you. Like it will happen in practice...

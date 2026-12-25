@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7tx0gq
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: CharlesdeTalleyrand
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.197997+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tx0gq/
+WORD_COUNT: 64
+
+----- COMMENT TEXT -----
+
+OpenAI: "We reached an agreement! They promised to follow their own rules! Please de-escalate!"
+
+An administration that has ignored 4,421+ court orders, kills American citizens without investigation, covers up sex trafficking, and uses emergency powers for everything, now will use GPT with "safeguards" that rely on trusting them to follow their own policies. The policies they routinely ignore. Cool. Cool cool cool. I'm out.

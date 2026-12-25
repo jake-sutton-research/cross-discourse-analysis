@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7u4in7
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: kylewhirl
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.222305+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7u4in7/
+WORD_COUNT: 51
+
+----- COMMENT TEXT -----
+
+But open ai is saying they also won’t permit domestic mass surveillance, Anthropics statement just says mass surveillance, so seems like the DoW wants international mass surveillance and open ai is fine with this as long as it’s not on our soil. Unless I’m just reading too much in to this

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19twtpttpxd34
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: marshaul
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.774870+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19twtpttpxd34/
+WORD_COUNT: 50
+
+----- COMMENT TEXT -----
+
+I disagree. "Capitalism" is the most likely vehicle to get humans to Mars, or an increased automated presence there.
+
+However, neither capitalism nor any other economic system is prepared to address the reality that sending humans into space is increasingly pointless, dangerous, and comparatively expensive in an age of automation.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_ontf5i0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: CharacterAI
+AUTHOR: Pepperspray24
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:55:39.595319+00:00
+URL: https://www.reddit.com/r/CharacterAI/comments/1tmx5po/comment/ontf5i0/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+I remember the early days when I would periodically just have an incredibly immersive experience out of nowhere and it was like finding gold. Now they began to blind into the same thing. I’ve been working on making my own bots for myself.

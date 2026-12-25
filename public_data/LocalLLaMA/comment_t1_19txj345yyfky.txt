@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19txj345yyfky
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: ttkciar
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.250652+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txj345yyfky/
+WORD_COUNT: 49
+
+----- COMMENT TEXT -----
+
+Bittorrent is still here, as are any number of websites which are likely to escape the Commerce Department's attention (if the bill passes, which seems unlikely).
+
+OTOH, the bill imposes a $10K fine per infraction for end-users circumventing tracking, so people are looking to reduce their electronic paper trail.

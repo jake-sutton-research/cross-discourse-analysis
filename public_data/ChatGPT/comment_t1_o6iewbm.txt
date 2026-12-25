@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_o6iewbm
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: avolodin
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.189673+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6iewbm/
+WORD_COUNT: 102
+
+----- COMMENT TEXT -----
+
+It's called Efficient personality setting, as I've recently discovered.
+
+There are eight settings in total (at least in the free version). You can switch it by asking ChatGPT to. Here's the prompt that worked for me:
+
+How do I stop you from saying that I have a great question or that I have transcended in my understanding of whatever to a higher, more professional / profound level? I don't like that kind of coddling, I want your answers to be straight and to the point
+
+Interestingly, I now sometimes feel it's mad at me, because it answers short and to the point.

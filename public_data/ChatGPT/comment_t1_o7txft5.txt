@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7txft5
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: mikehaysjr
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.034774+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7txft5/
+WORD_COUNT: 61
+
+----- COMMENT TEXT -----
+
+Anthropic didn’t want to use their model to enable the government to spy on citizens or determine whether to kill people without human intervention / oversight - an absolute chilling combination of access that the government is seeking.
+
+OpenAI made a deal to do just that and released a statement saying, essentially, ‘we’ll do it but we agreed to be careful’

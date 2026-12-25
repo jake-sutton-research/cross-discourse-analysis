@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_ovo8xdc
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: ak_sys
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.245413+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/ovo8xdc/
+WORD_COUNT: 54
+
+----- COMMENT TEXT -----
+
+It's probably a way of poison pilling distellation data. If this was returned as the result of a script hitting the API, someone responsible for distellation that doesn't speak English well might include itcin training data.
+
+If they do, the distilled model is gonna think it's Claude (this is possibly a means of attribution)

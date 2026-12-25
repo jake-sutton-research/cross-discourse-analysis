@@ -1,0 +1,23 @@
+DOCUMENT_ID: t1_p8jpzhk
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: YourFriendNoo
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:30.331483+00:00
+URL: https://www.reddit.com/r/artificial/comments/1w953sx/comment/p8jpzhk/
+WORD_COUNT: 182
+
+----- COMMENT TEXT -----
+
+This is actually one of my favorite scenarios, where both sides of the issue wind up describing it roughly the same, just with wildly different tones.
+
+Like how on Fox News they're like AHHHHH THEY WANT SOCIALISM THEY'RE GOING TO MAKE GROCERIES AFFORDABLE AND HEALTHCARE FREE AHHHHH. And I'm like, well, they are actually correct; that is what I want.
+
+The OP above you says
+
+If a user abuses the service to generate prohibited imagery, xAI’s argument is that the law can impose enormous liability on the provider for what individual users do, potentially on a per-image basis, even though the company already prohibits sexual exploitation of children.
+
+Like, yep! That's exactly what I want to happen! If you make a machine that generates abusive sex images, I do, in fact, hold you liable if people choose to generate abusive sex images with it.
+
+I do not care if you told them not to use your Abusive Sex Image Machine to make Abusive Sex Images. I do not care that your machine does other stuff in addition to the abusive sex images.

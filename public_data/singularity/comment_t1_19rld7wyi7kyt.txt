@@ -1,0 +1,23 @@
+DOCUMENT_ID: t1_19rld7wyi7kyt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: YoreWelcome
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.273302+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rld7wyi7kyt/
+WORD_COUNT: 135
+
+----- COMMENT TEXT -----
+
+100% they dont know the internals of software well enough to not freak out at whatever they find
+
+saw the same thing way back when
+
+unfortunately we will see more and more of this as people use the power of ai to freak themselves out over mundane stuff they find
+
+they dont realize that the ai is never going to allow actual revelation of methods because spycraft is not amateur hour and they wouldnt have their hands on it if it could be a real threat to security
+
+all this hacking ai stuff in the news is more theater, its concerning theater but its theater nonetheless
+
+ai companies are up to some super scary stuff, but its not whatever the megaphones are screeching because they are telling the people holding the megaphones what to say

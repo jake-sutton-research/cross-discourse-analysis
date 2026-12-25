@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rec90ke4wxt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: Yama951
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:02.281742+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1xae2gc/comment/19rec90ke4wxt/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+I am imagining the emergency hotline lady in those first responder shows panicking while the communication system to said first responders are down so she can't get an ambulance to head to their location asap.

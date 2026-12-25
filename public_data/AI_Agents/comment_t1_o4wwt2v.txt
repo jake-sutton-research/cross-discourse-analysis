@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o4wwt2v
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: jojobalabala
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.891352+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o4wwt2v/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+I’m doing the same, building AI apps for internal use. AI is a good tool, no argument there. But production reality is messy. All of that takes serious time, infra, backend, frontend, testing, ongoing support...

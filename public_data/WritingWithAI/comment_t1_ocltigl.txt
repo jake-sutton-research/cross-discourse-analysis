@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_ocltigl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: WritingWithAI
+AUTHOR: [deleted]
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T19:00:45.425092+00:00
+URL: 
+WORD_COUNT: 130
+
+----- COMMENT TEXT -----
+
+Of course. I don't believe any tool at this point can be 100% accurate. Also, it feels to me like it acts based on thresholds - if something passes X%, it's going to say it is 100% AI even when it's not 100% AI.
+
+To make it clear, since conversing on the Internet without being face to face to understand body language, as well, can lead to misinterpretations, I am only interested in seeing how far the technology has gotten up to this point, and I find it fascinating to discover people that can beat technology at its own game. So, that was no accusation or leaning negative in any way - since my comment was downvoted, I assume it might have been interpreted as such by people reading it.

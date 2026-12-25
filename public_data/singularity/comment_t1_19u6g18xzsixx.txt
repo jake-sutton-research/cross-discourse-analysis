@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19u6g18xzsixx
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: hibikir_40k
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.140198+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6g18xzsixx/
+WORD_COUNT: 177
+
+----- COMMENT TEXT -----
+
+You would be surprised by the things models just know by heart. The whole thesis of LLMs is that after sufficiently large amounts of apparently unconnected data is learned by the massive network, a lot of connections become trivial, so it can do a lot of things not explicitly told how to do.
+
+You or I would have little trouble doing this assembly, other than the fact it's very tedious. The models are very good at tedious. And since it knows every general computer vision algorithm out there, it can even take shortcuts.
+
+When I was emulating a computer, and I complained that the output sounded way too high, and with no depth, it looked at the circuit board, saw that there was an analog low pass filter between the audio chip and the speaker, read exactly which resistor and capacitor was involved, and thus reproduced it. All normal things if you are an expert in audio hardware, have a degree in electrical engineering, and are pretty good at coding. And it's all three of those things.

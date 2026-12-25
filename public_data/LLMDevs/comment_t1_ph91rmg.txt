@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_ph91rmg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: _SparkleTits_
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:03.251026+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1x76vtw/comment/ph91rmg/
+WORD_COUNT: 62
+
+----- COMMENT TEXT -----
+
+Given enough traffic the video may eventually be deleted to save space, but your data points will still be there. It could be connected to your identity via multiple factors: credit card, loyalty ID, the signals your phone emits, your license plate, facial recognition, etc in order to track and build a profile on you. It's not far-fetched, I promise. Super dystopian.

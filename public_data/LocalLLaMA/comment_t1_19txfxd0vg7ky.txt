@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19txfxd0vg7ky
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: Ordinary-Depth-7835
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.262579+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txfxd0vg7ky/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+Not a bad Idea I still have a blueray burner around somewhere all mine are in a gitea repo with lfs for the weights make sure you save https://huggingface.co/blog/mlabonne/abliteration so you can do it yourself :)

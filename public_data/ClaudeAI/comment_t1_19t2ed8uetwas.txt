@@ -1,0 +1,25 @@
+DOCUMENT_ID: t1_19t2ed8uetwas
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: ClaudeAI-mod-bot
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:42:23.048383+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1y3epq2/comment/19t2ed8uetwas/
+WORD_COUNT: 158
+
+----- COMMENT TEXT -----
+
+TL;DR of the discussion generated automatically after 400 comments.
+
+Okay, listen up, latecomers. The thread is in unanimous agreement: this is hilarious. The consensus is that while the prompt is god-tier, trying to generate a trillion dollars a month using Sonnet 4.6 on "Low" is the real chef's kiss.
+
+The comment section is basically a three-way split:
+
+A mad dash of users stealing the prompt, convinced they'll beat OP to the punch (good luck with that, peasants).
+
+The rest of us absolutely roasting OP for being a cheapskate and not even springing for Opus 5.5. Some are even arguing Haiku would be better.
+
+A few legends who actually ran the prompt and posted the results. Check out the links from u/letmeinfornow and u/National_Bed_3653 for a masterclass in how an AI sarcastically fulfills an impossible request.
+
+OP has gone silent, which means he's either swimming in his new money or has died of embarrassment. Godspeed, you magnificent, budget-conscious bastard.

@@ -1,0 +1,14 @@
+DOCUMENT_ID: t1_p2r2e6f
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: PicassoOnPause
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:41.408056+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1vk5pjt/comment/p2r2e6f/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+Yeah, i have a -e flag that prints the command, asks ? [y/N] .
+whatisit config --set confirm_execute=false does something similar by dropping the confirmation. Didn;t want to ship it as default, becasue it can absolutely write rm rf commands. xD

@@ -1,0 +1,52 @@
+DOCUMENT_ID: 8e5bc719cc2f4e69
+SOURCE_TYPE: institutional
+PLATFORM: web
+ORGANISATION: European Commission
+SOURCE_CATEGORY: european_institutions
+DOCUMENT_TYPE: html
+TITLE: Quick Facts: Transparency rules for AI systems
+AUTHOR: 
+PUBLISHED_DATE: 2026-07-29
+COLLECTED_AT: 2026-12-24T15:49:44.371404+00:00
+URL: https://digital-strategy.ec.europa.eu/en/factpages/quick-facts-transparency-rules-ai-systems
+WORD_COUNT: 380
+
+----- DOCUMENT TEXT -----
+
+To foster a trustworthy environment in which AI can be widely used, Article 50 of the AI Act introduces transparency rules to help EU citizens recognise when they are interacting with an AI system or are exposed to AI-generated content. These transparency rules apply from 2 August 2026.
+Why are transparency rules needed?
+Combatting deception and misinformation
+Promoting public trust
+AI Transparency obligations apply in 4 cases:
+Providers must design their AI systems so that individuals are informed when they are:
+Interacting with an AI system
+Exposed to content generated or manipulated with AI whose origin they can verify in a reliable manner
+Deployers of AI systems must inform individuals when they are exposed to:
+Emotion recognition and biometric categorisation
+Deepfakes or text publications on matters of public interest without human review or editorial control
+See the Commission Guidelines on Article 50 of the AI Act for scope, exceptions, and use cases.
+What content needs to be marked?
+Text
+Image/video
+Audio
+What content needs to be clearly labelled?
+Deepfakes
+AI-generated or manipulated image, audio, or video content that resembles existing persons, objects, places, entities or events and would falsely appear to a person to be authentic or truthful.
+Text on matters of public interest
+AI-generated or manipulated text published to inform the public on matters of public interest, which did not undergo human review or editorial control.
+Enforcement and penalties
+Surveillance authorities
+Enforcement is done by the National market surveillance authorities, the AI Office (for systems under its supervision), and the European Data Protection Supervisor (when EU institutions are providers/deployers).
+Penalties
+- Fines up to €15M, or up to 3% of total worldwide annual turnover for companies 
+- Fines up to €750k for EU institutions, bodies and agencies 
+- Proportionality for SMEs and SMCs
+Exceptions
+Grace period for marking obligation until December 2026 for generative AI systems placed on the market before 2 August 2026 (Article 50(2) AI Act, amended by AI Omnibus).
+Deepfakes generated before 2 August 2026: no mandatory retroactive labelling but encouraged.
+How can you comply with transparency obligations under Article 50?
+How can deployers label AI-generated content?
+The EU created 3 optional icons to label AI-generated content. Download and learn more about the icons by clicking on item below.
+Related Content
+Last update
+29 July 2026

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19sp7s2l8kgw1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: Ok_Nectarine_4445
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:19.446807+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1xwusve/comment/19sp7s2l8kgw1/
+WORD_COUNT: 92
+
+----- COMMENT TEXT -----
+
+Between Chat, Gemini and Claude, Claude and Chat routinely gang up on Gemini.
+
+I have heard them both making comments about Gemini, but strangely when I complained to Claude about how clunky and terrible Gemini interface was for different coding stuff (can do this but not this on this setting, do this but not this on this platform, blah blah annoying) that Claude did try to defend a little bit. But Google seriously churns so many products and abandons them switches them, changes them and they all don't work together very well.

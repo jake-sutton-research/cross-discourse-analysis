@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_omts41u
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Ceci0
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.237938+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omts41u/
+WORD_COUNT: 114
+
+----- COMMENT TEXT -----
+
+Again, LLMs are not creative. They arent smart. I know because i use it every day and I know how it works under the hood. Its glorified text book that can search itself in request.
+
+Think about it, when is the last time you got exactly what you want it to do? Its always ok but never quite like you imagined it would be. You see this imagination is the thing that the CEO in this conversation is trying to convey.
+
+With LLMs you will get average results because it...well...averages the results of the thing you are looking for.
+
+But if you are creative, you can use it to augment yourself in a way.

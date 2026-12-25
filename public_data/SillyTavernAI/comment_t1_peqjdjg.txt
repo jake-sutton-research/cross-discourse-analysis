@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_peqjdjg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: Terratroz
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.438600+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/peqjdjg/
+WORD_COUNT: 79
+
+----- COMMENT TEXT -----
+
+I tested almost all the presets in this list and yours, DEUS EX MACHINA 2.5 is definitely my favorite. I liked the options, and configured them to my taste and holy shit, first message was exactly what I wanted!
+
+Then a few turns later, I was playing a Isekai in middle-earth from Tolkien/Lord of the rings and it pulled an answer from one of the goddesses and "drew" a constellation in html. 10/10, best preset for me.
+
+Thank you.

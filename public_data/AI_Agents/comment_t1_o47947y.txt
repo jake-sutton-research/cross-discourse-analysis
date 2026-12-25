@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o47947y
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: K_M_A_2k
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:19.542652+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qydazj/comment/o47947y/
+WORD_COUNT: 60
+
+----- COMMENT TEXT -----
+
+so as someone who created an md workflow that always has two terminals up & both read from one md, one termianl is create one terminal is review & each one creates a report of what they did & why & hands back pass fail & why. What exactly is the difference here claude automated my workflow more or less?

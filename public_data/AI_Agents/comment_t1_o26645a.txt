@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o26645a
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: AI-builder-sf-accel
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.837021+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o26645a/
+WORD_COUNT: 50
+
+----- COMMENT TEXT -----
+
+I've used it to find correlations and connections between a set of timeseries datasets, it was about 100+ time series datasets, fit into the context window as JSON. This was used to find subtle time series related event patterns and correlations that you couldn't do in a more traditional approach.

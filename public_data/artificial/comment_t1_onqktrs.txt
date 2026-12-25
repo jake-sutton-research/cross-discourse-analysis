@@ -1,0 +1,22 @@
+DOCUMENT_ID: t1_onqktrs
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: TheWrongOwl
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.251279+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/onqktrs/
+WORD_COUNT: 156
+
+----- COMMENT TEXT -----
+
+Since these things depend ie. on the tier level of your account (you may not use the results commercially if you used the free plan of Suno), you have to keep track of that.
+
+You could self-record and self-produce your song in a DAW of your choice and OWN the result with ALL rights EVER or you take some AI help, but then you need to remember which (version of a) song you have made with what AI and what rights you actually have when you're compiling a to-be-commercial best of compilation in 20 years.
+
+Will you still remember with what (tiers of) tools you made your songs then ...?
+https://www.youtube.com/watch?v=k371vpEO_so
+
+Your statement that AI accompaniment is "sterile formulaic emotionless slop" simply doesn't hold.
+
+I have yet to experience an AI creation that has the ability to entertain me on the level of a human creation with all its feelings, flaws, expressions and possible interpretable-worthy meanings

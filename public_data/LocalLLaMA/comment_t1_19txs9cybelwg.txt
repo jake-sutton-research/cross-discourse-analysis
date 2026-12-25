@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19txs9cybelwg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: ttkciar
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.252212+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txs9cybelwg/
+WORD_COUNT: 58
+
+----- COMMENT TEXT -----
+
+Yes, the $10K fine per infraction is imposed upon end-users ("us users").
+
+It's not clear how they will enforce this. My expectation is that they will only enforce it incidentally, like if they bust someone for committing a different crime, and find "illicit" LLM weights while investigating that, they'd add those fines on top of the other charges.

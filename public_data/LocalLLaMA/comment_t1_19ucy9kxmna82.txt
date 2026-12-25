@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ucy9kxmna82
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: Kaljuuntuva_Teppo
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.976052+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19ucy9kxmna82/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+If Opus 5.6 will be blocking LLM related tasks, then it's goodbye to my Ultra plan. $ANT wont likely be missing my 230€ / month, but I reckon businesses might not be too happy about the change either.

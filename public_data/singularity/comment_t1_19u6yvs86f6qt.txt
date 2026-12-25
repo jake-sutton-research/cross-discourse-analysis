@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u6yvs86f6qt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: PythonNovice123
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.131652+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6yvs86f6qt/
+WORD_COUNT: 140
+
+----- COMMENT TEXT -----
+
+Security has never been about making something literally impossible. It is about making the effort high enough that nobody bothers. A regular guy cannot just go download some magic bespoke app and unshred four mixed cross cut documents in a few seconds. Strip cut sure, maybe with some janky GitHub repo if you know how to code. Real cross cut confetti with torn edges and zero context? You are either buying enterprise forensics software and spending hours clicking through manual matches, or you are spending weeks building and tuning a custom computer vision pipeline. ​Calling a generalist model slow because you are pretending the bespoke tool magically spawned into existence already coded and tuned is crazy work. Dropping the barrier from weeks of specialized engineering down to taking a photo and waiting twenty minutes is literally how threat models break.

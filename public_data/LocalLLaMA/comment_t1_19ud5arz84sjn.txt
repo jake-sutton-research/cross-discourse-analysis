@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ud5arz84sjn
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: asevans48
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.970783+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19ud5arz84sjn/
+WORD_COUNT: 116
+
+----- COMMENT TEXT -----
+
+He is in the us. The idea behind the corporation itself comes from the original charters where they were supposed to be for the public benefit. They can make bombs for israel and the government will still say this holds. Im not full blown anti-american, we are just really pro-corporate. The benefit of the shareholder for the current admin and the now very conservative courts is the benefit of the public. No one will say a thing if they hide their weights. Too late for that though. Nvidia and meta still support open weight modela. Gemma is free. Then there are foreign models. Open weight and free models are here to stay anthropic or no anthropic.

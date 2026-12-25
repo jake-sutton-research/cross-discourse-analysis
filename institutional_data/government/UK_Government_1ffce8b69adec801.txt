@@ -1,0 +1,105 @@
+DOCUMENT_ID: 1ffce8b69adec801
+SOURCE_TYPE: institutional
+PLATFORM: web
+ORGANISATION: UK Government
+SOURCE_CATEGORY: government
+DOCUMENT_TYPE: html
+TITLE: Generative AI policy
+AUTHOR: 
+PUBLISHED_DATE: 2026-12-17
+COLLECTED_AT: 2026-12-24T15:44:56.649586+00:00
+URL: https://www.communications.gov.uk/publication/generative-ai-policy
+WORD_COUNT: 1633
+
+----- DOCUMENT TEXT -----
+
+Using generative AI safely
+Government Communications is committed to using generative artificial intelligence (AI), responsibly to deliver better communications for the public. By upholding our public service values, we aim to set the standard for excellence, and build public trust and confidence.
+As government communicators, we should make the most of generative AI. We must use this technology responsibly to benefit the public.
+To help you understand and apply this policy effectively, the following definitions explain the key AI technologies covered in our principles.
+Key definitions
+Artificial Intelligence (AI) means computer systems designed to perform tasks that typically require human intelligence. Examples include visual perception, speech recognition, decision-making, language processing, pattern recognition and predictive capabilities.
+Generative AI refers to artificial intelligence systems that create new content, such as text, images, audio, code, virtual experiences and synthetic data, from user prompts.
+Agentic AI is an artificial intelligence system that can make decisions and perform actions with minimal human intervention. Agents are capable of understanding their environment, identifying the tools and functions available to them, and using those tools to take actions that achieve their objectives.
+What we will do
+Always use generative AI in accordance with the latest UK regulations, legislation and government guidance. This includes the AI Playbook for UK Government, Introduction to AI assurance and Framework for ethical innovation. Read our ‘Find out more’ section for a complete list of relevant materials.
+Act responsibly when using generative AI by aligning our work with the Civil Service Code and our guidance on propriety and ethics. These frameworks are underpinned by the core values of democracy, rule of law and individual liberty.
+Develop and undertake training on responsible use of generative AI, focusing on accuracy, inclusivity and mitigating biases. For example, making sure all generated content is reviewed by a person before publication, often called a “human-in-the-loop”. This review helps reduce potential bias against individuals or groups with protected characteristics or other personal attributes.
+Require all our contracted and framework suppliers to follow this policy and have safeguards in place to maintain compliance. Ultimately, our contracted and framework suppliers remain responsible for their own use of the technology.
+Use generative AI accurately and truthfully. This means not creating misleading content, or altering existing content in a way that removes or replaces its original meaning or messaging.
+Work with appropriate government organisations, strategic suppliers, technology providers, and civil society to understand developments in generative AI and the impact for government communications.
+Monitor research on public attitudes toward AI, and update this policy as technology and public expectations evolve.
+Creating content
+Government communicators can use generative AI to create more effective and engaging content for the public, but it must be used ethically and responsibly.
+The Framework for ethical innovation can help you decide when it is appropriate to use generative AI in your work.
+Generative AI can be used to help with a range of tasks including the following.
+Drafting text
+- Produce first-draft text or content to better reach our audiences.
+- Assess and tailor communications to make them inclusive, accessible, helpful and relevant, for example by generating automatic subtitles and translations.
+- Create plain English summaries of complex policy documents, with different versions tailored to a variety of audiences.
+- Inspire designers and content creators, and help them come up with new ideas quickly.
+Generating imagery
+- Create variations of campaign imagery optimised for different platforms and formats.
+- Produce region-specific visual content that resonates with local communities.
+- Design infographics that make complex government statistics more accessible.
+- Adapt existing visual content, such as resizing the aspect ratio of an existing image to fit different formats or screen sizes.
+Generating audio and voiceovers
+- Produce natural-sounding voice narration in multiple accents and dialects.
+- Design appropriate background sounds for video content.
+- Create audio versions of written materials for accessibility purposes.
+Producing video
+- Create sign language interpretations using digital avatars.
+- Produce localised versions of national government communications campaign videos featuring relevant regional contexts.
+- Create video simulations or before-and-after visualisations of government initiatives.
+- Improve the quality and fidelity of existing video or audio content.
+Brainstorming and exploring ideas
+- Quickly apply good practice from industry and Government Communications policies, guidance and frameworks to your work
+- Explore problems or topics, for example by offering diverse perspectives, opening up thinking, or providing critical analysis of a topic or proposed approach.
+- Identify previously unconsidered risks and threats associated with a topic.
+- Support qualitative and quantitative research and surveys, at greater scale, potentially through the use of conversational AI tools to encourage more detailed survey responses.
+Transparency and accountability
+Government communicators will act transparently. This helps build trust in our approach.
+Get consent for AI likenesses and avatars
+We will get written consent from a person before using AI to copy their voice, face or image, known as their likeness, for the purposes of delivering government communications.
+In the limited number of cases we currently expect, a record of this consent will be made available to the public through an official channel. For example, this could be listed on the Government Communications website, and included in the description and alt text of the content.
+This helps make sure that people can tell the difference between legitimate government communications and deep-fakes or other misinformation and disinformation. Misinformation is false information shared by mistake. Disinformation is false information shared on purpose to deceive people.
+Our aim is to reduce the risks that could come from greater use of AI avatars in government communications.
+Declare the use of generative AI
+We will carefully consider and declare our other uses of generative AI within government communications when doing so supports the key messages of a campaign. We will adhere to any international legislation relating to the use and declaration of generative AI in the regions where our campaigns operate. Read the ‘Find out more’ section for examples.
+Inform users about AI-powered services
+We will clearly notify the public when they are interacting with an AI-powered service rather than a person. This will include telling people to what extent, and for what purposes, these interactions may be logged or used. For example, this could include using anonymised data on interactions to improve the quality of a service.
+Publish policy updates
+We will publish a log of changes to this policy on the Government Communications website. Generative AI is a fast-developing field, and our approach will evolve and adapt to keep in line with emerging technologies, risks, thought leadership, and official government guidance.
+Allow web crawlers
+We will allow AI web crawlers in robots.txt on our campaign websites. This helps to make sure trusted and authoritative information from government official sources and campaigns can be accurately surfaced to the public in AI-powered search overviews and similar technologies.
+What we will not do
+We will never use generative AI technologies in ways that conflict with our values, the Civil Service Code or our guidance on propriety and ethics.
+We do not publish communications to the public without human oversight. Human review is mandatory to ensure accuracy, support inclusivity and mitigate biases before any public release.
+For static materials like press releases, printed posters and direct mail, human oversight must take place throughout the drafting and sign-off stages. Both the author and communications lead responsible for the communications activity must review the work before publication.
+For interactive or automated tools like chatbots, conversational assistants and dynamic digital adverts, human oversight must govern system design, configuration and testing. Technical developers and the responsible communications lead must also evaluate the content before it goes live.
+We never share private, protected or sensitive information with third-party AI providers without having appropriate data sharing and security agreements in place.
+Find out more
+The following guidance and legislation is relevant to the use of generative AI at the time of writing.
+UK ethics and governance guidance
+- GOV.UK Service Standard guides teams to design public services that are accessible, secure and user-focused.
+- Ethics, Transparency and Accountability Framework for Automated Decision-Making helps departments test automated systems, prevent bias and ensure accountability.
+- Data and AI Ethics Framework for government advises civil servants on how to use data responsibly throughout a project lifecycle.
+- Information Commissioner’s Office (ICO) AI guidance explains compliance with the UK General Data Protection Regulation (UK GDPR), data minimisation and privacy impact assessments when using automated tools.
+- Human-centred approaches to scaling AI provides tools to manage risk, support adoption and address the human impact of AI systems.
+- Algorithmic Transparency Recording Standard (ATRS) sets out how public bodies must document and publish details about their algorithmic tools.
+- ISBA Advertising Industry Principles outlines industry expectations for using generative AI in creative campaigns and commercial marketing.
+International legislation
+If your campaign operates outside the UK, you must follow local legislation in those target regions.
+- EU AI Act (Article 50) requires clear labelling and declarations for AI-generated content published across European Union member states.
+- California AI Transparency Act (SB 942) enforces transparency and disclosure standards for synthetic media accessible within California.
+- South Korea AI Basic Act mandates synthetic labelling on all AI-generated content and services impacting the domestic market.
+As government communicators, we will identify relevant legislation where our campaigns operate, and comply with new AI laws as they emerge.
+Contacts and contributors
+Thanks to colleagues from across Government Communications, the Cabinet Office and wider government departments who contributed to this policy.
+For questions about this policy, contact the Government Communications AI policy team at ai.gcs@cabinetoffice.gov.uk.
+Change log
+Last updated: November 2026
+Changes in this version:
+- Added guidance on complying with international AI regulations and legislation.
+- Updated links to current UK and international publications.
+- Revised copy to align with plain English standards across all sections.

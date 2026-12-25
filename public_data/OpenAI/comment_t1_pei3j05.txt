@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pei3j05
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: PhoenixProtocol
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.587007+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pei3j05/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+No it's not. If you find a zero day with i.e. RCE, you can just release it publicly, or sell the exploit. Or use a broker like hackerone.
+
+There's a reason bug bounties are incentivized, and a reason companies don't care and don't or barely pay something.

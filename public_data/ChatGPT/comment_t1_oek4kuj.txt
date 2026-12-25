@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_oek4kuj
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: BWW87
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.894486+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oek4kuj/
+WORD_COUNT: 52
+
+----- COMMENT TEXT -----
+
+ChatGPT adjusts their responses per your input over time. What I get isn't what others will get. So other instructions were indirectly given to it just not in that chat.
+
+This chat says just as much about you as it does ChatGPT. If it's not reproducable then the fault isn't with ChatGPT.

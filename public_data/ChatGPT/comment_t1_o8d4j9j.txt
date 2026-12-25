@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o8d4j9j
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: genuine_penguine
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.060791+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o8d4j9j/
+WORD_COUNT: 51
+
+----- COMMENT TEXT -----
+
+GPT5 had different tiers. They advertised how great it was, but those benchmarks were for the $200/mo model. 
+
+The $20/mo GPT5 was actually much worse than the previous 20/mo models like o3.
+
+So they manipulated people to thinking they were getting something better but it was really just hot cheap garbage

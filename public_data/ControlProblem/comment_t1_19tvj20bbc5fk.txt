@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tvj20bbc5fk
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: yetisrawr
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.886261+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tvj20bbc5fk/
+WORD_COUNT: 68
+
+----- COMMENT TEXT -----
+
+People greatly over estimate what a bipedal robot is capable of. There is a very good reason that they always do tech demos on flat floors and controlled environments. I am an electrical engineer that specializes is automated systems and machine movement. Good luck marching these down any street with pot holes or through lightly wooded areas. There is a reason that Ukraine utilizes wheeled and tracked bots.

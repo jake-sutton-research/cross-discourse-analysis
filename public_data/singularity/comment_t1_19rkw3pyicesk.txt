@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rkw3pyicesk
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: NetflowKnight
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.253280+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkw3pyicesk/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+ignore the people who say yes, they probably couldn't explain to you know what an OSI layer is and know FUCK ALL about Cybersecurity.
+
+If your smart TV is not connected to wifi directly, it can't spy on you.

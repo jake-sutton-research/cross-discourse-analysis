@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o6krrbc
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Ergaar
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.160825+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6krrbc/
+WORD_COUNT: 130
+
+----- COMMENT TEXT -----
+
+Because they just state i have a phd in it but then claim one of the dumbest things even amateurs know is impossible just by the way llms are made.
+
+The only way you could claim they are intelligent is by playing with the definition of what intelligence even means. Intelligence like we all understand it, as in "there is something going on behind the screen" is not what these people mean when they call it Intelligent. Either this guy is claiming actual intelligence like we understand it a he is a fraud and does not have a phd on the field or they do have the claimed credentials and just don't understand or intentionally use a different definition for intelligence to argue. Either way their opinion is dumb af

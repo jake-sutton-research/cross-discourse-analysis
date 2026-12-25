@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_ote59s4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: Dsphar
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.254043+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/ote59s4/
+WORD_COUNT: 67
+
+----- COMMENT TEXT -----
+
+Downstream of a filter to stop such injections? Yes.
+
+Filter out the attacks, then later you can more reliably trust messages.
+
+An example of this would be a backend system using http behind a reverse-proxy. In front of the proxy you require https, but behind it, you can cut the extra workload of requireing https encryption if you know that the network behind the proxy is secured.

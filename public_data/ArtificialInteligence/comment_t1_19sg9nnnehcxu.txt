@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19sg9nnnehcxu
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: Uhokay1970
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:32:26.328490+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xscxhx/comment/19sg9nnnehcxu/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+The cost high because anyone that might have been willing to be your employee is no longer talking to you. Hard to grade interviews when all 10 candidates last about 20 seconds before they are just ansering with f bombs and telling the AI to pound sand.

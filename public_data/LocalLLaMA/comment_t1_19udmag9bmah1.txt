@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19udmag9bmah1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: Baumpaladin
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.979931+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19udmag9bmah1/
+WORD_COUNT: 104
+
+----- COMMENT TEXT -----
+
+Genuinely, I don't care how good the value of cloud model subscriptions currently are, because I know they won't stay like this forever.
+
+Even if running local models of somewhat comparable performance is worth years of cloud model subs today, while also being slower, at least it will stay consistent. Anthropic, OpenAI and Google aren't in a competition, they are more like a cartel akin to Samsung, Hynix and Micron.
+
+Most I know, would argue that this view is stubborn, and it kind of is. But, their reasoning is usually based on the value-cost-ration, with no interest in privacy or control over the product.

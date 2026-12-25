@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19txkr5vojs6a
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: Spanky2k
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.234592+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txkr5vojs6a/
+WORD_COUNT: 142
+
+----- COMMENT TEXT -----
+
+Yeah that's fair. I know about them just because I remember them being talked about in the earlier days of Bluray. 100GB isn't actually that crazy for a CD sized format seeing as regular Blurays are up to 50GB.
+
+For archival purposes, as long as discs are stored reasonably well (basically just a dry place out of sunlight) then they should be very long lived. Standard BDXLs are about £1/$1 per disc and M-Disc archival ones are about £6/$8 per disc. Assuming 100GB per disc, that's £10-£60 per terabyte for something that should last 20-100 years. A server grade hard drive is about £40 per TB but would only be expected to last about 5 years reliably. They're different use cases, of course, but offline stable storage is still used all over the world. Hell, tape drives are still used in places!

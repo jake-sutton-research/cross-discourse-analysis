@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tzxin6g1rhc
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: tekzer0
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.246852+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19tzxin6g1rhc/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+The most likely way society would collapse would be a solar flash or something like that which would render all electronics useless, most of which that have a circuit board would cause a lot more damage.

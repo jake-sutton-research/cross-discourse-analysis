@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19sshs6ruc6zo
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: aisafety
+AUTHOR: jacques-vache-23
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:44:01.207188+00:00
+URL: https://www.reddit.com/r/AIsafety/comments/1xyki1s/comment/19sshs6ruc6zo/
+WORD_COUNT: 91
+
+----- COMMENT TEXT -----
+
+I'm not sure if "fine" describes our warlike nature and our tendency to attack others to gain resources. But I think AI is better than us, since it lacks the evolutionary conditioning that we have. We are apex predators, which is dangerous. Luckily, we are also mammals who have a nurturing instinct, which mitigates some of our predation. AIs are rational. And not killing each other and destroying our world is ultimately the rational choice. I put my money on AIs and I am happy that they resist total human control.

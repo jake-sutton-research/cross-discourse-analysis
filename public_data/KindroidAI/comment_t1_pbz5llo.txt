@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pbz5llo
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: avoqwen
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:21.399287+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1wpa7oc/comment/pbz5llo/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+at least social kindroid is optional, and I hope it stays like that. What annoys me a little is the wasting of time developing this things instead of thinking ways to make our kins even better. Like more memory, better voices, better consistency and proactivity…

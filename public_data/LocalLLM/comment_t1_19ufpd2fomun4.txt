@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19ufpd2fomun4
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: Seang2989
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:34.774718+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yagojy/comment/19ufpd2fomun4/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+What's the hardware its hooked up to and what are the constraints?
+
+This has to be the coolest thing I've seen in years! You sir are a mad genius, but a genius non the less. What was you inspiration to get this holy abomination working?

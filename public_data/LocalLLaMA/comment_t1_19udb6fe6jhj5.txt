@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19udb6fe6jhj5
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: Roman53275
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:50.004322+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19udb6fe6jhj5/
+WORD_COUNT: 59
+
+----- COMMENT TEXT -----
+
+I believe big companies already have a consensus (without even any conspiracy) on this restrictions, because it is an open models that threat them mostly. And actually they are - listen to what MS, Google are saying. Literally the same, but it is Anthropic who decided to put this in public and now play a role of a scapegoat.

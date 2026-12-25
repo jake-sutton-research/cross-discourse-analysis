@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19txq303rvjwg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: T0macock
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.788558+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19txq303rvjwg/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+No they don't.
+
+I work in industrial robotics. Humanoid robots are a bad design. We can make specialized kit that works better and faster for cheaper.
+
+Swap out a tool head and it can do different tasks.
+
+Humanoid robots are cool and all... Just not super practical.

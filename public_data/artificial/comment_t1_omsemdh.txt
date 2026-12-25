@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_omsemdh
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: SadSongsMakeMeGlad
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.241040+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omsemdh/
+WORD_COUNT: 77
+
+----- COMMENT TEXT -----
+
+Ha, that’s the monkeys writing Shakespeare argument, just wearing AI clothes. Creativity may appear random at times, but even those moments come from tiny, imperceptible choices, based on judgement that we can’t explain, except that one way “feels right” and the other way doesn’t. I don’t think AI will ever have that ability, whatever it is. In our lifetime anyway. It will be interesting to see what the future holds.
+
+I found the CEOs take surprisingly thoughtful.

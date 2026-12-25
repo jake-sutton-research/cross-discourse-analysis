@@ -1,0 +1,31 @@
+DOCUMENT_ID: c3425e84616683d8
+SOURCE_TYPE: institutional
+PLATFORM: web
+ORGANISATION: Microsoft AI
+SOURCE_CATEGORY: ai_companies
+DOCUMENT_TYPE: html
+TITLE: 2026 Responsible AI Transparency Report
+AUTHOR: 
+PUBLISHED_DATE: 2026-12-08
+COLLECTED_AT: 2026-12-24T16:00:43.399918+00:00
+URL: https://www.microsoft.com/en-us/corporate-responsibility/topics/responsible-ai/reports/transparency-report
+WORD_COUNT: 323
+
+----- DOCUMENT TEXT -----
+
+Share
+Key trends over the last year
+AI diffusion accelerates as gaps widen
+As AI capabilities continue to evolve and AI adoption continues to rise, our Global AI Diffusion Report highlights a widening divide in who is accessing and benefiting from AI, with disparities across geographies and languages. Investment and partnership are critical to closing gaps and addressing challenges in the Global South.
+Chatbot use for personal support grows
+Conversational AI services have become a primary interface for interacting with AI models, with people increasingly turning to chatbots for personal advice, health-related questions, and emotional support. These uses offer clear potential benefits while also raising important risks.
+Generative and agentic AI capabilities expand
+As AI becomes more capable, risks and mitigations are evolving. Because generative AI applications increasingly link multiple models, tools, and data sources and agentic systems add greater interconnection, action, and autonomy, risk is increasingly shaped by access, permissions, memory, and use over time, requiring more dynamic governance.
+Exposure to AI misuse increases
+As AI technologies have become more accessible and capable, malicious actors have increasingly used them to scale fraud, impersonation, deepfakes, and socially engineered attacks. These technologies can enable more realistic attacks at scale, disproportionately affecting vulnerable groups and eroding trust in AI.
+AI regulation evolves rapidly
+Regulatory activity continues to intensify, with new legislation emerging as existing requirements shift to enforcement. Uncertainty persists around interpretation, timelines, and interoperability across jurisdictions even as deployers and end users require trust and assurance.
+Taken together, these trends reflect a shift from an era focused primarily on model capabilities to one increasingly defined by application deployment, real-world use, and societal impact.
+Natasha Crampton, Chief Responsible AI Officer, reflects on the people, practices, and systems behind our responsible AI work, and how this report helps show that work in action.
+Navigate the report topics
+Take a deeper dive into our 2026 Responsible AI Transparency report. Navigate to specific sections of the report below.

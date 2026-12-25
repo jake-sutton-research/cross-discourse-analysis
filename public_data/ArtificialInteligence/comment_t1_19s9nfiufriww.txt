@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19s9nfiufriww
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: Arthropodesque
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:28.080974+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xpt7o2/comment/19s9nfiufriww/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+Yeah. GPT-2 was out in early 2019 when the last season aired. What were you using it for? Are you still using AI tools? I'm looking into running Qwen 4 soon on my rtx 3090 PC and some video models.

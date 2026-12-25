@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p8antzg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: Altruistic_Pitch_157
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:51.882257+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1w97ssh/comment/p8antzg/
+WORD_COUNT: 62
+
+----- COMMENT TEXT -----
+
+What happens when the barrier to entry is too low? When literally anybody with an idea can tell their story? Its great that people can express themselves, but with so much content coming I think only a very few will create things that pull significant views and break out. People are already drowning in media content. How much more can we absorb?

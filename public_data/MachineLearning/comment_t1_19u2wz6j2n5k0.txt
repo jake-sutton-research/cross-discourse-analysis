@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u2wz6j2n5k0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: ewankenobi
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:37.137221+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yjh08x/comment/19u2wz6j2n5k0/
+WORD_COUNT: 66
+
+----- COMMENT TEXT -----
+
+Even publishing code doesnt mean you can reproduce it. I've got access to multiple servers and find experiment results vary slightly by GPU. My assumption is rounding errors accumulate slightly different depending on the hardware. It's all Nvidia GPUs but different specific cards.
+
+Also need to publish a requirements file or some kind of environment to make sure people recreating it have exact same software versions

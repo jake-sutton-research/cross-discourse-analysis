@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_p2g79jl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: WritingWithAI
+AUTHOR: ofthefleshofthesoul
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T19:00:49.341544+00:00
+URL: https://www.reddit.com/r/WritingWithAI/comments/1vg3xfs/comment/p2g79jl/
+WORD_COUNT: 57
+
+----- COMMENT TEXT -----
+
+Even if all of that is true, there's no excuse for not proofreading the final and having an editor proofread it as well. That's just the basic level of professionalism expected in publishing.
+
+Also, a truly skilled AI user would know how to prompt the AI so that it doesn't waste tokens on this kind of feedback.

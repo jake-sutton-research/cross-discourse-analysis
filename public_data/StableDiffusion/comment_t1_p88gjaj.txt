@@ -1,0 +1,16 @@
+DOCUMENT_ID: t1_p88gjaj
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: princetrunks
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:51.872725+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1w97ssh/comment/p88gjaj/
+WORD_COUNT: 149
+
+----- COMMENT TEXT -----
+
+Been a developer / coder and at times an animator and video & sound editor since 2001. This is perfect. after working in the field this is exactly how it is. The artists don't need the studios anymore and the studios; the rich, (sometimes human trafficking) creatures.. are freaking out. Some are even bribing influencers to talk the anti-ai fear mongering. I've worked with some of the biggest companies / people on the planet in both products and entertainment...they ran a 100+ year racket of "listen to us and you'll be 'famous'".. that racket is now about to e destroyed and so be it.
+
+....
+Also.. OP.. any (good way) you found like here to go beyond 15 seconds? I've been getting great results on my 3090 after a number of optimizations and tricks but the extended (and coherent) video is next in that step. I guess.. workflow? (lol)

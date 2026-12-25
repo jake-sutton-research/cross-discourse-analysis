@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pgfxjx6
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Obosratsya
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.724736+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pgfxjx6/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+Games have been easy to pirate for a long time. Just need to make it worth buying.
+
+This might be a nightmare for publishers, its a great opportunity for more people to make the games they want.

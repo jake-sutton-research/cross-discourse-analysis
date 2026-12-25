@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o27rtoz
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: bystander993
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.866833+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o27rtoz/
+WORD_COUNT: 49
+
+----- COMMENT TEXT -----
+
+You're ahead of most but in the wrong job. Your skillset and desire is better suited to build and sell AI solutions not to integrate AI solutions for another business purpose.
+
+Build the smart AI router, make your own business, or work for one of the big AI companies.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rlia2b4tl29
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: xanfiles
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.202314+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rlia2b4tl29/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+Arguing against TOS using hysteria and extreme examples will also work. You think corporate lawyers wouldn't have thought through that?
+
+Basically you are giving your data for enhanced services from the product. Any court will rule that as a fair exchange.

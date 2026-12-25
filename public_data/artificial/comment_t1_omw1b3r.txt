@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_omw1b3r
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Valuable_Relation634
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.256704+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omw1b3r/
+WORD_COUNT: 79
+
+----- COMMENT TEXT -----
+
+The framing in this video feels like it's missing something obvious: people weren't rejecting AI tools, they were rejecting being squeezed. When every creative decision gets second-guessed by a spreadsheet, the tool becomes the enemy.I work with AI systems daily. The ones that actually get adopted are the ones that make creative people feel *more* capable, not less. What I'm still figuring out is where that line is—is it purely about control, or is there something deeper about authorship?

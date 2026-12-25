@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_peh8zdr
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: WesleyBiets
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.577182+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/peh8zdr/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+How about we don't report anything to any of these tech companies since they are too stingy to actually pay for it and too stupid to find it themselves. Instead he could have made a fuck ton more if he went the other way.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u231p2b2uhv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: yoshiK
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:37.140194+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yjh08x/comment/19u231p2b2uhv/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+Because it's playing to the peanut gallery. If you're actually working in the field, then you think "that guy is pretty good" or "skip anything this guy produces." A silly coarse measure like country is not holding any valuable information.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pfhe07j
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: Lebronamo
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:42:05.355844+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1x4662c/comment/pfhe07j/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+My boss yelled at me for putting a feature in something once, then someone sends me a picture of him standing in front of a whiteboard having just written down that he wanted that feature

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7uygwv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: InsensitiveClown
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.216096+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7uygwv/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+Translation: our systems will be used to maim and murder, and we were terrified about the obvious legal and civil implications, but the DoW promised us they would take all responsibility and we would be in the clear.

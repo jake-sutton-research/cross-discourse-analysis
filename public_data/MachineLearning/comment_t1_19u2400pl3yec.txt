@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u2400pl3yec
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: needlzor
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:37.148680+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yjh08x/comment/19u2400pl3yec/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+I'm curious to see how much of it is "proper" research misconduct vs shoddy programming. In a lot of cases it feels like running the experiments wouldn't be much more complex than making up the numbers, especially nowadays. It's making me think I should probably check my grad students' code more often though.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o4x1t5z
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Dildo-beckons
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.891959+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o4x1t5z/
+WORD_COUNT: 101
+
+----- COMMENT TEXT -----
+
+How is this any different to any other tech industry? What you just explained is all IT jobs lol. What rock have you been under to not have someone make absolutely ridiculous requests. Why can't we just run ethernet to that building 3km away? Why can't I take a copy of the entire archive home? Can we setup an email system in-house? Can you connect my 15 year old byo laptop to the network please?
+
+I have no idea what job you had before this AI stuff but definitely go back to that. Sounds like you worked in a fairytale book.

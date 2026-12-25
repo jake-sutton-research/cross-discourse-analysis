@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ud98zkb8m84
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: ccalo
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.981505+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19ud98zkb8m84/
+WORD_COUNT: 59
+
+----- COMMENT TEXT -----
+
+Absolutely evil. But, if they are going to be anti-competitive, I'd prefer the model just say it won't help so I can cancel my account and try another one, as opposed to subtly fucking with the results. That said, I'd really prefer Dario not be a cunt and let us use what they stole and people pay for lol

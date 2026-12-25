@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_oujbi1p
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: SubstanceDilettante
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.238748+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/oujbi1p/
+WORD_COUNT: 163
+
+----- COMMENT TEXT -----
+
+lol
+
+“If it isn’t Anthropic”. If it’s Claude, Chat GPT, Gemini, Qwen, doesn’t matter they have access to your system prompt.
+
+This discussion isn’t even about the system prompt of the model. Not exactly sure why this is brought up.
+
+The system prompt is dependent on the tool that calls the ai provider. E.G opencode, Claude code, Pi Agent, Custom message, heck you can set the system prompt in LM Studio or whatever tooling you use for self hosted models / interacting with the model.
+
+With the above statement, even if you have access to the system prompt the AI provider, in this case Anthropic doesn’t know if it is an actual user or a model calling a tool to collect data to train off of it. Anthropic can only guess if it is based on previous experiences with said situations. So in this situation whatever internal system thinks it is an ai model and is trying to use a prompt injection attack.

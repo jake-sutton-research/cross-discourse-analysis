@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_omsvqwp
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: smocca
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.242802+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omsvqwp/
+WORD_COUNT: 85
+
+----- COMMENT TEXT -----
+
+One problem is that these models are massive and singular. You take a person's experience and it's unique but rich. An AI model is rich but not unique. So you have this problem where the things coming out of AI all sound similar. He says at the end that hits are unexpected. It's really rare to see something come out of current AI that is widely unexpected. Most of it is neat but kind of filling in the margins. Novel ideas from AI are hard.

@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19ud1tdj6z6gy
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: livingbyvow2
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.967833+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19ud1tdj6z6gy/
+WORD_COUNT: 124
+
+----- COMMENT TEXT -----
+
+That's so naive.
+
+The thing you don't understand is guys like Dario always end up being digested by the machine and adopting what maximizes shareholder value and justifying it post hoc.
+
+I wouldn't be surprised if he convinced himself that becoming a monopolistic enterprise and sucking as much of the economic value from as AI as possible is justified as he sees himself as the nice guy, and thinks that if he gets all the capital he will put it to work better than others.
+
+EAs have always been the kind to think that (I) the end justifies the means, and (II) they know better than everyone else what is good for the world. SBF / FTX was a valuable precedent from this perspective...

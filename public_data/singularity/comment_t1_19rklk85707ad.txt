@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rklk85707ad
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Patriark
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.234818+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rklk85707ad/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+Does it help to remind you that every WiFi antenna can be used to create a 3d map of its surroundings? It even “sees” through walls.
+
+Then think about all devices that have WiFi out there.

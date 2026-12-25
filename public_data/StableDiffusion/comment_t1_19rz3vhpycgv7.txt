@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rz3vhpycgv7
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: MainlyMyself
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:41.654106+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1xka3rd/comment/19rz3vhpycgv7/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+The thing about the early videos and even images, is that it somehow feels more creative, since it's the kind of thing that humans rarely do deliberately. It feels like a genuinely different form of art, rather than the 'human+' style that is seen with newer models.

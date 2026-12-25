@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o6k8iw1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: stilltwerkin
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.164254+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6k8iw1/
+WORD_COUNT: 100
+
+----- COMMENT TEXT -----
+
+so, you're saying a requirement to be "intelligent" is to be (1) anchored in reality; and (2) never make human-type mistakes?
+
+you and i are disagreeing on the definition of what constitutes intelligence. for me (and the field of ML), intelligence is anything that can perform at a particular degree of success on a particular task, having never seen that exact data in its training set. i.e., this constitutes learning, hence the name machine learning. intelligence is defined by the ability to exel at that task, and it seems your definition requires nearly 100% accuracy on everything in the universe?

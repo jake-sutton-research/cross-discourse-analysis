@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u2t63v5og9t
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: lincruste
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.285285+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19u2t63v5og9t/
+WORD_COUNT: 51
+
+----- COMMENT TEXT -----
+
+Thank you, all of these threads now make sense. I don't have a congressman because I'm not from the USA, but I sincerely hope local LLM won't be banned in your country (which would likely affect the rest of the world anyway). Full SaaS and monthly fees are not for me.

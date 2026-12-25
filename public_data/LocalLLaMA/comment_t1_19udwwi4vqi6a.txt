@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19udwwi4vqi6a
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: red_hare
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.997046+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19udwwi4vqi6a/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+My (masters) students use Claude to help them do and perform research to get jobs at model training companies like Anthropic.
+
+How the hell are we supposed to upskill this generation without the damn tools of this generation.

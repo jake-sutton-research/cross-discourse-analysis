@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rkwjjra9g4g
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: NatseePunksFeckOff
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.267497+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkwjjra9g4g/
+WORD_COUNT: 62
+
+----- COMMENT TEXT -----
+
+what does that have to do with anything? if anything then you could make a point that OpenAI is being guided by morals and are enforcing this "Cyber Abuse" rule more broadly to avoid allowing immoral actions, even at a cost of some morally neutral ones. "Guided by morals" doesn't mean "as long as it's not immoral then it should be allowed".

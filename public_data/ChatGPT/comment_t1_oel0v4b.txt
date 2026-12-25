@@ -1,0 +1,25 @@
+DOCUMENT_ID: t1_oel0v4b
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: BenFoldsFourLoko
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.869651+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oel0v4b/
+WORD_COUNT: 132
+
+----- COMMENT TEXT -----
+
+It's not eerie. Even an ounce of common sense will recognize this as a factor of controversy/hostility/negativity, rather than one of censorship or weird shit.
+
+There aren't lots of people out there saying Italy is bad, or Poland, or France. There are lots of people saying Israel is bad, and it immediately devolves into really big discussions about politics, morality, war, etc.
+
+It's a bias, I would say a bias against getting pulled into controversial or contentious shit.
+
+You'll see people act the same way, and not want to get pulled into arguments or negativity.
+
+And I'm sure it's been trained to steer clear of being controversial. But ChatGPT will still discuss these matters very easily.
+
+ 
+
+The pushback, amusing, comes from someone trying to mess with it in the most midwit fashions.

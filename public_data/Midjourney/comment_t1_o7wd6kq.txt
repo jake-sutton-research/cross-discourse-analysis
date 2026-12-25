@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7wd6kq
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: Midjourney
+AUTHOR: Dazzling_Zone_3041
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T19:00:02.883889+00:00
+URL: https://www.reddit.com/r/midjourney/comments/1rh1gjk/comment/o7wd6kq/
+WORD_COUNT: 202
+
+----- COMMENT TEXT -----
+
+Here is the prompt i used :
+
+A dramatic, wind-swept oil painting in the style of Belle Époque Realism, mimicking the loose, confident brushwork of John Singer Sargent and Joaquín Sorolla. In the foreground, bathed in the last rays of warm sunlight, two elegant women in flowing pastel 19th-century gowns sit across a small round table covered by a pristine white tablecloth that snaps and billows violently in the gale. The women are gossiping together, one is clutching her hat, the other is holding her and teacup. their dresses rippling with fluid, painterly motion. The background presents a terrifying contrast: the lush meadow and swaying willow tree give way to a darkening horizon where the deep azure sky is consumed by a wall of enormous, hyper-detailed white and bruised-purple cumulonimbus clouds. Descending from the base of this supercell are several massive, swirling tornadoes touching down in the distance. The funnels are rendered with thick, aggressive impasto strokes of charcoal, slate-grey, and ominous green, tearing through the landscape. The lighting is a high-contrast 'sublime' spectacle--bright, golden light illuminates the women and the flying white tablecloth in the foreground, standing out sharply against the deep, shadowed gloom of the approaching storm in the background.

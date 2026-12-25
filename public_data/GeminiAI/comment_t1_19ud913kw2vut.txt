@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ud913kw2vut
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: Shadow_CZ
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:08.681075+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1yos1dv/comment/19ud913kw2vut/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+To be honest there is element named Krypton, that wouldn't be an issue. But the Argon -> Carbon switch doesn't make sense naming vise or that neon is the medium model and that carbon is the large one.

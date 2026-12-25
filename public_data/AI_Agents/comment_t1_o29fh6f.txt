@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o29fh6f
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: pcgnlebobo
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.844082+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o29fh6f/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+My thoughts exactly. I'd use ai to train the logic in phases until it was solid and hardcode the logic or run scripts or something instead of call an llm on runtime for this type of task.

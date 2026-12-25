@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o7tjzrg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Ashmizen
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.163344+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tjzrg/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+Autonomous weapons, aka no skynet.
+
+Which realistically is a terrible idea anyway - LLM is nowhere close to being able to be granted control over weapon systems.
+
+This is different from designing weapons - in an interactive process of design and testing, LLM would be very helpful.

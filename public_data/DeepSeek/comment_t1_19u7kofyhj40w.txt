@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u7kofyhj40w
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: hennabeak
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:31.527776+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1ym53ur/comment/19u7kofyhj40w/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+I actually think Grok is Deepseek in disguise.
+
+One time I asked Grok to translate a tweet, and it threw some Chinese letters in the mix. Something that I had only seen put of Deepseek.

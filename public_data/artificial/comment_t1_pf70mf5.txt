@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pf70mf5
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: NextWeather7866
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.721039+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf70mf5/
+WORD_COUNT: 75
+
+----- COMMENT TEXT -----
+
+Games are one thing, B2B software is another. Easy enough for models with computer use to scope out all functions of a management system and just RE. That's with cloud.
+New laws? ban prompts, or outputs? OAI, Ant have already been reverse engineering popular software and integrate it into their platforms.
+It's just not going to happen, Government doesn't move fast enough, effectively enough. Software is going to the price of a subscription to make.

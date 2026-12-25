@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19uj821d9q1nk
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: akohlsmith
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.844664+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19uj821d9q1nk/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+same, I dropped Qwen4 GSQ-RCO for Muse-Glimmer. Qwen4 is faster but it spends all of that speed on second-guessing itself, similar to 3.8FN. It's a good model, but Muse is definitely better. Both IQ3_XXS with dflash draft models on a 32GB 4080S.

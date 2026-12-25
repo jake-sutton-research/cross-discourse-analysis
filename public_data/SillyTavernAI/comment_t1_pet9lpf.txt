@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_pet9lpf
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: SnowingDandruff
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.441048+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/pet9lpf/
+WORD_COUNT: 68
+
+----- COMMENT TEXT -----
+
+Daaaang! I couldn't imagine the time and effort that it took to make this post, thank you so much. Have any plans on visiting 'older' and/or 'smaller' presets such as Stab's EDH, Lucid Loom, Mariana Engine, and/or Evening Truth's?
+
+Not sure if I can direct link Evening Truth's. Heh.
+
+EDITED: Saw a comment below somewhere that ET's was excluded because it's more of a prompt than a preset.

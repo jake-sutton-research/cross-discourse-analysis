@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_oembiw6
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: gointhrou
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.882182+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oembiw6/
+WORD_COUNT: 79
+
+----- COMMENT TEXT -----
+
+Alright. Other than math, where can you find trustworthy information?
+
+Where can you learn trustworthy facts about history? Politics? Literally any of the humanities?
+
+Nowhere. There is no such thing as trustworthy information outside of hard sciences. And even there, it is perfectly common to have misconceptions that evolve over time. We see every other week that Astronomers discover they were wrong about this or that.
+
+It’s good to doubt. It’s not good to apply bias to your doubt.

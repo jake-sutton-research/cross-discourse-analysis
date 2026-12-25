@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19ugiaj18htvl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: silviot
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.982144+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19ugiaj18htvl/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+Yeah, what we heard in this sub lately is very alarming. I'm leaving a couple of archive.today frozen pages for future historians:
+
+Claude sabotaged latest Strata 0.2.35 release: https://archive.is/qbw61 Claude also sabotaged my inference engine, Tintero: https://archive.is/OMcvG

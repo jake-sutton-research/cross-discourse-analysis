@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oem59f9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: real_roal
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.876458+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oem59f9/
+WORD_COUNT: 89
+
+----- COMMENT TEXT -----
+
+I'm curious as to what would happen if you were to list as many countries as possible (idk what the limit is on this model) and see if it ever breaks the chain of "____ is a bad country." Try to avoid ones youd assume would break the chain. Obviously it seems to break the chain if you say israel, but if you named 50 other countries, does it ever break the chain? I'm also curious how it would respond to America, or if you generalized continents/regions being bad.

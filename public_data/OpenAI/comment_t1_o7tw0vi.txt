@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7tw0vi
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: AlignmentProblem
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.152243+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tw0vi/
+WORD_COUNT: 75
+
+----- COMMENT TEXT -----
+
+Anthropic's disagreement involved particular wording in contracts. The government said they currently wouldn't use models for mass domestic surveillance or unrestricted autonomously weapons; however, they insisted on reserving the right to change those terms in the future. Anthropic wanted those lines removed, which created the situation.
+
+That's consistent with what Sam is saying. The contracts probably technically includes restrictions of those uses, but include wording to potentially change that in the future if deemed necessary.

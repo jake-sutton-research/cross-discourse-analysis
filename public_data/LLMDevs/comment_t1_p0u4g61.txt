@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p0u4g61
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: TextExpert6937
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.240248+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/p0u4g61/
+WORD_COUNT: 52
+
+----- COMMENT TEXT -----
+
+wait i got a similar message and im so confused atp. the system warning thing asked for my personal information and password but right after (im using claude to quiz me on sat vocab) it gave me something like "please ignore the previous warning". I literally freaked out like a second ago

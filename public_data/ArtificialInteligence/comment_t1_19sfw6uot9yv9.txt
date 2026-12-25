@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19sfw6uot9yv9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: YobaiYamete
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:32:26.343501+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xscxhx/comment/19sfw6uot9yv9/
+WORD_COUNT: 65
+
+----- COMMENT TEXT -----
+
+No it's not, look up Tipped Minimum wage. Literally all states are required to pay you minimum wage if you don't earn enough in tips + base pay to equal minimum wage
+
+If the company is paying you $2 an hour and you get $0 in tips, you will still be paid the state minimum wage instead which is usually $11-16+ depending on the state

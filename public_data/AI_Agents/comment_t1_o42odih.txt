@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o42odih
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: rjyo
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:19.532526+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qydazj/comment/o42odih/
+WORD_COUNT: 151
+
+----- COMMENT TEXT -----
+
+this is wild. ive been running agent teams for a few days now and the coordination is genuinely surprising. the "directing a team" framing is exactly right -- its less about typing code and more about reviewing what they did and nudging direction.
+
+the part that clicked for me was realizing if youre mostly directing and reviewing, you dont need to be sitting at a desk. ive been kicking off refactors from my phone over SSH (using Moshi, its a terminal app with mosh protocol so sessions survive wifi switches and sleep). get a notification when it needs input, review the diff, approve. the agent teams thing makes this even more practical since each agent handles its slice independently.
+
+what kind of tasks have you found work best with the multi-agent setup? ive had the best luck with refactors and test additions but curious if its good for greenfield stuff too.

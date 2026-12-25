@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p3ithqs
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: indignant_cat
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:41.425100+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1vk5pjt/comment/p3ithqs/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+This is cool. Which shell is it trained for? E.g. zsh (the default on Macs) versus bash? I always get caught out when I google a command and get the syntax for bash and then try and run it on my Mac. find especially always trips me up.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pgkw2xi
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: [deleted]
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.725331+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pgkw2xi/
+WORD_COUNT: 64
+
+----- COMMENT TEXT -----
+
+Even if I didn't, why? As I said it's just personal software for me and my friends... I happen to trust my friends :)
+
+Having that said, this is written in rust using topcoat and runs in its own qemu microvm behind an nftables based firewall. There is no public registration. I reviewed all the code. I just didn't write most of it myself.

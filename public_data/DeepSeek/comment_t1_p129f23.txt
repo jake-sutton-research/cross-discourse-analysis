@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_p129f23
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: Snoo_57113
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:27.843313+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1vbzuv7/comment/p129f23/
+WORD_COUNT: 96
+
+----- COMMENT TEXT -----
+
+It is a very complex answer. China dont have the chips, the nvidia cards and they need to cope with lesser cards and lesser models, make them more efficient.
+
+Deepseek is making like 80% of the inference, it is truly an engineering marvel that is open and will be replicated.
+
+You simply dont start price wars with china, that is not the point. on the frontier there is OpenAI and anthropic, and it will take YEARS to get to their level.
+
+But they will get there, i mean, 2030 is in like 4 years is nothing.

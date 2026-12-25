@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_omw0k27
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Redebo
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.227994+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omw0k27/
+WORD_COUNT: 100
+
+----- COMMENT TEXT -----
+
+but I bet you could make a compelling game based almost completely on AI-generated ideas with some human curation.
+
+So let's see it! This is his point. You "can" use an LLM to create this AAA-like title, but WILL IT SELL? That's what he's saying. You (or me) an "non-creative" using AI will never be able to "use AI" to the extent that a "true creative could".
+
+So, as long as creatives don't just throw their hands up and say, "we quit being creatives" they will ALWAYS do better with generative tools than the CEO's executive admin at "creative tasks"

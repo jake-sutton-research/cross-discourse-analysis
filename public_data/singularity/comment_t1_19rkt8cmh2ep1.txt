@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19rkt8cmh2ep1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Patriark
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.235460+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkt8cmh2ep1/
+WORD_COUNT: 52
+
+----- COMMENT TEXT -----
+
+Just take a look: https://github.com/ruvnet/RuView
+
+Basically any antenna, including you phone, ESP32, Raspberry Pi, router etc can be used to create a map. The more sensors/antennas, the more complete the map becomes.
+
+RuView have been available for many years. You can only imagine what three letter agencies have in the tool shed.

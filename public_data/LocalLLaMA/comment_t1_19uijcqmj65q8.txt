@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19uijcqmj65q8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: BannedGoNext
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:49.975034+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19uijcqmj65q8/
+WORD_COUNT: 94
+
+----- COMMENT TEXT -----
+
+Honestly I could do my job today the same with local models I'd just need faster inference than what I can do at the house.
+
+Combine with frontier models even open weight chinese models and I'd be fine.
+
+Most of our corporate use cases we've found we can use 27b models with a fine tune to correct for our specific tool calling and output format requirements and they meet or beat models like luna pretty good. They are pretty good without a fine tune, but tend to fail tool calls fairly often in comparison.

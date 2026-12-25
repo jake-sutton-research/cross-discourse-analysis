@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19tss9ghhj6mb
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: National_Cod9546
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:14.498457+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1yf2s42/comment/19tss9ghhj6mb/
+WORD_COUNT: 92
+
+----- COMMENT TEXT -----
+
+I've been very happy with "DeepSeek-V4.1-Flash-1017-heretic:thinking". I alternate between that and "deepseek-v4-pro-20260423:thinking". If I want to ERP, I'll use DeepSeek.
+
+The other thing I can't stand about GLM is how flowery it's language can get. It'll start talking in idioms so deep that I have no idea what is going on.
+
+I'm starting to use Qwen4. With Basalt on 2x RTX 5060 TI 16GB and 64GB DDR4, it's running prompt processing at 3000tps and inference at 125tps. Got better prompt adherence and does all the tags at the end my preset requires.

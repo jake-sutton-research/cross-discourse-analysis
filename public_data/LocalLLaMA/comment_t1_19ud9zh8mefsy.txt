@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ud9zh8mefsy
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: gburdell
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:50.002984+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/comment/19ud9zh8mefsy/
+WORD_COUNT: 71
+
+----- COMMENT TEXT -----
+
+Nice meme, and I’m sympathetic, but what’s missing is that Anthropic provided significant inputs, in terms of labor and capital, to the raw ingredients given in the meme.  The quarry owner has no inherent stake in the sculptures made from its stone.  I would be more interested in levying an appropriate fee or penalty on Anthropic for the apparent theft of intellectual property they’ve engaged in to get to this point.

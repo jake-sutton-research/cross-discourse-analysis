@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o2eesl1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Interesting_Ride2443
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.886233+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o2eesl1/
+WORD_COUNT: 67
+
+----- COMMENT TEXT -----
+
+man, i feel your pain. the gap between "management hype" and actual engineering in this space is exhausting. just curious, in the middle of all this chaos, how did you actually ship your agents? did you stick with a classic backend like supabase, or did you find an agentic runtime like calljmp to handle the long-running state and memory properly so it doesn't feel like a toy?

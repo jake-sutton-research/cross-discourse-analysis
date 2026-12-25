@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_omukvof
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: motsanciens
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.253656+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omukvof/
+WORD_COUNT: 123
+
+----- COMMENT TEXT -----
+
+The guy is smart and convincing. He's right that hits are unexpected. The best games can only be created by an iterative effort involving lots of humans feeling out the controls and the experience of a human playing the game. You can't speed that part up. Having teams of people investing their time in the creative process yields a result that people appreciate. Sure, let that team of people do certain things more quickly along the way. But despite all the efficiency gains we've achieved with technology, we still work as much as ever, and it's not just because 'capitalism bad'. Many people are geared to work their asses off, and the tooling may change but it's still people doing the best work.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pf5t9bk
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Ultrace-7
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.718577+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pf5t9bk/
+WORD_COUNT: 165
+
+----- COMMENT TEXT -----
+
+They're on the way to doing that anyway. Companies always have and will take any measure to try and prevent piracy, even when it's a pain to end users. I lived through code wheels, uncopiable code sheets, paragraph books with hidden passwords, floppy disks with errors that were meant to be uncopiable but required by the software, console bios chip authentications, and more. The move to streaming and minimal localized software was always going to be an inevitable move as soon as the technology existed to make it feasible. I would argue that we're not quite there yet -- the bandwidth just doesn't exist for most persons to stream high resolution games at a decent rate.
+
+The good news is that canny gamers can simply go back to the thousands upon thousands of video games which have been released over decades and tell control-hungry publishers to go screw themselves. There has never been a greater variety of options for video gamers to fall back on.

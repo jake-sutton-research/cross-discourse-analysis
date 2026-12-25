@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o6hpgob
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: ChaseTheOldDude
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.156594+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6hpgob/
+WORD_COUNT: 66
+
+----- COMMENT TEXT -----
+
+They didn't present an argument, they just said "I have a PhD trust me". Intelligence means different things to different people, it can be defined in academia in loose terms but nobody actually understands it fully.
+
+Deciding what constitutes intelligence is a question of philosophy as much as it is computer science. I'm not saying they're wrong, but appeal to authority is not substitute for discussion.

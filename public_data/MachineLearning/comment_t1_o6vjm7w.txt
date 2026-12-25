@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o6vjm7w
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: anonymous_amanita
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:40.840405+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1rc3nez/comment/o6vjm7w/
+WORD_COUNT: 71
+
+----- COMMENT TEXT -----
+
+I think the biggest problem is the lack of actual expert review. Sure, you get “peers” who also got accepted, but it’s starting to leak in actual false results or results that only work on the dataset included in the paper. This doesn’t mean that there aren’t more quality papers being written, it’s just that the way these conferences are run is not able to handle this massive change in scale.

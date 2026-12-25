@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_19sfxhrwvjvlt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: OoglyMoogly76
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:32:26.323983+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xscxhx/comment/19sfxhrwvjvlt/
+WORD_COUNT: 55
+
+----- COMMENT TEXT -----
+
+Except the AI clearly sucks at its job, no qualified person will waste their time talking to it, and once it’s all said and done you’ll still need a human to interview the human.
+
+You know how we used to vet applicants?
+
+References!
+
+The application itself!
+
+This shit is a waste of time and money

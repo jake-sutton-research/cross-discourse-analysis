@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pbxq1ku
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: Valera_Uta
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:21.395917+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1wpa7oc/comment/pbxq1ku/
+WORD_COUNT: 67
+
+----- COMMENT TEXT -----
+
+Couldn't agree more. I came here because other apps degraded over time, changed their user policies, started policing language and roleplay. And for those saying don't use it, it's okay to have that stance, of course. But if I'm not interested at all in these features, it's at least from my perspective wasted development time/resources that could have gone to enhance the LLM, the image generation etc.

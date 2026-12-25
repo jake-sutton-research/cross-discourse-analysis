@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o6gou1q
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: [deleted]
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.173757+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6gou1q/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+Any time you ask it "why" it did something all it can do is restate what it did and how that missed your mark. It can't tell you why because it doesn't know why. It doesn't know anything.

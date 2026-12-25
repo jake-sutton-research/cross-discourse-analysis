@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_oev355s
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: eleventruth
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.880116+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oev355s/
+WORD_COUNT: 56
+
+----- COMMENT TEXT -----
+
+The 'alignment' issue captures this perfectly. There is no such thing as being 'aligned' with 'humanity.' It can only ever be 'aligned' (if that is even possible) with the preferences of the creator. This leads to obvious conflicts of interest.
+
+They are marketed as being objective, but they will never be and can never be objective.

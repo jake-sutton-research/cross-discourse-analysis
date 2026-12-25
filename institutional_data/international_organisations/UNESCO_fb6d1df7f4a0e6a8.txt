@@ -1,0 +1,28 @@
+DOCUMENT_ID: fb6d1df7f4a0e6a8
+SOURCE_TYPE: institutional
+PLATFORM: web
+ORGANISATION: UNESCO
+SOURCE_CATEGORY: international_organisations
+DOCUMENT_TYPE: html
+TITLE: AI in education
+AUTHOR: 
+PUBLISHED_DATE: 2026-12-03
+COLLECTED_AT: 2026-12-24T15:54:55.501403+00:00
+URL: https://iite.unesco.org/theme/artificial-intelligence-in-education
+WORD_COUNT: 602
+
+----- DOCUMENT TEXT -----
+
+On 26 November 2026, UNESCO IITE organized the webinar “Recognition and Validation of Learning in Higher Education: Institutional Approaches and Emerging Practices in the Era of AI and Digital Technologies”…. Read more UNESCO IITE convenes experts to discuss institutional approaches to the recognition and validation of learning in the era of AI
+Theme: AI in education
+The conference explored how artificial intelligence is creating new opportunities for the design, delivery and personalisation of MOOCs, while reshaping online learning and the wider higher education landscape. Discussions highlighted emerging approaches to AI in education, institutional transformation and the future of digital learning. Read more UNESCO IITE co-organises the 2026 Global MOOC and Online Education Conference in Hanoi
+UNESCO has published AI Answers. You Decide. – A Companion Guide to the UNESCO Media and Information Literacy Curriculum, a new educational resource supporting educators in helping learners navigate information environments increasingly shaped by AI systems. Read more UNESCO’s guide on Media and Information Literacy in AI-infused information environments for educators
+Young finalists from 20 countries presented AI-powered projects designed to tackle global educational challenges. The projects were assessed by an international panel of experts, with additional insights provided by an AI system that simulated the viewpoints of teachers, students, and parents. Read more The Global Finals of the 9th Global Competition on Design for Futures
+UNESCO IITE and the International Centre for Higher Education Innovation under the auspices of UNESCO (UNESCO-ICHEI) have launched a series of Russian-language self-paced micro-learning online courses for higher education teachers… Read more UNESCO IITE online courses on Generative AI for educators
+The report seeks to support policymakers by providing the analysis of existing teacher AI competency frameworks and offering evidence-based recommendations for the design of national frameworks that promote consistent high-quality teacher development in AI. Read more UNESCO IITE has released the Analytical Report “Teacher AI Competency Frameworks”
+The Analytical Report “Teacher AI Competency Frameworks” was developed within UNESCO IITE–Shanghai Open University joint project “Promoting ICT Capacity Building and Open Education in the Era of Artificial Intelligence and… Read more Analytical Report “Teacher AI Competency Frameworks”
+Speakers highlighted that growing demand for AI teacher training offers a strategic opportunity to strengthen MIL, shared national policy experiences, and called for proactive, equitable approaches to navigating the rapidly evolving AI-driven information landscape. Read more UNESCO IITE explores approaches to integrating MIL and AI in teacher professional development at IFAP Information Literacy Working Group webinar
+The session “AI and Women’s Leadership in Higher Education: Insights from UNESCO IITE and UNESCO-ICHEI Initiatives” explored how strengthening women’s AI competencies, leadership and institutional support can advance more inclusive digital transformation, drawing on the experience of ‘Women Leading Change in Africa’. Read more UNESCO IITE and UNESCO-ICHEI spotlight women’s leadership in AI and higher education at Digital Learning Week 2026
+Under the theme “Reimagining Education in the Age of AI: Equity, Quality, and Sustainability,” the Conference launched the Global Smart School Initiative and addressed a broad spectrum of critical topics, including AI-enabled school transformation and AI governance as a global common good. Read more UNESCO IITE co-organised 2026 Global Smart Education Conference in Beijing
+On 5 June 2026, the AI Accelerating Education Transformation Summit was held in Shenzhen, China, during the Closing and Awards Ceremony of the Huawei ICT Competition Global Final. Read more UNESCO IITE at the AI Accelerating Education Transformation Summit
+On January 29, 2026, as part of the All-Russian “PhysTech-Forum-2026”, a roundtable on “AI in Education: Prospects, Limitations, and Risks of Use” took place. The Forum was organized by the… Read more Roundtable on the Use of AI in Education held at the All-Russian PhysTech-Forum-2026

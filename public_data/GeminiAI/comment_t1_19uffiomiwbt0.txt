@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19uffiomiwbt0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: ApprehensiveEye7387
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:08.677633+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1yos1dv/comment/19uffiomiwbt0/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+Yes, obviously they do not want to change the model identifiers because that would break the system people who have integrated. But if you look at the names, they have removed the number 4 from every single one of them.

@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_p8crh7v
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: imnotabot303
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:51.868614+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1w97ssh/comment/p8crh7v/
+WORD_COUNT: 96
+
+----- COMMENT TEXT -----
+
+Yes and now everyone is making money from music, oh wait...
+
+Even before AI it was extremely difficult to even get your music listened to let alone make a living. There's literally millions of great songs out there that will only ever get a handful of plays if they are lucky. That was when people still needed skills and effort even without a room full of expensive hardware.
+
+Now that is all going to become a thousand times worse with the flood of AI generated music.
+
+I don't think that's the message you think it is.

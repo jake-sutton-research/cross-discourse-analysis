@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rklv0cxwe05
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: word-dragon
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.281060+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rklv0cxwe05/
+WORD_COUNT: 132
+
+----- COMMENT TEXT -----
+
+Years ago - long before AI was a big thing, I bought a high end Sony TV. Nowhere on the packaging or documentation was there any indication it had a camera. Going through the settings, I found one for how it directed audio to the people listening it, and there on the screen was a live picture of my family room with me on my couch! Apparently it used the camera to find where people were so that it could direct sound. While not specific about the role, the documentation did say the software was written by Google.
+
+An internet connected device with an unmentioned camera in my family room powered by Google. What could possibly go wrong there! So this crap was probably going on WAY before AI hit the stage.

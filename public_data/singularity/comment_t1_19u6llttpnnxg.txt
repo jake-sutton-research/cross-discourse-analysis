@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u6llttpnnxg
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: insurance_asker123
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.114888+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6llttpnnxg/
+WORD_COUNT: 129
+
+----- COMMENT TEXT -----
+
+I have and host my own home AI assistant, which is getting better over time. I have a home lab and have an interface to request it to do things (like download Linux ISOs), I did a little game manager for my nephew to add a remove games from his retro handheld (it’s mostly metadata editing with a custom simple UI), my wife now has an autobooker for her various fitness classes, some home IoT devices can bypass needing cloud connections… idk just a few of the more polished examples. I’m by no means above average on this stuff but it’s been a lot of fun.
+
+It’s all stuff I more or less knew how to do but would just never have time to actually sit down and accomplish.

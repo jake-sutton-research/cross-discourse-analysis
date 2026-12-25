@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p8cxm4w
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: casiusq
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:51.882904+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1w97ssh/comment/p8cxm4w/
+WORD_COUNT: 81
+
+----- COMMENT TEXT -----
+
+This is gold, and it hits the nail on the head. Well almost, life is never that simple - the dp, lighting crews, make up artists, set builders, actors, sound techs, gaffers, have also been eliminated. Im not poo-pooing, im just trying to handle my own emotions about all this as a previous VFX artist and current AI/Product creator. Its making both of my jobs/skills obsolete, but hopefully it will lead to some fucking original cinema in place of {animal}man #increment

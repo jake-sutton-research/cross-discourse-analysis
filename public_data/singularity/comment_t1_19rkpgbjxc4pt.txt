@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rkpgbjxc4pt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Impossible_Past_1900
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.233867+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkpgbjxc4pt/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+how is open ai is at fault here, they can't let anyone hack anythign with their powerful model, this was for good intention, but it wont always be. Hacking and reverse engineering is agasint their TOS to begin with

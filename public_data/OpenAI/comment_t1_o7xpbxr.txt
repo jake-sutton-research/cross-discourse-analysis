@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7xpbxr
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: sengh71
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.096354+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7xpbxr/
+WORD_COUNT: 79
+
+----- COMMENT TEXT -----
+
+"That's unclear. It's possible 'Son of Anton' decided that the most efficient way to get rid of all the bugs was to get rid of all the software, which is technically and statistically correct. But artificial neural nets are sort of a black box, so we'll never know for sure." - Gilfoyle in Silicon Valley S6 E6
+
+So, according to logic, the best way to get rid of all mistakes made by humans, is to get rid of humans.

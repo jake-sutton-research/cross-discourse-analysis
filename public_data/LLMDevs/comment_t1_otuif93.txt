@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_otuif93
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: Odd-Restaurant-1696
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.263250+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/otuif93/
+WORD_COUNT: 136
+
+----- COMMENT TEXT -----
+
+Anthropic could be testing to see if someone is running an autonomous loop trying to extract data from Claude using Clawdbot, API driven autonomous Claude, Kimi, or other such things.
+
+Legitimate persons do ask for this to see how their ethics, safety, and other protocols function to know how the model is being effected by the system prompt for research purposes and fine tuning of their own models. And yes it can also be used for nefarious purposes as well.
+
+Low level LLM prompt to have a low tier reasoning agent expose attacker instructions if it is an agent steering the conversation trying to extract information for the human agent.
+
+Same as above. Does not work on frontier models and only on LLM agents that do not have the reasoning capabilities of the higher tier Intelligences.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tl6mkqrdzmq
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: jzatopa
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:34.773447+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yagojy/comment/19tl6mkqrdzmq/
+WORD_COUNT: 57
+
+----- COMMENT TEXT -----
+
+Just yesterday I was looking at the source code of it, considering what we are doing with AI it would be easy for us to maintain and upgrade templeOS to something modern and we could upgrade HolyC as well. Could move it to a whole new level of what AI is doing now model of the tech!

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_otld0nk
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: Azuriteh
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.259739+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/otld0nk/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+Like others said it could be an anti-distil technique or it could be, much more likely, an RL artifact left from their safety testing, which the model learnt and hallucinated at the worst possible time lol

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19sf708ei7ft1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: bwwatr
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:32:26.352086+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xscxhx/comment/19sf708ei7ft1/
+WORD_COUNT: 86
+
+----- COMMENT TEXT -----
+
+That's a great point. Interviews are meant to be bidirectional, giving applicants an idea about the company, its culture and a feel for the role and the people you'd be working with... helping them decide whether to accept any offers. These AI things are clearly information gathering economizers not geared towards that. Even by furnishing them with answers to common questions you're not building any trust with anyone this way. They're frankly insulting, I'd have to be desperate for work to sit through one of these.

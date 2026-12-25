@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7zcq3r
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Afalstein
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.048598+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7zcq3r/
+WORD_COUNT: 71
+
+----- COMMENT TEXT -----
+
+I'll admit to some scepticism. AI companies famously weren't actually making any money off the private subscriptions. Their entire ballgame was always to push for big government contracts, which now Open AI has.
+
+Still, a boycott can sometimes be noticeable enough to get the attention of stock markets and board directors. I doubt this will financially be enough to make an impact, but hopefully the impact OpenAI's reputation will shift things.

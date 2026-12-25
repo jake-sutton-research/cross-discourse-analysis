@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o8fpckv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: rosenwasser_
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.023080+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o8fpckv/
+WORD_COUNT: 63
+
+----- COMMENT TEXT -----
+
+Exactly! They present it as Anthropic not agreeing to the same conditions as them but Anthropic had it as a red line and in the OpenAI contract external laws get referenced. Anthropic also said (no written proof afaik but sounds accurate) that DOJ used specific legal terminology to build in exception clauses that would allow them to overstep the red lines at will

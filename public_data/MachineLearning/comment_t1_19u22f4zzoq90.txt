@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u22f4zzoq90
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: andWan
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:37.124732+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yjh08x/comment/19u22f4zzoq90/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+But isn‘t this also because Nature Communications has a stict policy that all data has to be published and openly accesible, which many other journals do not. At least that‘s what the linked article by Blacklight says.

@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19ujcsgce6go5
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: alphapussycat
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.863262+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19ujcsgce6go5/
+WORD_COUNT: 84
+
+----- COMMENT TEXT -----
+
+Seems it only uses two benchmarks, with a single attempt per question, so a model being unlucky will harm it a lot, and a model being lucky will be very beneficial. It also allows for benchmaxxing.
+
+From what I've seen is glimmer 1.5 very good, but still not quite as good as nemochonk nano, yet it's scored intelligence is significantly higher. It does seem to beat qwen4 35b by a lot though.
+
+Maybe I'll try it tomorrow, just to see how slow it'll run.

@@ -1,0 +1,394 @@
+DOCUMENT_ID: dd1c59d8d7c26f28
+SOURCE_TYPE: institutional
+PLATFORM: web
+ORGANISATION: Microsoft AI
+SOURCE_CATEGORY: ai_companies
+DOCUMENT_TYPE: html
+TITLE: Responsible AI: Ethical policies and practices
+AUTHOR: 
+PUBLISHED_DATE: 2026-12-18
+COLLECTED_AT: 2026-12-24T16:00:45.635672+00:00
+URL: https://www.microsoft.com/en-us/ai/responsible-ai
+WORD_COUNT: 1955
+
+----- DOCUMENT TEXT -----
+
+Responsible AI at Microsoft
+Explore the tools, practices, and policies we’ve created to uphold our responsible AI principles.
+2026 RAI Transparency Report
+Responsible AI at Microsoft
+Our commitment to responsible AI
+At Microsoft we're committed to responsibly designing, building, and releasing AI technologies—keeping humans at the center and guided by our principles. We’ve distilled our commitment into six core values:
+Fairness
+Reliability and safety
+Privacy and security
+Transparency
+Accountability
+Inclusiveness
+See our principles
+News and insights
+Explore Microsoft’s approach to responsible AI through our policies, research and engineering.
+All
+Policy
+Research
+Engineering
+Previous
+Next
+Previous Slide
+Next Slide
+Policy
+AI Transparency Initiative: See, verify, and control your AI
+Learn more
+Policy
+Responsible AI in 2026: How we are adapting for what’s ahead
+Read the blog
+Policy
+We need to act with urgency to address the growing AI divide
+Read the blog
+Research
+AI Diffusion Report: Where AI is most used, developed, and built
+Learn more
+Research
+Advancing AI to meet the needs of the global majority
+Learn more
+Policy
+Cyber defense insights from 2025 Microsoft Digital Defense Report
+Read the blog
+Research
+Advancing AI testing and evaluation with learnings from science and industry
+Listen to the series
+Policy
+Sharing updates to our practices in the 2025 Responsible AI Transparency Report
+Read the blog
+Policy
+Introducing Microsoft’s European digital commitments
+Read the blog
+Research
+Evaluating and understanding progress in AI
+Read the blog
+Policy
+Learn how Microsoft is helping organizations navigate and comply with the European Union AI Act.
+Read the blog
+Engineering
+Identifying potential risk in more than 100 generative AI products
+Read the blog
+Research
+Introducing Phi-4: A 14-billion parameter language model
+Read report
+Research
+Streamlining ergonomics for developers and users
+Read the blog
+Research
+Advancing run-time strategies for next-generation foundation models
+Read the blog
+Policy
+Protecting the public from abusive AI-generated content
+Learn how
+Policy
+Combatting AI deepfakes: our participation in the 2024 political conventions
+Read now
+Engineering
+Supporting responsible innovation with tools in Azure AI
+Learn how
+Policy
+Applying Microsoft privacy commitments to AI
+Read now
+Engineering
+Spotlighting how Microsoft protects AI platforms against cyberthreats
+Read the blog
+Policy
+Combating abusive AI-generated content: a comprehensive approach
+Read now
+Policy
+Outlining AFL-CIO and Microsoft’s goals for their tech-labor partnership on AI
+Learn more
+Policy
+Addressing customer concerns with our Customer Copyright Commitment
+Learn more
+Policy
+Advancing safe, secure, and trustworthy AI
+Read now
+Policy
+Promoting responsible development through the Frontier Model Forum
+Read now
+Policy
+Addressing the A to Z of responsible AI
+Read now
+Policy
+Supporting responsible AI journeys with our customer commitments
+Learn more
+Research
+Reflecting on AI and the future of human flourishing
+Read now
+Policy
+Standing up for democratic values and protecting the stability of cyberspace
+Read now
+Research
+Researching open-source tools for responsible AI from Microsoft
+Read now
+Research
+Advancing human-centered AI through responsible AI research
+Read now
+Engineering
+Sharing security best practices from the Microsoft AI Red Team
+Learn more
+Back to News and insights - All tab section
+Previous Slide
+Next Slide
+Policy
+AI Transparency Initiative: See, verify, and control your AI​
+Learn more
+Policy
+Our 2026 Responsible AI Transparency Report: How we develop, release, and use AI responsibly
+Read the blog
+Policy
+We need to act with urgency to address the growing AI divide
+Read the blog
+Policy
+Cyber defense insights from 2025 Microsoft Digital Defense Report
+Read the blog
+Policy
+Sharing updates to our practices in the 2025 Responsible AI Transparency Report
+Read the blog
+Policy
+Introducing Microsoft’s European digital commitments
+Read the blog
+Policy
+Protecting the public from abusive AI-generated content
+Learn how
+Policy
+Combatting AI deepfakes: our participation in the 2024 political conventions
+Read now
+Policy
+Learn how Microsoft is helping organizations navigate and comply with the European Union AI Act.
+Read the blog
+Policy
+Applying Microsoft privacy commitments to AI
+Read now
+Policy
+Advancing safe, secure, and trustworthy AI
+Read now
+Policy
+Promoting responsible development through the Frontier Model Forum
+Learn more
+Policy
+Addressing customer concerns with our Customer Copyright Commitment
+Learn more
+Policy
+Standing up for democratic values and protecting the stability of cyberspace
+Read now
+Policy
+Addressing the A to Z of responsible AI
+Read now
+Policy
+Supporting responsible AI journeys with our customer commitments
+Learn more
+Policy
+Combating abusive AI-generated content: a comprehensive approach
+Read now
+Policy
+Outlining AFL-CIO and Microsoft’s goals for their tech-labor partnership on AI
+Learn more
+Back to News and insights - Policy tab section
+Previous Slide
+Next Slide
+Research
+AI Diffusion Report: Where AI is most used, developed, and built
+Learn more
+Research
+Advancing AI to meet the needs of the global majority
+Learn more
+Research
+Advancing AI testing and evaluation with learnings from science and industry
+Listen to the series
+Research
+Evaluating and understanding progress in AI
+Read the blog
+Research
+Introducing Phi-4: A 14-billion parameter language model
+Read report
+Research
+Streamlining ergonomics for developers and users
+Read the blog
+Research
+Advancing run-time strategies for next-generation foundation models
+Read the blog
+Research
+Reflecting on AI and the future of human flourishing
+Read now
+Research
+Researching open-source tools for responsible AI from Microsoft
+Read now
+Research
+Advancing human-centered AI through responsible AI research
+Read now
+Back to News and insights - Research tab section
+Previous Slide
+Next Slide
+Engineering
+Identifying potential risk in more than 100 generative AI products
+Read the blog
+Engineering
+Supporting responsible innovation with tools in Azure AI
+Learn how
+Engineering
+Sharing security best practices from the Microsoft AI Red Team
+Learn more
+Engineering
+Spotlighting how Microsoft protects AI platforms against cyberthreats
+Read the blog
+Back to News and insights - Engineering tab section
+Back to tabs
+Accelerate business growth with trustworthy AI
+Learn how to accelerate AI adoption, reduce risk, and strengthen customer confidence by using AI responsibly and securely.
+Watch the webinar
+Explore more resources
+Tools and practices
+Find resources to help you assess, understand, and make more informed decisions about AI development and use.
+Explore all
+Workbook
+Human-AI Experience (HAX) Workbook
+Help your organization define and implement best practices for human-AI interaction.
+Learn more
+Blog
+Build secure and trustworthy apps with Azure AI
+Explore product capabilities to strengthen the security, safety, and privacy of AI systems.
+Learn more
+Toolkit
+Responsible AI Dashboard
+Access a suite of tools to help you create a customized, end-to-end responsible AI experience.
+Learn more
+Policy
+Advancing AI policy
+Discover the latest perspectives on AI policy from Microsoft experts.
+Previous Slide
+Next Slide
+Blog
+Applying learnings from other domains to AI evaluation and testing
+Read now
+White paper
+Frontier Governance Framework—manage risks from advanced AI models
+Read now
+Blog
+Advancing American AI
+Read now
+Blog
+Unlocking the economic potential of the US generative AI ecosystem
+Read now
+Blog
+Accelerating sustainability with AI
+Read now
+Blog
+Advancing prosperity in the AI era
+Read now
+Blog
+The global governance of AI
+Read now
+Blog
+Governing AI: A blueprint for the future
+Read now
+Podcast
+Meeting the AI moment
+Read now
+Blog
+Reflecting on our responsible AI program
+Read now
+Blog
+Global Accessibility Awareness Day: Accessibility at the heart of innovation
+Read now
+Blog
+Making IP (intellectual property) a tool for solving big problems
+Read now
+Podcast
+Tools and weapons with Brad Smith
+Listen now
+Blog
+Advancing AI governance in Japan
+Read now
+Blog
+Considerations for AI governance in Canada
+Read now
+Blog
+Governing AI in Africa
+Read now
+Blog
+India’s AI opportunity
+Read now
+Blog
+Advancing AI governance in Europe and internationally
+Read now
+Back to Advancing AI policy section
+Making responsible AI attainable
+Explore how Microsoft is fostering collaboration and helping everyone use AI responsibly.
+Previous Slide
+Next Slide
+Trustworthy AI at Microsoft
+Watch a panel of AI leaders discuss how to build and scale secure, responsible AI worldwide.
+Watch the video
+Global voices on AI progress
+Discover how diverse perspectives are shaping responsible AI worldwide. Read the blog to learn more.
+Learn more
+Navigating the European Union AI Act
+Discover resources outlining Microsoft’s approach to innovating in line with the European Union AI Act.
+Learn more
+Explore the business case for responsible AI
+This whitepaper offers guidance to business and technology leaders on how to systematically build trustworthy AI.
+Learn more
+Advancing AI responsibly
+Explore discussions and global perspectives on inclusive AI, such as its impact on society.
+Read more
+UNESCO and Microsoft partner to advance responsible AI
+UNESCO and Microsoft are partnering to develop joint initiatives that promote and implement recommendations on ethical AI.
+Read more
+Microsoft to join Framework for Collective Action on Synthetic Media
+See how Microsoft plans to contribute to this framework created by Partnership on AI.
+Read more
+Transform your business with Microsoft AI
+Explore how to plan, strategize, and scale AI projects responsibly in this learning path.
+Read more
+Back to Making responsible AI attainable section
+Frequently asked questions
+Expand all
+Collapse all
+01/
+What is responsible AI and why is it important?
+Responsible AI is a set of steps we take to make sure that AI systems are trustworthy and uphold societal principles. It involves working through issues such as fairness, reliability and safety, privacy and security, inclusiveness, transparency and accountability. And thinking deeply about the ways that we design, build, and operate AI systems.
+Microsoft’s AI principles
+02/
+How does Microsoft ensure fairness in its AI systems?
+Microsoft ensures fairness in its AI systems through a comprehensive approach that includes principles, practices, and tools designed to mitigate bias and promote inclusivity.
+Microsoft's responsible AI principles include fairness, reliability and safety, privacy and security, inclusiveness, transparency, and accountability. These principles guide the development and deployment of AI systems to ensure they treat everyone equally and prevent discrimination based on personal characteristics. Microsoft also emphasizes the importance of validating AI models responsibly to enhance fairness and alignment with reality.
+Microsoft’s AI principles
+Tools and practices
+03/
+What are the ethical considerations for using generative AI tools?
+When using generative AI tools, ethical considerations include addressing bias and fairness, ensuring privacy and security, maintaining transparency and accountability, promoting inclusiveness, and ensuring reliability and safety. It's also important to ensure accuracy and honesty, keep human oversight, develop ethical decision-making frameworks, comply with legal and regulatory requirements, and avoid harmful bias. These steps help ensure responsible and fair use of AI technologies.
+Microsoft’s AI principles
+04/
+How can organizations prepare to introduce AI responsibly?
+To introduce AI responsibly, organizations should develop a Responsible AI Standard, like Microsoft's, covering principles such as fairness, reliability, privacy, and inclusiveness.
+Here are additional steps organizations may take to ensure responsible AI use:
+Establish an Office of Responsible AI to oversee ethics and governance.
+Implement AI governance tools like the Microsoft Responsible AI Dashboard to monitor and manage AI systems.
+Engage stakeholders across the organization and provide training on responsible AI principles and practices.
+The Microsoft Responsible AI Standard
+05/
+How does Microsoft protect my privacy and ensure confidentiality of sensitive data?
+Microsoft Copilot remembers details that matter to your daily life while keeping your personal data secure and protecting your
+privacy
+. You can always manage your privacy preferences in your Copilot Privacy settings.
+When using Copilot at work, all your existing security and compliance requirements are inherited, so only people with the right permissions can access the content it generates.
+As a company, Microsoft is committed to providing
+trustworthy AI
+—with decades of research, customer feedback, and learnings informing the capabilities that deliver privacy, safety, and security.
+Visit Microsoft’s Trust Center
+Learn more about AI at Microsoft
+AI for Good
+See how AI is being used to support environmental, humanitarian, and cultural heritage initiatives.
+Explore AI for Good
+Microsoft AI
+Find out how you can securely incorporate AI into your organization.
+Learn more
+AI resources for business leaders
+Explore in-depth resources, real business outcomes, and expert guidance for successful AI adoption.
+See resources

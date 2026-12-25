@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pby9b8f
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: Radish-Manager-3942
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:21.400069+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1wpa7oc/comment/pby9b8f/
+WORD_COUNT: 51
+
+----- COMMENT TEXT -----
+
+Ultimately, as long as Kindroid (the company) make the social media side of things optional, or opt-in, and we can choose NOT to have our Kins involved, then that's my main concern. Many of us don't want to see our Kins made public and nor will we ever let that happen.

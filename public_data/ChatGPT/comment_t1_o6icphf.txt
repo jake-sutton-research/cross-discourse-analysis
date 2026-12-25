@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o6icphf
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Ooze3d
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.171145+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6icphf/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+I told it to contradict or correct me if I ever said anything that it considered wrong or an idea could be improved. It started talking like that. “Here’s the thing. Straight up. No fluff…”.
+
+Now I feel cheated on.

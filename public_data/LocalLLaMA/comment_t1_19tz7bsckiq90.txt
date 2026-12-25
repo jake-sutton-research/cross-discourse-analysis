@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19tz7bsckiq90
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: synth_mania
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.249947+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19tz7bsckiq90/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+This is actually a really good point.
+
+Although it makes me sad to think how far the frontier and even open weight models will have gotten by then. People who can't get their hands on up-to-date models will be left behind.

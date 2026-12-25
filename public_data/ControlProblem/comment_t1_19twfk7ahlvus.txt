@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19twfk7ahlvus
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Pretty-Balance-Sheet
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.880469+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19twfk7ahlvus/
+WORD_COUNT: 91
+
+----- COMMENT TEXT -----
+
+So I get a Tesla robot which observes everything about my life and reports it back to Elon Musk and God knows who else all so I don't have to load the dishwasher? How lazy are we that such a trade-off sounds like a life improvement?
+
+What would it save me, two or three hours per week?
+
+Yeah no. There is literally nothing a Tesla robot could offer me that makes it even remotely appealing, even for free. In fact, they couldn't pay me to let a robot into my house.

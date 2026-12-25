@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tvf6czazux0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: TokenReply
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:14.499367+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1yf2s42/comment/19tvf6czazux0/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+On our models page, switch to Table and click the Roleplay header twice to see the highest roleplay scores first. Some of those models are free on every account, so trying a different style costs nothing!

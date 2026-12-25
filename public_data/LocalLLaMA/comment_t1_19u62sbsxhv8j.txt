@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u62sbsxhv8j
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: LankyOccasion8447
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.287418+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19u62sbsxhv8j/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+You can't wipe an ssd or similar memory with a magnet. Technically hdds don't use magnetism to write data; it's the heat that the magnet generates. One could technically use a laser for the same purpose.

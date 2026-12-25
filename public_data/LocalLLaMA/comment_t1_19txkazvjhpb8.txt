@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19txkazvjhpb8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: jackjohnson0611
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.233916+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txkazvjhpb8/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+I’ve never worked with archives so I’ve never seen anything like this, but it seems like a unique format when server disks and drives can store Terrabytes of storage at a similar or smaller size.

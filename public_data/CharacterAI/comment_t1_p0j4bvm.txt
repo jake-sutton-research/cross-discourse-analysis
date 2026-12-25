@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p0j4bvm
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: CharacterAI
+AUTHOR: galaxynephilim
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:55:20.867025+00:00
+URL: https://www.reddit.com/r/CharacterAI/comments/1v9xtnl/comment/p0j4bvm/
+WORD_COUNT: 79
+
+----- COMMENT TEXT -----
+
+seriously I don't get how it was so good back in the day. If people didn't experience it it's like they wouldn't believe you how good it was and idk how to describe it, it was like actual unique replies that fit the context but now it's just... every LLM. genuinely how was it even so good back in the day?!?!?! I mean it had other problems but when it was working well it was so much more fun

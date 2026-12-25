@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_phuieze
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: telcoman
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:02.263269+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1xae2gc/comment/phuieze/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+When everybody gets the UTI, then the prices will rise to make it UBI. Simply because you cannot fit a billion people on the Maldives in the high season.... among other trivial things like that. :)

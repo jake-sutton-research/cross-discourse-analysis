@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19um6azpg4okh
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: ngphoto
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.288252+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19um6azpg4okh/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+At least tell me you etched the text onto the CD with an LLM...
+
+Funny enough, about 25 years ago a relative of mine (now the CEO of a successful tech company) told me CDs would always stick around because they’re the cheapest option. Guess he wasn't wrong.

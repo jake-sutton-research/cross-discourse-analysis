@@ -1,0 +1,25 @@
+DOCUMENT_ID: t1_o22jmh1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: eo37
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.846074+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o22jmh1/
+WORD_COUNT: 56
+
+----- COMMENT TEXT -----
+
+“We need to use an LLM for sentiment analysis”
+
+But we don’t need a decoder…we are not generating anything.
+
+“We need the LLM to classify the text”
+
+No…you need an encoder. There are literally models built specifically for this task.
+
+“We use LLMs here”
+
+It’s cheaper to just use the encoder model.
+
+“Ok, try the encoder”

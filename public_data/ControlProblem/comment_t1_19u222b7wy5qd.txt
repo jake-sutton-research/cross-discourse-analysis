@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u222b7wy5qd
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: A380085
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.844712+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u222b7wy5qd/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+So not wanting to clean make someone lazy? If an artist hired a robot to clean their house and cook so that had more time to paint or make art would that make them lazy?

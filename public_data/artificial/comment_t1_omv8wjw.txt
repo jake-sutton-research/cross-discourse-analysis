@@ -1,0 +1,22 @@
+DOCUMENT_ID: t1_omv8wjw
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: edsonmedina
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.255050+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omv8wjw/
+WORD_COUNT: 78
+
+----- COMMENT TEXT -----
+
+80% of the comments in this thread still believe using AI means building stuff with a stupid one sentence prompt.
+
+"Make me a clone of GTA". Done.
+"See? No creativity, it's just a clone. AI sucks."
+
+Well, duh! That's exactly what you asked.
+
+I would reckon the creativity of the output matches the creativity of the input.
+
+Of course the CEO would say AI sucks. He's afraid of the competition that can use AI to eat his lunch.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_phvljwi
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Struckmanr
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.715905+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/phvljwi/
+WORD_COUNT: 135
+
+----- COMMENT TEXT -----
+
+That, unfortunately, could very possibly be a reality thouh, thats not what he is saying, but still, very realistic... some people already rely almost entirely on ai, and before ai was conceived in a realistically feasible way, certain idle games weren't tooo too bad. I think we will see AI-driven gameplay idle games crop up. Some might be kind of cool, but only if they dont do everything for you.
+
+Ever play Final Fantasy 12? i would like it if there were a gambit system to control how the ai interfaces in a way that YOU decree. While having it still have its autonomy, but giving it a set of rules it will need to abide by, or things that restrict it, idk. Could be cool, but i could see it being a disaster too.

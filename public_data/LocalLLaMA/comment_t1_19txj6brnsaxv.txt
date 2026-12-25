@@ -1,0 +1,16 @@
+DOCUMENT_ID: t1_19txj6brnsaxv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: neuralnomad
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.274368+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txj6brnsaxv/
+WORD_COUNT: 84
+
+----- COMMENT TEXT -----
+
+100 GB?!? What the actual…. When did acetate Rw media get a 10+x storage upgrade?! That’s serious density to ask a piece of plastic to keep bit stable for LTS even in ideal conditions🤔😬
+
+(Edit: ignore the following; didn’t realize OP continued)
+Admittedly I’m not current on a bunch of where things are at in the new and cool hardware offerings so I’m genuinely curious: how much is a burner for these and media cost? Also how long would a full DAO burn require?

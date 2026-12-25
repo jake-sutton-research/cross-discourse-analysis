@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rlhvtd7p80z
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Bobcat317
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.286592+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rlhvtd7p80z/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+People need to realize that any BT or WiFi enabled device is completely capable of spying on you and gathering data that can be sent to who knows where. This of course includes the phone you are holding right now.

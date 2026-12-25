@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_p8bv6g9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: nialv7
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:30.333237+00:00
+URL: https://www.reddit.com/r/artificial/comments/1w953sx/comment/p8bv6g9/
+WORD_COUNT: 53
+
+----- COMMENT TEXT -----
+
+someone's gonna jailbreak it at some point and you're whole business is exposed.
+
+you think this is going to make me have sympathy for AI companies that are literally destroying the society as we know it? if you can't create safeguard that cannot be jailbroken, then you should not be in business period.

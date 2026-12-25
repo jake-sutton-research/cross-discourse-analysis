@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_p8g1bxv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: turtleturtle5555
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:30.341125+00:00
+URL: https://www.reddit.com/r/artificial/comments/1w953sx/comment/p8g1bxv/
+WORD_COUNT: 124
+
+----- COMMENT TEXT -----
+
+A federal judge Friday refused to block a Minnesota law prohibiting the creation of sexually explicit deepfake images that’s being challenged by Elon Musk’s artificial intelligence company, SpaceXAI.
+
+U.S. District Judge Donovan Frank said the company, formerly known as xAI, waited too long in making its last-minute request to temporarily block the law while its broader legal challenge plays out. SpaceXAI waited three months to file its lawsuit, which came three days before the law took effect on Aug. 1. Frank wrote that any harm to SpaceXAI’s business can be addressed in later court orders if the company is ultimately able to show the law violates the First Amendment.
+
+So this had nothing to do with CSAM but it's reddit, I expect nothing less.

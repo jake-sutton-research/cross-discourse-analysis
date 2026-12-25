@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rmj5qkzrgm8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Ok_Run6706
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.226025+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rmj5qkzrgm8/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+I guess it will lag or something. My windows pc when I disconnect internet sometimes hangs, my guess its trying to connec to internet to get updates and that slows down whole pc. And not a toaster pc...

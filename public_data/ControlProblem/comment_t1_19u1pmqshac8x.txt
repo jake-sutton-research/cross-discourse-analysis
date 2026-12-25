@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u1pmqshac8x
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: 11711510111411009710
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.920906+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u1pmqshac8x/
+WORD_COUNT: 71
+
+----- COMMENT TEXT -----
+
+During the course of history we have had no technology with anything resembling the amount of possible applications as AI and advanced robotics. I mean just think about this logically. There is no reason for you to have a job if a thousand ai can do it instead, and you're not going to get a job in construction because they've got a hundred robots doing the job you would have done.

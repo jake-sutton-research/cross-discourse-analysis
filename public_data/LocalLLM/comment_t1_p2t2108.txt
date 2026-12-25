@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p2t2108
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: PicassoOnPause
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:41.403105+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1vk5pjt/comment/p2t2108/
+WORD_COUNT: 59
+
+----- COMMENT TEXT -----
+
+Man pages is a documents with flags rather than nl and command pair. So it would require a restructure of the data or a retrieval of some sort, which is currently not implemented/ not the architecture at the moment. But i have been thinking about this , would require a thorough research on my end, but a great suggestion.

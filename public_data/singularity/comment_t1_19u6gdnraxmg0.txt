@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u6gdnraxmg0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: redlaWw
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.108616+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6gdnraxmg0/
+WORD_COUNT: 86
+
+----- COMMENT TEXT -----
+
+If it can't show you what the documents actually looked like, don't believe it. It'd be perfectly happy to hallucinate a convincing document rather than truly reconstruct it.
+
+I'm not sure about the details of what's happening in the OP video, but I assume that they provided the LLM with an image manipulation tool to do this, and without access that tool, the LLM is going to be, at best, making guesses from what it can see of the documents, rather than genuinely doing any reconstruction.

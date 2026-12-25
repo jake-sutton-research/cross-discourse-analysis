@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rk8qkjnrwf6
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: XeNoGeaR52
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.244886+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rk8qkjnrwf6/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+Every modern electronics are designed like this. That's how they keep the price low: WE are the product without our consent.
+
+That's why I never connect any smart tv to internet, my nvidia shield is capable of better without any software I can't control

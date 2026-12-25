@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u7h9z07r7j8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: whyfollowificanlead
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.124121+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u7h9z07r7j8/
+WORD_COUNT: 110
+
+----- COMMENT TEXT -----
+
+To be perfectly honest, as someone who writest (or wrote) loads of code before AI got to the point of doing it for all of us, we were also aping either StackOverflow or were using some library or package, which, in essence, is also software that already exists. Outside of that, with the discussion about the Riemann-hypothesis being solved (I don't know the current state of it), I think we're at a point where we might have to re-think the "it's aping what already exists"-perspective. I think it doesn't matter what or how it does it if it is able to solve problems we weren't able to for 200 years.

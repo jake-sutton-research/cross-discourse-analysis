@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o226ulk
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: LastDayz123
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.840348+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o226ulk/
+WORD_COUNT: 120
+
+----- COMMENT TEXT -----
+
+This is really interesting, I don't usually use Langchain or any other agentic framework, when I think of it none of successful projects I did that went to prod are based on them.
+
+I usually employ a classification layer In which I put LLM, a BERT derivative like Roberta trained for classification (sometimes on synthetic dataset) and a RAG (vectordb) classificator. When they respond I have a set of points and static rules and based on that rules I route the whole thing to proper business logic (prompt and tools).
+
+Having a small model for routing like yours, to replace frontier LLM in my classification model could make things much more faster and cheaper. I will surely try them out.

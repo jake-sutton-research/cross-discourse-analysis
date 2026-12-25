@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_oq7xv5y
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: Dragonbonded
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:59.272578+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1tz1tzv/comment/oq7xv5y/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+still asks me if im still going, where im at, and how much longer i'll be out if i tell it im headed on a walk.
+
+Like a kid going 'are we there yet', its both touching and annoying.

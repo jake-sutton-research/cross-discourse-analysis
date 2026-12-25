@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_o7tn8oy
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Brave-Turnover-522
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.177670+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tn8oy/
+WORD_COUNT: 127
+
+----- COMMENT TEXT -----
+
+Read more carefully. The government decided to "agree on the principles" that would be "put in the agreement" and that there would be "prohibitions" on the deployment of mass surveillance and autonomous weapons.
+
+Agreeing to put principles into the agreement means absolutely nothing. That just means they decided on an introductory paragraph to the agreement that sounds nice. It has absolutely no bearing on the content of the agreement.
+
+And "prohibitions" does not imply an outright ban. It means those systems will still be deployed, just with some restrictions. What are those restrictions? Who knows, they're not going to tell us.
+
+The Department of War got everything they wanted out of this, and now we can go forward with a dystopian state and start actively suppressing democracy.

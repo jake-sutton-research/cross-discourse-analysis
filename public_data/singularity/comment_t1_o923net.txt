@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_o923net
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: ponieslovekittens
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:59.175275+00:00
+URL: https://www.reddit.com/r/singularity/comments/1rmfrxb/comment/o923net/
+WORD_COUNT: 58
+
+----- COMMENT TEXT -----
+
+Flamebait has nothing to do with users vs public figures.
+
+https://en.wiktionary.org/wiki/flamebait
+
+"content in an online forum, such as a newsgroup, with the intent of provoking anger, Synonym: ragebait"
+
+Is the image in the OP about the singularity? No. Is it relevant to this sub? No. Why was it posted? To make people angry and farm karma.
+
+It's flamebait.

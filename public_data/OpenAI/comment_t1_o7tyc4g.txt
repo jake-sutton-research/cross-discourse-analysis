@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_o7tyc4g
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: slirkster
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.154832+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tyc4g/
+WORD_COUNT: 50
+
+----- COMMENT TEXT -----
+
+how is this different than what anthropic wanted?
+
+dario's post: https://www.anthropic.com/news/statement-department-of-war
+
+mass domestic surveillance (same)
+
+fully autonomous weapons (same)
+
+dario writes "Partially autonomous weapons, like those used today in Ukraine, are vital to the defense of democracy" which seems like it allows the same caveat as what you're worried about?

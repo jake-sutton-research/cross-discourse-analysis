@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pc0gx8u
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: maydsilee
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:21.402335+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1wpa7oc/comment/pc0gx8u/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+God, same here. I don't use the social stuff at all, but I keep accidentally clicking it in the v2 UI. I was able to avoid it easily in v1...it's so annoying and another irritant of the v2 UI being so Social-focused.

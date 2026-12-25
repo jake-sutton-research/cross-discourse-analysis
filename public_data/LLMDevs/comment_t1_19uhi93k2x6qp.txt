@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19uhi93k2x6qp
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: EveYogaTech
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:59.352746+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1yqirq9/comment/19uhi93k2x6qp/
+WORD_COUNT: 95
+
+----- COMMENT TEXT -----
+
+Cats refers to their emblem and their first product: Le Chat [/lə ʃa/, French: ‘the cat’
+
+"Our abstract pixel cat is our emblem, symbolizing its unexpected but crucial role in the early development of machine learning and generative artificial intelligence." - https://mistral.ai/brand/
+
+Also this year there were some memes about a fat cat that would represent their new powerful Mistral 4 model, and they later named it also Le Chonk with a fat cat as emblem: https://mistral.ai/news/mistral-large-4-oss/
+
+So, TLDR: They like cats, and cats have become a bit of a recurring metaphor for their models.

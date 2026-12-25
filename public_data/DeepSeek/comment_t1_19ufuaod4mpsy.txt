@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ufuaod4mpsy
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: Kevstuf
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:31.526033+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1ym53ur/comment/19ufuaod4mpsy/
+WORD_COUNT: 83
+
+----- COMMENT TEXT -----
+
+Which makes sense all things considered. Corporations need to turn a profit and will only chase innovation insofar it's profitable. LLMs are a strange new field where to even have a relevant model, millions, potentially billions of dollars are needed for training. The frontier of the field should've been left up to academia, but even universities do not have that kind of research budget, so now it's been left up to companies like Anthropic who need to burn billions of dollars each quarter.

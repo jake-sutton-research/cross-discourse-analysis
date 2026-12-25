@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pgsco05
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Prestigious-Cup-4239
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.718292+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pgsco05/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+Within 6 months all commercial AI models will understand copyright law and refuse to violate it. This is just the Napster/limewire era repeating. If the AI companies dont make thier models protect copyright then your ISP will jist use AI powered spying to stop you.

@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_ockrftx
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: WritingWithAI
+AUTHOR: Daemon_D_Hart
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T19:00:45.423114+00:00
+URL: https://www.reddit.com/r/WritingWithAI/comments/1s43uod/comment/ockrftx/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+That's a really poorly put together detector. Since I don't believe including names of detectors here is allowed, I won't mention it. The one I noticed to be more than fairly accurate says for the paragraph you used above:
+
+0% AI.
+
+So not all detectors are created equal.

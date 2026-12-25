@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19ty1pn4b9qhs
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: DataCraftsman
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.280678+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19ty1pn4b9qhs/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+Flexing your big disk on us. The real question is, can you do inference directly from disk? You could probably optimise the write blocks based on how frequently you use specific expert weights for your use cases.

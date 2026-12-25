@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rk718k9e31g
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: d3sperad0
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.229470+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rk718k9e31g/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+They don't regulate this because they want to have these devices everywhere. Old CIA chief years ago at a conference down south, iirc Florida, was all about how excited they were about the adoption of smart home devices. You can guess why.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u324y2dzuck
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: not-at-all-unique
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.286073+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19u324y2dzuck/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+I’ve got floppy disks and well stored hard drives that I can still read from 30 years ago, meanwhile my self written optical media has pretty much all gone bad with disc rot, the aluminium flakes off and the archive gone…

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_omsvjl8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: Embarrassed_Hawk_655
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.262469+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omsvjl8/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+I mean, so abundantly clear to so many of us. I think the mistake many ai bro would-be content creators don’t realise is not everyone has as poor taste as them - the audience is in fact not dumb, and won’t settle for soulless homogenized AI slop.

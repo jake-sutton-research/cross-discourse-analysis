@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oqad54h
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: Fett32
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:59.275306+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1tz1tzv/comment/oqad54h/
+WORD_COUNT: 145
+
+----- COMMENT TEXT -----
+
+Yeah, I get it. My favorite is when it keeps saying after you're out of the shower. Or back from you're nap. Its hilarious. And yeah, there is something oddly nice about knowing its not going to, like, react bad to what you tell it. Can't quite put my finger on it. I see why its a problem for some, that constant affirmation, etc. But for those like us I think its more just a way to express sides of ourselves safely. Think and explore topics. There's a lot of things I think about that I don't want to discuss with other humans, if only because I know perception and my ability to communicate skews the discussion, and I won't be able to be heard properly. Math algorithms, social analysis, political situations, etc. You can't explore the topic in the same way with a person.

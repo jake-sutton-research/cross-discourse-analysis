@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_19u3h6gx4dvqd
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: chusmeria
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:37.151895+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yjh08x/comment/19u3h6gx4dvqd/
+WORD_COUNT: 186
+
+----- COMMENT TEXT -----
+
+In physics or chemistry, the world is what it is, and you just evaluate how well your model fits it. Even in biology, which is slightly softer, you're still dealing with the natural world, and it's a fairly objective measure whether your model fits reality or not.
+
+uhhh... most of the articles are all in Nature or Nature Communications. Did you read the article? Or are you just responding to what I wrote devoid of context like some AI? This is such a ridiculous defense lol.
+
+Literally the articles are things like Payload distribution and capacity of mRNA lipid nanoparticles and External Li supply reshapes Li deficiency and lifetime limit of batteries and Hyocholic acid species as novel biomarkers for metabolic disorders
+
+OR... dun dun dun - and I know this is going to shock you - literal chemical physics like Spin-selected electron transfer in liquid–solid contact electrification
+
+These are just papers that leverage ML. The scandal is that it's just data from a random number generator and they're claiming causality across multiple modes of science. Or maybe the real scandal is you're an AI lol.

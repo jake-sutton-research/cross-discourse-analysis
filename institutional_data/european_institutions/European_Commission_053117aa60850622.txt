@@ -1,0 +1,58 @@
+DOCUMENT_ID: 053117aa60850622
+SOURCE_TYPE: institutional
+PLATFORM: web
+ORGANISATION: European Commission
+SOURCE_CATEGORY: european_institutions
+DOCUMENT_TYPE: html
+TITLE: Large-scale review of the European Commission
+AUTHOR: 
+PUBLISHED_DATE: 2026-10-02
+COLLECTED_AT: 2026-12-24T15:49:57.301488+00:00
+URL: https://commission.europa.eu/about/service-standards-and-principles/human-resources-strategy/large-scale-review-european-commission_en
+WORD_COUNT: 531
+
+----- DOCUMENT TEXT -----
+
+Purpose of the Review
+The European Commission is committed to ensuring that Europe can draw on a modern, efficient public administration to deliver on its political priorities and make a difference in Europeans' everyday lives.
+To support this goal, President von der Leyen tasked Commissioner Piotr Serafin in September 2024 to carry out a large-scale review of the Commission’s organisation and operations. This review aims to make the Commission stronger, more agile, and better equipped to serve Europeans in a rapidly changing world.
+Themes covered in the review
+The review focuses on a number of themes which were identified based on an analysis of relevant data, a preparatory internal listening exercise to gather ideas through multiple channels and lessons learned from previous organisational change initiatives.
+15 workstreams were set up and tasked with producing recommendations serving as input for the final report. The workstream were divided in three clusters: People and culture, structures and processes and involved over 150 staff members from across the organisation with different background and profiles.
+People and Culture: Strengthen a collaborative working culture with shared values, aligned purpose, nurtured talent and accountable leadership.
+Structures: Optimise who does what, governance and allocation of resources. Given the rapidly evolving and increasingly complex policy challenges of today, an agile organisational design that encourages collaboration is essential to ensure the right staff are in the right place when needed.
+Processes: Reduce unnecessary bureaucracy. Exploring the potential of new technological advancements, including AI and data management, will be a key focus.
+High-Level Reflection Group
+This review was supported by the High-Level reflection group on the future of the Commission’s civil service, composed of nine senior individuals with expertise in transforming public organisations and driving change. The group was chaired by Catherine Day.
+The purpose of this group was to serve as an external sounding board throughout the review, offering their expert insights and providing an outside-in perspective on the work.
+The report makes nine inter-linked recommendations on how to prepare the Commission for the future.
+This report is a key, external input for the final report which will be presented by Commissioner Serafin to President von der Leyen and the college.
+Download the Final report of the High-Level reflection group.
+High-Level Reflection Group members
+Chair: Catherine Day, former Secretary-General
+Members:
+- Marco Daglio, Head of the Observatory of Public Sector Innovation, OECD 
+- Darja Isaksson, Director General, Sweden’s Innovation Agency VINNOVA 
+- Luukas Ilves, Founder, The Agentic State (former government CIO and undersecretary for digital transformation, Estonia)
+- Maria Schack Vindum, Permanent Secretary, Danish Ministry of Nature and Animal Welfare
+- Miroslawa Boryczka, Director of Management and Finance, OSCE
+- Giorgios Pitsilis, Governor, Greek Independent Authority for Public Revenue 
+- Theresa Twachtmann, Managing Director, PD - Berater der öffentlichen Hand GmbH
+- Luis Romero Requena, former Commission Director-General of the Legal Service and Budget
+Documents
+- General publications
+- 14 October 2026
+- General publications
+- 14 October 2026
+- General publications
+- 3 June 2026
+- General publications
+- 27 April 2026
+- General publications
+- 16 March 2026
+- General publications
+- 16 December 2025
+- General publications
+- 3 December 2025
+- General publications
+- 30 October 2025

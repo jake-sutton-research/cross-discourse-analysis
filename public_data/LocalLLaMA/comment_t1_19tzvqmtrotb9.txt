@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tzvqmtrotb9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: -Steets-
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.239925+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19tzvqmtrotb9/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+You need an M-DISC specific drive. Most of the nicer Blu-Ray drives you can purchase, internal or external, have the capability though. Look on the front of the drive tray, they usually have it in large print.

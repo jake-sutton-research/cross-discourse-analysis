@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pfh6zvf
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ClaudeAI
+AUTHOR: ronrirem
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:42:05.354702+00:00
+URL: https://www.reddit.com/r/ClaudeAI/comments/1x4662c/comment/pfh6zvf/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+😂 this reminds me of a months-long group project I did in high school. Near the end when we were putting the presentation together one guy started complaining/ranting about how bad X was, and everyone just 🤨 ".....you made X".

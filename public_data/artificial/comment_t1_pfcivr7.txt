@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_pfcivr7
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: [deleted]
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.727669+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pfcivr7/
+WORD_COUNT: 44
+
+----- COMMENT TEXT -----
+
+I didn't say "at its scale". I am fine with a distillation that can run locally.
+
+But even with something at its scale, if it's open weights I can run it with a local (non American) provider that actually honors my privacy and sovereignty.

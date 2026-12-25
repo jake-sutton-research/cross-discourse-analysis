@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o7tz950
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Deyrn-Meistr
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.104917+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tz950/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+And what about all the innocent killed - by both sides - in neighboring countries or random third countries that Iran just feels like bringing into it? Do you think theyre good with you deciding their lives are worth it, too?

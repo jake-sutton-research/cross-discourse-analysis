@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p10jnq9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: OXXXiiXXXO
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:27.832730+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1vbzuv7/comment/p10jnq9/
+WORD_COUNT: 50
+
+----- COMMENT TEXT -----
+
+Some do, but that's how the world works no matter where you are. People have different views of what should be done, which in itself is a strength. If everyone believes and does the exact same thing, sooner or later nature will wipe them out. Nature likes, no, demands diversity.

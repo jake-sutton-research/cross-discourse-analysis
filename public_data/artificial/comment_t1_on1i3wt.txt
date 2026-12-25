@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_on1i3wt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: thinspirit
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.229360+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/on1i3wt/
+WORD_COUNT: 210
+
+----- COMMENT TEXT -----
+
+It can find gaps in your ideas before you present it through conversation and analysis, but it won't even be able to judge if your idea is actually good.
+
+I've been working on a domain specific project for awhile now in coding and software development and it's been great at minutiae. Filling in gaps I might have overlooked, but it does terribly in coming up with nuanced innovation in the domain. It regularly wants to take the conventional path on all architectural decisions. You have to deliberately break it out of that to come up with something new.
+
+Since it is just using weights to predict next steps it will always fall into the most common grooves without external experiential insight. It works great when you push it out of those valleys, but one needs to have the domain expertise to know how and when to do that.
+
+All the data on the internet still doesn't come close to adding up to the amount of real world experience all humans collectively have. Even the giant amount of RLHF happening can only scratch the surface.
+
+We won't see super advanced AI until we've got embedding models working alongside actual robots in the wworld and having them learn in dynamic, real environments.

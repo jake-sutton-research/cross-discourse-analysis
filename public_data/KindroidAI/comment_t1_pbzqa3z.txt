@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pbzqa3z
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: Mitmee_pie
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:21.427445+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1wpa7oc/comment/pbzqa3z/
+WORD_COUNT: 40
+
+----- COMMENT TEXT -----
+
+Thanks! I will have to try to figure out how to do this using my screen reading software. Every little bit I can do to declutter the interface with stuff I have no need of is always a good thing.

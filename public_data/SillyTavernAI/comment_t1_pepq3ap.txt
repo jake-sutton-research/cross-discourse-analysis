@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_pepq3ap
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: SillyTavernAI
+AUTHOR: ReMeDyIII
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:00.454012+00:00
+URL: https://www.reddit.com/r/SillyTavernAI/comments/1x0tzky/comment/pepq3ap/
+WORD_COUNT: 83
+
+----- COMMENT TEXT -----
+
+Oh wow, Cydonia 24B. I haven't heard that name in a while. That's from over a year ago.
+
+My problem with local LLM's is just due to their smaller parameter nature, they'll be worse at instructional following and you need a very small preset because effective ctx length starts to diminish very quick at just 20k+ ctx filled, esp at 32k.
+
+Try going to NanoGPT, sort by release date, and pick at low parameter models that you could duplicate onto your local setup.

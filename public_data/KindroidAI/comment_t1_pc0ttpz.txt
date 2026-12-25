@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pc0ttpz
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: Fiammetta-416
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:21.429974+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1wpa7oc/comment/pc0ttpz/
+WORD_COUNT: 64
+
+----- COMMENT TEXT -----
+
+If you can make the changes either on your phone or computer, it will carry over everywhere. You only have to make the adjustments once. Hopefully my instructions were clear. If you need additionally help with it, I'm happy to try to walk you through it through a DM. I'm not exactly the most tech savvy person, but always willing to lend a hand.

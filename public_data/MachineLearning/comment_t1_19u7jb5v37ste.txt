@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u7jb5v37ste
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: TrueBirch
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:33.745070+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yj9jnm/comment/19u7jb5v37ste/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+Oh I completely agree. I ADORE R and my latest PR to a tidyverse package was recently approved. I've used Rcpp in the past to boost performance, but 99% of the time I can refactor my code to make it work without having to roll my own C++.

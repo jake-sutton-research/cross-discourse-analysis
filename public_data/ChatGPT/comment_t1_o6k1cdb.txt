@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_o6k1cdb
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: TheCritFisher
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.163072+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6k1cdb/
+WORD_COUNT: 75
+
+----- COMMENT TEXT -----
+
+The funny part is I'm actually someone who works with LLMs, this is 100% an LLM, or LLM-assisted, comment.
+
+It follows consistently "bad" patterns like NEVER using capital letters except in acronyms like LLM, LLMs and AGI. But they don't capitalize "I"...hmm.
+
+Dead internet is here people. Fuck, I'm probably a bot. So are you!
+
+EDIT: Funny enough, I agree with the post. It's not like it's inaccurate, but I smell LLM all over it.

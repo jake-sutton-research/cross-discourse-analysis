@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rlxptefm677
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: noizDawg
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.246358+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rlxptefm677/
+WORD_COUNT: 46
+
+----- COMMENT TEXT -----
+
+I agree. I am glad I have an LG. I blocked its MAC address, wish I’d done it much earlier. I think from now on, no smart devices at all, I’ll go back to using a projector and/or pure display, whether for computer or movie use.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p192qk8
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: SnooSongs5410
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:27.836804+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1vbzuv7/comment/p192qk8/
+WORD_COUNT: 49
+
+----- COMMENT TEXT -----
+
+DeepSeek V4 Flash is surprisingly good. It is clearly not as good as the tier 1 models but you can get correct responses in both reasoning and coding with a good harness. Would I like unlimited free tier 1 models? Absolutely. But this model can get the job done.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19sfgcd41s7gl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: kidfromusa
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:32:26.358556+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xscxhx/comment/19sfgcd41s7gl/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+It is absolutely appalling to me when AI interviews try and replicate a real human, I get distracted trying to look for realism. I’d much rather look at the circle shaped void with a voice.

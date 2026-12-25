@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u6l1cpy2jmp
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: tdp_equinox_2
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.094289+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6l1cpy2jmp/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+That's basically what ai bulls do, reinvent something that nobody needs and claim It'll solve a problem no one has.
+
+I wish we could focus on the good ai could to instead of this bullshit.

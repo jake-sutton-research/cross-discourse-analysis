@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rtva1on87og
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: ReyNemaattori
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.213153+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rtva1on87og/
+WORD_COUNT: 56
+
+----- COMMENT TEXT -----
+
+Haven't there been cases where literal transcripts of conversations of people at home ended up as training data for support workers and AI?
+
+Not sure if it was a Samsung or LG tv, but it clearly showed that while hashes and preference graphs can be sent, there's clear evidence entire conversations can be listened to remotely.

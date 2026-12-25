@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rkiteqou0v9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: MadGenderScientist
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.233552+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkiteqou0v9/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+there's a range of models. Qwen3.7-27B can run on a single RTX4090 and it's pretty decent. but the really peak models like GLM-5.3 and K3 - especially K3 - take... uh... more power than a PC.

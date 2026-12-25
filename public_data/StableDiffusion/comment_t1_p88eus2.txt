@@ -1,0 +1,14 @@
+DOCUMENT_ID: t1_p88eus2
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: Ok-Beyond244
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:51.869169+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1w97ssh/comment/p88eus2/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+Holy shit this is amazing! One critique is it has that AI voice thing that all of the videos do. If it wasn't for that I wouldn't know it was AI.
+Do you have a tutorial or something? How did you make this?

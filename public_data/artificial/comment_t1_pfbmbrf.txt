@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_pfbmbrf
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: DigitalApeManKing
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.734782+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pfbmbrf/
+WORD_COUNT: 103
+
+----- COMMENT TEXT -----
+
+It’s not misleading at all and I’m not sure why you’re being upvoted.
+
+These agents are (in many cases) legitimately decompiling and re-implementing games to run in a browser. The reason why they aren’t usually the full game and/or aren’t “perfect” is because (a) people are trying to one-shot these tasks and (b) most of these ports are being done with a single agent running on a basic $20/month subscription. 
+
+I’m not an AI evangelist and I think this is blatant IP theft, but come on, this stuff is impressive and would not be feasible for most hobbyist modders to do without AI.

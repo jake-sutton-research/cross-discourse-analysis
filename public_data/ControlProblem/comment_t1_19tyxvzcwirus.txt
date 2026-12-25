@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19tyxvzcwirus
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: AJDillonsThirdLeg
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.826207+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tyxvzcwirus/
+WORD_COUNT: 51
+
+----- COMMENT TEXT -----
+
+This line of thinking is so common nowadays and so detrimental to a functioning society. Basically what you've done is:
+
+I'm going to read one thing you said, and use that to make a separate assumption about you. I'm then going to chastise you for the assumption I made about you.

@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19u1e2lrjpc9v
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: MuDotGen
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.261813+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19u1e2lrjpc9v/
+WORD_COUNT: 140
+
+----- COMMENT TEXT -----
+
+I haven't used Ollama ever since I started using raw llama.cpp, but yeah, to a degree it could be considered a wrapper as llama.cpp is its primary underlying engine. This was the case moreso earlier this year like with LM Studio and Ollama, but in recent months, a lot of specialized engines have been made for specific models, hardware, use-cases, etc., that completely forked off of llama.cpp to do their own thing, such as Strata and its three tier caching system more recently. llama.cpp though has formed the foundation for most LLM inference engines though I'd say.
+
+Although their underlying primary engine or parent is llama.cpp, I'd still call them separate engines because they solve different problems.
+
+But, yeah, I don't hear about Ollama anymore. Unsloth Desktop seems to have replaced Ollama as the easy starter engine with a GUI.

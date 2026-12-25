@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19rl3t72wh2ox
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Sterfrizzle
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.259461+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rl3t72wh2ox/
+WORD_COUNT: 94
+
+----- COMMENT TEXT -----
+
+Also, I feel like the phone breaking too many laws/norms would be shooting itself in the foot.
+
+Like, your phone already has and continuously receives more information about you than the next top 5 smart spying things in your life combined. The risk to reward ratio is a lot smaller of a difference to a phones bottom line. Why risk the obscene amounts of data it already gets.
+
+A TV on the other hand, by cheating and being scandalous picks up exponentially larger amount of data than your damned viewing history. Huge payoff comparably

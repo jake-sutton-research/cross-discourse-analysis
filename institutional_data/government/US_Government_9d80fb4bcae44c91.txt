@@ -1,0 +1,30 @@
+DOCUMENT_ID: 9d80fb4bcae44c91
+SOURCE_TYPE: institutional
+PLATFORM: web
+ORGANISATION: US Government
+SOURCE_CATEGORY: government
+DOCUMENT_TYPE: html
+TITLE: [Concept Paper] Accelerating the Adoption of Software and Artificial Intelligence Agent Identity and Authorization
+AUTHOR: Author Harold Booth; Author William Fisher; Author Ryan Galluzzo; Author Joshua Roberts
+PUBLISHED_DATE: 2026-02-05
+COLLECTED_AT: 2026-12-24T15:48:02.884866+00:00
+URL: https://csrc.nist.gov/pubs/other/2026/02/05/accelerating-the-adoption-of-software-and-ai-agent/ipd
+WORD_COUNT: 267
+
+----- DOCUMENT TEXT -----
+
+Date Published: February 5, 2026
+Comments Due: April 2, 2026 (public comment period is CLOSED)
+Email Questions to: 
+                            
+                                [email protected]
+                            
+Per the Sept. 29, 2026, Executive Order on Inaugurating the Era of Super Intelligence, NIST is working to update its communications to incorporate the term “super intelligence” as directed.
+The NIST National Cybersecurity Center of Excellence is interested in launching a project to demonstrate how identity standards and best practices can be applied to software agents, with a focus on agentic AI applications.
+Artificial Intelligence (AI) technology brings great opportunities to organizations. Specifically, AI agents—software systems that use data and algorithms to autonomously perform tasks—offer the promise of improved productivity, efficiency, and decision-making in complex scenarios. However, realizing these benefits requires understanding the potential risks from giving AI agents access to diverse data sets, tools, and applications, and applying appropriate identification and authorization controls to mitigate these risks.  
+We Need Your Feedback
+To help the community provide input on this potential project, the NCCoE has released a concept paper, Accelerating the Adoption of Software and Artificial Intelligence Agent Identity and Authorization, outlining considerations for a potential NCCoE project focused on applying identity standards and best practices to AI agents.
+The concept paper provides an overview of the types of feedback that would be most helpful, such as:
+How to Submit Feedback
+This concept paper is open for public comment through April 2, 2026. We encourage you to visit our project page for more details and instructions to submit comments. We appreciate your feedback to inform the NCCoE’s work to accelerate the adoption of secure technologies.
+None selected

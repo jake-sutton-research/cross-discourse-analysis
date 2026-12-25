@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19rlj6jrxg63p
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: PlayfulSurprise5237
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.259798+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rlj6jrxg63p/
+WORD_COUNT: 183
+
+----- COMMENT TEXT -----
+
+Phones definitely do, without a doubt. I have a friend I don't see but every now and then and it literally does not matter what we talk about, if we're talking while he's sitting there scrolling, it won't be but 5-30 minutes before he's getting videos and ads about what we're talking about, not sometimes, it's like non stop all day every day.
+
+It's WAY past a coincidence. Back when Facebook started listening in I remember someone who had put their phone next to some spanish radio station while they slept and when they got up their ads were in spanish.
+
+I just don't know if it's only while the app is open or only when it's connected to wifi or what, that they're grabbing data. But keep in mind that listening on a mic and transmitting some super chopped up compressed audio is practically free. You would never notice on your data cause we're talking about like KBs of telemetry and shit. They don't need crisp audio, just enough to get what is said, which is shockingly low quality to achieve that.

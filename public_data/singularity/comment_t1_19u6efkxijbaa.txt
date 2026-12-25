@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u6efkxijbaa
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: Saint_Nitouche
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.139028+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6efkxijbaa/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+It's read all of published human knowledge and is able to draw connections between all of it. It infers underlying patterns from the statistical patterns of data and uses it to develop a model of the world. Understanding things is a solved problem.

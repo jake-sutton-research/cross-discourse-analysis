@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o80l9ny
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Kinu4U
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.081824+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o80l9ny/
+WORD_COUNT: 51
+
+----- COMMENT TEXT -----
+
+Mine became contradicting in such a way that is annoying me every time i say something. I used engineered prompts and it's not only against me, but actually fights back on all subjects. Sometimes i need to remind myself that he is not my wife to disagree with everything I say.

@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19twhof9qmk5d
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: delveccio
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.833749+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19twhof9qmk5d/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+I’m literally blind since birth. It’s why I liked Elon and Tesla before he flipped on us. I’ll be happy when I can get a car that doesn’t have a steering wheel and stop having to roll the dice on expensive ride shares

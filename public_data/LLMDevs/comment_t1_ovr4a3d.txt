@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_ovr4a3d
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: Lookingforcoolfrends
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.239622+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/ovr4a3d/
+WORD_COUNT: 62
+
+----- COMMENT TEXT -----
+
+This seems viable as well. But they have no hope of quelling that tide if China actually would even want their data? Have you seen China lately? Seems more likely the machine just let er rip like a beyblade and somebody who saw it actually posted. The entirety of what they're doing with prompts is guiding or mining focused..? MAYBE I'M CRAZY

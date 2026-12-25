@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_oelhmmb
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: theguidetoldmetodoit
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.872089+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oelhmmb/
+WORD_COUNT: 159
+
+----- COMMENT TEXT -----
+
+Yeah, if you mention Italy to about anyone in Europe of Africa and they think you want their honest opinion, they will very likely have a take on them sinking refugees in the Mediterranean sea, because that's the main thing that gave Italy international attention in the past decade or so. That shift has been relevant at least since Berlusconi and that's ignoring their historical reputation, too.
+
+That's about 1/4th of the world's population and the people who you'd expect to prompt a AI on those countries, in the first place.. Besides people who want to go there on holidays.
+
+And yes, people will also think of Meloni, simply because she has played a major role in shaping European politics with controversial statements and actions, regarding Israel, Iran and Russia.
+
+Like, I have no clue why you'd think these things shouldn't come into play when you prompt a AI about the reputation of countries, especially in the digital age.

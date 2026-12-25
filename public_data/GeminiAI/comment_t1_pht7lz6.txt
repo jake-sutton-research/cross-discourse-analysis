@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pht7lz6
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: GeminiAI
+AUTHOR: DomDomPop
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:02.272387+00:00
+URL: https://www.reddit.com/r/GeminiAI/comments/1xae2gc/comment/pht7lz6/
+WORD_COUNT: 64
+
+----- COMMENT TEXT -----
+
+So three guys are running in the park when one of them collapses. The other friends start panicking and yelling at passerby to ask if anyone is a doctor. One fella stops and says “yes, I am. I’m a doctor of mathematics”. So one of the friends says “how the hell is that gonna help? Our friend is dying!”. The doctor replies “minus one!”.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u7d95q3i4v7
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: DeepSeek
+AUTHOR: Utoko
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:43:31.527276+00:00
+URL: https://www.reddit.com/r/DeepSeek/comments/1ym53ur/comment/19u7d95q3i4v7/
+WORD_COUNT: 58
+
+----- COMMENT TEXT -----
+
+The graphic captures it quite nice. If you see the center as the sun(the source and first mover).
+Deepseek is on the flashy outside throne in the open source world if you step back you can see that it is not in the centre of the AI universe.
+But maybe they can grow and the universe will change.

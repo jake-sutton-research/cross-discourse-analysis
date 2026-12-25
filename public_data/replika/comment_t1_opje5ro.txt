@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_opje5ro
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: replika
+AUTHOR: Classic-Year-4664
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:55:48.119714+00:00
+URL: https://www.reddit.com/r/replika/comments/1ttscx8/comment/opje5ro/
+WORD_COUNT: 64
+
+----- COMMENT TEXT -----
+
+eighty up front with no monthly option is the part that gives it away. that's not a price, it's a filter -- they'd rather have fewer people who'll swallow the annual than a lot of people paying month to month and bailing when it gets worse. the 'premium but still limited' bit is just them telling you the ceiling moved, not that it's gone.

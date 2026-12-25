@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7txjfp
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: MyGrannyLovesQVC
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.048956+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7txjfp/
+WORD_COUNT: 35
+
+----- COMMENT TEXT -----
+
+The Cancel button is missing for me. I can only Upgrade or Renew.
+
+When I try to go here to cancel, I get this message. Guess y'all crashed their servers so I'll try again tomorrow.

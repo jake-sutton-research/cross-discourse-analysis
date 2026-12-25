@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19rk4msefevvp
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: EverlastingApex
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.195108+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rk4msefevvp/
+WORD_COUNT: 56
+
+----- COMMENT TEXT -----
+
+I'm pretty sure even a one party consent doesn't allow just sneaking a microphone into someone's room without their knowledge. One party consent usually means you have to be actively part of the conversation / others are aware you are there, to be able to record it
+
+I'm honestly not sure this is legal literally anywhere

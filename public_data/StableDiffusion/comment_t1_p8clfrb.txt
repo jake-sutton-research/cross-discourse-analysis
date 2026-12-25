@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_p8clfrb
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: imnotabot303
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:51.874879+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1w97ssh/comment/p8clfrb/
+WORD_COUNT: 128
+
+----- COMMENT TEXT -----
+
+This is pure cope. When everyone becomes an artist nobody is. When creating things with AI becomes so simple that literally anyone can do it, content becomes worthless both in monetary terms and value as content. When everyone can just ask AI to make them whatever content they want, do you think people are going to be interested in looking at your AI generated content let alone paying for it?
+
+Even if you create something great, I can just recreate it for myself to my own personal taste.
+
+At some point in the future the internet will just be AI on demand services generating whatever you want. Nobody will be interested in other peoples content and the only people making money will be the companies providing AI services.

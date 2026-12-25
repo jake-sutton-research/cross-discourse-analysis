@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rmbw183a2ud
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: matthewpepperl
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.224123+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rmbw183a2ud/
+WORD_COUNT: 50
+
+----- COMMENT TEXT -----
+
+Give me a link to an article where its been confirmed. I want to see it. From what i read they only send it back when it gets a connection but no mesh network and no sneaky network connections. It keeps saving info but cant send it so its moot.

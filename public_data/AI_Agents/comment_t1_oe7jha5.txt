@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_oe7jha5
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: OliveTreeFounder
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:32.323906+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1sbhal2/comment/oe7jha5/
+WORD_COUNT: 78
+
+----- COMMENT TEXT -----
+
+There is already a company that makes huge profits from AI: Nvidia. This gives us the answer. Hardware companies will be interested in having frontier models that need the most advanced dedicated hardware to make their new hardware attractive and accelerate the obsolescence of older hardware.
+
+Nvidia has already taken this path and proposed computers dedicated to AI. And I am sure they will make more margins selling to final clients than selling huge lots to AI companies.

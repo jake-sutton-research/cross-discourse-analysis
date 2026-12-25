@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oekvsob
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Another-Mans-Rubarb
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:52:18.884131+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1sdnrmh/comment/oekvsob/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+Also, those censors are only on the first party interference. If you run it yourself you can use it without any restrictions. All of these censors are on the input not on baked into the model.

@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_o23sjka
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: LastDayz123
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.855322+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o23sjka/
+WORD_COUNT: 144
+
+----- COMMENT TEXT -----
+
+The reality of the role is that in order to pass a tech interview you only need to know Langchain, RAG + basic backend knowledge so If you are looking to land a job quickly just go and learn langchain stack, make some POC`s and you are ready to start interviewing for AI roles. Everyone is using Fastapi nowdays, so you`ll need to know the basics of that framework as well.
+
+My path was first learning torch, first torchvision because its easier to understand then progressed to NLP/NLU level, then huggingface, then langchain and inference api`s.
+
+Depending on the company most of the interviewers or tech leads do not have basic ML knowledge, some don`t even understand how tool calls and inference API`s for LLM`s work... Everybody is hyped up on Langchain... DM me if you need more help in picking courses and tutorials

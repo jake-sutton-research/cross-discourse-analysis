@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u6lqsmuqorp
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: deadmazebot
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.126795+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6lqsmuqorp/
+WORD_COUNT: 43
+
+----- COMMENT TEXT -----
+
+Glad im not the only one, fuzzy image match edges is not massively new, like many things the software is out there, just no packaged in very lost cost ui friendly solution as it has very little market value to be worked on

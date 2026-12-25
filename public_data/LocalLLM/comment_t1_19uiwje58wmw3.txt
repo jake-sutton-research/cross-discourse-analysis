@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19uiwje58wmw3
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: Single-Blackberry866
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:53.867208+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1yr7voj/comment/19uiwje58wmw3/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+Qwen4 placement is unfair. As it's A3B MoE model, the minimum VRAM required is 4GB. Not even talking about CPU inference. Muse is 30B dense model and cannot be run on CPU or 4GB VRAM practically.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19s9e0cxhzvk0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: african_cheetah
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:28.106070+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xpt7o2/comment/19s9e0cxhzvk0/
+WORD_COUNT: 68
+
+----- COMMENT TEXT -----
+
+“It’s weird. They always travel in groups of five. These programmers, there’s always a tall, skinny white guy; short, skinny Asian guy; fat guy with a ponytail; some guy with crazy facial hair; and then an East Indian guy. It’s like they trade guys until they all have the right group”
+
+I laughed out so hard it hurt. At work, we had this exact group at my team.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7wn6tp
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Squand
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.139724+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7wn6tp/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+Well, if that's your position why even been in AI subreddits.
+
+I may be naive, but I don't think those sorts of claims are realistic. There will always be work. We will always want more stuff.

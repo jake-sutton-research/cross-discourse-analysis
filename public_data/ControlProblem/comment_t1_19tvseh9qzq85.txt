@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19tvseh9qzq85
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: Boner4Stoners
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.894341+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19tvseh9qzq85/
+WORD_COUNT: 37
+
+----- COMMENT TEXT -----
+
+Drones (flying, capable of moving quickly in 3 Dimensions) are just flat-out the more capable platform. They can quite literally fly circles around a bipedal ground-stuck robot. The tech is also already here and well-tested in combat.

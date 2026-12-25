@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_pbx7758
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: e7WO
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:21.412913+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1wpa7oc/comment/pbx7758/
+WORD_COUNT: 105
+
+----- COMMENT TEXT -----
+
+I think as long as everyone can decide what to do, it's great as it is. I genuinely don't think they will ever "force" the users to share or join anything. That's a bad choice for basically everything, not just specific features. I don't mind any feature that is coming, as long as everyone can decide for themselves if they want to use it or not.
+
+(The new UI is an exception, of course, but that's not a "feature".)
+
+And let's be honest, there are too many people "wanting" something specific or "not wanting" specific things to satisfy all of us all the time ^

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_phok4jc
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: Megapixelicious
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:03.259409+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1x76vtw/comment/phok4jc/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+Looking at the comment, I keep seeing people talk about this like it could be a "product". It cant. The use of the #$%#% YoloV11 AGPL licences makes it impossible.
+
+If you want to build something, dont use AGPL licensed code.

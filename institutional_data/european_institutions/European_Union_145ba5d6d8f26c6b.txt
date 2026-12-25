@@ -1,0 +1,36 @@
+DOCUMENT_ID: 145ba5d6d8f26c6b
+SOURCE_TYPE: institutional
+PLATFORM: web
+ORGANISATION: European Union
+SOURCE_CATEGORY: european_institutions
+DOCUMENT_TYPE: html
+TITLE: Le droit d'auteur et l'intelligence artificielle générative - opportunités et défis
+AUTHOR: 
+PUBLISHED_DATE: 2026-03-10
+COLLECTED_AT: 2026-12-24T15:52:01.852553+00:00
+URL: https://oeil.europarl.europa.eu/oeil/fr/document-summary?id=1891581
+WORD_COUNT: 909
+
+----- DOCUMENT TEXT -----
+
+Le droit d'auteur et l'intelligence artificielle générative - opportunités et défis
+Le Parlement européen a adopté par 460 voix pour, 71 contre et 88 abstentions, une résolution sur le droit dauteur et lintelligence artificielle générative - opportunités et défis.
+La législation actuelle est insuffisante
+Lapplication de la directive sur le droit dauteur et les droits voisins dans le marché unique numérique est, à ce jour, ambiguë dans le contexte de lentraînement de lIA générative. Les députés ont donc recommandé dapporter rapidement des clarifications à légard de son application et de sa mise en uvre.
+Le Parlement estime que la législation actuelle sur le droit dauteur est insuffisante pour répondre aux enjeux de la concession de licences, pour lIA générative, sur du matériel protégé par le droit dauteur. Il a préconisé dinstaurer un cadre juridique supplémentaire pour clarifier les règles doctroi de licences pour lIA générative et lutter contre les éventuelles violations de la législation actuelle en matière de droit dauteur.
+Protection des médias dinformation
+Le Parlement a réaffirmé que les titulaires de droits, notamment dans le secteur de la presse et des médias dinformation, doivent avoir un contrôle total sur lutilisation numérique des contenus quils produisent par les systèmes et modèles dIA à des fins dentraînement. Ce contrôle devrait reposer sur la possibilité effective dexclure une telle utilisation par les systèmes et modèles dIA, étayée par une transparence totale et une documentation des sources à légard de lutilisation de contenus tiers.
+Les députés estiment également que les titulaires de droits en question doivent avoir un contrôle total sur lutilisation des contenus quils produisent à des fins allant au-delà de lentraînement dIA, telles que linférence et la génération augmentée par récupération par des systèmes tels que des applications.
+La Commission est invitée à:
+- étudier la possibilité de protéger le secteur de la presse et des médias dinformation, dont les services sont régulièrement exploités à grande échelle par les systèmes dIA,
+- proposer des mécanismes pour garantir que les fournisseurs de modèles ou de systèmes dIA générative qui détournent manifestement de laudience et des recettes de la presse et des médias dinformation indemnisent ces derniers de manière équitable en accordant une attention particulière aux médias locaux et régionaux, afin de préserver le pluralisme, la diversité et le discours démocratique dans lUnion et ses États membres.
+Accords volontaires doctroi de licences
+La Commission est invitée à faciliter la mise en place daccords volontaires doctroi de licence collective par secteur, sil y a lieu, afin de mettre rapidement en place un marché de loctroi de licences opérationnel qui constitue un cadre garantissant la rémunération équitable des titulaires de droits tout en permettant aux fournisseurs dIA daccéder à des données dentraînement dune grande qualité. Ces accords de licence collective devraient être accessibles à toutes les parties prenantes, notamment aux créateurs individuels et aux PME, et favoriser les négociations de bonne foi et la transparence. Le refus des titulaires de droits que leurs contenus soient utilisés à des fins dentraînement devrait être respecté.
+La Commission est également invitée à évaluer la faisabilité doutils permettant aux titulaires de droits dexclure de manière effective lutilisation de leurs uvres pour lentraînement de lIA dans un nombre limité de formats standard lisibles par machine gérés par un intermédiaire de confiance. Les députés ont proposé de faire de lOffice de lUnion européenne pour la propriété intellectuelle (EUIPO) lintermédiaire de confiance qui gère et répertorie les exclusions.
+Rémunération et transparence
+Le Parlement a invité la Commission à examiner sil existe une solution envisageable pour la rémunération immédiate, équitable et proportionnée des utilisations passées duvres protégées par le droit dauteur par des fournisseurs de modèles et de systèmes dIA à usage général en ce qui concerne lutilisation de contenus protégés par le droit dauteur ou les droits voisins en labsence dun marché pour loctroi de licences, obligation qui sappliquerait jusquà ce que des réformes soient adoptées. Les députés sopposent, à cet égard, à toute proposition de cadre fondé sur lobtention par les fournisseurs dIA dune licence globale pour lentraînement de leurs modèles dIA générative en échange dun paiement forfaitaire.
+Présomption réfragable
+La Commission est invitée à instaurer une présomption réfragable selon laquelle les modèles ou systèmes dIA générative mis sur le marché de lUE auraient utilisé des uvres protégées par le droit dauteur aux fins dentraînement si les obligations de transparence ne sont pas respectées. Dans ce cas, si un titulaire de droits obtient gain de cause devant les tribunaux, les frais de justice raisonnables devraient être pris en charge par le fournisseur du système dIA.
+Hypertrucages
+Le Parlement a invité la Commission à examiner des mesures visant à protéger les personnes contre la diffusion dimages, de sons ou de vidéos numériques manipulés ou générés par lIA, y compris les uvres et performances dartistes, imitant leurs caractéristiques personnelles («hypertrucages»), sans leur consentement. Les fournisseurs de services numériques devraient être soumis à une obligation claire dagir contre une telle utilisation illégale des droits dune personne sur son propre corps, les traits de son visage, sa voix et ses droits de propriété intellectuelle.
+Les députés ont également souligné la nécessité de marquer clairement les contenus exclusivement générés par lIA, afin de contrôler la mise en uvre des obligations de transparence par les plateformes proposant du contenu créatif et de permettre de détecter lexistence de contenus générés par lIA et de la signaler aux utilisateurs. La Commission est invitée à publier sans délai un code de bonnes pratiques européen sur le marquage des contenus.

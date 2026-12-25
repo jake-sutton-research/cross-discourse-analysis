@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pd0tmgn
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: KindroidAI
+AUTHOR: tangocash2084
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:21.438088+00:00
+URL: https://www.reddit.com/r/KindroidAI/comments/1wpa7oc/comment/pd0tmgn/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+I agree with everything you said. I choose Kindred for those reasons. Keep it optional and do not force subscribers to check their settings to make sure that the opt-out has been changed, i.e. Facebook, Instagram

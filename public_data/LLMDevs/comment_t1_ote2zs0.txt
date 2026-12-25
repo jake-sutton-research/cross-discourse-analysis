@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_ote2zs0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: deefunxion
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:11.244432+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1udpw9h/comment/ote2zs0/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+why would they write "Hi Claude" in this context? it's an automated message.. a sysprompt finetuning if I got it right. A trilion $ company, in the peak of humans' optimisation capability... and they're like.. oh Hi Mark.

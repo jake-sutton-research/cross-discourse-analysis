@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u0wmtf9krds
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: MachineLearning
+AUTHOR: soraki_soladead
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:56:33.742981+00:00
+URL: https://www.reddit.com/r/MachineLearning/comments/1yj9jnm/comment/19u0wmtf9krds/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+i remember evaluating theano and lua torch at one point and picking theano bc i didn't want to learn lua (who starts indexing at 1!?) and python seemed like it would be the better long-term option (python wasn't quite a staple in data science and ML).
+
+fun times

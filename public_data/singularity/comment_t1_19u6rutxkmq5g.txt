@@ -1,0 +1,20 @@
+DOCUMENT_ID: t1_19u6rutxkmq5g
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: A__D___32
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.111450+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6rutxkmq5g/
+WORD_COUNT: 92
+
+----- COMMENT TEXT -----
+
+My session decided these three findings were the most important for the first pass and gave me this 3 page PDF "Pages 5-76 contain the Matchmaker images. Page 77 reports 11,080 active fragments,
+including 2,735 in 286 assemblies and 8,345 free fragments. The reported reconstruction
+score is 22.11%. These comparisons use the visible images and leave all redactions intact.
+The excerpts show candidate relationships. No new physical edge joins were verified."
+
+So LGT the three pages which seems boring, but im going to ask for a deeper drill into pages 5-76
+
+https://drive.google.com/file/d/1yOCLyy_OImg8TSXeXgufLqvjkEPm6i1p/view?usp=sharing

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7tnjsb
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Special-Rooster-4089
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.213212+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7tnjsb/
+WORD_COUNT: 45
+
+----- COMMENT TEXT -----
+
+A OpenIA vai remover o GPT-5.1 dia 11 de março,
+
+Mais um modelo indo embora, parece que Sam Altman odeia as IAs dele. Só pode, ou será porque o 5.1 foi treinado para parecer o 4o quando ainda não tinha anunciado a descontinuação do 4o?

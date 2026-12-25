@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19sfexpsmhk1t
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: madogvelkor
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:32:26.329967+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xscxhx/comment/19sfexpsmhk1t/
+WORD_COUNT: 75
+
+----- COMMENT TEXT -----
+
+It's pretty cost effective for employers. 100 interviews for a role is like $2000. Probably about the same cost as a person doing it, except the person has limited scheduling capability and also needs time after to assess and rate the candidates and make recommendations.
+
+With an AI screening interview you could do 50 hours worth of interviews in an afternoon and have rankings and reports on each candidate plus a transcript of the interview.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_p8co214
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: the8bit
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:30.337479+00:00
+URL: https://www.reddit.com/r/artificial/comments/1w953sx/comment/p8co214/
+WORD_COUNT: 77
+
+----- COMMENT TEXT -----
+
+Is the AI liability in the room right now? AI has generated CSAM and hacked major companies and... I am pretty sure the grand total of consequences and penalties is $0. Hell, Elon himself is running illegal gas turbines for his DCs in at least one state and the govt claimed it was 'a matter of national security' for him to break the law.
+
+So IDK, I'm not exactly sympathetic to cries that AI is being over-policed

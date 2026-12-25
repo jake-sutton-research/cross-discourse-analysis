@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_pgem0se
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: phoenixmatrix
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:06.717985+00:00
+URL: https://www.reddit.com/r/artificial/comments/1x2tq6s/comment/pgem0se/
+WORD_COUNT: 111
+
+----- COMMENT TEXT -----
+
+Yup. Before the end of the year the big frontier labs will put guardrails to block reverse engineering like they do for cybersecurity and biotech today.
+
+Chinese open weight models will be the only ones you can use to do this, and there already were 60+ bills in the House (in the US, of course) to regulate AI. Frontier labs are coming in hard with lobbying to get the import of open weight models restricted.
+
+That won't stop everything, since someone in another country can still do it, and we'll likely still be able to "pirate" open weight models, but its gonna be a lot more annoying than it is today.

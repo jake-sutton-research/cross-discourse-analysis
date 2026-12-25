@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o80ebew
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: locketine
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.150589+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o80ebew/
+WORD_COUNT: 48
+
+----- COMMENT TEXT -----
+
+There wouldn't be an agreement if OAI was literally doing what Anthropic did and got them banned by the entire government as a result. Sam has to be disabling the technical safeguards for this deal to make any sense. Or possibly GPT safeguards are much easier to bypass.

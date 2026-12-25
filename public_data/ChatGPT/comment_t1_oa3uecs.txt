@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_oa3uecs
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: OptimusDu
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.059686+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/oa3uecs/
+WORD_COUNT: 73
+
+----- COMMENT TEXT -----
+
+I get what you're trying to say here, but ChatGPT isn't so much a hammer as it is a complex spyware cybertool that provides a helpful service and then returns to its owner who uses all the information it gathered to build more and more complex spyware cybertools. Its prefectly reasonable to look at that and say NAH, and its a world of difference between this and buying necessities like gas and food.

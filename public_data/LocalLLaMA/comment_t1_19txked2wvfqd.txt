@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19txked2wvfqd
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLaMA
+AUTHOR: phido3000
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:57:30.216095+00:00
+URL: https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/comment/19txked2wvfqd/
+WORD_COUNT: 62
+
+----- COMMENT TEXT -----
+
+That isn't true. RAID sure has limitations and conditions, but rebuilding raid arrays has always been time consuming.
+
+But there are legit reasons why you might build an array out of 14 o 18Tb drives and not 30 TB drives. Because rebuilds only take half as long.
+
+RAID is still absolutely used these days. RAID1 is still very commonly used almost everywhere.

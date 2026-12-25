@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p8a744z
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: histerix
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:51.887240+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1w97ssh/comment/p8a744z/
+WORD_COUNT: 87
+
+----- COMMENT TEXT -----
+
+I dont know much about AI and the process of how to create things, but im seeing people create things now that are mind blowing, people are creating episodic series of video games I use to play like Final Fantasy 8 and GTA Vice City. Is it possible for AI to do something like create a series out of a book? For example if someone was to upload all of Lord of the Rings to an Ai and tell it to make a movie out of it?

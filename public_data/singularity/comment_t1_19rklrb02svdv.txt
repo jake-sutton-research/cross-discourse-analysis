@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_19rklrb02svdv
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: EntertainmentOdd8205
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.272540+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rklrb02svdv/
+WORD_COUNT: 67
+
+----- COMMENT TEXT -----
+
+> They just arbitrarily don’t like it
+
+I literally just wrote a whole comment explaining why they don’t like it: because it’s indistinguishable from setting up a widespread malware attack on hardware he doesn’t own
+
+They stop him from hacking his tv so other people can’t use it to hack other people. This seems a completely reasonable policy. I don’t really know how else to put it.

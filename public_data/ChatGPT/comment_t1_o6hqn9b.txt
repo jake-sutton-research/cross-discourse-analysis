@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o6hqn9b
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Captain-Cuddles
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.187690+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6hqn9b/
+WORD_COUNT: 100
+
+----- COMMENT TEXT -----
+
+You can absolutely shape the output with custom GPTs, just takes a bit of effort. I write a lot of scopes of work for various remodel jobs. Before AI I had my own templates I would reference and re-build; faster than writing them from scratch, but still manual and tedious.
+
+Now I have a custom GPT that I can upload a few photos and brief description to, then it pulls from my historical templates and compiles a scope of work in a consistent format. No fluff or extra chatting, just the raw markdown text in the exact format I want.

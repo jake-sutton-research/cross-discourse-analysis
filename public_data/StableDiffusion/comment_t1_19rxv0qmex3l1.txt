@@ -1,0 +1,19 @@
+DOCUMENT_ID: t1_19rxv0qmex3l1
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: cymno
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:41.653206+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1xka3rd/comment/19rxv0qmex3l1/
+WORD_COUNT: 149
+
+----- COMMENT TEXT -----
+
+There was this early specific style of the same kind of objects piling up over and over, and I can't find it anymore...
+
+Like hundreds of New York subway trains crashing down from their raised iron overpasses, morphing and changing direction wildly.
+Masses of semitrucks or taxis falling from the sky, landing on top of each other, and flooding the streets.
+The camera spinning in circles around a assemblage of wooden shacks, oil refinery pipelines, valves and tanks springing up from the ground, morphing and exploding throughout.
+Railway crossings with trains continually going off track and exploding, carriages cloning and spawning new ones behind them, and always changing direction so the front would face the camera due to bias in the training data.
+Each frame looked somewhat plausible by itself, especially in small details, but you could tell there was no continuity of motion or object permanence at all

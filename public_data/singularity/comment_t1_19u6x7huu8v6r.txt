@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u6x7huu8v6r
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: the8thbit
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.097251+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6x7huu8v6r/
+WORD_COUNT: 93
+
+----- COMMENT TEXT -----
+
+It will not allow for mass reconstruction, unless all of the shreded documents in the mass are as isolated as these documents. This reconstructs 4 documents from a 4 document sample. Now try reconstructing 1 document from a 1000 document sample. This technique doesn't scale, and the inability to scale it is what makes document shredding secure in the first place.
+
+That being said it is troubling that the system is willing to output reconstructions of shredded documents that appear to be as sensitive as some of these. (tax docs, social security card)

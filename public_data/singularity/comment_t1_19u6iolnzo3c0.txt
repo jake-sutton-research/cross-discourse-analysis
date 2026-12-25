@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u6iolnzo3c0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: nnomae
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.139329+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6iolnzo3c0/
+WORD_COUNT: 46
+
+----- COMMENT TEXT -----
+
+There's are existing tools that do this and a lots of papers on how to do it. It could have re-implemented it from the research or more likely just farmed the problem out to existing tools. Without access to the chat output it's hard to tell.

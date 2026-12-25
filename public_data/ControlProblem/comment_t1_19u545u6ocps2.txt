@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u545u6ocps2
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: stjames70
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.809282+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u545u6ocps2/
+WORD_COUNT: 94
+
+----- COMMENT TEXT -----
+
+I don't know, but am I the only one that thinks your statement is amazingly short-sighted. The ability of robots to accomplish most mundane tasks will not take 2 or three years. At the pace which AI is gaining data, we may have robots which are fully capable of doing everything you imagine they cannot do in a year's time. It was not long ago when we said that the human genome would take fifty years to map. It was done in less than ten. I think you better retune your thinking. And fast.

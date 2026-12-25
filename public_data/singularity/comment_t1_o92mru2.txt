@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o92mru2
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: drive_knight
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:33:59.173299+00:00
+URL: https://www.reddit.com/r/singularity/comments/1rmfrxb/comment/o92mru2/
+WORD_COUNT: 42
+
+----- COMMENT TEXT -----
+
+I think they try to explain it away as "Bernie is not in the ai/tech industry, so he's out of scope for this sub". Nothing to do with hating on individuals which is apparently completely fine if they're in the ai/tech industry.

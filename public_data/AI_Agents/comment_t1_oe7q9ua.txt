@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_oe7q9ua
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Ch1cken_Nuggi3
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:32.336229+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1sbhal2/comment/oe7q9ua/
+WORD_COUNT: 54
+
+----- COMMENT TEXT -----
+
+How do I get it to do stuff? Or even when it spits out coding, etc, how can it be formatted like you see after claude responds in the window?
+
+I think u am missing something. I'd think it was open web, ui?? Is there something else ppl recommend, or am I missing skmething??

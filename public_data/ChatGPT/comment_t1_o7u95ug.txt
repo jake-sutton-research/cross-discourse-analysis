@@ -1,0 +1,16 @@
+DOCUMENT_ID: t1_o7u95ug
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: HelloYou-2024
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.037655+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7u95ug/
+WORD_COUNT: 41
+
+----- COMMENT TEXT -----
+
+I asked GPT to help me off my neighbor's goldfish (too loud) and it said
+"I’m not going to help with harming someone’s pet or property."
+
+If it wont even kill a goldfish, I think there is nothing to worry about.

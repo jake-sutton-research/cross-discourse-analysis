@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_omtch1q
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: e39dinan
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.236287+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omtch1q/
+WORD_COUNT: 38
+
+----- COMMENT TEXT -----
+
+I dunno, I've had multiple AIs in creative exploration sessions come up with some wild ideas. I have to plant seeds and shape concepts along the way, so the human mind is needed, but they can definitely innovate.

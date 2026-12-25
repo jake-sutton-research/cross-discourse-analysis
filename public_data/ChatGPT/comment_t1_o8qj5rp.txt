@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o8qj5rp
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: FrostyOscillator
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.068735+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o8qj5rp/
+WORD_COUNT: 101
+
+----- COMMENT TEXT -----
+
+I thought switching was going to be painful since I have actual years of data with ChatGPT, but quite seriously, it was fluid as heck. Also, Claude, besides not being as blatantly corrupt and rightwing as ChatGPT, is also just the better product! I had started the switch before this mess came about, and Claude's model is just truly so much better. Such a better experience! End of my ChatGPT paid subscription and I was one of the first .08% of users! Sad that ChatGPT has deteriorated as much as it has. So glad this is still a competitive market though.

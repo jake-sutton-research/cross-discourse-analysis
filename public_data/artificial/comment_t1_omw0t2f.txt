@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_omw0t2f
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: iKnowRobbie
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.256386+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omw0t2f/
+WORD_COUNT: 50
+
+----- COMMENT TEXT -----
+
+This is the best example I can give for why this is T9, (2026) and not AI. Even a modicum of "AI" would know that NASA wasn't mentioned here. Stupid toasters cannot fathom real words and are intrinsically mathematical probabilities weighed upon given constraints, not thinking or logic at all.

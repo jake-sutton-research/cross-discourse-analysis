@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o247hti
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: AI_Agents
+AUTHOR: Sensitive_Corgi2230
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:26.880165+00:00
+URL: https://www.reddit.com/r/AI_Agents/comments/1qojw8w/comment/o247hti/
+WORD_COUNT: 52
+
+----- COMMENT TEXT -----
+
+I understand the frustration mate- all you need is a good product company with strong technical leadership. Stay away specially from consulting ! Been there done that- life is much happier very less frustrating when I dont have to explain this is how llm works and it is not some magical wand!

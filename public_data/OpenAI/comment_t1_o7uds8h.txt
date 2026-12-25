@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7uds8h
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: PrinceOfLeon
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:40:51.223005+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1rgrccs/comment/o7uds8h/
+WORD_COUNT: 143
+
+----- COMMENT TEXT -----
+
+Dario's statement yesterday specified "domestic" as well, with context:
+
+"Mass domestic surveillance. We support the use of AI for lawful foreign intelligence and counterintelligence missions. But using these systems for mass domestic surveillance is incompatible with democratic values. AI-driven mass surveillance presents serious, novel risks to our fundamental liberties. To the extent that such surveillance is currently legal, this is only because the law has not yet caught up with the rapidly growing capabilities of AI. For example, under current law, the government can purchase detailed records of Americans’ movements, web browsing, and associations from public sources without obtaining a warrant, a practice the Intelligence Community has acknowledged raises privacy concerns and that has generated bipartisan opposition in Congress. Powerful AI makes it possible to assemble this scattered, individually innocuous data into a comprehensive picture of any person’s life—automatically and at massive scale."

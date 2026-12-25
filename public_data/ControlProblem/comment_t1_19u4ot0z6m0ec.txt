@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19u4ot0z6m0ec
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: bd2999
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.786156+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u4ot0z6m0ec/
+WORD_COUNT: 69
+
+----- COMMENT TEXT -----
+
+Humanoid robots? I am skeptical. Automation has been quite common but the robot is generally designed to the task. It seems silly to give them humanoid form and for some tasks the same limitations humans might have with a task in the first place.
+
+And automation replacing humans has been a thing for decades now. It has been a major issue in terms of labor that AI has compounded.

@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o6ieofe
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: Shark7996
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:56:03.168748+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1r9zx2t/comment/o6ieofe/
+WORD_COUNT: 58
+
+----- COMMENT TEXT -----
+
+The creation of LLMs required intelligence.
+
+The technology itself is a bunch of 1s and 0s doing precisely what they've been explicitly told to do and making no decisions for themselves that they weren't told to make. This is the same as saying your watch is intelligent for following Daylight Savings Time. Somebody told it to do that.

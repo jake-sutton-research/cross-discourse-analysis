@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19srjaar5m9ky
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LLMDevs
+AUTHOR: NEXAI-JinZhedong
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:03.255470+00:00
+URL: https://www.reddit.com/r/LLMDevs/comments/1x76vtw/comment/19srjaar5m9ky/
+WORD_COUNT: 93
+
+----- COMMENT TEXT -----
+
+heatmaps are the easy part, calibration is the hard one. perspective distortion near the edges of a wide angle frame makes people at the top of the image look hotter no matter what they actually do, and if the signal is footfall based rather than gaze you are really plotting paths, not attention. the other thing that got me in a retail pilot: without normalising by dwell time and by how many people passed through that cell, the map just draws your own store layout back at you. how did you handle calibration?

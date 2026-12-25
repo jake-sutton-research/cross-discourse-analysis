@@ -1,0 +1,21 @@
+DOCUMENT_ID: t1_omxxbxj
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: artificial
+AUTHOR: coop7774
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:31:20.259112+00:00
+URL: https://www.reddit.com/r/artificial/comments/1ti5pq7/comment/omxxbxj/
+WORD_COUNT: 217
+
+----- COMMENT TEXT -----
+
+What actually makes GTA what it is?
+
+Maybe 5% of it is Houser-brothers writing and singular creative vision. The other 95% is execution at scale: thousands of competent people doing asset creation, animation, mission scripting, environmental detail, QA. That's not "creativity" in the romantic sense. It's a logistics problem dressed up as an art form. And logistics problems get eaten by AI tooling, not because AI is original, but because the marginal cost of high-fidelity execution collapses.
+
+Rockstar's moat isn't creativity. It's that they could afford to throw 2,000 people and seven years at a project. When that compresses to 200 people and two years, the moat degrades. Zelnick is leaning on a creativity argument to defend a product whose actual edge is operational.
+
+The provenance objection (people care that a human made it) is real but domain-specific. It protects singer-songwriters, novelists, auteur-driven work where the human is the product. It doesn't protect GTA, because nobody's connecting with Sam Houser when they steal a car in Los Santos. They're inhabiting a system. Systems are systemisable.
+
+Reward functions are the right frame for thinking about this, not "can machines be creative." Science and maths fall first because ground truth is legible. Open-world game development falls later but it falls, because the bottleneck is execution capacity, not metaphysical originality.

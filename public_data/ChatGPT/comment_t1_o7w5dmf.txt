@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o7w5dmf
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: irno1
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.035434+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o7w5dmf/
+WORD_COUNT: 49
+
+----- COMMENT TEXT -----
+
+I'm curious what brought about this latest scenario. Was the DOW developing something and hit the guardrails and then went to Anthropic to get them lifted?
+
+Seems like the guardrails have been there since the start, but only known to those that actually read all of the fine print?

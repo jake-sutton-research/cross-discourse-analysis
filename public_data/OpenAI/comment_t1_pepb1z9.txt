@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_pepb1z9
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: OpenAI
+AUTHOR: Sorry-Sack
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:41:31.578948+00:00
+URL: https://www.reddit.com/r/OpenAI/comments/1x01ape/comment/pepb1z9/
+WORD_COUNT: 54
+
+----- COMMENT TEXT -----
+
+One of the reasons I think we are in a bubble that’s gonna pop. There’s going to come a day when ai gets to the point where anybody who needs to use it can just use free open source models distilled from the frontier models, and OpenAI/anthropic/etc are gonna be left holding the bag.

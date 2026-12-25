@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rkiaeem9xia
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: matthewpepperl
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.223787+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkiaeem9xia/
+WORD_COUNT: 78
+
+----- COMMENT TEXT -----
+
+That dose require a certain amount of investment on their end and probably isn’t worth it as the vast majority of people dont give a shit enough to kill the smart function’s anyway. not to mention hiding that sort of thing is impossible in a world with software defined radio. And if that kinda shit became commonplace short range jammers maybe a few feet would probably become common just keep one near the tv to kill the signal.

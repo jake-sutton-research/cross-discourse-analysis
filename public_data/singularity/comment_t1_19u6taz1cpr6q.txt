@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u6taz1cpr6q
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: great--pretender
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:42:05.100838+00:00
+URL: https://www.reddit.com/r/singularity/comments/1ylpzz6/comment/19u6taz1cpr6q/
+WORD_COUNT: 56
+
+----- COMMENT TEXT -----
+
+This is impressive but has very little actual security use since classified documents are shredded much, much more thoroughly, and disposed of in a controlled manner. And if / when it solves that, which is possible in my opinion, mankind’s oldest invention is here to save us from our newest one. We’ll just burn the documents

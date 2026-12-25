@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19rkhqf9hejmt
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: singularity
+AUTHOR: cathexis08
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:49:40.209028+00:00
+URL: https://www.reddit.com/r/singularity/comments/1xduimx/comment/19rkhqf9hejmt/
+WORD_COUNT: 36
+
+----- COMMENT TEXT -----
+
+Usually the EULA contains a clause that says that you are accepting on behalf of anyone near the TV. It's shitty and maybe not legal but definitely a thing that they are trying to weasel around.

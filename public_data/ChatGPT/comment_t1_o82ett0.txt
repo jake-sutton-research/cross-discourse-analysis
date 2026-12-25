@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_o82ett0
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ChatGPT
+AUTHOR: LabyrinthineMinds
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:54:41.056700+00:00
+URL: https://www.reddit.com/r/ChatGPT/comments/1rgseae/comment/o82ett0/
+WORD_COUNT: 65
+
+----- COMMENT TEXT -----
+
+There’s a big difference between “training a war machine” and an AI company securing a government contract. Huge companies secure government contracts every day. Yes, even DoD contracts. And your phone and social media already surveil you, this is nothing new.
+
+I’m not canceling my ChatGPT subscription unless I see a legit violation of ethics—you’re just trying to turn your catastrophizing into a circle jerk.

@@ -1,0 +1,17 @@
+DOCUMENT_ID: t1_p1gdzye
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: StableDiffusion
+AUTHOR: ai_art_is_art
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:59:55.738916+00:00
+URL: https://www.reddit.com/r/StableDiffusion/comments/1ve4ja4/comment/p1gdzye/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+Where would you put it on a quality ranking?
+
+It's better than Sora or Veo without question. But it's far off from Kling 3 and Seedance 2.0.
+
+Maybe in a year we'll have Seedance 2.0 capabilities in the open?

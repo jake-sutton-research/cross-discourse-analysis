@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_19u12lgipnc04
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ControlProblem
+AUTHOR: GrumpyBear1969
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:54:49.933834+00:00
+URL: https://www.reddit.com/r/ControlProblem/comments/1yfy47o/comment/19u12lgipnc04/
+WORD_COUNT: 72
+
+----- COMMENT TEXT -----
+
+He can’t say that these models sold a grand total of 30k cars combined last year and they are no longer profitable. When released, these luxury models were largely bought by wealthy liberals for status. And Elon has been doing a pretty good job sabotaging their desirability to that demographic. But instead of accepting fault he is spinning it (because that is what he does) to make it sound like an opportunity.

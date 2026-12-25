@@ -1,0 +1,15 @@
+DOCUMENT_ID: t1_19smegmpthhvl
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: ArtificialInteligence
+AUTHOR: IntentionaIDowner
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T16:32:26.340624+00:00
+URL: https://www.reddit.com/r/ArtificialInteligence/comments/1xscxhx/comment/19smegmpthhvl/
+WORD_COUNT: 47
+
+----- COMMENT TEXT -----
+
+Tipped employees are "Front of House" staff (host/waiter/busser/bartender) at full-service restaurants. The gratuity is for the staff that provide your "table service."
+
+Burger King is a fast food restaurant and doesn't offer table service. The only staff are cashiers and cooks, neither of which are tipped eployees.

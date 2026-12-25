@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_p2zp235
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: LocalLLM
+AUTHOR: Due_Warthog749
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:58:41.405748+00:00
+URL: https://www.reddit.com/r/LocalLLM/comments/1vk5pjt/comment/p2zp235/
+WORD_COUNT: 116
+
+----- COMMENT TEXT -----
+
+I replied above but I am training qwen 3.5 .8b on a bunch of things proprietary to my app which I suspect has far more stuff in it than this one you built. I assume you generate the pairs then fine tune.. or did you distill the data from bigger llms? I tried distilling and it was failing miserably so now I am building generators (using AI to help me do that). Each round (takes about 1 to 2 days on my DGX spark to train .8b) gets better and better. I have a crap load of conformance tests + a CLI tool to validate/etc the responses the llm puts out each round to eval it.

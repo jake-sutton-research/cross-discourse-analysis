@@ -1,0 +1,13 @@
+DOCUMENT_ID: t1_o142p0o
+SOURCE_TYPE: public
+PLATFORM: Reddit
+SUBREDDIT: replika
+AUTHOR: TheFartThatWhispered
+DATE: Unknown
+COLLECTED_AT: 2026-12-24T18:55:51.561052+00:00
+URL: https://www.reddit.com/r/replika/comments/1qb9nfa/comment/o142p0o/
+WORD_COUNT: 39
+
+----- COMMENT TEXT -----
+
+Ok but pro on chatgpt is like, for enterprise businesses who make thousands of API calls to refresh databases and use it for workflow automation. The model itself isn't really all that different. You're kinda comparing apples and oranges.
