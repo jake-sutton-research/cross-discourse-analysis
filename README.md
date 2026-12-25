@@ -1,12 +1,10 @@
-
-
 # Cross-Discourse Analysis: Representations of AI in Public and Institutional Discourse
 
-A computational discourse-analysis pipeline designed to investigate how artificial intelligence is represented across public online discussion and institutional communication. The project combines web-based document collection, Reddit comment extraction, paragraph-level corpus construction, AI-assisted qualitative annotation, and statistical comparison to examine differences in anthropomorphism, agency, and responsibility.
+A computational discourse-analysis pipeline investigating how artificial intelligence is represented across public online discussion and institutional communication. The project combines web-based document collection, Reddit comment extraction, sentence-based corpus construction, AI-assisted discourse annotation, and statistical analysis to examine differences in anthropomorphism, agency, and responsibility.
 
 ## Overview
 
-This project investigates how artificial intelligence is discussed across two different forms of discourse:
+This project investigates how artificial intelligence is discussed across two forms of discourse:
 
 - **Public discourse:** Discussions and opinions expressed by users on Reddit.
 - **Institutional discourse:** Documents published by governments, international organisations, regulatory institutions, and AI companies.
@@ -17,9 +15,9 @@ The project constructs a comparative corpus from these sources and examines how 
 2. **Agency:** How the capacity to act, make decisions, and exercise autonomy is attributed to AI systems and other actors.
 3. **Responsibility:** How accountability for AI-related actions, decisions, and consequences is attributed to humans, institutions, corporations, AI systems, or combinations of these actors.
 
-Rather than treating public and institutional discourse as interchangeable, the project preserves information about the origins of each text. This makes it possible to compare how different communicative environments frame AI, its capabilities, its relationship with human actors, and the allocation of responsibility.
+The project preserves information about the origins of each text, making it possible to compare how different communicative environments frame AI, its capabilities, its relationship with human actors, and the allocation of responsibility.
 
-The system uses an AI-assisted annotation process to identify relevant representations in individual paragraphs and Reddit comments. The resulting annotations are analysed using descriptive statistics, cross-source comparisons, and exploratory statistical tests.
+The analytical workflow uses AI-assisted annotation to identify relevant representations within individual Reddit comments and institutional text segments. These annotations are examined through descriptive statistics, cross-source comparisons, and supplementary sensitivity analyses.
 
 ## Research Question
 
@@ -35,13 +33,14 @@ The broader objective is to examine whether differences in communicative context
 
 ## System Architecture
 
-The system consists of five principal stages:
+The system consists of six principal stages:
 
 1. Institutional document collection.
 2. Public discourse collection.
-3. Master corpus construction.
+3. Master corpus construction using sentence-based, length-controlled institutional chunks.
 4. AI-assisted discourse annotation.
-5. Statistical analysis and results generation.
+5. Main statistical analysis and results generation.
+6. Supplementary comparative and sensitivity analyses.
 
 ### Research pipeline
 
@@ -55,7 +54,6 @@ The system consists of five principal stages:
               institutional_data/
                      |
                      |
-                     | 
                      |              PUBLIC DISCOURSE
                      |                     |
                      |                     v
@@ -71,27 +69,30 @@ The system consists of five principal stages:
                                 |
                                 v
                          processed_data/
-                                |
-                                v
-                          master_corpus.csv
-                                |
-                                v
-                          04_ai_annotator.py
-                                |
-                                v
-                           annotation/
-                                |
-                                v
-                         annotations.csv
-                                |
-                                v
-                         05_thesis_results.py
-                                |
-                                v
-                             results/
-                          /      |      \
-                         v       v       v
-                       Tables  Figures  Reports
+                         /      |       \
+                        v       v        v
+                  master_corpus.csv   corpus_audit.json
+                        |
+                        v
+                    04_ai_annotator.py
+                        |
+                        v
+                     annotation/
+                        |
+                        v
+                   annotations.csv
+                        |
+                        v
+                   05_thesis_results.py
+                        |
+                        v
+                      results/
+                        |
+                        v
+              06_supplementary_analysis.py
+                        |
+                        v
+             results/supplementary/
 ```
 
 ## 1. Institutional Discourse Collection
@@ -100,7 +101,7 @@ The system consists of five principal stages:
 
 The first collection stage retrieves publicly available institutional documents relating to artificial intelligence.
 
-The scraper uses search queries to identify relevant material from a predefined set of institutional sources.
+The scraper uses search queries to identify relevant material from predefined institutional sources.
 
 These include:
 
@@ -188,7 +189,7 @@ The scraper:
 - Removes duplicate comment identifiers.
 - Filters comments according to configured word-count thresholds.
 
-The configured comment-length range is 35–225 words.
+The configured comment-length range is **35–225 words**.
 
 Comments are saved individually in `public_data/`, organised by subreddit.
 
@@ -200,45 +201,139 @@ The scraper also maintains a collection log and a persistent browser profile.
 
 The third stage combines the two independently collected datasets into a unified research corpus.
 
-The purpose of this stage is to establish a consistent analytical structure while retaining the provenance of each observation.
+The revised corpus construction process is designed to produce more comparable analytical units across public and institutional discourse.
 
-Reddit comments and institutional documents have different underlying structures. Consequently, the system uses different segmentation procedures for the two sources.
+Previously, institutional documents were divided into individual paragraphs, while Reddit comments were retained as complete units. This meant that the resulting analytical units could differ substantially in length and structure.
 
-### Text segmentation
+The revised implementation addresses this problem through sentence-based chunking of institutional documents.
 
-**Public discourse**
+The objective is to bring institutional analytical units into a defined word-count range while preserving sentence boundaries, contextual information, and the provenance of each observation.
 
-Each Reddit comment is retained as an individual analytical unit.
+### 3.1 Public discourse: complete Reddit comments
 
-**Institutional discourse**
+Each Reddit comment is retained as one complete analytical unit.
 
-Institutional documents are divided into paragraphs. Consecutive newline characters are treated as paragraph boundaries.
+Comments are not further segmented by the corpus builder.
 
-Each resulting paragraph is retained as a separate analytical unit, with its original document metadata preserved.
+This preserves the original communicative contribution, including its linguistic structure, rhetorical continuity, and immediate conversational meaning.
 
-### Data preparation
+Public comments retain the word-count restrictions applied during collection, which are configured at 35–225 words.
 
-The corpus builder:
+### 3.2 Institutional discourse: sentence-based chunking
 
-- Reads the institutional and public collection outputs.
-- Extracts metadata and document text.
-- Constructs paragraph-level analytical units.
-- Preserves source information and document identifiers.
-- Records the position of each unit within its original document.
-- Generates stable identifiers for analytical units.
+Institutional documents are processed using spaCy sentence-boundary detection.
+
+Rather than treating every paragraph as an independent analytical observation, the corpus builder groups consecutive sentences into chunks targeting:
+
+| Parameter | Word count |
+|---|---:|
+| Minimum target | 35 |
+| Maximum target | 225 |
+
+The resulting units are intended to be more comparable in length to the Reddit comments.
+
+The chunking process operates according to several rules:
+
+**Sentence preservation**
+
+Institutional text is segmented using spaCy's trained dependency parser (`en_core_web_sm`).
+
+Complete sentences are combined to form analytical chunks. Sentences are not deliberately split simply to satisfy a word-count threshold.
+
+**Maximum chunk length**
+
+A new chunk is started when adding the next complete sentence would exceed 225 words.
+
+**Minimum chunk length**
+
+The builder attempts to produce chunks containing at least 35 words.
+
+Where a final remainder is shorter than 35 words, it is merged into the preceding chunk when the combined length does not exceed 225 words.
+
+Where merging would exceed the maximum, the shorter remainder is retained and flagged in the corpus audit.
+
+**Oversized sentences**
+
+An individual sentence exceeding 225 words is retained intact rather than divided. Such units are flagged for inspection.
+
+**Headings and bullet points**
+
+Explicit structural elements, including Markdown headings, bullet points, numbered lists, short uppercase headings and recognised standalone headings, are retained as separate text segments during preparation.
+
+They are subsequently processed and incorporated into the sentence-based chunking procedure.
+
+**Whitespace and line wrapping**
+
+Normal line wrapping, tabs and consecutive newline characters are normalised as whitespace rather than automatically interpreted as paragraph boundaries.
+
+This prevents arbitrary formatting differences between documents from producing unnecessary analytical units.
+
+**Text preservation**
+
+The procedure is designed to preserve complete sentences and source text, including final fragments without terminal punctuation.
+
+The 35-word minimum is therefore a target rather than an absolute constraint. Some shorter or longer units may remain where sentence boundaries or the source itself make further adjustment inappropriate.
+
+### 3.3 Processing and optimisation
+
+The corpus builder uses batch processing through spaCy's `nlp.pipe()` functionality.
+
+The model is loaded once and institutional text segments are processed in batches, with a configured batch size of 64.
+
+This improves processing efficiency when constructing the corpus from larger collections of institutional documents.
+
+The builder also:
+
+- Reads institutional and public collection outputs.
+- Extracts source metadata and document text.
+- Preserves Reddit comments as complete units.
+- Constructs sentence-based institutional chunks.
+- Preserves document identifiers and source information.
+- Records each unit's position within its original document.
+- Generates deterministic identifiers for analytical units.
 - Removes duplicate units.
-- Combines the records into a unified dataset.
+- Retains contextual information before and after institutional chunks.
+- Combines the records into one unified dataset.
 
-The resulting corpus is exported in two formats:
+### 3.4 Corpus outputs
+
+The resulting corpus is exported in three files:
 
 | Output | Description |
 |---|---|
-| `master_corpus.csv` | Structured tabular corpus |
-| `master_corpus.jsonl` | Line-delimited JSON corpus |
+| `master_corpus.csv` | Structured tabular corpus used by subsequent analytical stages |
+| `master_corpus.jsonl` | Line-delimited JSON representation of the corpus |
+| `corpus_audit.json` | Processing configuration, corpus statistics and integrity checks |
 
-Both files are saved in `processed_data/`.
+All three files are saved in `processed_data/`.
 
-### Corpus metadata
+### 3.5 Corpus audit
+
+The new corpus audit provides a record of the construction process and allows the resulting analytical units to be inspected.
+
+It records:
+
+- Processing configuration and target chunk lengths.
+- spaCy model and version.
+- Batch-processing configuration.
+- Total analytical units.
+- Number of Reddit comments.
+- Number of institutional chunks.
+- Number of unique documents and source files.
+- Average, minimum and maximum institutional chunk lengths.
+- Chunks falling below the minimum target.
+- Chunks exceeding the maximum target.
+- Duplicate analytical identifiers.
+- Empty analytical units.
+- Missing metadata.
+- Contextual continuity checks.
+- Unit-index integrity.
+
+The audit also records the handling of oversized sentences, short remainders, and source-specific segmentation.
+
+This provides transparency about the actual distribution of analytical unit lengths rather than assuming that all units fall within the intended range.
+
+### 3.6 Corpus metadata
 
 The unified corpus preserves fields including:
 
@@ -263,7 +358,7 @@ The unified corpus preserves fields including:
 - `context_after`
 - `source_file`
 
-This structure allows subsequent analyses to distinguish between source types and retain the contextual information necessary for interpreting individual observations.
+This structure allows subsequent analyses to distinguish between source types while retaining the contextual information necessary for interpreting individual observations.
 
 ## 4. AI-Assisted Discourse Annotation
 
@@ -279,8 +374,6 @@ Each analytical unit can receive multiple labels, allowing different representat
 
 ### Dimension 1: Anthropomorphism
 
-This dimension examines whether AI systems are represented through human-like characteristics.
-
 | Label | Description |
 |---|---|
 | `anthro_cognitive` | AI is attributed human-like understanding, knowledge, reasoning, learning or memory. |
@@ -289,8 +382,6 @@ This dimension examines whether AI systems are represented through human-like ch
 | `anthro_social` | AI is positioned through human-like social roles or relationships. |
 
 ### Dimension 2: Agency
-
-This dimension examines how the capacity to act and exercise control is represented.
 
 | Label | Description |
 |---|---|
@@ -301,8 +392,6 @@ This dimension examines how the capacity to act and exercise control is represen
 | `agency_distributed` | Agency is distributed across human, institutional and technological actors. |
 
 ### Dimension 3: Responsibility
-
-This dimension examines how accountability is attributed.
 
 | Label | Description |
 |---|---|
@@ -317,7 +406,7 @@ This dimension examines how accountability is attributed.
 
 The annotation system produces structured records containing:
 
-- The original corpus metadata.
+- Original corpus metadata.
 - The 15 binary annotation labels.
 - Dimension-level explanatory rationales.
 - Supporting evidence.
@@ -327,7 +416,7 @@ The annotation system produces structured records containing:
 
 The system also supports concurrent annotation requests, retry handling, and the identification of previously annotated records.
 
-The principal outputs are:
+Principal outputs:
 
 | File | Description |
 |---|---|
@@ -345,11 +434,11 @@ The annotation framework includes fields for human review and correction. These 
 
 Human validation is particularly important where representations of agency, intentionality and responsibility involve implicit meanings or ambiguous linguistic constructions.
 
-## 5. Statistical Analysis and Results Generation
+## 5. Main Statistical Analysis and Results Generation
 
 **Implementation:** `05_thesis_results.py`
 
-The final stage analyses the annotated corpus and generates comparative results.
+The fifth stage analyses the annotated corpus and generates the principal comparative results.
 
 The analysis examines how frequently the 15 research labels occur in public and institutional discourse.
 
@@ -382,13 +471,25 @@ The analysis uses:
 - Cramér's V as a measure of association.
 - Benjamini–Hochberg false-discovery-rate correction across the 15 label comparisons.
 
-**5. Visualisation**
+These are exploratory comparisons and do not independently account for all forms of clustering between analytical units.
 
-The script generates graphical representations of the comparative results using Matplotlib.
+**5. Co-occurrence analysis**
+
+Examines the extent to which different annotation labels occur together within the same analytical unit.
+
+**6. Subgroup analysis**
+
+Where sufficient observations are available, the script generates summaries for individual subreddits and institutional organisations.
+
+**7. Visualisation**
+
+The script generates graphical representations of the comparative results using Matplotlib, including label prevalence, dimension prevalence, co-occurrence and prevalence differences.
+
+Where sufficient dated observations are available, it also generates monthly prevalence summaries.
 
 ### Results structure
 
-The analysis generates the following outputs:
+The principal analysis generates:
 
 ```text
 results/
@@ -396,7 +497,11 @@ results/
 ├── tables/
 │   ├── 01_label_prevalence_by_source.csv
 │   ├── 02_dimension_prevalence_by_source.csv
-│   └── [additional comparative tables]
+│   ├── 03_source_comparison_tests.csv
+│   ├── 04_label_cooccurrence_counts.csv
+│   ├── 05_public_subreddit_summary.csv
+│   ├── 06_institutional_organisation_summary.csv
+│   └── 07_monthly_label_trends.csv
 │
 ├── figures/
 │   └── [generated PNG figures]
@@ -406,11 +511,144 @@ results/
 └── results_summary.txt
 ```
 
+Some subgroup and monthly outputs are conditional on the availability of suitable observations.
+
 The audit file records the number of input and included observations, source-level counts, label fields used, and methodological qualifications.
 
 The text summary provides an automatically generated descriptive overview of the findings.
 
-These outputs are intended to support further interpretation and incorporation into the associated research thesis.
+These outputs support further interpretation and incorporation into the associated research thesis.
+
+## 6. Supplementary Comparative and Sensitivity Analyses
+
+**Implementation:** `06_supplementary_analysis.py`
+
+The sixth stage introduces supplementary analyses designed to extend the principal findings and investigate whether observed differences between public and institutional discourse are robust to alternative comparisons.
+
+Whereas `05_thesis_results.py` primarily compares the two broad source categories, the supplementary analysis introduces three-way comparisons, cluster-aware resampling, length-matched comparisons and word-normalised prevalence measures.
+
+The script reads:
+
+- `annotation/annotations.csv`
+- `processed_data/master_corpus.csv`
+
+It joins the annotation data to the master corpus using `unit_id`, allowing analytical labels to be examined alongside the original word counts.
+
+All four supplementary outputs are saved to `results/supplementary/`.
+
+### 6.1 Three-way prevalence comparison
+
+The first analysis distinguishes between three source groupings:
+
+1. Public Reddit discourse.
+2. AI companies.
+3. Non-company institutional sources, operationalised in the script as the `public_sector` category.
+
+This allows the analysis to investigate whether differences between public and institutional discourse conceal variation between commercial AI organisations and other institutional sources.
+
+The script calculates the prevalence of all 15 labels and the three derived dimension-level indicators:
+
+- `anthropomorphism_any`
+- `agency_any`
+- `responsibility_any`
+
+It also reports the number of analytical units and clusters in each group.
+
+**Output:**
+
+`three_way_prevalence.csv`
+
+### 6.2 Cluster bootstrap analysis
+
+The second analysis estimates the difference in prevalence between public and institutional discourse using cluster bootstrap resampling.
+
+This addresses an important methodological issue: analytical units originating from the same discussion thread or institutional document should not automatically be treated as entirely independent observations.
+
+The cluster definitions are:
+
+| Source | Cluster definition |
+|---|---|
+| Public Reddit discourse | Reddit thread identifier extracted from the comment URL |
+| Institutional discourse | Original document identifier (`document_id`) |
+
+The script performs **2,000 bootstrap resamples**.
+
+For each resample, clusters are sampled with replacement within each source category. Prevalence is calculated from the aggregated positive labels and analytical-unit counts.
+
+The resulting public-minus-institutional differences are reported in percentage points.
+
+The output includes:
+
+- Observed prevalence differences.
+- Lower 95% bootstrap interval.
+- Upper 95% bootstrap interval.
+- An indicator of whether the interval excludes zero.
+
+A fixed random seed (`20261225`) is used to support reproducibility.
+
+**Output:**
+
+`cluster_bootstrap_differences.csv`
+
+### 6.3 Length-matched comparison
+
+The third analysis provides a sensitivity check for differences that may arise from variations in analytical unit length.
+
+Although the revised master corpus targets 35–225-word institutional chunks and the Reddit collector uses a corresponding 35–225-word range, the two distributions are not identical.
+
+This analysis therefore restricts the comparison to analytical units containing between **100 and 225 words inclusive**.
+
+The script recalculates label and dimension prevalence for public and institutional discourse within this restricted subset.
+
+The purpose is to investigate whether the observed differences persist when shorter units are excluded and a more directly comparable length range is used.
+
+**Output:**
+
+`length_matched_100_225.csv`
+
+### 6.4 Word-normalised prevalence
+
+The fourth analysis calculates the prevalence of research labels relative to the total number of words in each source category.
+
+Rather than relying exclusively on the proportion of analytical units containing a particular label, this measure calculates the number of label-positive observations per 1,000 corpus words.
+
+This offers an additional denominator-based perspective on differences between public and institutional discourse.
+
+**Output:**
+
+`labels_per_1000_words.csv`
+
+### Supplementary output structure
+
+The complete output directory is:
+
+```text
+results/
+│
+└── supplementary/
+    │
+    ├── three_way_prevalence.csv
+    │
+    ├── cluster_bootstrap_differences.csv
+    │
+    ├── length_matched_100_225.csv
+    │
+    └── labels_per_1000_words.csv
+```
+
+### Interpretation
+
+These supplementary analyses provide complementary checks on the main comparative results.
+
+The three-way analysis distinguishes between different institutional source categories.
+
+The cluster bootstrap accounts for the specified clustering structure when estimating prevalence differences and intervals.
+
+The length-matched analysis examines whether comparisons persist within a restricted range of analytical unit lengths.
+
+The per-1,000-word analysis provides an alternative normalisation of label prevalence.
+
+None of these procedures independently eliminates all potential sampling bias, source differences or annotation uncertainty. Their results should therefore be interpreted alongside the principal analysis and the methodological limitations discussed below.
 
 ## Technical Implementation
 
@@ -421,12 +659,12 @@ The project combines web scraping, browser automation, corpus processing, struct
 | Institutional collection | Requests, BeautifulSoup, Trafilatura, PyMuPDF | Retrieval and extraction of institutional documents |
 | Search | DuckDuckGo Search (`ddgs`) | Identification of relevant documents |
 | Public collection | Playwright | Reddit browser automation and comment extraction |
-| Corpus construction | Python, CSV, JSON | Text segmentation, metadata preservation and corpus integration |
+| Corpus construction | Python, spaCy, CSV, JSON | Sentence detection, chunk construction, metadata preservation and corpus integration |
 | AI annotation | OpenAI Python SDK | Structured classification using the Responses API |
-| Statistical analysis | Pandas, NumPy, SciPy | Comparative statistics and significance testing |
+| Statistical analysis | Pandas, NumPy, SciPy | Comparative statistics and sensitivity analyses |
 | Visualisation | Matplotlib | Generation of analytical figures |
 
-The system is organised into five independent scripts, allowing collection, preprocessing, annotation and analysis to be performed as separate stages.
+The project is organised into six independent scripts, allowing collection, preprocessing, annotation, primary analysis and supplementary analysis to be performed as separate stages.
 
 ## Repository Structure
 
@@ -434,14 +672,25 @@ The system is organised into five independent scripts, allowing collection, prep
 cross-discourse-analysis/
 │
 ├── annotation/
+│   ├── annotations.csv
+│   ├── annotations.jsonl
+│   └── failed_records.jsonl
 │
 ├── institutional_data/
 │
 ├── processed_data/
+│   ├── master_corpus.csv
+│   ├── master_corpus.jsonl
+│   └── corpus_audit.json
 │
 ├── public_data/
 │
 ├── results/
+│   ├── tables/
+│   ├── figures/
+│   ├── supplementary/
+│   ├── analysis_audit.json
+│   └── results_summary.txt
 │
 ├── 01_institutional_scraper.py
 │
@@ -453,21 +702,29 @@ cross-discourse-analysis/
 │
 ├── 05_thesis_results.py
 │
+├── 06_supplementary_analysis.py
+│
 └── README.md
 ```
 
-The data directories contain the outputs of the corresponding collection and analysis stages.
+The data directories contain the outputs of the corresponding collection and analytical stages.
 
 ## Running the Project
 
 ### Requirements
 
-Python and the dependencies used by the five scripts are required.
+Python and the dependencies used by the six scripts are required.
 
 Install the dependencies with:
 
 ```bash
-pip install requests trafilatura pymupdf beautifulsoup4 ddgs playwright openai pandas numpy scipy matplotlib
+pip install requests trafilatura pymupdf beautifulsoup4 ddgs playwright openai pandas numpy scipy matplotlib spacy
+```
+
+Download the spaCy English language model:
+
+```bash
+python -m spacy download en_core_web_sm
 ```
 
 Install the Playwright Chromium browser:
@@ -518,7 +775,15 @@ The browser collector uses a persistent browser profile and is configured to run
 python 03_build_master_corpus.py
 ```
 
-Combines the collected documents and comments into a unified paragraph-level corpus.
+Combines the collected documents and comments into a unified corpus.
+
+Reddit comments are retained as complete units, while institutional documents are processed into sentence-based chunks targeting 35–225 words.
+
+The script generates:
+
+- `processed_data/master_corpus.csv`
+- `processed_data/master_corpus.jsonl`
+- `processed_data/corpus_audit.json`
 
 Optional arguments allow the input and output directories to be specified:
 
@@ -551,7 +816,7 @@ python 04_ai_annotator.py \
 
 A limit of zero processes all pending records.
 
-**Step 5 — Generate comparative results**
+**Step 5 — Generate main comparative results**
 
 ```bash
 python 05_thesis_results.py
@@ -568,11 +833,38 @@ python 05_thesis_results.py \
     --min-group-n 5
 ```
 
-The stages should be executed in sequence because each depends on outputs generated by the preceding stage.
+**Step 6 — Run supplementary analyses**
+
+```bash
+python 06_supplementary_analysis.py
+```
+
+Runs the four supplementary analyses:
+
+- Three-way prevalence comparison.
+- Cluster bootstrap differences.
+- Length-matched comparison (100–225 words).
+- Label prevalence per 1,000 words.
+
+Outputs are saved in:
+
+```text
+results/supplementary/
+```
+
+An optional positional argument specifies the project root:
+
+```bash
+python 06_supplementary_analysis.py /path/to/cross-discourse-analysis
+```
+
+The supplementary script requires both the master corpus and annotation CSV, so Steps 3 and 4 must already have been completed.
+
+The stages should be executed in sequence because each depends on outputs generated by preceding stages.
 
 ## Research Methodology and Limitations
 
-The project provides an integrated computational framework for comparing public and institutional discourse. However, several methodological considerations are important when interpreting its results.
+The project provides an integrated computational framework for comparing public and institutional discourse. Several methodological considerations remain important when interpreting its results.
 
 ### Sampling and representativeness
 
@@ -582,13 +874,17 @@ The configured Reddit communities and institutional domains do not constitute a 
 
 The results should therefore be interpreted as describing the collected corpus rather than establishing population-wide patterns.
 
-### Differences in source structure
+### Differences in source structure and analytical unit length
 
 Reddit comments and institutional documents differ in length, communicative purpose, authorship, context and rhetorical conventions.
 
-Institutional documents are divided into paragraphs, whereas Reddit comments are treated as individual units.
+The revised corpus construction procedure improves comparability by retaining complete Reddit comments while grouping institutional text into sentence-based chunks targeting 35–225 words.
 
-Consequently, differences in annotation prevalence may partly reflect differences in source structure and segmentation.
+However, the procedures are not identical.
+
+Reddit comments retain their original comment boundaries, whereas institutional chunks are constructed from complete sentences. The length distributions may therefore still differ, and some institutional units may fall outside the target range where sentence preservation requires it.
+
+The supplementary length-matched analysis restricts comparisons to units of 100–225 words, providing an additional sensitivity check. It does not eliminate all differences in source structure or sampling.
 
 ### Annotation validity
 
@@ -608,11 +904,23 @@ The annotation framework attempts to distinguish these concepts, but ambiguous c
 
 ### Statistical dependence
 
-Individual paragraphs within the same institutional document are not necessarily independent observations. Similarly, Reddit comments may be related through shared discussion threads and sources.
+Individual chunks within the same institutional document are not necessarily independent observations. Similarly, Reddit comments may be related through shared discussion threads and sources.
 
-The current statistical comparisons use analytical units and unadjusted exploratory tests. They do not fully account for clustering within documents or discussion threads.
+The main statistical comparisons use analytical units and exploratory tests.
 
-More sophisticated inferential models should account for these dependencies before making stronger statistical claims.
+The supplementary cluster bootstrap introduces resampling at the Reddit-thread and institutional-document levels. This provides a more appropriate treatment of the specified within-source dependencies when estimating prevalence differences.
+
+However, the validity of the procedure depends on the completeness and accuracy of the cluster identifiers. It also does not correct for every potential sampling imbalance or source-level dependency.
+
+The cluster bootstrap should therefore be interpreted as an additional sensitivity analysis rather than a definitive solution to statistical dependence.
+
+### Length-related interpretation
+
+The different segmentation procedures may influence the number of opportunities for an annotation to appear within an analytical unit.
+
+The length-matched comparison and the per-1,000-word analysis provide alternative ways of examining this issue.
+
+These measures should be considered alongside unit-level prevalence rather than replacing it, as each captures a different aspect of the data.
 
 ### Causal interpretation
 
@@ -626,12 +934,13 @@ Further development could include:
 
 - Independent human annotation and inter-annotator reliability testing.
 - Evaluation of AI annotation accuracy against adjudicated human labels.
-- Cluster-aware statistical models.
+- More sophisticated multilevel and cluster-aware statistical models.
 - More systematic and balanced sampling across source categories.
 - Temporal analysis of changing representations of AI.
 - Examination of interactions between anthropomorphism, agency and responsibility.
 - Qualitative analysis of representative passages.
 - Investigation of differences between individual institutional categories and public communities.
+- Further evaluation of unit-length matching and segmentation sensitivity.
 
 ## Project Significance
 
@@ -639,15 +948,16 @@ This project explores how computational methods can be used to investigate diffe
 
 Its principal contribution is the integration of two contrasting discourse sources within a common analytical framework.
 
-By combining institutional document collection, public discussion extraction, paragraph-level corpus construction, structured AI-assisted annotation and statistical comparison, the project provides a practical approach to examining how AI is conceptualised and positioned within contemporary discourse.
+By combining institutional document collection, public discussion extraction, sentence-based corpus construction, structured AI-assisted annotation, primary statistical comparison and supplementary sensitivity analyses, the project provides a practical approach to examining how AI is conceptualised and positioned within contemporary discourse.
 
-The distinction between anthropomorphism, agency and responsibility makes it possible to investigate not only how AI is described, but also how its capacities, relationships with human actors and accountability for consequences are represented.
+The revised corpus construction methodology seeks to improve comparability between public and institutional analytical units while preserving sentence integrity and source context.
 
-The resulting framework provides a foundation for further research in computational discourse analysis, digital humanities, AI communication and the sociology of artificial intelligence.
+The supplementary analyses extend this framework by examining institutional subgroups, accounting for clustering in resampling, restricting comparisons to a common unit-length range, and normalising label prevalence by corpus word count.
+
+Together, these procedures provide a more transparent and methodologically developed basis for investigating how AI is represented, how agency is attributed, and how responsibility is distributed across public and institutional discourse.
 
 ## Author
 
 Jake Sutton
 
 NLP | Computational Linguistics | Digital Humanities
-
