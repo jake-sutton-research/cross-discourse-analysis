@@ -1,8 +1,106 @@
 {
-  "total_units": 11104,
-  "reddit_comments": 3058,
-  "institutional_paragraphs": 8046,
-  "unique_documents": 3174,
-  "missing_dates": 3058,
-  "missing_urls": 12
+  "generated_at": "2026-12-25T19:28:12.799390+00:00",
+  "processing_configuration": {
+    "minimum_chunk_words": 35,
+    "maximum_chunk_words": 225,
+    "sentence_segmentation": "spaCy dependency parser",
+    "spacy_model": "en_core_web_sm",
+    "spacy_version": "3.8.21",
+    "batch_processing": true,
+    "batch_size": 64,
+    "newline_handling": "Normalised as whitespace except explicit headings and bullets",
+    "sentence_splitting": false,
+    "oversized_sentence_policy": "Retain complete sentence and flag",
+    "short_remainder_policy": "Merge into preceding chunk if within maximum; otherwise retain and flag",
+    "reddit_policy": "Retain each comment as one complete unit"
+  },
+  "corpus_totals": {
+    "total_units": 4206,
+    "reddit_comments": 3058,
+    "institutional_chunks": 1148,
+    "unique_documents": 3174,
+    "unique_source_files": 3174
+  },
+  "institutional_chunk_statistics": {
+    "average_words": 201.27,
+    "minimum_words_observed": 6,
+    "maximum_words_observed": 498,
+    "minimum_target_words": 35,
+    "maximum_target_words": 225,
+    "below_minimum_chunk_count": 13,
+    "below_minimum_chunk_unit_ids": [
+      "239eb0f2751ab3ac_0007_54bb67ea0fae",
+      "7b79023e381c370d_0022_980333234457",
+      "cf0f501eec5a04f4_0051_05711cafeab3",
+      "3d293869c3ae6239_0004_455d36e54307",
+      "c386882163e19d1f_0002_862b41372d6d",
+      "a4dddf7a52da5f25_0006_badba6c3a0c4",
+      "a53fcb70a804a1d3_0010_9537930e6fe8",
+      "afe23e6d6fd67670_0011_ccf677375baa",
+      "dd1c59d8d7c26f28_0011_a4c8db9b4be9",
+      "81cd30ad3d84d73e_0015_3238b92e0c5e",
+      "d1f58c0648f2f361_0004_f22aa791a09f",
+      "5245445212af94fb_0091_5c8a9876084d",
+      "c579637a17c11378_0005_b5c05b9ba881"
+    ],
+    "below_minimum_chunk_word_counts": {
+      "239eb0f2751ab3ac_0007_54bb67ea0fae": 6,
+      "7b79023e381c370d_0022_980333234457": 32,
+      "cf0f501eec5a04f4_0051_05711cafeab3": 27,
+      "3d293869c3ae6239_0004_455d36e54307": 14,
+      "c386882163e19d1f_0002_862b41372d6d": 22,
+      "a4dddf7a52da5f25_0006_badba6c3a0c4": 20,
+      "a53fcb70a804a1d3_0010_9537930e6fe8": 34,
+      "afe23e6d6fd67670_0011_ccf677375baa": 22,
+      "dd1c59d8d7c26f28_0011_a4c8db9b4be9": 22,
+      "81cd30ad3d84d73e_0015_3238b92e0c5e": 32,
+      "d1f58c0648f2f361_0004_f22aa791a09f": 21,
+      "5245445212af94fb_0091_5c8a9876084d": 7,
+      "c579637a17c11378_0005_b5c05b9ba881": 27
+    },
+    "oversized_chunk_count": 4,
+    "oversized_chunk_unit_ids": [
+      "afe23e6d6fd67670_0003_43ec4fab48b3",
+      "dd1c59d8d7c26f28_0003_d688ae64f92e",
+      "213e8f215b7409d7_0002_891ae430368a",
+      "213e8f215b7409d7_0006_7b2672889d2b"
+    ],
+    "oversized_chunk_word_counts": {
+      "afe23e6d6fd67670_0003_43ec4fab48b3": 284,
+      "dd1c59d8d7c26f28_0003_d688ae64f92e": 284,
+      "213e8f215b7409d7_0002_891ae430368a": 498,
+      "213e8f215b7409d7_0006_7b2672889d2b": 256
+    }
+  },
+  "metadata_completeness": {
+    "missing_dates": 3058,
+    "missing_urls": 12
+  },
+  "integrity_checks": {
+    "duplicate_unit_ids": 0,
+    "duplicate_unit_id_values": [],
+    "empty_units": 0,
+    "empty_unit_ids": [],
+    "unit_index_problems": 0,
+    "unit_index_problem_documents": [],
+    "missing_context_before": 0,
+    "missing_context_after": 0
+  },
+  "collection_statistics": {
+    "files_read": 3174,
+    "nonempty_source_files": 3174,
+    "reddit_comments": 3058,
+    "institutional_documents": 116,
+    "institutional_sentences": 11090,
+    "institutional_chunks": 1148,
+    "institutional_sentences_retained": 11090,
+    "duplicates_removed": 0
+  },
+  "status": {
+    "duplicate_ids": "PASS",
+    "empty_units": "PASS",
+    "unit_indices": "PASS",
+    "chunk_maximum": "REVIEW REQUIRED",
+    "chunk_minimum": "REVIEW REQUIRED"
+  }
 }

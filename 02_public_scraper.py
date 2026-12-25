@@ -18,10 +18,10 @@ TEST_POST_LIMIT = 2
 FULL_POST_LIMIT = 3
 
 SUBREDDITS = [
-    #"artificial",
-    #"ArtificialInteligence",
-    #"singularity",
-    #"ChatGPT",
+    "artificial",
+    "ArtificialInteligence",
+    "singularity",
+    "ChatGPT",
     "OpenAI",
     "ClaudeAI",
     "GeminiAI",

@@ -1,12 +1,12 @@
 {
-  "created_utc": "2026-12-24T21:34:43.168790+00:00",
+  "created_utc": "2026-12-25T19:23:56.616946+00:00",
   "input_file": "annotation\\annotations.csv",
-  "rows_in_input": 11104,
-  "rows_included": 11104,
+  "rows_in_input": 4206,
+  "rows_included": 4206,
   "rows_excluded_as_invalid_source": 0,
   "source_unit_counts": {
-    "institutional": 8046,
-    "public": 3058
+    "public": 3058,
+    "institutional": 1148
   },
   "source_document_counts": {
     "institutional": 116,

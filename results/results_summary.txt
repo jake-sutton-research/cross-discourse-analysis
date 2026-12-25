@@ -1,25 +1,25 @@
 THESIS RESULTS - AUTOMATED DESCRIPTIVE SUMMARY
 
-Eligible annotation units: 11104
+Eligible annotation units: 4206
 Public units: 3058
-Institutional units: 8046
+Institutional units: 1148
 Unique documents/threads: 3174
 
 Highest-prevalence labels by source:
 
 Public:
-  agency_human_directed: 13.3% (407/3058)
-  agency_delegated: 12.6% (384/3058)
-  anthro_cognitive: 10.8% (330/3058)
-  agency_autonomous: 9.0% (274/3058)
-  anthro_social: 7.1% (218/3058)
+  agency_human_directed: 13.1% (400/3058)
+  agency_delegated: 12.6% (385/3058)
+  anthro_cognitive: 10.2% (313/3058)
+  agency_autonomous: 9.2% (280/3058)
+  anthro_social: 6.7% (204/3058)
 
 Institutional:
-  agency_human_directed: 6.1% (492/8046)
-  agency_autonomous: 4.6% (367/8046)
-  anthro_cognitive: 3.7% (297/8046)
-  agency_delegated: 3.3% (263/8046)
-  anthro_social: 1.9% (153/8046)
+  agency_human_directed: 22.0% (253/1148)
+  agency_autonomous: 21.2% (243/1148)
+  agency_delegated: 18.1% (208/1148)
+  anthro_cognitive: 16.9% (194/1148)
+  anthro_social: 8.2% (94/1148)
 
 Interpretation cautions:
 - Percentages are proportions of annotation units in this collected sample.

@@ -496,7 +496,7 @@ def main():
     parser.add_argument(
         "--workers",
         type=int,
-        default=8,
+        default=16,
         help="Maximum number of concurrent annotation requests."
     )
 
