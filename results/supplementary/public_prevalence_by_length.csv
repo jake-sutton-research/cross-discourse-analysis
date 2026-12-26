@@ -1,0 +1,6 @@
+length_band,anthro_cognitive,anthro_emotional,anthro_intentional,anthro_social,agency_human_directed,agency_delegated,agency_collaborative,agency_autonomous,agency_distributed,responsibility_human,responsibility_institutional,responsibility_corporate,responsibility_ai,responsibility_shared,responsibility_unspecified,anthropomorphism_any,agency_any,responsibility_any,units
+"(34, 50]",7.6,0.8,4.1,5.2,8.9,7.9,2.5,6.8,0.3,3.7,0.4,2.1,0.7,0.1,1.6,14.3,18.3,8.1,1257
+"(50, 75]",9.1,1.0,3.3,6.8,11.0,11.3,2.2,9.5,1.2,4.2,0.9,4.1,0.8,0.2,1.6,15.3,23.8,10.5,882
+"(75, 100]",13.5,1.5,4.4,7.4,17.7,17.2,5.2,10.3,1.2,5.2,0.7,3.4,0.5,0.2,1.7,21.4,32.7,9.8,407
+"(100, 150]",14.6,1.4,3.9,8.5,20.8,20.6,7.0,11.0,3.9,6.5,1.4,3.7,1.1,0.0,1.7,22.8,37.2,12.7,355
+"(150, 225]",19.7,0.0,8.3,12.1,28.7,27.4,14.0,19.1,5.7,7.0,0.0,5.1,0.0,0.0,0.6,28.7,45.9,12.1,157

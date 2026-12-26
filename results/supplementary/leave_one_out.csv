@@ -1,0 +1,13 @@
+,anthro_cognitive,anthro_emotional,anthro_intentional,anthro_social,agency_human_directed,agency_delegated,agency_collaborative,agency_autonomous,agency_distributed,responsibility_human,responsibility_institutional,responsibility_corporate,responsibility_ai,responsibility_shared,responsibility_unspecified,anthropomorphism_any,agency_any,responsibility_any,units
+drop Anthropic,33.1,0.3,7.2,8.6,41.1,30.6,13.9,33.1,11.1,4.7,0.8,1.7,1.1,0.8,5.8,38.3,61.4,13.3,360.0
+drop European Commission,4.5,0.0,1.9,4.7,10.5,6.1,3.7,12.6,1.4,3.8,3.7,3.7,0.3,0.0,6.8,8.9,23.0,17.1,573.0
+drop European Union,6.2,0.0,2.3,1.3,12.3,7.5,3.3,16.2,1.5,4.4,4.4,2.8,0.5,0.8,8.7,7.7,27.8,19.0,389.0
+drop Google DeepMind,32.1,1.0,10.6,12.2,37.8,34.1,11.2,32.5,9.0,3.8,0.6,1.4,0.8,0.6,4.2,40.0,61.8,10.2,502.0
+drop Meta AI,32.7,1.1,11.6,13.0,38.3,32.7,9.2,34.2,8.7,4.3,0.7,1.6,0.9,0.7,4.5,41.2,62.4,11.2,447.0
+drop Microsoft AI,39.0,1.3,13.4,15.9,41.1,39.5,13.4,36.0,9.3,2.8,0.3,0.8,0.8,0.0,1.5,48.6,67.8,5.5,397.0
+drop OpenAI,24.3,1.1,11.2,15.4,26.8,30.2,8.9,27.4,9.8,2.8,0.6,1.4,0.3,0.8,4.5,34.6,52.8,9.2,358.0
+drop UK Government,2.6,0.0,0.9,4.9,6.2,3.0,3.2,8.8,1.1,3.9,4.9,5.1,0.4,0.6,6.4,6.9,15.8,19.3,467.0
+drop UNESCO,4.2,0.0,1.8,4.3,9.8,5.6,3.0,11.8,1.3,3.5,4.3,4.3,0.3,0.5,6.2,8.2,21.3,17.4,625.0
+drop US Government,5.0,0.0,2.0,4.8,9.9,6.3,3.3,13.0,1.1,2.0,4.1,5.0,0.4,0.6,4.5,9.5,22.7,15.1,538.0
+drop United Nations,3.5,0.0,1.6,4.8,9.5,4.9,3.3,8.8,1.2,3.5,4.4,4.4,0.0,0.5,5.1,7.9,18.7,16.4,568.0
+drop two largest company documents,23.5,0.3,6.9,7.4,26.5,31.6,11.7,32.4,10.5,4.6,0.8,1.8,0.8,0.8,5.4,29.3,55.4,12.5,392.0

@@ -1,0 +1,16 @@
+,positive_units,high_conf_pct,flagged_pct
+anthro_cognitive,507.0,6.3,94.3
+anthro_emotional,35.0,0.0,100.0
+anthro_intentional,192.0,1.6,98.4
+anthro_social,298.0,9.7,88.6
+agency_human_directed,653.0,22.2,74.1
+agency_delegated,593.0,17.7,77.9
+agency_collaborative,198.0,12.6,83.8
+agency_autonomous,523.0,7.1,92.4
+agency_distributed,100.0,3.0,96.0
+responsibility_human,180.0,30.0,68.9
+responsibility_institutional,51.0,31.4,66.7
+responsibility_corporate,131.0,26.0,74.0
+responsibility_ai,28.0,0.0,100.0
+responsibility_shared,10.0,20.0,80.0
+responsibility_unspecified,108.0,11.1,89.8
